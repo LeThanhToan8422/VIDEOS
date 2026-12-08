@@ -17,7 +17,7 @@ Mỗi tập gồm: **1 video dài** (10–13 phút, cho YouTube/Facebook) + **nh
 5. **Thiết kế cảnh** → viết `episodes/<ep>/plan.js` (mục 4). Cần nhân vật mới thì thêm vào `studio/characters/cast.js` (mục 2) — **nhân vật phải hợp câu chuyện**.
 6. **Xem khung tĩnh trước**: `node studio/tools/render_ep.mjs <ep> still 5,60,120,…` → `build/<ep>/stills/`. Chỉ render toàn bộ khi ảnh tĩnh đã đẹp và đã được duyệt.
 7. **Render toàn bộ**: `node studio/tools/render_ep.mjs <ep> frames 3` (mục 5). Chạy nền; bị ngắt thì chạy lại đúng lệnh đó, khung đã có sẽ được bỏ qua.
-8. **Ghép tiếng** bằng ffmpeg (mục 5) → `output/<ep>/sau_dong_tien_<ep>.mp4`. Kiểm tra độ dài, âm lượng, vài khung hình.
+8. **Ghép tiếng** bằng ffmpeg (mục 5) → `output/<ep>/sau_dong_tien_<ep>_raw.mp4`, rồi **thêm intro/outro kênh** (mục 5.1) → `sau_dong_tien_<ep>.mp4`. Kiểm tra độ dài, âm lượng, vài khung hình.
 9. **Shorts**: `python -X utf8 studio/tools/make_shorts.py <ep>` → `output/<ep>/shorts/` (mục 6).
 10. **Cập nhật tài liệu này (mục 9)**, commit; chỉ push khi người dùng yêu cầu.
 
@@ -33,8 +33,8 @@ Quy tắc làm việc với người dùng: chia giai đoạn, đưa ảnh trư�
 - Hạn chế: VieNeu **không trả mốc thời gian từng từ**.
 
 ### 1.2 Quy tắc Kaggle (bắt buộc, chi tiết trong `CLAUDE.md`)
-- Sau `kaggle kernels push`, kiểm tra trạng thái trong ~15 giây. `QUEUED` = sẽ không chạy → `kaggle kernels delete <owner>/<slug> -y` rồi đẩy lại, lặp tới khi `RUNNING`, sau đó chờ `COMPLETE`.
-- **Chỉ MỘT key (key 1)**, không đổi key; mỗi lúc chỉ một vòng lặp (nếu không sẽ lỗi "Maximum batch GPU session count of 2").
+- Sau `kaggle kernels push`, kiểm tra trạng thái trong ~8 giây. `QUEUED` = sẽ không chạy → `kaggle kernels delete <owner>/<slug> -y` rồi đẩy lại, lặp tới khi `RUNNING`, sau đó chờ `COMPLETE`.
+- Mặc định dùng key 1; **chỉ đổi key khi người dùng yêu cầu** (`KEY_IDX=1 bash studio/tools/kaggle_run.sh …`; key 2 = tài khoản `minhaydoi`, key 3 = `lthkimchung`). Mỗi lúc thường chỉ một vòng lặp (tối đa 2 phiên GPU, quá sẽ lỗi "Maximum batch GPU session count of 2"); người dùng có thể yêu cầu chạy 2 job song song, cái nào `RUNNING`/`COMPLETE` trước thì dùng rồi hủy cái còn lại.
 - `bash studio/tools/kaggle_run.sh <ep>` làm trọn quy trình trên và tải wav về `build/<ep>/wavs/`. Khóa ở `.secrets/kaggle_keys.json` (không bao giờ in ra hay commit).
 
 ### 1.3 Chưa làm
@@ -137,6 +137,13 @@ Thư viện vẽ (`lib.js`): bảng màu `C` (navy/vàng/mint/san hô/xanh/tím�
 - Kiểm tra cuối: `ffmpeg -i … -af volumedetect -f null -` (ep02: trung bình −20 dB, đỉnh 0 dB), độ dài khớp `timeline.json`, xem vài khung, nghe đối chiếu phụ đề.
 - Đổi giọng/timeline ⇒ thời lượng đổi ⇒ **phải render lại toàn bộ** (xóa `build/<ep>/frames/`).
 
+### 5.1 Intro / outro của kênh — `studio/tools/brand.py`
+Nhận diện cố định của kênh SAU ĐỒNG TIỀN, **chỉ dùng cho kênh này**, chuyển từ dự án VIDEO-ANIMATION (nơi nó được dựng bằng Python + PIL/numpy, không cần Chrome): **intro 5 s** (xu vàng khắc ₫ rơi, lật, chạm "ting" → tên kênh vàng kim loại + khẩu hiệu "Hiểu câu chuyện phía sau mỗi đồng tiền") và **outro 16 s** (xu xoay, "Cảm ơn bạn đã xem", nút ĐĂNG KÝ bấm → ĐÃ ĐĂNG KÝ, chuông rung).
+- Lời ở `brand/loi.json`; giọng **Hải Đăng** (cùng giọng video) sinh bằng `bash studio/tools/kaggle_run.sh brand/voice` → `build/brand/wavs/`. Tiếng xu tự tổng hợp bằng numpy.
+- Quy trình (chỉ làm lại khi đổi lời/hình): `brand.py voice` (cắt khoảng lặng, ra `intro.wav/outro.wav/coin.wav`) → `brand.py still` (xem khung mẫu) → `brand.py build` (ra `build/brand/intro.mp4, outro.mp4`, 1080x1920, 30 fps) → `brand.py attach <raw.mp4> <ra.mp4>` (mã hoá lại để khớp định dạng; video thêm 21 s).
+- Hoạt hình thiết kế ở 24 khung/giây, xuất 30 bằng cách lấy mẫu khung phân số (không giật).
+- Thẻ mở/cuối của shorts (mục 6) dùng cùng phong cách (`brand.short_cards`). Short **không** gắn intro/outro dài.
+
 ---
 
 ## 6. Shorts — `studio/tools/make_shorts.py`
@@ -145,7 +152,7 @@ Thư viện vẽ (`lib.js`): bảng màu `C` (navy/vàng/mint/san hô/xanh/tím�
 - **Mỗi short phải liên kết với các short khác ở đầu và cuối (yêu cầu của người dùng)**:
   - Thẻ mở đầu 3 s: "SAU ĐỒNG TIỀN · TẬP N · PHẦN k/M", tên phần này, và "Trước đó: <tên phần trước>" (short đầu ghi "Mở đầu tập N").
   - Thẻ cuối 3 s: "PHẦN k/M · HẾT" + "Tiếp theo: <tên phần sau>"; short cuối dẫn sang tập kế (ep02 → ep03: "Điều gì xảy ra nếu hàng triệu người đồng loạt rút tiền khỏi ngân hàng?").
-- Thẻ dựng bằng ffmpeg `drawtext` (Segoe UI Black, nền navy, chữ vàng/trắng). **Bài học:** vẽ từng dòng bằng một `drawtext` riêng và tự căn giữa; dùng `line_spacing` trên chữ nhiều dòng sẽ vỡ bố cục và cắt chữ.
+- Thẻ dựng bằng `brand.short_cards` (cùng nhận diện với intro/outro: xu vàng xoay, tia sáng, bụi vàng, chữ vàng kim loại, chấm tiến độ phần; thẻ mở 4 s, thẻ cuối 5 s, tiếng xu). **Bài học:** bản đầu dùng `drawtext` trên nền navy trơn trông nghèo nàn và `line_spacing` làm vỡ bố cục — đã bỏ.
 - Thêm tập mới: sửa `SHORTS`, tên tập, câu dẫn sang tập sau trong script.
 - Nâng cấp mong muốn: đọc thành tiếng câu nối; cắt short ngắn hơn (<60 s) nếu người dùng muốn.
 
@@ -168,6 +175,7 @@ Làm bằng cảnh 3D Three.js + nhân vật SVG + giọng VieNeu; **mã nguồn
 - Kịch bản do người dùng cung cấp (8 phần, 195 nhịp, ~3.300 từ); giọng VieNeu "Hải Đăng" trên Kaggle (key 1); 2D SVG với 15 loại cảnh, hai người dẫn `borrower`/`banker`.
 - Render 23.742 khung (~70 phút, 3 worker), bị ngắt giữa chừng và chạy tiếp được nhờ cơ chế bỏ qua khung đã có. Ghép: `output/ep02/sau_dong_tien_ep02.mp4` (171 MB).
 - 8 shorts có thẻ mở/cuối nối tiếp nhau → `output/ep02/shorts/`.
+- Đã thêm intro 5 s + outro 16 s của kênh vào video dài (813 s tổng; xem mục 5.1) và đổi thẻ short sang phong cách thương hiệu.
 - Đã sắp xếp lại source (engine / characters / tools tách khỏi dữ liệu từng tập; build/ và output/ theo tập).
 - **Bài học**: (1) đừng chạy hai render cùng lúc (trùng cổng); (2) kiểm tra khung cuối sau khi bị ngắt; (3) `drawtext` nhiều dòng không đáng tin → vẽ từng dòng; (4) nhân vật phải hợp chủ đề (đã sửa trước khi render); (5) shorts cần liên kết đầu/cuối.
 - **Việc làm tốt hơn ở tập 03**: giọng riêng cho nhân vật + nhép miệng; mốc từng từ bằng Whisper để phụ đề khớp tuyệt đối; nhạc nền/âm thanh hiệu ứng; chuyển động camera/parallax và chuyển cảnh; giọng đọc cho thẻ nối của shorts; kiểm tra tự động khung cuối và độ dài trước khi ghép.

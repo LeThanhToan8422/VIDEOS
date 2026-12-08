@@ -8,6 +8,7 @@ Series NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ (video dọc 9:16, 1080x1920, 30
 VIDEOS/
 ├── CLAUDE.md                 quy tắc dự án (Kaggle, quy trình video)
 ├── docs/VIDEO_PLAYBOOK.md    sổ tay làm video + nhật ký từng tập
+├── brand/                    nhận diện kênh dùng chung: loi.json (lời intro/outro), voice/ (job Kaggle giọng Hải Đăng)
 ├── episodes/                 DỮ LIỆU TỪNG TẬP (mỗi tập một thư mục)
 │   └── ep02/
 │       ├── script.md         kịch bản gốc
@@ -22,6 +23,7 @@ VIDEOS/
 │       ├── kaggle_run.sh     đẩy job giọng lên Kaggle, tự xử lý QUEUED, tải wav về
 │       ├── timeline_ep.py    wav + beats -> timeline.json, phụ đề, voice.wav
 │       ├── render_ep.mjs     render khung hình song song (Chrome headless)
+│       ├── brand.py          intro 5s + outro 16s của kênh (xu vàng ₫, nút ĐĂNG KÝ) và thẻ mở/cuối cho shorts
 │       └── make_shorts.py    cắt shorts từ video dài, thêm thẻ mở/cuối nối tập
 ├── build/<ep>/               (git bỏ qua) file trung gian: wavs/, timeline.json, voice.wav, frames/, stills/, shorts/
 ├── output/<ep>/              (git bỏ qua) thành phẩm: video dài .mp4 và shorts/
