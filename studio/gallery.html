@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#c9b99a;font-family:Arial,sans-serif}
+.g{display:grid;gap:6px;padding:10px}
+.c{background:#e9dcc2;border-radius:8px;position:relative;overflow:hidden}
+.c small{position:absolute;left:6px;bottom:3px;font-size:13px;font-weight:700;color:#333}
+</style></head><body><div id="root" class="g"></div>
+<script type="module">
+import { drawCharacter } from '/characters/rig.js';
+import { CAST } from '/characters/cast.js';
+import { EXPRESSIONS } from '/characters/expressions.js';
+import { POSES } from '/characters/rig.js';
+const q = new URLSearchParams(location.search), sheet = q.get('sheet') || 'expr';
+const root = document.getElementById('root');
+function cell(w, h, svg, label) { const d = document.createElement('div'); d.className = 'c'; d.style.cssText = `width:${w}px;height:${h}px`; d.innerHTML = svg + `<small>${label}</small>`; return d; }
+const names = Object.keys(CAST);
+if (sheet === 'expr') {
+  const ex = Object.keys(EXPRESSIONS); root.style.gridTemplateColumns = `repeat(${ex.length},150px)`;
+  for (const n of names) for (const e of ex) root.append(cell(150, 165, drawCharacter(CAST[n], { view: 'head', expr: e, t: 1.1 }), e));
+} else if (sheet === 'pose') {
+  const ps = Object.keys(POSES); root.style.gridTemplateColumns = `repeat(${ps.length},130px)`;
+  for (const n of ['engineer', 'boss']) for (const p of ps) root.append(cell(130, 260, drawCharacter(CAST[n], { pose: p, expr: p === 'shock' || p === 'up' ? 'shock' : 'neutral', t: 1.1, prop: p === 'clip' ? 'clipboard' : null }), p));
+} else if (sheet === 'move') {
+  root.style.gridTemplateColumns = 'repeat(8,200px)';
+  const items = [['sit',{pose:'sit',facing:0.5}],['run',{pose:'run',walk:0.15,facing:0.5}],['run2',{pose:'run',walk:0.65,facing:0.5}],['walk',{walk:0.3,facing:0.5}],['slump',{pose:'slump',expr:'tired'}],['handshake',{pose:'handshake',facing:0.6}],['handshake flip',{pose:'handshake',facing:0.6,flip:true}],['facepalm',{pose:'facepalm',expr:'worried'}]];
+  for (const n of ['engineer','boss']) for (const [l,o] of items) root.append(cell(200,400,drawCharacter(CAST[n],{t:1.1,expr:'smug',...o}),l));
+} else if (sheet === 'face') {
+  const fs = [-1, -0.6, 0, 0.6, 1]; root.style.gridTemplateColumns = `repeat(${fs.length * 2},200px)`;
+  for (const n of names) for (const f of fs) root.append(cell(200, 400, drawCharacter(CAST[n], { facing: f, expr: 'smug', t: 1.1 }), 'facing ' + f));
+}
+window.ready = true;
+</script></body></html>

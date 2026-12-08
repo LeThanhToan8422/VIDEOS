@@ -1,0 +1,13 @@
+# secrets - never commit
+.secrets/
+*.env
+# dependencies
+node_modules/
+# generated media / outputs
+studio/build/
+output/
+reference/
+*.mp4
+*.wav
+*.mp3
+__pycache__/
