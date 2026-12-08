@@ -16,7 +16,7 @@ Ready-made script: `studio/tools/kaggle_run.sh` (usage: `bash studio/tools/kaggl
 
 ## Video studio
 
-**Before making any video, read `docs/VIDEO_PLAYBOOK.md` (how we do voice, characters, scenes, effects/camera). After every video, update its Journal (section 8) and improve the sections that changed, so each video is better than the last.**
+**Before making any video, read `docs/VIDEO_PLAYBOOK.md` (how we do voice, characters, scenes, render, shorts). After every video, update its Journal (section 9) and improve the sections that changed, so each video is better than the last.**
 
 - Layout (see README.md): shared code in `studio/` (`engine/`, `characters/`, `tools/`), per-episode data in `episodes/<ep>/` (script, beats, `plan.js`, `voice/` Kaggle job), generated files only in `build/<ep>/` and `output/<ep>/`. Run every command from the repo root. Pipeline: Kaggle voice -> `timeline_ep.py` -> `render_ep.mjs` (2D SVG motion graphics, parallel frame render via headless Chrome) -> ffmpeg mux -> `make_shorts.py`. Final videos go to `output/<ep>/`. Only episode 02 source is kept; 3D plane-video code was removed (see git history).
 - Characters are code-drawn SVG (`studio/characters/`), not AI images, and must fit each video's story. Review stills before full renders.
