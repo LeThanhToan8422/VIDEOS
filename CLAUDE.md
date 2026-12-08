@@ -16,5 +16,7 @@ Ready-made script: `studio/kaggle_run.sh` (push, check, delete and re-push while
 
 ## Video studio
 
-- Pipeline lives in `studio/`: `tts` -> `timeline.py` -> `render.mjs` (Three.js + SVG characters via headless Chrome) -> ffmpeg mux. Final videos go to `output/`.
-- Characters are code-drawn SVG (`studio/char.js`), not AI images. Review before/after renders before moving to a new phase.
+**Before making any video, read `docs/VIDEO_PLAYBOOK.md` (how we do voice, characters, scenes, effects/camera). After every video, update its Journal (section 8) and improve the sections that changed, so each video is better than the last.**
+
+- Pipeline lives in `studio/`: Kaggle voice (`kaggle_ep02/`, `kaggle_run.sh`) -> `timeline_ep.py` -> `render_ep.mjs` (2D SVG motion graphics in `studio/ep/`, parallel frame render via headless Chrome) -> ffmpeg mux. Final videos go to `output/`. Only episode 02 source is kept; 3D plane-video code was removed (see git history).
+- Characters are code-drawn SVG (`studio/characters/`), not AI images, and must fit each video's story. Review stills before full renders.

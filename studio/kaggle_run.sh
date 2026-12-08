@@ -1,10 +1,11 @@
 #!/bin/bash
 # ONE key only (key 1, user's rule: don't rotate keys). Push; if QUEUED after ~60s -> delete + re-push; stop retrying at RUNNING, then wait for COMPLETE.
 cd /d/Projects/VIDEOS/studio
-REF=minchill/vieneu-haidang-tts
+DIR=${1:-kaggle_tts}
+REF=${2:-minchill/vieneu-haidang-tts}
 export KAGGLE_API_TOKEN=$(python -c "import json;print(json.load(open('../.secrets/kaggle_keys.json'))['keys'][0])")
 for try in $(seq 1 80); do
-  echo "== try $try"; kaggle kernels push -p kaggle_tts 2>&1 | tail -1
+  echo "== try $try"; kaggle kernels push -p $DIR 2>&1 | tail -1
   state=queued
   for w in 1 2 3; do
     sleep 5; s=$(kaggle kernels status $REF 2>&1 | tail -1); echo "  check $w: $s"

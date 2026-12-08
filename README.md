@@ -1,13 +1,11 @@
-# VIDEOS
+# VIDEOS — SAU ĐỒNG TIỀN
 
-Studio tạo video ngắn dạng kể chuyện: cảnh 3D low-poly (Three.js) + nhân vật que vẽ bằng code (SVG), giọng đọc TTS và phụ đề từng cụm từ. Xuất video dọc 1080x1920.
+Series NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ (video dọc 9:16). Hiện giữ nguồn của tập 02.
 
-## Cấu trúc
-- `studio/characters/` — hệ thống nhân vật (dàn nhân vật, biểu cảm, tư thế, xoay 3/4)
-- `studio/main.js`, `studio/scene.html` — cảnh 3D, hậu kỳ, lớp nhân vật và phụ đề
-- `studio/render.mjs` — render từng khung hình bằng Chrome headless, đẩy vào ffmpeg
-- `studio/timeline_hd.py`, `studio/tts.py` — giọng đọc và dòng thời gian
-- `studio/kaggle_tts/`, `studio/kaggle_run.sh` — chạy TTS VieNeu (giọng Hải Đăng) trên GPU Kaggle
-- `CLAUDE.md` — quy tắc làm việc (gồm quy tắc đẩy job lên Kaggle)
-
-Key Kaggle nằm trong `.secrets/` (không commit).
+- `episodes/ep02/` — kịch bản và các nhịp (beats)
+- `studio/kaggle_ep02/`, `studio/kaggle_run.sh` — giọng VieNeu "Hải Đăng" trên GPU Kaggle
+- `studio/timeline_ep.py` — dòng thời gian, phụ đề, ghép voice.wav
+- `studio/ep/` — engine đồ họa 2D (cảnh, kế hoạch `plan_ep02.js`)
+- `studio/characters/` — bộ nhân vật vẽ bằng code
+- `studio/render_ep.mjs` — render khung hình song song bằng Chrome headless
+- `docs/VIDEO_PLAYBOOK.md` — sổ tay làm video

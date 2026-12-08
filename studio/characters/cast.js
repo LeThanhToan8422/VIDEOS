@@ -21,4 +21,15 @@ export const CAST = {
     outfit: { type: 'uniform', coat: '#1f3a6a', accent: '#d9b44a' },
     body: { width: 1.0, belly: 0 }, leg: '#1b1b1b',
   },
+  // --- Series SAU ĐỒNG TIỀN (banking): characters chosen to fit the story ---
+  borrower: {
+    name: 'Người vay mua nhà', hat: { type: 'none' }, hair: '#3b2a20', glasses: null, mustache: null,
+    outfit: { type: 'suspenders', coat: '#e8833a', accent: '#2a4a7a' },
+    body: { width: 1.0, belly: 0 }, leg: '#2a3a5a',
+  },
+  banker: {
+    name: 'Nhân viên ngân hàng', hat: { type: 'none' }, hair: '#1d1d22', glasses: 'round', mustache: null,
+    outfit: { type: 'vest', coat: '#15305c', accent: '#f6c453' },
+    body: { width: 1.0, belly: 0 }, leg: '#101820',
+  },
 };

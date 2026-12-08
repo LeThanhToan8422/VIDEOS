@@ -1,0 +1,70 @@
+// Episode engine: layout (header / stage / captions / hosts / progress), background, segment scheduling.
+import { SCENES } from './scenes.js';
+import { C, T, R, ic, clamp, lerp, eo3, eio, FONT } from './lib.js';
+import { drawCharacter } from '../characters/rig.js';
+import { CAST } from '../characters/cast.js';
+
+const q = new URLSearchParams(location.search);
+const EP = q.get('ep') || 'ep02';
+const TL = await (await fetch(`/build/${EP}/timeline.json`)).json();
+const PLAN = (await import(`/ep/plan_${EP}.js`)).PLAN;
+const BR = (await import(`/ep/plan_${EP}.js`)).BRAND;
+
+const bg = document.getElementById('bg'), scene = document.getElementById('scene'), hud = document.getElementById('hud');
+const cap = document.getElementById('cap'), chars = document.getElementById('chars');
+
+// ---- timeline lookups
+const beatById = {}; TL.beats.forEach(b => beatById[b.id] = b);
+const segs = PLAN.map(s => ({ ...s, t0: beatById[s.from].start, t1: beatById[s.to].end, ids: Array.from({ length: s.to - s.from + 1 }, (_, i) => s.from + i) }));
+function segAt(t) { let r = segs[0]; for (const s of segs) if (t >= s.t0) r = s; return r; }
+const partAt = t => { let p = TL.parts[0]; for (const x of TL.parts) if (t >= x.start) p = x; return p; };
+
+// ---- hosts (lower third characters)
+const HOSTS = { L: { cast: 'borrower', x: 90, facing: 0.45, flip: false }, R: { cast: 'banker', x: 560, facing: -0.45, flip: false } };
+const hostDiv = {}; for (const k of ['L', 'R']) { const d = document.createElement('div'); d.style.cssText = 'position:absolute;width:440px;height:560px;bottom:-130px;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))'; chars.appendChild(d); hostDiv[k] = d; }
+const MOODS = { neutral: ['neutral', 'smug'], think: ['confused', 'suspicious'], shock: ['shock', 'shock'], happy: ['happy', 'proud'], worried: ['worried', 'scared'], serious: ['determined', 'determined'], tired: ['tired', 'worried'] };
+const POSE = { neutral: ['idle', 'idle'], think: ['think', 'crossed'], shock: ['shock', 'shock'], happy: ['cheer', 'thumb'], worried: ['facepalm', 'hips'], serious: ['hips', 'crossed'], tired: ['slump', 'slump'] };
+
+function drawBg(t) {
+  let s = `<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.bg1}"/><stop offset="1" stop-color="${C.bg2}"/></linearGradient><radialGradient id="v"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#g)"/>`;
+  for (let i = 0; i < 14; i++) { const x = (i * 97 + Math.sin(t * 0.2 + i) * 30) % 1080, y = ((i * 211 - t * (10 + (i % 4) * 4)) % 2100 + 2100) % 2100 - 100, sz = 40 + (i % 5) * 20; s += `<text x="${x}" y="${y}" font-family="${FONT}" font-size="${sz}" fill="${C.gold}" opacity=".06" font-weight="900">${['₫', '$', '%', '＋', '＝'][i % 5]}</text>`; }
+  s += `<path d="M0 1500 Q540 1440 1080 1500 V1920 H0Z" fill="#0b1a38" opacity=".9"/><path d="M0 1500 Q540 1440 1080 1500" fill="none" stroke="${C.gold}" stroke-width="4" opacity=".5"/><rect width="1080" height="1920" fill="url(#v)"/>`;
+  bg.innerHTML = s;
+}
+
+window.renderAt = (t) => {
+  drawBg(t);
+  const sg = segAt(t), lt = t - sg.t0, d = sg.t1 - sg.t0;
+  const ctx = { t, lt, d, u: clamp(lt / d), n: sg.ids.length, step: 0 };
+  const rel = sg.ids.map(id => beatById[id].start - sg.t0);
+  for (let i = 0; i < rel.length; i++) if (lt >= rel[i]) ctx.step = i;
+  ctx.at = i => (i < 0 || i >= rel.length || lt < rel[i]) ? -1 : lt - rel[i];
+  const enter = eo3(lt / 0.4), leave = clamp((d - lt) / 0.2);
+  let body = '';
+  try { body = SCENES[sg.scene](ctx, sg.params || {}); } catch (e) { body = `<text x="40" y="80" fill="red" font-size="30">${sg.scene}: ${e.message}</text>`; console.log('scene error', sg.scene, e.message); }
+  scene.innerHTML = `<g transform="translate(0 ${230 + (1 - enter) * 50})" opacity="${enter * (0.3 + 0.7 * leave)}">${body}</g>`;
+
+  // ---- HUD: header, segment tag, progress
+  const part = partAt(t);
+  let h = `<g transform="translate(60 92)">${ic('coin', 0, 0, 0.5, C.gold, '₫')}${T(46, 14, BR.name, { size: 36, fill: C.gold, anchor: 'start', stroke: C.ink, sw: 10 })}</g>`;
+  h += T(1020, 84, `TẬP ${BR.epNo}`, { size: 30, fill: C.ivory, anchor: 'end', weight: 900, ls: 3 });
+  h += T(1020, 124, BR.series, { size: 18, fill: C.slate, anchor: 'end', weight: 700, ls: 1 });
+  h += `<rect x="60" y="150" width="${960}" height="6" rx="3" fill="rgba(255,255,255,.1)"/><rect x="60" y="150" width="${960 * clamp(t / TL.total)}" height="6" rx="3" fill="${C.gold}"/>`;
+  if (part) h += `<g><rect x="60" y="176" width="${Math.min(960, 48 + (`PHẦN ${part.part} · ${part.title}`).length * 14.5)}" height="42" rx="21" fill="rgba(246,196,83,.16)" stroke="${C.gold}" stroke-width="2"/>${T(80, 205, `PHẦN ${part.part} · ${part.title}`, { size: 22, fill: C.gold, anchor: 'start', weight: 800 })}</g>`;
+  if (sg.tag) h += `<g transform="translate(1020 176)" opacity="${enter}"><rect x="${-(36 + sg.tag.length * 16)}" y="0" width="${36 + sg.tag.length * 16}" height="42" rx="21" fill="${C.coral}" stroke="${C.ink}" stroke-width="4"/>${T(-(18 + sg.tag.length * 8), 30, sg.tag, { size: 22, fill: C.navy, weight: 900, ls: 1 })}</g>`;
+  hud.innerHTML = h;
+
+  // ---- hosts
+  const mood = MOODS[sg.mood || 'neutral'] || MOODS.neutral, pose = POSE[sg.mood || 'neutral'] || POSE.neutral;
+  for (const [k, i] of [['L', 0], ['R', 1]]) {
+    if (sg.hosts === false || sg.hide) { hostDiv[k].style.display = 'none'; continue; }
+    const H = HOSTS[k]; hostDiv[k].style.display = 'block'; hostDiv[k].style.left = H.x + 'px';
+    hostDiv[k].innerHTML = `<div style="position:absolute;left:50%;top:-6px;transform:translateX(-50%);background:${k === 'L' ? '#e8833a' : '#f6c453'};color:#0d1b36;font:900 26px 'Segoe UI Black',sans-serif;padding:4px 18px;border-radius:20px;border:4px solid #101010;white-space:nowrap">${k === 'L' ? 'NGƯỜI VAY' : 'NGÂN HÀNG'}</div>` + drawCharacter(CAST[H.cast], { t: t + i * 0.9, expr: mood[i], pose: pose[i], facing: H.facing, flip: H.flip });
+  }
+
+  // ---- captions: 2-3 word chunks with pop
+  let text = '', age = 1; for (const c of TL.chunks) if (t >= c.s && t < c.e) { text = c.text; age = t - c.s; }
+  cap.textContent = text; cap.style.transform = `scale(${1 + 0.14 * Math.exp(-age * 16) * Math.cos(age * 26)})`;
+  document.getElementById('stage').style.opacity = clamp(t / 0.3) * clamp((TL.total - t) / 0.7);
+};
+window.TL = TL; window.ready = true;

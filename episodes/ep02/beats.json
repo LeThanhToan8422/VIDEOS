@@ -1,0 +1,1952 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tưởng tượng một buổi sáng, bạn bước vào ngân hàng để vay 1 tỷ đồng mua nhà.",
+  "tts": "Hãy tưởng tượng một buổi sáng, bạn bước vào ngân hàng để vay một tỷ đồng mua nhà.",
+  "words": 18
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 1,
+  "para_end": true,
+  "text": "Sau khi kiểm tra hồ sơ, thu nhập và tài sản bảo đảm, ngân hàng đồng ý cấp khoản vay.",
+  "tts": "Sau khi kiểm tra hồ sơ, thu nhập và tài sản bảo đảm, ngân hàng đồng ý cấp khoản vay.",
+  "words": 20
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 2,
+  "para_end": false,
+  "text": "Một nhân viên thực hiện vài thao tác trên hệ thống.",
+  "tts": "Một nhân viên thực hiện vài thao tác trên hệ thống.",
+  "words": 11
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 2,
+  "para_end": true,
+  "text": "Tài khoản của bạn được ghi có 1 tỷ đồng.",
+  "tts": "Tài khoản của bạn được ghi có một tỷ đồng.",
+  "words": 10
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 3,
+  "para_end": false,
+  "text": "Bạn nhìn thấy số tiền xuất hiện trong tài khoản.",
+  "tts": "Bạn nhìn thấy số tiền xuất hiện trong tài khoản.",
+  "words": 10
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 3,
+  "para_end": true,
+  "text": "Bạn có thể dùng nó để thanh toán cho người bán nhà, chuyển khoản hoặc thực hiện những giao dịch khác theo thỏa thuận.",
+  "tts": "Bạn có thể dùng nó để thanh toán cho người bán nhà, chuyển khoản hoặc thực hiện những giao dịch khác theo thỏa thuận.",
+  "words": 24
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 4,
+  "para_end": true,
+  "text": "Mọi chuyện có vẻ rất bình thường.",
+  "tts": "Mọi chuyện có vẻ rất bình thường.",
+  "words": 7
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng hãy dừng lại một chút.",
+  "tts": "Nhưng hãy dừng lại một chút.",
+  "words": 6
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 6,
+  "para_end": false,
+  "text": "Trước khi bạn bước vào ngân hàng,",
+  "tts": "Trước khi bạn bước vào ngân hàng,",
+  "words": 7
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 6,
+  "para_end": true,
+  "text": "có ai đó đã phải mang đúng 1 tỷ đồng tiền mặt đến gửi để ngân hàng có thể cho bạn vay hay không?",
+  "tts": "có ai đó đã phải mang đúng một tỷ đồng tiền mặt đến gửi để ngân hàng có thể cho bạn vay hay không?",
+  "words": 24
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 7,
+  "para_end": true,
+  "text": "Có nhất thiết phải có một người khác gửi 1 tỷ đồng trước đó thì khoản vay của bạn mới được tạo ra?",
+  "tts": "Có nhất thiết phải có một người khác gửi một tỷ đồng trước đó thì khoản vay của bạn mới được tạo ra?",
+  "words": 23
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 8,
+  "para_end": false,
+  "text": "Và nếu ngân hàng chỉ cần phê duyệt một khoản vay rồi ghi thêm con số vào tài khoản,",
+  "tts": "Và nếu ngân hàng chỉ cần phê duyệt một khoản vay rồi ghi thêm con số vào tài khoản,",
+  "words": 19
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 8,
+  "para_end": true,
+  "text": "vậy chẳng phải ngân hàng có thể tạo ra tiền từ gần như không có gì sao?",
+  "tts": "vậy chẳng phải ngân hàng có thể tạo ra tiền từ gần như không có gì sao?",
+  "words": 17
+ },
+ {
+  "id": 14,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 9,
+  "para_end": true,
+  "text": "Đây là một câu hỏi tưởng chừng đơn giản, nhưng câu trả lời có thể thay đổi hoàn toàn cách chúng ta nhìn nhận hệ thống ngân hàng.",
+  "tts": "Đây là một câu hỏi tưởng chừng đơn giản, nhưng câu trả lời có thể thay đổi hoàn toàn cách chúng ta nhìn nhận hệ thống ngân hàng.",
+  "words": 28
+ },
+ {
+  "id": 15,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 10,
+  "para_end": true,
+  "text": "Bởi vì trong nền kinh tế hiện đại, ngân hàng thương mại không chỉ luân chuyển tiền có sẵn.",
+  "tts": "Bởi vì trong nền kinh tế hiện đại, ngân hàng thương mại không chỉ luân chuyển tiền có sẵn.",
+  "words": 19
+ },
+ {
+  "id": 16,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 11,
+  "para_end": true,
+  "text": "Thông qua hoạt động cho vay, ngân hàng còn có thể tạo ra tiền mới dưới dạng tiền gửi.",
+  "tts": "Thông qua hoạt động cho vay, ngân hàng còn có thể tạo ra tiền mới dưới dạng tiền gửi.",
+  "words": 19
+ },
+ {
+  "id": 17,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 12,
+  "para_end": true,
+  "text": "Nhưng điều đó không có nghĩa ngân hàng có thể muốn tạo ra bao nhiêu tiền cũng được.",
+  "tts": "Nhưng điều đó không có nghĩa ngân hàng có thể muốn tạo ra bao nhiêu tiền cũng được.",
+  "words": 18
+ },
+ {
+  "id": 18,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 13,
+  "para_end": false,
+  "text": "Vậy cơ chế này thực sự hoạt động như thế nào?",
+  "tts": "Vậy cơ chế này thực sự hoạt động như thế nào?",
+  "words": 11
+ },
+ {
+  "id": 19,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 13,
+  "para_end": false,
+  "text": "Tiền mới được tạo ra ở đâu?",
+  "tts": "Tiền mới được tạo ra ở đâu?",
+  "words": 7
+ },
+ {
+  "id": 20,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 13,
+  "para_end": true,
+  "text": "Và điều gì ngăn ngân hàng biến hoạt động cho vay thành một cỗ máy tạo tiền không giới hạn?",
+  "tts": "Và điều gì ngăn ngân hàng biến hoạt động cho vay thành một cỗ máy tạo tiền không giới hạn?",
+  "words": 20
+ },
+ {
+  "id": 21,
+  "part": 1,
+  "part_title": "MỞ ĐẦU: MỘT KHOẢN VAY CÓ THỂ TẠO RA TIỀN MỚI?",
+  "para": 14,
+  "para_end": true,
+  "text": "Hôm nay, Sau Đồng Tiền sẽ cùng bạn đi vào bên trong một trong những cơ chế quan trọng nhất của nền kinh tế hiện đại.",
+  "tts": "Hôm nay, Sau Đồng Tiền sẽ cùng bạn đi vào bên trong một trong những cơ chế quan trọng nhất của nền kinh tế hiện đại.",
+  "words": 26
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 0,
+  "para_end": true,
+  "text": "Trước tiên, hãy quay lại cách nhiều người vẫn hình dung về hoạt động ngân hàng.",
+  "tts": "Trước tiên, hãy quay lại cách nhiều người vẫn hình dung về hoạt động ngân hàng.",
+  "words": 16
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 1,
+  "para_end": true,
+  "text": "Bạn gửi 100 triệu đồng tiết kiệm.",
+  "tts": "Bạn gửi một trăm triệu đồng tiết kiệm.",
+  "words": 7
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngân hàng giữ lại một phần để đáp ứng nhu cầu rút tiền và thanh toán, sau đó đem phần còn lại cho người khác vay.",
+  "tts": "Ngân hàng giữ lại một phần để đáp ứng nhu cầu rút tiền và thanh toán, sau đó đem phần còn lại cho người khác vay.",
+  "words": 26
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 3,
+  "para_end": false,
+  "text": "Người vay sử dụng số tiền đó để mua nhà, kinh doanh hoặc tiêu dùng.",
+  "tts": "Người vay sử dụng số tiền đó để mua nhà, kinh doanh hoặc tiêu dùng.",
+  "words": 15
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 3,
+  "para_end": false,
+  "text": "Người nhận tiền lại có thể gửi vào ngân hàng.",
+  "tts": "Người nhận tiền lại có thể gửi vào ngân hàng.",
+  "words": 10
+ },
+ {
+  "id": 27,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 3,
+  "para_end": true,
+  "text": "Và ngân hàng tiếp tục sử dụng nguồn tiền trong hệ thống để cấp những khoản vay mới.",
+  "tts": "Và ngân hàng tiếp tục sử dụng nguồn tiền trong hệ thống để cấp những khoản vay mới.",
+  "words": 18
+ },
+ {
+  "id": 28,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là cách giải thích phổ biến về mô hình ngân hàng dựa trên dự trữ một phần.",
+  "tts": "Đây là cách giải thích phổ biến về mô hình ngân hàng dựa trên dự trữ một phần.",
+  "words": 18
+ },
+ {
+  "id": 29,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 5,
+  "para_end": false,
+  "text": "Nó có thể giúp chúng ta hình dung một số khía cạnh của hoạt động ngân hàng, nhưng lại bỏ qua một điểm rất quan trọng:",
+  "tts": "Nó có thể giúp chúng ta hình dung một số khía cạnh của hoạt động ngân hàng, nhưng lại bỏ qua một điểm rất quan trọng:",
+  "words": 26
+ },
+ {
+  "id": 30,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 5,
+  "para_end": true,
+  "text": "ngân hàng thương mại hiện đại có thể tạo ra tiền gửi ngay tại thời điểm cấp một khoản vay mới.",
+  "tts": "ngân hàng thương mại hiện đại có thể tạo ra tiền gửi ngay tại thời điểm cấp một khoản vay mới.",
+  "words": 21
+ },
+ {
+  "id": 31,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 6,
+  "para_end": true,
+  "text": "Để hiểu điều này, chúng ta cần nhớ lại một kiến thức từ tập trước.",
+  "tts": "Để hiểu điều này, chúng ta cần nhớ lại một kiến thức từ tập trước.",
+  "words": 15
+ },
+ {
+  "id": 32,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 7,
+  "para_end": false,
+  "text": "Tiền gửi của khách hàng là một khoản nợ của ngân hàng.",
+  "tts": "Tiền gửi của khách hàng là một khoản nợ của ngân hàng.",
+  "words": 12
+ },
+ {
+  "id": 33,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 7,
+  "para_end": false,
+  "text": "Khi bạn nhìn thấy 100 triệu đồng trong tài khoản, đó là tài sản của bạn,",
+  "tts": "Khi bạn nhìn thấy một trăm triệu đồng trong tài khoản, đó là tài sản của bạn,",
+  "words": 16
+ },
+ {
+  "id": 34,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 7,
+  "para_end": true,
+  "text": "nhưng đồng thời cũng là nghĩa vụ mà ngân hàng phải thanh toán cho bạn.",
+  "tts": "nhưng đồng thời cũng là nghĩa vụ mà ngân hàng phải thanh toán cho bạn.",
+  "words": 15
+ },
+ {
+  "id": 35,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 8,
+  "para_end": true,
+  "text": "Vậy khi ngân hàng cho bạn vay 1 tỷ đồng, chuyện gì xảy ra?",
+  "tts": "Vậy khi ngân hàng cho bạn vay một tỷ đồng, chuyện gì xảy ra?",
+  "words": 14
+ },
+ {
+  "id": 36,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 9,
+  "para_end": true,
+  "text": "Ngân hàng không nhất thiết phải lấy 1 tỷ đồng tiền gửi của một khách hàng khác rồi chuyển nguyên số tiền đó sang tài khoản của bạn.",
+  "tts": "Ngân hàng không nhất thiết phải lấy một tỷ đồng tiền gửi của một khách hàng khác rồi chuyển nguyên số tiền đó sang tài khoản của bạn.",
+  "words": 28
+ },
+ {
+  "id": 37,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 10,
+  "para_end": true,
+  "text": "Thay vào đó, ngân hàng ghi nhận đồng thời hai khoản:",
+  "tts": "Thay vào đó, ngân hàng ghi nhận đồng thời hai khoản:",
+  "words": 11
+ },
+ {
+  "id": 38,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 11,
+  "para_end": false,
+  "text": "Một khoản cho vay trị giá 1 tỷ đồng ở phía tài sản.",
+  "tts": "Một khoản cho vay trị giá một tỷ đồng ở phía tài sản.",
+  "words": 13
+ },
+ {
+  "id": 39,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 11,
+  "para_end": true,
+  "text": "Đây là khoản tiền bạn có nghĩa vụ hoàn trả cho ngân hàng.",
+  "tts": "Đây là khoản tiền bạn có nghĩa vụ hoàn trả cho ngân hàng.",
+  "words": 13
+ },
+ {
+  "id": 40,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 12,
+  "para_end": false,
+  "text": "Một khoản tiền gửi trị giá 1 tỷ đồng ở phía nghĩa vụ.",
+  "tts": "Một khoản tiền gửi trị giá một tỷ đồng ở phía nghĩa vụ.",
+  "words": 13
+ },
+ {
+  "id": 41,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 12,
+  "para_end": true,
+  "text": "Đây là số dư ngân hàng ghi có vào tài khoản của bạn.",
+  "tts": "Đây là số dư ngân hàng ghi có vào tài khoản của bạn.",
+  "words": 13
+ },
+ {
+  "id": 42,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 13,
+  "para_end": false,
+  "text": "Tài sản của ngân hàng tăng thêm 1 tỷ đồng.",
+  "tts": "Tài sản của ngân hàng tăng thêm một tỷ đồng.",
+  "words": 10
+ },
+ {
+  "id": 43,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 13,
+  "para_end": true,
+  "text": "Nghĩa vụ tiền gửi của ngân hàng cũng tăng thêm 1 tỷ đồng.",
+  "tts": "Nghĩa vụ tiền gửi của ngân hàng cũng tăng thêm một tỷ đồng.",
+  "words": 13
+ },
+ {
+  "id": 44,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 14,
+  "para_end": true,
+  "text": "Không cần một người khác phải gửi đúng 1 tỷ đồng vào trước thời điểm khoản vay được tạo ra.",
+  "tts": "Không cần một người khác phải gửi đúng một tỷ đồng vào trước thời điểm khoản vay được tạo ra.",
+  "words": 20
+ },
+ {
+  "id": 45,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 15,
+  "para_end": true,
+  "text": "Và chính tại thời điểm này, một khoản tiền gửi mới đã xuất hiện trong nền kinh tế.",
+  "tts": "Và chính tại thời điểm này, một khoản tiền gửi mới đã xuất hiện trong nền kinh tế.",
+  "words": 18
+ },
+ {
+  "id": 46,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 16,
+  "para_end": false,
+  "text": "Đây không phải là một giả thuyết đơn thuần.",
+  "tts": "Đây không phải là một giả thuyết đơn thuần.",
+  "words": 9
+ },
+ {
+  "id": 47,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 16,
+  "para_end": false,
+  "text": "Ngân hàng Trung ương Anh đã giải thích cơ chế này trong nghiên cứu Money Creation in the Modern Economy năm 2014:",
+  "tts": "Ngân hàng Trung ương Anh đã giải thích cơ chế này trong nghiên cứu Money Creation in the Modern Economy năm hai nghìn không trăm mười bốn:",
+  "words": 22
+ },
+ {
+  "id": 48,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 16,
+  "para_end": true,
+  "text": "phần lớn tiền trong nền kinh tế hiện đại được tạo ra thông qua hoạt động cho vay của các ngân hàng thương mại.",
+  "tts": "phần lớn tiền trong nền kinh tế hiện đại được tạo ra thông qua hoạt động cho vay của các ngân hàng thương mại.",
+  "words": 24
+ },
+ {
+  "id": 49,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 17,
+  "para_end": false,
+  "text": "Nhưng cần hiểu chính xác một điều: ngân hàng đang tạo ra tiền gửi ngân hàng,",
+  "tts": "Nhưng cần hiểu chính xác một điều: ngân hàng đang tạo ra tiền gửi ngân hàng,",
+  "words": 16
+ },
+ {
+  "id": 50,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 17,
+  "para_end": true,
+  "text": "chứ không phải in thêm tiền giấy hay tự tạo ra tiền dự trữ của ngân hàng trung ương.",
+  "tts": "chứ không phải in thêm tiền giấy hay tự tạo ra tiền dự trữ của ngân hàng trung ương.",
+  "words": 19
+ },
+ {
+  "id": 51,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG ĐƠN GIẢN LẤY TIỀN GỬI RỒI ĐEM CHO VAY",
+  "para": 18,
+  "para_end": true,
+  "text": "Đó là hai loại tiền khác nhau.",
+  "tts": "Đó là hai loại tiền khác nhau.",
+  "words": 7
+ },
+ {
+  "id": 52,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy quay lại ví dụ khoản vay 1 tỷ đồng.",
+  "tts": "Hãy quay lại ví dụ khoản vay một tỷ đồng.",
+  "words": 10
+ },
+ {
+  "id": 53,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 1,
+  "para_end": false,
+  "text": "Giả sử bạn vay tiền để mua một căn nhà.",
+  "tts": "Giả sử bạn vay tiền để mua một căn nhà.",
+  "words": 10
+ },
+ {
+  "id": 54,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngân hàng phê duyệt hồ sơ và ghi có 1 tỷ đồng vào tài khoản của bạn.",
+  "tts": "Ngân hàng phê duyệt hồ sơ và ghi có một tỷ đồng vào tài khoản của bạn.",
+  "words": 17
+ },
+ {
+  "id": 55,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 2,
+  "para_end": true,
+  "text": "Trước khoản vay, tài khoản của bạn không có số tiền này.",
+  "tts": "Trước khoản vay, tài khoản của bạn không có số tiền này.",
+  "words": 12
+ },
+ {
+  "id": 56,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 3,
+  "para_end": false,
+  "text": "Sau khoản vay, bạn có thêm 1 tỷ đồng tiền gửi.",
+  "tts": "Sau khoản vay, bạn có thêm một tỷ đồng tiền gửi.",
+  "words": 11
+ },
+ {
+  "id": 57,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng đồng thời, bạn cũng có thêm 1 tỷ đồng nợ phải trả.",
+  "tts": "Nhưng đồng thời, bạn cũng có thêm một tỷ đồng nợ phải trả.",
+  "words": 13
+ },
+ {
+  "id": 58,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 4,
+  "para_end": false,
+  "text": "Điều thú vị nằm ở chỗ:",
+  "tts": "Điều thú vị nằm ở chỗ:",
+  "words": 6
+ },
+ {
+  "id": 59,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 4,
+  "para_end": true,
+  "text": "tiền gửi mới xuất hiện mà không cần có một khoản tiền gửi tương ứng được chuyển từ một người tiết kiệm khác sang bạn ngay lúc đó.",
+  "tts": "tiền gửi mới xuất hiện mà không cần có một khoản tiền gửi tương ứng được chuyển từ một người tiết kiệm khác sang bạn ngay lúc đó.",
+  "words": 28
+ },
+ {
+  "id": 60,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 5,
+  "para_end": true,
+  "text": "Bây giờ, bạn dùng 1 tỷ đồng để thanh toán cho người bán nhà.",
+  "tts": "Bây giờ, bạn dùng một tỷ đồng để thanh toán cho người bán nhà.",
+  "words": 14
+ },
+ {
+  "id": 61,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 6,
+  "para_end": true,
+  "text": "Nếu người bán cũng sử dụng cùng ngân hàng, ngân hàng chỉ cần giảm số dư tài khoản của bạn và tăng số dư tài khoản người bán.",
+  "tts": "Nếu người bán cũng sử dụng cùng ngân hàng, ngân hàng chỉ cần giảm số dư tài khoản của bạn và tăng số dư tài khoản người bán.",
+  "words": 28
+ },
+ {
+  "id": 62,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 7,
+  "para_end": false,
+  "text": "Tổng tiền gửi trong ngân hàng không thay đổi vì giao dịch này.",
+  "tts": "Tổng tiền gửi trong ngân hàng không thay đổi vì giao dịch này.",
+  "words": 13
+ },
+ {
+  "id": 63,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 7,
+  "para_end": true,
+  "text": "Chỉ có quyền sở hữu số tiền gửi chuyển từ người mua sang người bán.",
+  "tts": "Chỉ có quyền sở hữu số tiền gửi chuyển từ người mua sang người bán.",
+  "words": 15
+ },
+ {
+  "id": 64,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 8,
+  "para_end": true,
+  "text": "Nhưng nếu người bán sử dụng một ngân hàng khác thì câu chuyện phức tạp hơn.",
+  "tts": "Nhưng nếu người bán sử dụng một ngân hàng khác thì câu chuyện phức tạp hơn.",
+  "words": 16
+ },
+ {
+  "id": 65,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 9,
+  "para_end": false,
+  "text": "Ngân hàng của bạn phải chuyển tiền thanh toán sang ngân hàng của người bán thông qua hệ thống thanh toán liên ngân hàng.",
+  "tts": "Ngân hàng của bạn phải chuyển tiền thanh toán sang ngân hàng của người bán thông qua hệ thống thanh toán liên ngân hàng.",
+  "words": 24
+ },
+ {
+  "id": 66,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 9,
+  "para_end": true,
+  "text": "Việc thanh toán giữa hai ngân hàng thường được thực hiện bằng tiền dự trữ tại ngân hàng trung ương.",
+  "tts": "Việc thanh toán giữa hai ngân hàng thường được thực hiện bằng tiền dự trữ tại ngân hàng trung ương.",
+  "words": 20
+ },
+ {
+  "id": 67,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 10,
+  "para_end": false,
+  "text": "Lúc này, ngân hàng cấp khoản vay không chỉ cần ghi nhận khoản vay và tiền gửi.",
+  "tts": "Lúc này, ngân hàng cấp khoản vay không chỉ cần ghi nhận khoản vay và tiền gửi.",
+  "words": 17
+ },
+ {
+  "id": 68,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 10,
+  "para_end": true,
+  "text": "Nó còn phải có khả năng đáp ứng nghĩa vụ thanh toán khi tiền được chuyển sang ngân hàng khác.",
+  "tts": "Nó còn phải có khả năng đáp ứng nghĩa vụ thanh toán khi tiền được chuyển sang ngân hàng khác.",
+  "words": 20
+ },
+ {
+  "id": 69,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 11,
+  "para_end": true,
+  "text": "Đây chính là điểm rất quan trọng.",
+  "tts": "Đây chính là điểm rất quan trọng.",
+  "words": 7
+ },
+ {
+  "id": 70,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 12,
+  "para_end": false,
+  "text": "Ngân hàng có thể tạo ra tiền gửi bằng hoạt động cho vay,",
+  "tts": "Ngân hàng có thể tạo ra tiền gửi bằng hoạt động cho vay,",
+  "words": 13
+ },
+ {
+  "id": 71,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 12,
+  "para_end": true,
+  "text": "nhưng không thể tùy ý tạo ra tiền dự trữ tại ngân hàng trung ương để thanh toán mọi nghĩa vụ.",
+  "tts": "nhưng không thể tùy ý tạo ra tiền dự trữ tại ngân hàng trung ương để thanh toán mọi nghĩa vụ.",
+  "words": 21
+ },
+ {
+  "id": 72,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 13,
+  "para_end": true,
+  "text": "Tiền gửi của khách hàng và tiền dự trữ của ngân hàng là hai thứ khác nhau, phục vụ những vai trò khác nhau trong hệ thống.",
+  "tts": "Tiền gửi của khách hàng và tiền dự trữ của ngân hàng là hai thứ khác nhau, phục vụ những vai trò khác nhau trong hệ thống.",
+  "words": 27
+ },
+ {
+  "id": 73,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 14,
+  "para_end": true,
+  "text": "Nói một cách dễ hiểu:",
+  "tts": "Nói một cách dễ hiểu:",
+  "words": 5
+ },
+ {
+  "id": 74,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 15,
+  "para_end": true,
+  "text": "Ngân hàng có thể tạo ra tiền để khách hàng sử dụng, nhưng vẫn phải có khả năng thanh toán khi khách hàng chuyển số tiền đó đi nơi khác.",
+  "tts": "Ngân hàng có thể tạo ra tiền để khách hàng sử dụng, nhưng vẫn phải có khả năng thanh toán khi khách hàng chuyển số tiền đó đi nơi khác.",
+  "words": 30
+ },
+ {
+  "id": 75,
+  "part": 3,
+  "part_title": "THEO DÕI MỘT TỶ ĐỒNG ĐƯỢC TẠO RA NHƯ THẾ NÀO?",
+  "para": 16,
+  "para_end": true,
+  "text": "Và đây là một trong những giới hạn thực tế của cơ chế tạo tiền.",
+  "tts": "Và đây là một trong những giới hạn thực tế của cơ chế tạo tiền.",
+  "words": 15
+ },
+ {
+  "id": 76,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 0,
+  "para_end": true,
+  "text": "Đến đây, chúng ta có thể đặt ra một câu hỏi khác.",
+  "tts": "Đến đây, chúng ta có thể đặt ra một câu hỏi khác.",
+  "words": 12
+ },
+ {
+  "id": 77,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 1,
+  "para_end": true,
+  "text": "Nếu ngân hàng tạo ra 1 tỷ đồng tiền gửi mới, vậy nền kinh tế vừa giàu lên thêm 1 tỷ đồng sao?",
+  "tts": "Nếu ngân hàng tạo ra một tỷ đồng tiền gửi mới, vậy nền kinh tế vừa giàu lên thêm một tỷ đồng sao?",
+  "words": 23
+ },
+ {
+  "id": 78,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 2,
+  "para_end": true,
+  "text": "Câu trả lời là không đơn giản như vậy.",
+  "tts": "Câu trả lời là không đơn giản như vậy.",
+  "words": 9
+ },
+ {
+  "id": 79,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 3,
+  "para_end": true,
+  "text": "Hãy nhìn lại người vay.",
+  "tts": "Hãy nhìn lại người vay.",
+  "words": 5
+ },
+ {
+  "id": 80,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 4,
+  "para_end": false,
+  "text": "Sau khi nhận khoản vay, bạn có thêm 1 tỷ đồng trong tài khoản.",
+  "tts": "Sau khi nhận khoản vay, bạn có thêm một tỷ đồng trong tài khoản.",
+  "words": 14
+ },
+ {
+  "id": 81,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng bạn cũng có thêm 1 tỷ đồng nợ.",
+  "tts": "Nhưng bạn cũng có thêm một tỷ đồng nợ.",
+  "words": 9
+ },
+ {
+  "id": 82,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 5,
+  "para_end": true,
+  "text": "Tài sản tài chính của bạn tăng lên, nhưng nghĩa vụ nợ cũng tăng tương ứng.",
+  "tts": "Tài sản tài chính của bạn tăng lên, nhưng nghĩa vụ nợ cũng tăng tương ứng.",
+  "words": 16
+ },
+ {
+  "id": 83,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 6,
+  "para_end": true,
+  "text": "Bạn không tự nhiên có thêm 1 tỷ đồng tài sản ròng chỉ vì ngân hàng cấp tín dụng.",
+  "tts": "Bạn không tự nhiên có thêm một tỷ đồng tài sản ròng chỉ vì ngân hàng cấp tín dụng.",
+  "words": 19
+ },
+ {
+  "id": 84,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 7,
+  "para_end": false,
+  "text": "Nếu dùng khoản vay để mua nhà, bạn có thể sở hữu một tài sản có giá trị, nhưng đồng thời phải gánh khoản nợ tương ứng.",
+  "tts": "Nếu dùng khoản vay để mua nhà, bạn có thể sở hữu một tài sản có giá trị, nhưng đồng thời phải gánh khoản nợ tương ứng.",
+  "words": 27
+ },
+ {
+  "id": 85,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 7,
+  "para_end": true,
+  "text": "Giá trị tài sản sau đó có thể tăng hoặc giảm tùy thị trường.",
+  "tts": "Giá trị tài sản sau đó có thể tăng hoặc giảm tùy thị trường.",
+  "words": 14
+ },
+ {
+  "id": 86,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 8,
+  "para_end": true,
+  "text": "Điều này cho thấy một khác biệt rất quan trọng:",
+  "tts": "Điều này cho thấy một khác biệt rất quan trọng:",
+  "words": 10
+ },
+ {
+  "id": 87,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 9,
+  "para_end": true,
+  "text": "Tạo ra tiền không đồng nghĩa với tạo ra của cải.",
+  "tts": "Tạo ra tiền không đồng nghĩa với tạo ra của cải.",
+  "words": 11
+ },
+ {
+  "id": 88,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 10,
+  "para_end": false,
+  "text": "Tiền là phương tiện thanh toán và lưu trữ giá trị.",
+  "tts": "Tiền là phương tiện thanh toán và lưu trữ giá trị.",
+  "words": 11
+ },
+ {
+  "id": 89,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 10,
+  "para_end": true,
+  "text": "Còn của cải thực sự nằm ở những tài sản, hàng hóa, dịch vụ, năng lực sản xuất và giá trị kinh tế mà xã hội tạo ra.",
+  "tts": "Còn của cải thực sự nằm ở những tài sản, hàng hóa, dịch vụ, năng lực sản xuất và giá trị kinh tế mà xã hội tạo ra.",
+  "words": 28
+ },
+ {
+  "id": 90,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 11,
+  "para_end": false,
+  "text": "Một khoản vay có thể giúp doanh nghiệp mua máy móc, mở rộng nhà xưởng, tuyển thêm lao động và tạo ra sản phẩm mới.",
+  "tts": "Một khoản vay có thể giúp doanh nghiệp mua máy móc, mở rộng nhà xưởng, tuyển thêm lao động và tạo ra sản phẩm mới.",
+  "words": 25
+ },
+ {
+  "id": 91,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 11,
+  "para_end": true,
+  "text": "Trong trường hợp đó, tín dụng có thể hỗ trợ tăng trưởng kinh tế.",
+  "tts": "Trong trường hợp đó, tín dụng có thể hỗ trợ tăng trưởng kinh tế.",
+  "words": 14
+ },
+ {
+  "id": 92,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 12,
+  "para_end": false,
+  "text": "Nhưng nếu dòng tiền chủ yếu đổ vào đầu cơ tài sản,",
+  "tts": "Nhưng nếu dòng tiền chủ yếu đổ vào đầu cơ tài sản,",
+  "words": 12
+ },
+ {
+  "id": 93,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 12,
+  "para_end": false,
+  "text": "đẩy giá nhà đất hoặc chứng khoán lên cao mà không tạo thêm năng lực sản xuất tương ứng,",
+  "tts": "đẩy giá nhà đất hoặc chứng khoán lên cao mà không tạo thêm năng lực sản xuất tương ứng,",
+  "words": 19
+ },
+ {
+  "id": 94,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 12,
+  "para_end": true,
+  "text": "nền kinh tế có thể đối mặt với những rủi ro lớn.",
+  "tts": "nền kinh tế có thể đối mặt với những rủi ro lớn.",
+  "words": 12
+ },
+ {
+  "id": 95,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 13,
+  "para_end": true,
+  "text": "Cùng là tiền được tạo ra từ hoạt động cho vay, nhưng nó được sử dụng vào đâu sẽ tạo nên những kết quả rất khác nhau.",
+  "tts": "Cùng là tiền được tạo ra từ hoạt động cho vay, nhưng nó được sử dụng vào đâu sẽ tạo nên những kết quả rất khác nhau.",
+  "words": 27
+ },
+ {
+  "id": 96,
+  "part": 4,
+  "part_title": "TIỀN MỚI ĐƯỢC TẠO RA, NHƯNG GIÀU CÓ CÓ TĂNG LÊN KHÔNG?",
+  "para": 14,
+  "para_end": true,
+  "text": "Và đó là lý do chúng ta không thể chỉ nhìn vào lượng tiền được tạo ra để đánh giá một nền kinh tế đang phát triển tốt hay không.",
+  "tts": "Và đó là lý do chúng ta không thể chỉ nhìn vào lượng tiền được tạo ra để đánh giá một nền kinh tế đang phát triển tốt hay không.",
+  "words": 30
+ },
+ {
+  "id": 97,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 0,
+  "para_end": true,
+  "text": "Nếu ngân hàng có thể tạo ra tiền gửi khi cho vay, tại sao họ không cấp tín dụng cho tất cả mọi người?",
+  "tts": "Nếu ngân hàng có thể tạo ra tiền gửi khi cho vay, tại sao họ không cấp tín dụng cho tất cả mọi người?",
+  "words": 24
+ },
+ {
+  "id": 98,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 1,
+  "para_end": true,
+  "text": "Tại sao không tạo ra hàng nghìn tỷ đồng tiền gửi mới và thu về hàng trăm tỷ đồng tiền lãi?",
+  "tts": "Tại sao không tạo ra hàng nghìn tỷ đồng tiền gửi mới và thu về hàng trăm tỷ đồng tiền lãi?",
+  "words": 21
+ },
+ {
+  "id": 99,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 2,
+  "para_end": false,
+  "text": "Bởi vì ngân hàng không chỉ cần tạo ra tiền trên sổ sách.",
+  "tts": "Bởi vì ngân hàng không chỉ cần tạo ra tiền trên sổ sách.",
+  "words": 13
+ },
+ {
+  "id": 100,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ còn phải tồn tại, thanh toán được các nghĩa vụ và chịu trách nhiệm với những khoản tiền đã cho vay.",
+  "tts": "Họ còn phải tồn tại, thanh toán được các nghĩa vụ và chịu trách nhiệm với những khoản tiền đã cho vay.",
+  "words": 22
+ },
+ {
+  "id": 101,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 3,
+  "para_end": true,
+  "text": "Có ít nhất năm giới hạn quan trọng.",
+  "tts": "Có ít nhất năm giới hạn quan trọng.",
+  "words": 8
+ },
+ {
+  "id": 102,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 4,
+  "para_end": true,
+  "text": "Thứ nhất: Khả năng trả nợ của người vay.",
+  "tts": "Thứ nhất: Khả năng trả nợ của người vay.",
+  "words": 9
+ },
+ {
+  "id": 103,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 5,
+  "para_end": false,
+  "text": "Ngân hàng không thể chỉ quan tâm đến việc tạo ra một khoản vay.",
+  "tts": "Ngân hàng không thể chỉ quan tâm đến việc tạo ra một khoản vay.",
+  "words": 14
+ },
+ {
+  "id": 104,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 5,
+  "para_end": true,
+  "text": "Họ cần biết người vay có khả năng hoàn trả hay không.",
+  "tts": "Họ cần biết người vay có khả năng hoàn trả hay không.",
+  "words": 12
+ },
+ {
+  "id": 105,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 6,
+  "para_end": false,
+  "text": "Một doanh nghiệp có phương án kinh doanh tốt,",
+  "tts": "Một doanh nghiệp có phương án kinh doanh tốt,",
+  "words": 9
+ },
+ {
+  "id": 106,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 6,
+  "para_end": false,
+  "text": "dòng tiền ổn định và khả năng trả nợ rõ ràng sẽ hấp dẫn hơn một doanh nghiệp đang thua lỗ,",
+  "tts": "dòng tiền ổn định và khả năng trả nợ rõ ràng sẽ hấp dẫn hơn một doanh nghiệp đang thua lỗ,",
+  "words": 21
+ },
+ {
+  "id": 107,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 6,
+  "para_end": true,
+  "text": "không có nguồn thu và vay tiền chỉ để đảo nợ.",
+  "tts": "không có nguồn thu và vay tiền chỉ để đảo nợ.",
+  "words": 11
+ },
+ {
+  "id": 108,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 7,
+  "para_end": true,
+  "text": "Nếu ngân hàng liên tục cấp tín dụng cho những khách hàng không có khả năng trả nợ, khoản vay mới có thể nhanh chóng biến thành nợ xấu.",
+  "tts": "Nếu ngân hàng liên tục cấp tín dụng cho những khách hàng không có khả năng trả nợ, khoản vay mới có thể nhanh chóng biến thành nợ xấu.",
+  "words": 29
+ },
+ {
+  "id": 109,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 8,
+  "para_end": true,
+  "text": "Khi người vay không trả được nợ, ngân hàng phải ghi nhận tổn thất và có thể phải sử dụng vốn của mình để bù đắp.",
+  "tts": "Khi người vay không trả được nợ, ngân hàng phải ghi nhận tổn thất và có thể phải sử dụng vốn của mình để bù đắp.",
+  "words": 26
+ },
+ {
+  "id": 110,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 9,
+  "para_end": true,
+  "text": "Thứ hai: Vốn tự có của ngân hàng.",
+  "tts": "Thứ hai: Vốn tự có của ngân hàng.",
+  "words": 8
+ },
+ {
+  "id": 111,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 10,
+  "para_end": true,
+  "text": "Đây là một giới hạn rất quan trọng nhưng thường bị hiểu nhầm.",
+  "tts": "Đây là một giới hạn rất quan trọng nhưng thường bị hiểu nhầm.",
+  "words": 13
+ },
+ {
+  "id": 112,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 11,
+  "para_end": true,
+  "text": "Tiền gửi của khách hàng không phải vốn tự có của ngân hàng.",
+  "tts": "Tiền gửi của khách hàng không phải vốn tự có của ngân hàng.",
+  "words": 13
+ },
+ {
+  "id": 113,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 12,
+  "para_end": false,
+  "text": "Vốn tự có đóng vai trò như một lớp đệm tài chính,",
+  "tts": "Vốn tự có đóng vai trò như một lớp đệm tài chính,",
+  "words": 12
+ },
+ {
+  "id": 114,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 12,
+  "para_end": true,
+  "text": "giúp ngân hàng hấp thụ tổn thất khi các khoản vay hoặc tài sản đầu tư bị suy giảm giá trị.",
+  "tts": "giúp ngân hàng hấp thụ tổn thất khi các khoản vay hoặc tài sản đầu tư bị suy giảm giá trị.",
+  "words": 21
+ },
+ {
+  "id": 115,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 13,
+  "para_end": true,
+  "text": "Ví dụ, nếu ngân hàng cho vay quá nhiều vào những lĩnh vực rủi ro cao, khả năng xảy ra tổn thất cũng tăng lên.",
+  "tts": "Ví dụ, nếu ngân hàng cho vay quá nhiều vào những lĩnh vực rủi ro cao, khả năng xảy ra tổn thất cũng tăng lên.",
+  "words": 25
+ },
+ {
+  "id": 116,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 14,
+  "para_end": false,
+  "text": "Ngân hàng phải duy trì tỷ lệ an toàn vốn phù hợp với quy mô và mức độ rủi ro của tài sản.",
+  "tts": "Ngân hàng phải duy trì tỷ lệ an toàn vốn phù hợp với quy mô và mức độ rủi ro của tài sản.",
+  "words": 23
+ },
+ {
+  "id": 117,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 14,
+  "para_end": true,
+  "text": "Vì vậy, không phải cứ có người muốn vay là ngân hàng có thể tiếp tục mở rộng tín dụng không giới hạn.",
+  "tts": "Vì vậy, không phải cứ có người muốn vay là ngân hàng có thể tiếp tục mở rộng tín dụng không giới hạn.",
+  "words": 23
+ },
+ {
+  "id": 118,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 15,
+  "para_end": true,
+  "text": "Thứ ba: Thanh khoản và khả năng thanh toán.",
+  "tts": "Thứ ba: Thanh khoản và khả năng thanh toán.",
+  "words": 9
+ },
+ {
+  "id": 119,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 16,
+  "para_end": true,
+  "text": "Hãy tưởng tượng ngân hàng tạo ra rất nhiều tiền gửi mới.",
+  "tts": "Hãy tưởng tượng ngân hàng tạo ra rất nhiều tiền gửi mới.",
+  "words": 12
+ },
+ {
+  "id": 120,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 17,
+  "para_end": false,
+  "text": "Khách hàng bắt đầu sử dụng số tiền đó để mua hàng hóa, trả lương, thanh toán cho đối tác.",
+  "tts": "Khách hàng bắt đầu sử dụng số tiền đó để mua hàng hóa, trả lương, thanh toán cho đối tác.",
+  "words": 20
+ },
+ {
+  "id": 121,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 17,
+  "para_end": true,
+  "text": "Một phần dòng tiền sẽ chuyển sang những ngân hàng khác.",
+  "tts": "Một phần dòng tiền sẽ chuyển sang những ngân hàng khác.",
+  "words": 11
+ },
+ {
+  "id": 122,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 18,
+  "para_end": true,
+  "text": "Khi đó, ngân hàng cấp tín dụng phải thanh toán cho các ngân hàng nhận tiền.",
+  "tts": "Khi đó, ngân hàng cấp tín dụng phải thanh toán cho các ngân hàng nhận tiền.",
+  "words": 16
+ },
+ {
+  "id": 123,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 19,
+  "para_end": true,
+  "text": "Nếu lượng tiền chuyển đi quá lớn so với khả năng đáp ứng, ngân hàng có thể gặp áp lực thanh khoản.",
+  "tts": "Nếu lượng tiền chuyển đi quá lớn so với khả năng đáp ứng, ngân hàng có thể gặp áp lực thanh khoản.",
+  "words": 22
+ },
+ {
+  "id": 124,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 20,
+  "para_end": false,
+  "text": "Họ có thể phải huy động thêm tiền gửi, vay trên thị trường liên ngân hàng,",
+  "tts": "Họ có thể phải huy động thêm tiền gửi, vay trên thị trường liên ngân hàng,",
+  "words": 16
+ },
+ {
+  "id": 125,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 20,
+  "para_end": true,
+  "text": "bán tài sản có tính thanh khoản hoặc tìm kiếm nguồn tài trợ phù hợp.",
+  "tts": "bán tài sản có tính thanh khoản hoặc tìm kiếm nguồn tài trợ phù hợp.",
+  "words": 15
+ },
+ {
+  "id": 126,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 21,
+  "para_end": true,
+  "text": "Nhưng những nguồn này không phải lúc nào cũng sẵn có với chi phí thấp.",
+  "tts": "Nhưng những nguồn này không phải lúc nào cũng sẵn có với chi phí thấp.",
+  "words": 15
+ },
+ {
+  "id": 127,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 22,
+  "para_end": true,
+  "text": "Thứ tư: Chi phí vốn và khả năng sinh lời.",
+  "tts": "Thứ tư: Chi phí vốn và khả năng sinh lời.",
+  "words": 10
+ },
+ {
+  "id": 128,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 23,
+  "para_end": true,
+  "text": "Ngân hàng tạo ra tiền gửi không có nghĩa là hoạt động cho vay hoàn toàn miễn phí.",
+  "tts": "Ngân hàng tạo ra tiền gửi không có nghĩa là hoạt động cho vay hoàn toàn miễn phí.",
+  "words": 18
+ },
+ {
+  "id": 129,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 24,
+  "para_end": true,
+  "text": "Họ vẫn phải quản lý chi phí huy động vốn, chi phí thanh toán, chi phí vận hành và rủi ro lãi suất.",
+  "tts": "Họ vẫn phải quản lý chi phí huy động vốn, chi phí thanh toán, chi phí vận hành và rủi ro lãi suất.",
+  "words": 23
+ },
+ {
+  "id": 130,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 25,
+  "para_end": true,
+  "text": "Nếu lãi suất cho vay không đủ bù đắp những chi phí và rủi ro này, ngân hàng sẽ không có động lực mở rộng tín dụng.",
+  "tts": "Nếu lãi suất cho vay không đủ bù đắp những chi phí và rủi ro này, ngân hàng sẽ không có động lực mở rộng tín dụng.",
+  "words": 27
+ },
+ {
+  "id": 131,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 26,
+  "para_end": false,
+  "text": "Một khoản vay tạo ra tiền gửi mới nhưng cũng có thể tạo ra một khoản nợ xấu mới.",
+  "tts": "Một khoản vay tạo ra tiền gửi mới nhưng cũng có thể tạo ra một khoản nợ xấu mới.",
+  "words": 19
+ },
+ {
+  "id": 132,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 26,
+  "para_end": true,
+  "text": "Vì vậy, số lượng khoản vay không quan trọng bằng chất lượng của chúng.",
+  "tts": "Vì vậy, số lượng khoản vay không quan trọng bằng chất lượng của chúng.",
+  "words": 14
+ },
+ {
+  "id": 133,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 27,
+  "para_end": true,
+  "text": "Thứ năm: Chính sách tiền tệ và quy định quản lý.",
+  "tts": "Thứ năm: Chính sách tiền tệ và quy định quản lý.",
+  "words": 11
+ },
+ {
+  "id": 134,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 28,
+  "para_end": false,
+  "text": "Ngân hàng trung ương có thể tác động đến khả năng tạo tiền của hệ thống ngân hàng thông qua lãi suất điều hành,",
+  "tts": "Ngân hàng trung ương có thể tác động đến khả năng tạo tiền của hệ thống ngân hàng thông qua lãi suất điều hành,",
+  "words": 24
+ },
+ {
+  "id": 135,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 28,
+  "para_end": true,
+  "text": "các công cụ chính sách tiền tệ và hoạt động quản lý thanh khoản.",
+  "tts": "các công cụ chính sách tiền tệ và hoạt động quản lý thanh khoản.",
+  "words": 14
+ },
+ {
+  "id": 136,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 29,
+  "para_end": false,
+  "text": "Khi điều kiện tiền tệ thắt chặt, chi phí vốn và điều kiện tín dụng có thể tăng lên.",
+  "tts": "Khi điều kiện tiền tệ thắt chặt, chi phí vốn và điều kiện tín dụng có thể tăng lên.",
+  "words": 19
+ },
+ {
+  "id": 137,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 29,
+  "para_end": true,
+  "text": "Người dân và doanh nghiệp có thể giảm nhu cầu vay, trong khi ngân hàng cũng trở nên thận trọng hơn.",
+  "tts": "Người dân và doanh nghiệp có thể giảm nhu cầu vay, trong khi ngân hàng cũng trở nên thận trọng hơn.",
+  "words": 21
+ },
+ {
+  "id": 138,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 30,
+  "para_end": true,
+  "text": "Ngược lại, khi điều kiện tiền tệ thuận lợi hơn, hoạt động vay và cho vay có thể được thúc đẩy.",
+  "tts": "Ngược lại, khi điều kiện tiền tệ thuận lợi hơn, hoạt động vay và cho vay có thể được thúc đẩy.",
+  "words": 21
+ },
+ {
+  "id": 139,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 31,
+  "para_end": false,
+  "text": "Tại Việt Nam, các tổ chức tín dụng còn phải tuân thủ những quy định về tỷ lệ an toàn vốn, khả năng thanh toán,",
+  "tts": "Tại Việt Nam, các tổ chức tín dụng còn phải tuân thủ những quy định về tỷ lệ an toàn vốn, khả năng thanh toán,",
+  "words": 25
+ },
+ {
+  "id": 140,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 31,
+  "para_end": true,
+  "text": "giới hạn cấp tín dụng và quản lý rủi ro theo khuôn khổ pháp luật do Ngân hàng Nhà nước quy định.",
+  "tts": "giới hạn cấp tín dụng và quản lý rủi ro theo khuôn khổ pháp luật do Ngân hàng Nhà nước quy định.",
+  "words": 22
+ },
+ {
+  "id": 141,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 32,
+  "para_end": true,
+  "text": "Như vậy, ngân hàng không bị giới hạn bởi một chiếc két sắt chứa bao nhiêu tiền mặt đơn thuần.",
+  "tts": "Như vậy, ngân hàng không bị giới hạn bởi một chiếc két sắt chứa bao nhiêu tiền mặt đơn thuần.",
+  "words": 20
+ },
+ {
+  "id": 142,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 33,
+  "para_end": false,
+  "text": "Họ bị giới hạn bởi khả năng quản lý toàn bộ bảng cân đối kế toán,",
+  "tts": "Họ bị giới hạn bởi khả năng quản lý toàn bộ bảng cân đối kế toán,",
+  "words": 16
+ },
+ {
+  "id": 143,
+  "part": 5,
+  "part_title": "VẬY ĐIỀU GÌ NGĂN NGÂN HÀNG TẠO RA TIỀN VÔ HẠN?",
+  "para": 33,
+  "para_end": true,
+  "text": "đáp ứng nghĩa vụ thanh toán, duy trì vốn và hoạt động trong khuôn khổ chính sách tiền tệ.",
+  "tts": "đáp ứng nghĩa vụ thanh toán, duy trì vốn và hoạt động trong khuôn khổ chính sách tiền tệ.",
+  "words": 19
+ },
+ {
+  "id": 144,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 0,
+  "para_end": true,
+  "text": "Chúng ta đã biết rằng khi ngân hàng cấp một khoản vay mới, tiền gửi mới có thể được tạo ra.",
+  "tts": "Chúng ta đã biết rằng khi ngân hàng cấp một khoản vay mới, tiền gửi mới có thể được tạo ra.",
+  "words": 21
+ },
+ {
+  "id": 145,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng quá trình này có một chiều ngược lại.",
+  "tts": "Nhưng quá trình này có một chiều ngược lại.",
+  "words": 9
+ },
+ {
+  "id": 146,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 2,
+  "para_end": false,
+  "text": "Khi người vay hoàn trả phần gốc của khoản vay bằng tiền gửi trong hệ thống ngân hàng, khoản tiền gửi đó bị giảm đi.",
+  "tts": "Khi người vay hoàn trả phần gốc của khoản vay bằng tiền gửi trong hệ thống ngân hàng, khoản tiền gửi đó bị giảm đi.",
+  "words": 25
+ },
+ {
+  "id": 147,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 2,
+  "para_end": true,
+  "text": "Đồng thời, tài sản cho vay của ngân hàng cũng giảm tương ứng.",
+  "tts": "Đồng thời, tài sản cho vay của ngân hàng cũng giảm tương ứng.",
+  "words": 13
+ },
+ {
+  "id": 148,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 3,
+  "para_end": true,
+  "text": "Nói cách khác, việc hoàn trả nợ gốc có thể làm giảm lượng tiền gửi được tạo ra từ hoạt động cho vay trước đó.",
+  "tts": "Nói cách khác, việc hoàn trả nợ gốc có thể làm giảm lượng tiền gửi được tạo ra từ hoạt động cho vay trước đó.",
+  "words": 25
+ },
+ {
+  "id": 149,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 4,
+  "para_end": true,
+  "text": "Hãy quay lại khoản vay 1 tỷ đồng.",
+  "tts": "Hãy quay lại khoản vay một tỷ đồng.",
+  "words": 8
+ },
+ {
+  "id": 150,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 5,
+  "para_end": true,
+  "text": "Ban đầu, ngân hàng tạo ra khoản tiền gửi 1 tỷ đồng khi giải ngân.",
+  "tts": "Ban đầu, ngân hàng tạo ra khoản tiền gửi một tỷ đồng khi giải ngân.",
+  "words": 15
+ },
+ {
+  "id": 151,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 6,
+  "para_end": true,
+  "text": "Sau một thời gian, bạn tích lũy được tiền và trả lại ngân hàng 100 triệu đồng tiền gốc.",
+  "tts": "Sau một thời gian, bạn tích lũy được tiền và trả lại ngân hàng một trăm triệu đồng tiền gốc.",
+  "words": 19
+ },
+ {
+  "id": 152,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 7,
+  "para_end": false,
+  "text": "Khi khoản trả nợ được ghi nhận, số dư tiền gửi được sử dụng để thanh toán giảm 100 triệu đồng.",
+  "tts": "Khi khoản trả nợ được ghi nhận, số dư tiền gửi được sử dụng để thanh toán giảm một trăm triệu đồng.",
+  "words": 21
+ },
+ {
+  "id": 153,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 7,
+  "para_end": true,
+  "text": "Khoản nợ gốc của bạn cũng giảm 100 triệu đồng.",
+  "tts": "Khoản nợ gốc của bạn cũng giảm một trăm triệu đồng.",
+  "words": 10
+ },
+ {
+  "id": 154,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 8,
+  "para_end": true,
+  "text": "Một phần tiền gửi đã được tạo ra trước đó bị triệt tiêu khỏi hệ thống.",
+  "tts": "Một phần tiền gửi đã được tạo ra trước đó bị triệt tiêu khỏi hệ thống.",
+  "words": 16
+ },
+ {
+  "id": 155,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 9,
+  "para_end": false,
+  "text": "Điều này có nghĩa là tiền trong nền kinh tế không chỉ được tạo ra.",
+  "tts": "Điều này có nghĩa là tiền trong nền kinh tế không chỉ được tạo ra.",
+  "words": 15
+ },
+ {
+  "id": 156,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 9,
+  "para_end": true,
+  "text": "Nó còn có thể bị hủy đi thông qua quá trình hoàn trả tín dụng.",
+  "tts": "Nó còn có thể bị hủy đi thông qua quá trình hoàn trả tín dụng.",
+  "words": 15
+ },
+ {
+  "id": 157,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 10,
+  "para_end": false,
+  "text": "Tất nhiên, lượng tiền gửi trong nền kinh tế còn chịu ảnh hưởng từ nhiều hoạt động khác,",
+  "tts": "Tất nhiên, lượng tiền gửi trong nền kinh tế còn chịu ảnh hưởng từ nhiều hoạt động khác,",
+  "words": 18
+ },
+ {
+  "id": 158,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 10,
+  "para_end": true,
+  "text": "chẳng hạn như chi tiêu của chính phủ, giao dịch với nước ngoài và hoạt động mua bán tài sản của ngân hàng trung ương.",
+  "tts": "chẳng hạn như chi tiêu của chính phủ, giao dịch với nước ngoài và hoạt động mua bán tài sản của ngân hàng trung ương.",
+  "words": 25
+ },
+ {
+  "id": 159,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 11,
+  "para_end": true,
+  "text": "Nhưng cơ chế cho vay tạo tiền và trả nợ gốc làm giảm tiền là một trong những mắt xích quan trọng nhất để hiểu sự vận động của tiền tệ hiện đại.",
+  "tts": "Nhưng cơ chế cho vay tạo tiền và trả nợ gốc làm giảm tiền là một trong những mắt xích quan trọng nhất để hiểu sự vận động của tiền tệ hiện đại.",
+  "words": 33
+ },
+ {
+  "id": 160,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 12,
+  "para_end": false,
+  "text": "Hãy thử tưởng tượng điều gì xảy ra nếu trong một giai đoạn,",
+  "tts": "Hãy thử tưởng tượng điều gì xảy ra nếu trong một giai đoạn,",
+  "words": 13
+ },
+ {
+  "id": 161,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 12,
+  "para_end": true,
+  "text": "người dân và doanh nghiệp đồng loạt hạn chế vay mới nhưng lại tập trung trả những khoản nợ cũ.",
+  "tts": "người dân và doanh nghiệp đồng loạt hạn chế vay mới nhưng lại tập trung trả những khoản nợ cũ.",
+  "words": 20
+ },
+ {
+  "id": 162,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 13,
+  "para_end": true,
+  "text": "Hoạt động tạo tiền từ tín dụng có thể chậm lại, trong khi tiền gửi bị giảm bởi quá trình trả nợ.",
+  "tts": "Hoạt động tạo tiền từ tín dụng có thể chậm lại, trong khi tiền gửi bị giảm bởi quá trình trả nợ.",
+  "words": 22
+ },
+ {
+  "id": 163,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 14,
+  "para_end": true,
+  "text": "Nếu điều đó xảy ra trên diện rộng, sức mua và hoạt động kinh tế có thể chịu áp lực.",
+  "tts": "Nếu điều đó xảy ra trên diện rộng, sức mua và hoạt động kinh tế có thể chịu áp lực.",
+  "words": 20
+ },
+ {
+  "id": 164,
+  "part": 6,
+  "part_title": "MỘT SỰ THẬT THÚ VỊ: KHI BẠN TRẢ NỢ, TIỀN CŨNG CÓ THỂ BIẾN MẤT",
+  "para": 15,
+  "para_end": true,
+  "text": "Đây cũng là một trong những lý do tín dụng đóng vai trò rất quan trọng đối với chu kỳ kinh tế.",
+  "tts": "Đây cũng là một trong những lý do tín dụng đóng vai trò rất quan trọng đối với chu kỳ kinh tế.",
+  "words": 22
+ },
+ {
+  "id": 165,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 0,
+  "para_end": true,
+  "text": "Vậy ngân hàng có thể cho vay nhiều tiền hơn số tiền đang có hay không?",
+  "tts": "Vậy ngân hàng có thể cho vay nhiều tiền hơn số tiền đang có hay không?",
+  "words": 16
+ },
+ {
+  "id": 166,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 1,
+  "para_end": false,
+  "text": "Câu trả lời là có,",
+  "tts": "Câu trả lời là có,",
+  "words": 5
+ },
+ {
+  "id": 167,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 1,
+  "para_end": true,
+  "text": "nếu chúng ta hiểu \"số tiền đang có\" theo nghĩa ngân hàng không cần phải có sẵn toàn bộ số tiền gửi của khách hàng trước khi tạo ra một khoản vay mới.",
+  "tts": "nếu chúng ta hiểu số tiền đang có theo nghĩa ngân hàng không cần phải có sẵn toàn bộ số tiền gửi của khách hàng trước khi tạo ra một khoản vay mới.",
+  "words": 33
+ },
+ {
+  "id": 168,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 2,
+  "para_end": true,
+  "text": "Khi ngân hàng thương mại cấp tín dụng, họ thường đồng thời tạo ra một khoản tiền gửi tương ứng trong tài khoản người vay.",
+  "tts": "Khi ngân hàng thương mại cấp tín dụng, họ thường đồng thời tạo ra một khoản tiền gửi tương ứng trong tài khoản người vay.",
+  "words": 25
+ },
+ {
+  "id": 169,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng đây không phải quyền năng tạo tiền vô hạn.",
+  "tts": "Nhưng đây không phải quyền năng tạo tiền vô hạn.",
+  "words": 10
+ },
+ {
+  "id": 170,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 4,
+  "para_end": false,
+  "text": "Ngân hàng vẫn phải đối mặt với rủi ro tín dụng, yêu cầu vốn,",
+  "tts": "Ngân hàng vẫn phải đối mặt với rủi ro tín dụng, yêu cầu vốn,",
+  "words": 14
+ },
+ {
+  "id": 171,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 4,
+  "para_end": true,
+  "text": "áp lực thanh khoản, chi phí hoạt động, quy định an toàn và chính sách tiền tệ.",
+  "tts": "áp lực thanh khoản, chi phí hoạt động, quy định an toàn và chính sách tiền tệ.",
+  "words": 17
+ },
+ {
+  "id": 172,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 5,
+  "para_end": true,
+  "text": "Một khoản vay có thể tạo ra tiền mới, nhưng cũng tạo ra nghĩa vụ nợ mới.",
+  "tts": "Một khoản vay có thể tạo ra tiền mới, nhưng cũng tạo ra nghĩa vụ nợ mới.",
+  "words": 17
+ },
+ {
+  "id": 173,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 6,
+  "para_end": true,
+  "text": "Và khi khoản nợ gốc được hoàn trả, lượng tiền gửi tương ứng có thể bị triệt tiêu.",
+  "tts": "Và khi khoản nợ gốc được hoàn trả, lượng tiền gửi tương ứng có thể bị triệt tiêu.",
+  "words": 18
+ },
+ {
+  "id": 174,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 7,
+  "para_end": false,
+  "text": "Đó là lý do hệ thống ngân hàng vừa có khả năng thúc đẩy nền kinh tế phát triển,",
+  "tts": "Đó là lý do hệ thống ngân hàng vừa có khả năng thúc đẩy nền kinh tế phát triển,",
+  "words": 19
+ },
+ {
+  "id": 175,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 7,
+  "para_end": true,
+  "text": "vừa có thể khuếch đại những rủi ro tài chính nếu tín dụng được mở rộng quá mức hoặc phân bổ sai hướng.",
+  "tts": "vừa có thể khuếch đại những rủi ro tài chính nếu tín dụng được mở rộng quá mức hoặc phân bổ sai hướng.",
+  "words": 23
+ },
+ {
+  "id": 176,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 8,
+  "para_end": true,
+  "text": "Có lẽ điều đáng suy ngẫm nhất không phải là ngân hàng có thể tạo ra bao nhiêu tiền.",
+  "tts": "Có lẽ điều đáng suy ngẫm nhất không phải là ngân hàng có thể tạo ra bao nhiêu tiền.",
+  "words": 19
+ },
+ {
+  "id": 177,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 9,
+  "para_end": false,
+  "text": "Mà là số tiền được tạo ra ấy đang đi đâu,",
+  "tts": "Mà là số tiền được tạo ra ấy đang đi đâu,",
+  "words": 11
+ },
+ {
+  "id": 178,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 9,
+  "para_end": true,
+  "text": "phục vụ hoạt động gì và cuối cùng ai sẽ phải gánh chịu rủi ro nếu những khoản vay đó không thể hoàn trả?",
+  "tts": "phục vụ hoạt động gì và cuối cùng ai sẽ phải gánh chịu rủi ro nếu những khoản vay đó không thể hoàn trả?",
+  "words": 24
+ },
+ {
+  "id": 179,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 10,
+  "para_end": true,
+  "text": "Bởi phía sau mỗi khoản tín dụng không chỉ là một con số trên màn hình.",
+  "tts": "Bởi phía sau mỗi khoản tín dụng không chỉ là một con số trên màn hình.",
+  "words": 16
+ },
+ {
+  "id": 180,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 11,
+  "para_end": false,
+  "text": "Đó có thể là một gia đình mua căn nhà đầu tiên, một doanh nghiệp mở rộng sản xuất, một người trẻ bắt đầu kinh doanh.",
+  "tts": "Đó có thể là một gia đình mua căn nhà đầu tiên, một doanh nghiệp mở rộng sản xuất, một người trẻ bắt đầu kinh doanh.",
+  "words": 26
+ },
+ {
+  "id": 181,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 11,
+  "para_end": true,
+  "text": "Nhưng cũng có thể là một khoản nợ kéo dài nhiều năm, một dự án thất bại hoặc một rủi ro lan rộng đến cả hệ thống tài chính.",
+  "tts": "Nhưng cũng có thể là một khoản nợ kéo dài nhiều năm, một dự án thất bại hoặc một rủi ro lan rộng đến cả hệ thống tài chính.",
+  "words": 29
+ },
+ {
+  "id": 182,
+  "part": 7,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG KHÔNG CHỈ CHO VAY TIỀN, HỌ CÒN THAM GIA TẠO RA TIỀN",
+  "para": 12,
+  "para_end": true,
+  "text": "Hiểu cách tiền được tạo ra cũng là cách chúng ta hiểu sâu hơn về những quyết định đang tác động đến cuộc sống mỗi ngày.",
+  "tts": "Hiểu cách tiền được tạo ra cũng là cách chúng ta hiểu sâu hơn về những quyết định đang tác động đến cuộc sống mỗi ngày.",
+  "words": 26
+ },
+ {
+  "id": 183,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 0,
+  "para_end": true,
+  "text": "Có một câu hỏi khác còn đáng sợ hơn.",
+  "tts": "Có một câu hỏi khác còn đáng sợ hơn.",
+  "words": 9
+ },
+ {
+  "id": 184,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 1,
+  "para_end": false,
+  "text": "Nếu ngân hàng có thể tạo ra tiền thông qua hoạt động cho vay, nhưng lại không thể biến mọi khoản cho vay thành tiền mặt ngay lập tức,",
+  "tts": "Nếu ngân hàng có thể tạo ra tiền thông qua hoạt động cho vay, nhưng lại không thể biến mọi khoản cho vay thành tiền mặt ngay lập tức,",
+  "words": 29
+ },
+ {
+  "id": 185,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 1,
+  "para_end": true,
+  "text": "chuyện gì sẽ xảy ra nếu hàng triệu người cùng lúc muốn rút tiền hoặc chuyển toàn bộ tiền gửi ra khỏi ngân hàng?",
+  "tts": "chuyện gì sẽ xảy ra nếu hàng triệu người cùng lúc muốn rút tiền hoặc chuyển toàn bộ tiền gửi ra khỏi ngân hàng?",
+  "words": 24
+ },
+ {
+  "id": 186,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 2,
+  "para_end": true,
+  "text": "Liệu ngân hàng có đủ tiền để đáp ứng tất cả?",
+  "tts": "Liệu ngân hàng có đủ tiền để đáp ứng tất cả?",
+  "words": 11
+ },
+ {
+  "id": 187,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 3,
+  "para_end": true,
+  "text": "Và tại sao một ngân hàng tưởng chừng vẫn đang hoạt động bình thường lại có thể rơi vào khủng hoảng chỉ vì niềm tin của khách hàng đột ngột biến mất?",
+  "tts": "Và tại sao một ngân hàng tưởng chừng vẫn đang hoạt động bình thường lại có thể rơi vào khủng hoảng chỉ vì niềm tin của khách hàng đột ngột biến mất?",
+  "words": 32
+ },
+ {
+  "id": 188,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 4,
+  "para_end": true,
+  "text": "Đó sẽ là câu chuyện trong video tiếp theo của Sau Đồng Tiền:",
+  "tts": "Đó sẽ là câu chuyện trong video tiếp theo của Sau Đồng Tiền:",
+  "words": 13
+ },
+ {
+  "id": 189,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 5,
+  "para_end": true,
+  "text": "\"Điều gì xảy ra nếu hàng triệu người đồng loạt rút tiền khỏi ngân hàng?\"",
+  "tts": "Điều gì xảy ra nếu hàng triệu người đồng loạt rút tiền khỏi ngân hàng?",
+  "words": 15
+ },
+ {
+  "id": 190,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 6,
+  "para_end": false,
+  "text": "Nếu bạn thấy video hôm nay giúp mình hiểu thêm về cách tiền vận hành, hãy nhấn Like,",
+  "tts": "Nếu bạn thấy video hôm nay giúp mình hiểu thêm về cách tiền vận hành, hãy nhấn Like,",
+  "words": 18
+ },
+ {
+  "id": 191,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 6,
+  "para_end": true,
+  "text": "đăng ký kênh và bật thông báo để không bỏ lỡ những câu chuyện tiếp theo.",
+  "tts": "đăng ký kênh và bật thông báo để không bỏ lỡ những câu chuyện tiếp theo.",
+  "words": 16
+ },
+ {
+  "id": 192,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 7,
+  "para_end": true,
+  "text": "Bởi vì tiền bạc không chỉ là những con số trong tài khoản.",
+  "tts": "Bởi vì tiền bạc không chỉ là những con số trong tài khoản.",
+  "words": 13
+ },
+ {
+  "id": 193,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 8,
+  "para_end": true,
+  "text": "Đằng sau mỗi đồng tiền là những lựa chọn, áp lực, sai lầm, hy vọng và câu chuyện của mỗi con người.",
+  "tts": "Đằng sau mỗi đồng tiền là những lựa chọn, áp lực, sai lầm, hy vọng và câu chuyện của mỗi con người.",
+  "words": 22
+ },
+ {
+  "id": 194,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 9,
+  "para_end": false,
+  "text": "Sau Đồng Tiền. Hiểu về tiền.",
+  "tts": "Sau Đồng Tiền. Hiểu về tiền.",
+  "words": 6
+ },
+ {
+  "id": 195,
+  "part": 8,
+  "part_title": "CTA: ĐIỀU GÌ XẢY RA NẾU MỌI NGƯỜI ĐỒNG LOẠT RÚT TIỀN?",
+  "para": 9,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]
