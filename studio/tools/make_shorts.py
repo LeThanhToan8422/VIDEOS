@@ -1,9 +1,10 @@
 """Cut shorts from the finished long video, each with a linking intro/outro card.
-usage: python make_shorts.py ep02"""
+usage (from repo root): python -X utf8 studio/tools/make_shorts.py ep02"""
 import json, sys, os, subprocess, textwrap, imageio_ffmpeg
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 EP = sys.argv[1] if len(sys.argv) > 1 else 'ep02'
 FF = imageio_ffmpeg.get_ffmpeg_exe()
-SRC = f'../output/sau_dong_tien_{EP}.mp4'; OUT = f'../output/shorts_{EP}'; TMP = f'build/{EP}/shorts'
+SRC = f'output/{EP}/sau_dong_tien_{EP}.mp4'; OUT = f'output/{EP}/shorts'; TMP = f'build/{EP}/shorts'
 os.makedirs(OUT, exist_ok=True); os.makedirs(TMP, exist_ok=True)
 tl = json.load(open(f'build/{EP}/timeline.json', encoding='utf-8'))
 B = {b['id']: b for b in tl['beats']}; total = tl['total']
@@ -28,9 +29,6 @@ def span(i):
     elif part == 7: a, e = first[7], 195
     else: a, e = first[part], last_of
     return B[a]['start'], (B[e]['end'] if e != 195 else total)
-def card(name, lines, dur, big=False):
-    f = f'{TMP}/{name}.txt'; open(f, 'w', encoding='utf-8').write('\n'.join(lines))
-    return f
 def mkcard(name, head, body, foot, dur=3.0):
     font = 'C' + chr(92) + ':/Windows/Fonts/seguibl.ttf'
     filt = []

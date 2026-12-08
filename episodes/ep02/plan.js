@@ -1,6 +1,6 @@
 // Scene plan for episode 02. Beat ids in params are ABSOLUTE; S() converts them to segment-relative indices.
 export const BRAND = { name: 'SAU ĐỒNG TIỀN', epNo: '02', series: 'NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ' };
-import { C } from './lib.js';
+import { C } from '/studio/engine/lib.js';
 
 const relKey = k => k === 'at' || /At$/.test(k);
 function rel(o, from) {

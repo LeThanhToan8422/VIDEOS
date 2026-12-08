@@ -1,13 +1,14 @@
-// usage: node render_ep.mjs ep02 still 5,60,120
-//        node render_ep.mjs ep02 frames <workers> [fromSec] [toSec]   -> build/<ep>/frames/f%06d.jpg
+// run from repo root:
+// usage: node studio/tools/render_ep.mjs ep02 still 5,60,120
+//        node studio/tools/render_ep.mjs ep02 frames <workers> [fromSec] [toSec]   -> build/<ep>/frames/f%06d.jpg
 import http from 'http'; import fs from 'fs'; import path from 'path';
 import puppeteer from 'puppeteer-core';
-const root = process.cwd(); const FPS = 30;
+const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '../..'); process.chdir(root); const FPS = 30;
 const [,, EP, mode, a, b, c] = process.argv; const PORT = +(process.env.PORT || 8140);
 const mime = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json' };
 const srv = http.createServer((q, r) => { const p = path.join(root, decodeURIComponent(q.url.split('?')[0]).replace(/^\//, '')); fs.readFile(p, (e, d) => { if (e) { r.writeHead(404); r.end(); } else { r.writeHead(200, { 'content-type': mime[path.extname(p)] || 'application/octet-stream' }); r.end(d); } }); }).listen(PORT);
 const launch = () => puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: 'new', args: ['--hide-scrollbars', '--force-device-scale-factor=1', '--disable-gpu-vsync'] });
-async function open(browser) { const page = await browser.newPage(); await page.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 1 }); page.on('pageerror', e => console.log('[err]', e.message)); page.on('console', m => { const t = m.text(); if (/error/i.test(t)) console.log('[page]', t); }); await page.goto(`http://localhost:${PORT}/ep/ep.html?ep=${EP}`); await page.waitForFunction('window.ready===true', { timeout: 60000 }); return page; }
+async function open(browser) { const page = await browser.newPage(); await page.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 1 }); page.on('pageerror', e => console.log('[err]', e.message)); page.on('console', m => { const t = m.text(); if (/error/i.test(t)) console.log('[page]', t); }); await page.goto(`http://localhost:${PORT}/studio/engine/ep.html?ep=${EP}`); await page.waitForFunction('window.ready===true', { timeout: 60000 }); return page; }
 const outDir = `build/${EP}`; fs.mkdirSync(outDir, { recursive: true });
 if (mode === 'still') {
   const br = await launch(); const page = await open(br); fs.mkdirSync(`${outDir}/stills`, { recursive: true });

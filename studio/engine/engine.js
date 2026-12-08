@@ -7,8 +7,8 @@ import { CAST } from '../characters/cast.js';
 const q = new URLSearchParams(location.search);
 const EP = q.get('ep') || 'ep02';
 const TL = await (await fetch(`/build/${EP}/timeline.json`)).json();
-const PLAN = (await import(`/ep/plan_${EP}.js`)).PLAN;
-const BR = (await import(`/ep/plan_${EP}.js`)).BRAND;
+const PLAN = (await import(`/episodes/${EP}/plan.js`)).PLAN;
+const BR = (await import(`/episodes/${EP}/plan.js`)).BRAND;
 
 const bg = document.getElementById('bg'), scene = document.getElementById('scene'), hud = document.getElementById('hud');
 const cap = document.getElementById('cap'), chars = document.getElementById('chars');

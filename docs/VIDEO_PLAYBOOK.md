@@ -3,6 +3,8 @@
 > Tài liệu sống. **Mỗi lần làm xong một video: cập nhật mục 8 (Nhật ký) và sửa bất kỳ mục nào đã cải tiến.**
 > Mục tiêu: video sau luôn tốt hơn video trước. Đọc toàn bộ tài liệu này trước khi bắt đầu video mới.
 
+> **Cấu trúc thư mục hiện tại (pipeline 2D, từ tập 2): xem `README.md`.** Các mục 1.3, 2.4–2.5, 3, 4.2–4.4 và 7 bên dưới mô tả pipeline 3D của video 1 (đã xóa khỏi code, xem git history); đường dẫn `studio/main.js`, `render.mjs`, `kaggle_tts/` trong đó không còn tồn tại. Đường dẫn đúng nay: `studio/engine/`, `studio/characters/`, `studio/tools/`, `episodes/<ep>/`, `build/<ep>/`, `output/<ep>/`.
+
 Video mẫu tham chiếu: short "đường ray 1880" (xem `reference/`, không commit). Phong cách: cảnh 3D điện ảnh + nhân vật 2D kiểu que (thân trứng, đầu to, nét mực vẽ tay) + giọng kể chuyện + phụ đề từng cụm từ. Video dọc 1080x1920, 30fps, 45–65 giây.
 
 ---
@@ -167,7 +169,7 @@ Never reuse a cast from another topic or invent random characters. Before each v
 - ep02 (banking): `borrower` (orange suspenders, house buyer) + `banker` (navy suit, gold tie, glasses), with "NGƯỜI VAY" / "NGÂN HÀNG" tags. The plane cast (passenger/boss) was wrongly reused first and replaced before the final render.
 
 ### Video 2 — "Sau Đồng Tiền" ep02 (banking), 9:16 long video
-- Pipeline: Kaggle voice (45 beats) -> `timeline_ep.py` -> `render_ep.mjs ep02 frames 3` -> ffmpeg mux -> `output/sau_dong_tien_ep02.mp4` (23.742 frames, ~13 min, ~5.8 fps with 3 workers).
+- Pipeline: Kaggle voice (45 beats) -> `timeline_ep.py` -> `node studio/tools/render_ep.mjs ep02 frames 3` -> ffmpeg mux -> `output/ep02/sau_dong_tien_ep02.mp4` (23.742 frames, ~13 min, ~5.8 fps with 3 workers).
 - Lesson: the render script skips existing frames, so an interrupted render resumes by re-running. Do NOT start a second render while one runs (port 8140 EADDRINUSE); check `tasklist | grep node` first.
 - Mux: `ffmpeg -framerate 30 -i frames/f%06d.jpg -i voice.wav -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -shortest`.
-- Shorts: `python -X utf8 make_shorts.py ep02` cuts the finished long video by parts into 8 shorts (`output/shorts_ep02/`, 88–140s). Each has a 3s intro card ("Phần k/8", previous part title) and 3s outro card ("Tiếp theo: <next part>"; the last one points to ep3). Part 5 is split in two at beat 118. Cards are ffmpeg drawtext (one drawtext per line, centered; Segoe UI Black). Lesson: draw each wrapped line separately, `line_spacing` on multi-line drawtext breaks layout.
+- Shorts: `python -X utf8 studio/tools/make_shorts.py ep02` cuts the finished long video by parts into 8 shorts (`output/ep02/shorts/`, 88–140s). Each has a 3s intro card ("Phần k/8", previous part title) and 3s outro card ("Tiếp theo: <next part>"; the last one points to ep3). Part 5 is split in two at beat 118. Cards are ffmpeg drawtext (one drawtext per line, centered; Segoe UI Black). Lesson: draw each wrapped line separately, `line_spacing` on multi-line drawtext breaks layout.

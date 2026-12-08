@@ -1,11 +1,12 @@
 """Build build/<ep>/timeline.json (+ voice.wav when real wavs exist).
-usage: python timeline_ep.py ep02 [wav_dir]
+usage (from repo root): python studio/tools/timeline_ep.py ep02 [wav_dir]
 Uses real per-beat wavs (b001.wav ...) if present, otherwise estimated durations."""
 import json, sys, os, re, wave, array
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 
 EP = sys.argv[1] if len(sys.argv) > 1 else 'ep02'
-WAVD = sys.argv[2] if len(sys.argv) > 2 else f'build/kaggle_{EP}'
-beats = json.load(open(f'../episodes/{EP}/beats.json', encoding='utf-8'))
+WAVD = sys.argv[2] if len(sys.argv) > 2 else f'build/{EP}/wavs'
+beats = json.load(open(f'episodes/{EP}/beats.json', encoding='utf-8'))
 os.makedirs(f'build/{EP}', exist_ok=True)
 
 GAP_PARA, GAP = 0.60, 0.20

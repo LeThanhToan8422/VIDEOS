@@ -1,4 +1,5 @@
-import re, json
+import re, json, os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))  # run from anywhere
 txt = open('script.md', encoding='utf-8').read()
 parts = []; cur = None
 for raw in txt.split('\n'):

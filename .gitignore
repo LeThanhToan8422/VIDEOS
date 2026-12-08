@@ -4,7 +4,7 @@
 # dependencies
 node_modules/
 # generated media / outputs
-studio/build/
+build/
 output/
 reference/
 *.mp4
