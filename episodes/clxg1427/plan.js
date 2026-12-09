@@ -20,10 +20,10 @@ const CAM = { z: [1.04, 1.14], shake: 5, pulse: { every: 0.38, amp: 0.04, from: 
 export const PLAN = [
   // ===== PHẦN 1 · Mở đầu =====
   S(1, 1, 'date', { date: '1427', kicker: 'NĂM', fleet: 'none' }, { mood: 'plot' }),
-  S(2, 2, 'march', { side: 'h', labels: [{ at: 2, text: 'VIỆN BINH NHÀ MINH KÉO VÀO NƯỚC TA', y: 92, size: 40, max: 28, fill: R_ }] }, { mood: 'doom' }),
+  S(2, 2, 'march', { side: 'h', flagText: '明', labels: [{ at: 2, text: 'VIỆN BINH NHÀ MINH KÉO VÀO NƯỚC TA', y: 92, size: 40, max: 28, fill: R_ }] }, { mood: 'doom' }),
   S(3, 3, 'warmap', { points: POINTS, pins: [{ at: 3, id: 'DQ', col: H.red, pulse: true, label: 'ĐÔNG QUAN', size: 36 }], routes: [{ at: 3, a: 'QT', b: 'DQ', col: '#e07a5a', bend: 0.2, w: 14, dur: 2.0 }], labels: [{ at: 3, text: 'ĐẠO QUÂN CỨU VIỆN SỤP ĐỔ CHỈ TRONG THỜI GIAN NGẮN', y: 940, size: 34, max: 32, fill: G_ }] }, { mood: 'doom' }),
   S(4, 4, 'hero', { cast: 'leloi', expr: 'determined', pose: 'hips', name: 'LÊ LỢI', nameAt: 4, sub: 'BÌNH ĐỊNH VƯƠNG · NGHĨA QUÂN LAM SƠN' }, { mood: 'plot' }),
-  S(5, 5, 'titlecard', { kicker: 'TRẬN ĐÁNH LỊCH SỬ', big: 'CHI LĂNG', year: '1427', sub: 'XƯƠNG GIANG · CẠM BẪY DIỆT VIỆN BINH', subAt: 5, ships: false }, { mood: 'plot' }),
+  S(5, 5, 'titlecard', { kicker: 'TRẬN ĐÁNH LỊCH SỬ', big: 'CHI LĂNG', stakes: false, year: '1427', sub: 'XƯƠNG GIANG · CẠM BẪY DIỆT VIỆN BINH', subAt: 5, ships: false }, { mood: 'plot' }),
 
   // ===== PHẦN 2 · Bối cảnh =====
   S(6, 6, 'events', { items: [{ at: 6, year: '1418', text: 'LÊ LỢI DỰNG CỜ KHỞI NGHĨA Ở LAM SƠN', icon: 'flag', max: 20 }, { at: 6, dl: 2.6, year: 'MỤC TIÊU', size: 34, text: 'CHỐNG ÁCH ĐÔ HỘ NHÀ MINH', icon: 'sword', col: G_ }] }, { mood: 'plot' }),

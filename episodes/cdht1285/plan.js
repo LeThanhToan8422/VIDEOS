@@ -20,16 +20,16 @@ const CAM = { z: [1.04, 1.14], shake: 5, pulse: { every: 0.38, amp: 0.04, from: 
 export const PLAN = [
   // ===== PHẦN 1 · Mở đầu =====
   S(1, 1, 'date', { date: '1285', kicker: 'NĂM', fleet: 'none' }, { mood: 'plot' }),
-  S(2, 2, 'march', { side: 'h', labels: [{ at: 2, text: 'NGUYÊN MÔNG XÂM LƯỢC LẦN THỨ HAI · CHIẾM THĂNG LONG', y: 92, size: 36, max: 32, fill: R_ }] }, { mood: 'doom' }),
+  S(2, 2, 'march', { labels: [{ at: 2, text: 'NGUYÊN MÔNG XÂM LƯỢC LẦN THỨ HAI · CHIẾM THĂNG LONG', y: 92, size: 36, max: 32, fill: R_ }] }, { mood: 'doom' }),
   S(3, 3, 'warmap', { points: POINTS, pins: [{ at: 3, id: 'TL', col: H.red, pulse: true, label: 'THĂNG LONG', size: 38 }], labels: [{ at: 3, text: 'CHỈ VÀI THÁNG SAU · QUÂN TRẦN PHẢN CÔNG GIÀNH LẠI', y: 940, size: 34, max: 32, fill: G_ }] }, { mood: 'scheme' }),
-  S(4, 4, 'hero', { cast: 'quangkhai', expr: 'determined', pose: 'hips', name: 'TRẦN QUANG KHẢI', nameAt: 4, sub: 'THƯỢNG TƯỚNG THÁI SƯ · CHỦ LỰC QUÂN TRẦN' }, { mood: 'plot' }),
-  S(5, 5, 'titlecard', { kicker: 'TRẬN ĐÁNH LỊCH SỬ', big: 'CHƯƠNG DƯƠNG', year: '1285', sub: 'HÀM TỬ · GIÀNH LẠI KINH THÀNH', subAt: 5, ships: false }, { mood: 'plot' }),
+  S(4, 4, 'hero', { cast: 'hungdao', expr: 'determined', pose: 'hips', name: 'HƯNG ĐẠO VƯƠNG', nameAt: 4, sub: 'TRẦN QUỐC TUẤN · TỔNG CHỈ HUY QUÂN TRẦN' }, { mood: 'plot' }),
+  S(5, 5, 'titlecard', { kicker: 'TRẬN ĐÁNH LỊCH SỬ', big: 'CHƯƠNG DƯƠNG', bigSize: 104, stakes: false, year: '1285', sub: 'HÀM TỬ · GIÀNH LẠI KINH THÀNH', subAt: 5, ships: false }, { mood: 'plot' }),
 
   // ===== PHẦN 2 · Bối cảnh =====
   S(6, 6, 'warmap', { points: POINTS, pins: [{ at: 6, id: 'LS', col: H.red, pulse: true, label: 'LẠNG SƠN', size: 34 }], routes: [{ at: 6, a: 'LS', b: 'TL', col: H.red, bend: 0.2, w: 14, dur: 2.2, label: 'THOÁT HOAN', lx: 40, ly: -10 }], labels: [{ at: 6, text: 'CUỐI 1284 · THOÁT HOAN TIẾN TỪ PHÍA BẮC', y: 940, size: 34, max: 32, fill: R_ }] }, { mood: 'doom' }),
   S(7, 7, 'warmap', { points: POINTS, pins: [{ at: 7, id: 'CT', col: H.red, label: 'CHIÊM THÀNH', size: 34 }], routes: [{ at: 7, a: 'CT', b: 'TL', col: '#e07a5a', bend: -0.2, w: 14, dur: 2.2, label: 'TOA ĐÔ', lx: 50, ly: 0 }], labels: [{ at: 7, text: 'TOA ĐÔ ĐÁNH RA TỪ PHÍA NAM · ĐỊNH HỢP QUÂN', y: 940, size: 34, max: 32, fill: R_ }] }, { mood: 'doom' }),
   S(8, 8, 'banner', { icon: 'flag', glow: H.gold, lines: [{ at: 8, text: 'QUÂN TRẦN CHỦ ĐỘNG RÚT LUI', size: 54, max: 18 }, { at: 8, dl: 2.2, text: 'BẢO TOÀN LỰC LƯỢNG', size: 48, max: 20, fill: G_ }] }, { mood: 'scheme' }),
-  S(9, 9, 'date', { date: '1285', kicker: 'ĐẦU NĂM · THĂNG LONG TRỐNG RỖNG', fleet: 'none' }, { mood: 'doom' }),
+  S(9, 9, 'date', { date: '1285', kicker: 'ĐẦU NĂM', fleet: 'none' }, { mood: 'doom' }),
   S(10, 10, 'banner', { icon: 'sword', glow: H.red, lines: [{ at: 10, text: 'VUA TÔI NHÀ TRẦN', size: 56, max: 18 }, { at: 10, dl: 2.0, text: 'CHƯA HỀ CHỊU THUA', size: 52, max: 18, fill: G_ }] }, { mood: 'scheme' }),
 
   // ===== PHẦN 3 · Kế hoạch phản công =====
@@ -46,7 +46,7 @@ export const PLAN = [
   S(23, 25, 'poem', { title: 'CHƯƠNG DƯƠNG · HÀM TỬ', size: 40, lines: [{ at: 24, text: 'Chương Dương cướp giáo giặc,' }, { at: 25, text: 'Hàm Tử bắt quân thù.' }], labels: [{ at: 23, text: 'TƯƠNG TRUYỀN · TRẦN QUANG KHẢI NGÂM THƠ', y: 92, size: 38, max: 30, fill: G_ }] }, { mood: 'plot', cam: { z: [1, 1.06] } }),
 
   // ===== PHẦN 5 · Kết quả và dấu ấn =====
-  S(26, 26, 'victory', { labels: [{ at: 26, text: 'THĂNG LONG ĐƯỢC GIẢI PHÓNG', y: 930, size: 40, max: 28, fill: G_ }] }, { mood: 'lose' }),
+  S(26, 26, 'victory', { stakes: false, labels: [{ at: 26, text: 'THĂNG LONG ĐƯỢC GIẢI PHÓNG', y: 930, size: 40, max: 28, fill: G_ }] }, { mood: 'lose' }),
   S(27, 27, 'banner', { icon: 'scroll', glow: H.gold, lines: [{ at: 27, text: 'ĐẢO NGƯỢC CỤC DIỆN', size: 58, max: 18 }, { at: 27, dl: 2.0, text: 'TỪ THẾ BỊ ĐỘNG SANG PHẢN CÔNG', size: 44, max: 24, fill: G_ }] }, { mood: 'lose' }),
   S(28, 28, 'lessons', { items: [{ at: 28, dl: 0.4, icon: 'flag', text: 'VUA TÔI', edge: H.red }, { at: 28, dl: 1.8, icon: 'sword', text: 'TOÀN DÂN' }, { at: 28, dl: 3.2, icon: 'brain', text: 'MỘT LÒNG', size: 46 }] }, { mood: 'lose' }),
   S(29, 29, 'events', { items: [{ at: 29, year: '1285', text: 'CHƯƠNG DƯƠNG · HÀM TỬ · GIÀNH LẠI KINH THÀNH', icon: 'flag', col: G_, max: 22 }, { at: 29, dl: 2.4, year: '1288', size: 36, text: 'QUÂN NGUYÊN TRỞ LẠI · THẤT BẠI Ở BẠCH ĐẰNG', icon: 'ship', col: H.red, max: 24 }] }, { mood: 'lose' }),

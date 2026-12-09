@@ -138,10 +138,10 @@ export const SCENES_WAR = {
     let s = sky('skt', '#1c1233', '#e8864c', 0, 560);
     s += `<circle cx="540" cy="470" r="${130 + Math.sin(t) * 4}" fill="#ffd98a" opacity=".85"/>` + hills(520, '#20161f', 40, 3);
     s += `<rect y="540" width="1080" height="460" fill="#0e2230"/>` + waves(548, t, { col: '#173a4d', amp: 6, h: 60 });
-    for (let i = 0; i < 14; i++) s += stake(60 + i * 76, 700 + (i % 3) * 14, 150 + (i % 4) * 14, 0.9, { lean: (i % 5 - 2) * 2.5, op: 0.8 });
+    if (p.stakes !== false) for (let i = 0; i < 14; i++) s += stake(60 + i * 76, 700 + (i % 3) * 14, 150 + (i % 4) * 14, 0.9, { lean: (i % 5 - 2) * 2.5, op: 0.8 });
     s += waves(700, t, { col: 'rgba(20,70,96,.8)', amp: 8, h: 400, ph: 1 });
     if (p.ships !== false) for (let i = 0; i < 3; i++) s += yuanShip({ x: 180 + i * 360, y: 560, s: 0.32, t, flag: false, op: 0.7 });
-    s += `<g transform="translate(540 250) scale(${0.7 + 0.3 * clamp(k)})" opacity="${clamp(k)}">${TX(0, -60, p.kicker || '', { size: 36, fill: H.gold, sw: 10, ls: 6 })}${TX(0, 70, p.big || '', { size: 130, fill: H.gold, sw: 20 })}${TX(0, 222, p.year || '', { size: 150, fill: H.red, sw: 22 })}</g>`;
+    s += `<g transform="translate(540 250) scale(${0.7 + 0.3 * clamp(k)})" opacity="${clamp(k)}">${TX(0, -60, p.kicker || '', { size: 36, fill: H.gold, sw: 10, ls: 6 })}${TX(0, 70, p.big || '', { size: p.bigSize || 130, fill: H.gold, sw: 20 })}${TX(0, 222, p.year || '', { size: 150, fill: H.red, sw: 22 })}</g>`;
     if (p.sub && c.at(p.subAt ?? 0) >= 0) { const k2 = pop(c.at(p.subAt ?? 0), 0.6); s += `<g opacity="${clamp(k2)}">${R(60, 760, 960, 170, 26, 'rgba(10,8,20,.78)', { stroke: H.gold, sw: 4 })}${P(540, 830, p.sub, { size: 44, fill: C.ivory, stroke: ink, sw: 9, max: 24, lh: 1.15 })}</g>`; }
     return s + vign(0.55);
   },
@@ -153,7 +153,7 @@ export const SCENES_WAR = {
     s += `<rect y="640" width="1080" height="360" fill="#5a4330"/><path d="M0 640 H1080" stroke="${ink}" stroke-width="5"/>`;
     for (let i = 0; i < 10; i++) s += `<ellipse cx="${(i * 130 + t * 30) % 1200 - 60}" cy="${660 + (i % 3) * 14}" rx="120" ry="26" fill="#cfa77a" opacity="${0.16 * (1 - cf)}"/>`;
     s += `<g opacity="${1 - cf}">`;
-    for (let r = 0; r < 3; r++) for (let i = 0; i < 9; i++) { const x = ((i * 135 + t * (60 + r * 12) + r * 40) % 1300) - 120, y = 760 + r * 100, sc = 1.05 + r * 0.2; s += soldier({ x, y, s: sc, side: p.side || 'y', t, walk: 1, weapon: i % 3 ? 'spear' : 'sword', seed: i + r * 3 }); if (i % 4 === 0) s += flag(x + 40 * sc, y - 90 * sc, t + i, { w: 90, h: 56, col: p.side === 'h' ? '#8a1f26' : H.yuan, text: p.side === 'h' ? '宋' : '元', ts: 26, pole: 150 }); }
+    for (let r = 0; r < 3; r++) for (let i = 0; i < 9; i++) { const x = ((i * 135 + t * (60 + r * 12) + r * 40) % 1300) - 120, y = 760 + r * 100, sc = 1.05 + r * 0.2; s += soldier({ x, y, s: sc, side: p.side || 'y', t, walk: 1, weapon: i % 3 ? 'spear' : 'sword', seed: i + r * 3 }); if (i % 4 === 0) s += flag(x + 40 * sc, y - 90 * sc, t + i, { w: 90, h: 56, col: p.side === 'h' ? '#8a1f26' : H.yuan, text: p.flagText || (p.side === 'h' ? '宋' : '元'), ts: 26, pole: 150 }); }
     s += '</g>';
     if (cf > 0) {
       const k = cf;
@@ -385,7 +385,7 @@ export const SCENES_WAR = {
     const t = c.t, k = pop(c.at(0), 0.8);
     let s = sky('skw', '#3a2a5a', '#f5b56a', 0, 560) + `<circle cx="760" cy="430" r="120" fill="#ffe7a8" opacity=".9"/>` + hills(540, '#2a2230', 50, 2) + `<rect y="560" width="1080" height="440" fill="#1a4a60"/>` + waves(566, t, { col: '#2a6a84', amp: 5, h: 60 });
     s += `<rect x="620" y="570" width="280" height="430" fill="#ffe7a8" opacity=".22"/>`;
-    for (let i = 0; i < 9; i++) s += stake(60 + i * 120, 700, 100 + (i % 3) * 20, 0.6, { lean: (i % 4 - 1.5) * 3, op: 0.7 });
+    if (p.stakes !== false) for (let i = 0; i < 9; i++) s += stake(60 + i * 120, 700, 100 + (i % 3) * 20, 0.6, { lean: (i % 4 - 1.5) * 3, op: 0.7 });
     s += yuanShip({ x: 230, y: 660, s: 0.4, t, burn: 1, tilt: -14, flag: false, op: 0.7 }) + yuanShip({ x: 520, y: 700, s: 0.3, t, burn: 1, tilt: 10, flag: false, op: 0.6 });
     s += vietBoat({ x: 880, y: 690, s: 0.5, t, row: 0.4, flip: true });
     for (let i = 0; i < 5; i++) { const x = ((t * 40 + i * 230) % 1200) - 60, y = 120 + i * 40 + Math.sin(t * 2 + i) * 14; s += `<path d="M${x} ${y} q12 -14 24 0 q12 -14 24 0" fill="none" stroke="#2a2030" stroke-width="5" stroke-linecap="round"/>`; }
