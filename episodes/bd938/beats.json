@@ -1,0 +1,452 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Hơn một nghìn năm Bắc thuộc.",
+  "tts": "Hơn một nghìn năm Bắc thuộc.",
+  "words": 6
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhiều thế hệ người Việt đã sống dưới ách cai trị của các triều đại phương Bắc.",
+  "tts": "Nhiều thế hệ người Việt đã sống dưới ách cai trị của các triều đại phương Bắc.",
+  "words": 17
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng năm 938, một vị tướng đã quyết định thay đổi tất cả.",
+  "tts": "Nhưng năm chín trăm ba mươi tám, một vị tướng đã quyết định thay đổi tất cả.",
+  "words": 13
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Ông không chọn đối đầu với quân thù giữa biển khơi.",
+  "tts": "Ông không chọn đối đầu với quân thù giữa biển khơi.",
+  "words": 11
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Ông đưa chúng đến một dòng sông, nơi thủy triều sẽ trở thành vũ khí hủy diệt.",
+  "tts": "Ông đưa chúng đến một dòng sông, nơi thủy triều sẽ trở thành vũ khí hủy diệt.",
+  "words": 17
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Tên ông là Ngô Quyền.",
+  "tts": "Tên ông là Ngô Quyền.",
+  "words": 5
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 6,
+  "para_end": true,
+  "text": "Và dòng sông ấy là Bạch Đằng!",
+  "tts": "Và dòng sông ấy là Bạch Đằng!",
+  "words": 7
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 937, Dương Đình Nghệ bị Kiều Công Tiễn sát hại để đoạt quyền.",
+  "tts": "Năm chín trăm ba mươi bảy, Dương Đình Nghệ bị Kiều Công Tiễn sát hại để đoạt quyền.",
+  "words": 14
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngô Quyền, vừa là con rể, vừa là thuộc tướng của Dương Đình Nghệ, lập tức kéo quân từ Ái Châu ra Bắc.",
+  "tts": "Ngô Quyền, vừa là con rể, vừa là thuộc tướng của Dương Đình Nghệ, lập tức kéo quân từ Ái Châu ra Bắc.",
+  "words": 23
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Kiều Công Tiễn hoảng sợ, cầu cứu nhà Nam Hán.",
+  "tts": "Kiều Công Tiễn hoảng sợ, cầu cứu nhà Nam Hán.",
+  "words": 10
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Vua Nam Hán liền điều quân xâm lược nước ta.",
+  "tts": "Vua Nam Hán liền điều quân xâm lược nước ta.",
+  "words": 10
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 4,
+  "para_end": true,
+  "text": "Ngô Quyền diệt trừ kẻ phản bội, nhưng quân Nam Hán đã kéo tới.",
+  "tts": "Ngô Quyền diệt trừ kẻ phản bội, nhưng quân Nam Hán đã kéo tới.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 5,
+  "para_end": true,
+  "text": "Một cánh quân thủy do Hoằng Tháo chỉ huy tiến vào sông Bạch Đằng.",
+  "tts": "Một cánh quân thủy do Hoằng Tháo chỉ huy tiến vào sông Bạch Đằng.",
+  "words": 14
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 6,
+  "para_end": true,
+  "text": "Nếu để đạo quân này tiến sâu, vận mệnh đất nước sẽ một lần nữa rơi vào hiểm nguy.",
+  "tts": "Nếu để đạo quân này tiến sâu, vận mệnh đất nước sẽ một lần nữa rơi vào hiểm nguy.",
+  "words": 19
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Kế hoạch của Ngô Quyền",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngô Quyền hiểu rằng: muốn thắng một đạo thủy quân mạnh, không nhất thiết phải đối đầu trực diện.",
+  "tts": "Ngô Quyền hiểu rằng: muốn thắng một đạo thủy quân mạnh, không nhất thiết phải đối đầu trực diện.",
+  "words": 19
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Kế hoạch của Ngô Quyền",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông chọn sông Bạch Đằng làm chiến trường.",
+  "tts": "Ông chọn sông Bạch Đằng làm chiến trường.",
+  "words": 8
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Kế hoạch của Ngô Quyền",
+  "para": 2,
+  "para_end": true,
+  "text": "Đây là vùng sông nước có thủy triều lên xuống mạnh, nhiều cửa lạch và địa hình phức tạp.",
+  "tts": "Đây là vùng sông nước có thủy triều lên xuống mạnh, nhiều cửa lạch và địa hình phức tạp.",
+  "words": 19
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Kế hoạch của Ngô Quyền",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân ta đóng những cọc gỗ lớn, đầu bịt sắt nhọn xuống lòng sông, tại những vị trí hiểm yếu.",
+  "tts": "Quân ta đóng những cọc gỗ lớn, đầu bịt sắt nhọn xuống lòng sông, tại những vị trí hiểm yếu.",
+  "words": 20
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Kế hoạch của Ngô Quyền",
+  "para": 4,
+  "para_end": true,
+  "text": "Các bãi cọc được bố trí để phát huy tác dụng khi nước triều rút.",
+  "tts": "Các bãi cọc được bố trí để phát huy tác dụng khi nước triều rút.",
+  "words": 15
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Kế hoạch của Ngô Quyền",
+  "para": 5,
+  "para_end": true,
+  "text": "Lực lượng mai phục cũng sẵn sàng chờ thời cơ phản công.",
+  "tts": "Lực lượng mai phục cũng sẵn sàng chờ thời cơ phản công.",
+  "words": 12
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Kế hoạch của Ngô Quyền",
+  "para": 6,
+  "para_end": true,
+  "text": "Một trận địa đã được chuẩn bị.",
+  "tts": "Một trận địa đã được chuẩn bị.",
+  "words": 7
+ },
+ {
+  "id": 22,
+  "part": 3,
+  "part_title": "Kế hoạch của Ngô Quyền",
+  "para": 7,
+  "para_end": true,
+  "text": "Và đối phương vẫn chưa hề hay biết điều gì đang chờ phía trước.",
+  "tts": "Và đối phương vẫn chưa hề hay biết điều gì đang chờ phía trước.",
+  "words": 14
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối năm 938, thủy quân Nam Hán tiến vào sông Bạch Đằng.",
+  "tts": "Cuối năm chín trăm ba mươi tám, thủy quân Nam Hán tiến vào sông Bạch Đằng.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngô Quyền cho thuyền nhẹ ra khiêu chiến, rồi giả vờ rút lui.",
+  "tts": "Ngô Quyền cho thuyền nhẹ ra khiêu chiến, rồi giả vờ rút lui.",
+  "words": 13
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Hoằng Tháo tưởng quân ta đang thất thế, liền thúc quân đuổi theo.",
+  "tts": "Hoằng Tháo tưởng quân ta đang thất thế, liền thúc quân đuổi theo.",
+  "words": 13
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Những chiến thuyền Nam Hán tiến sâu vào khu vực đã được bố trí trận địa.",
+  "tts": "Những chiến thuyền Nam Hán tiến sâu vào khu vực đã được bố trí trận địa.",
+  "words": 16
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Khi thủy triều bắt đầu rút...",
+  "tts": "Khi thủy triều bắt đầu rút.",
+  "words": 6
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Mực nước hạ xuống.",
+  "tts": "Mực nước hạ xuống.",
+  "words": 4
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 6,
+  "para_end": true,
+  "text": "Những hàng cọc nhọn dần lộ ra, cản đường và đâm vào các chiến thuyền của đối phương.",
+  "tts": "Những hàng cọc nhọn dần lộ ra, cản đường và đâm vào các chiến thuyền của đối phương.",
+  "words": 18
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 7,
+  "para_end": true,
+  "text": "Đội hình thủy quân Nam Hán rối loạn.",
+  "tts": "Đội hình thủy quân Nam Hán rối loạn.",
+  "words": 8
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 8,
+  "para_end": true,
+  "text": "Đúng lúc ấy, quân ta từ nhiều hướng đồng loạt phản công.",
+  "tts": "Đúng lúc ấy, quân ta từ nhiều hướng đồng loạt phản công.",
+  "words": 12
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 9,
+  "para_end": false,
+  "text": "Trên sông, thuyền chiến áp sát.",
+  "tts": "Trên sông, thuyền chiến áp sát.",
+  "words": 6
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 9,
+  "para_end": true,
+  "text": "Hai bên bờ, lực lượng mai phục cũng tiến công.",
+  "tts": "Hai bên bờ, lực lượng mai phục cũng tiến công.",
+  "words": 10
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 10,
+  "para_end": true,
+  "text": "Đạo thủy quân xâm lược rơi vào thế hỗn loạn.",
+  "tts": "Đạo thủy quân xâm lược rơi vào thế hỗn loạn.",
+  "words": 10
+ },
+ {
+  "id": 35,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 11,
+  "para_end": true,
+  "text": "Hoằng Tháo tử trận.",
+  "tts": "Hoằng Tháo tử trận.",
+  "words": 4
+ },
+ {
+  "id": 36,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 12,
+  "para_end": true,
+  "text": "Thủy quân Nam Hán chịu thất bại nặng nề.",
+  "tts": "Thủy quân Nam Hán chịu thất bại nặng nề.",
+  "words": 9
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Chiến thắng Bạch Đằng năm 938 đã đập tan cuộc xâm lược của nhà Nam Hán.",
+  "tts": "Chiến thắng Bạch Đằng năm chín trăm ba mươi tám đã đập tan cuộc xâm lược của nhà Nam Hán.",
+  "words": 16
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Âm mưu đặt lại ách cai trị lên đất Việt bị đánh bại.",
+  "tts": "Âm mưu đặt lại ách cai trị lên đất Việt bị đánh bại.",
+  "words": 13
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Năm 939, Ngô Quyền xưng vương, đóng đô ở Cổ Loa.",
+  "tts": "Năm chín trăm ba mươi chín, Ngô Quyền xưng vương, đóng đô ở Cổ Loa.",
+  "words": 11
+ },
+ {
+  "id": 40,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Đất nước bước vào kỷ nguyên độc lập, tự chủ, chấm dứt thời kỳ Bắc thuộc.",
+  "tts": "Đất nước bước vào kỷ nguyên độc lập, tự chủ, chấm dứt thời kỳ Bắc thuộc.",
+  "words": 16
+ },
+ {
+  "id": 41,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Bạch Đằng không chỉ là một chiến thắng quân sự.",
+  "tts": "Bạch Đằng không chỉ là một chiến thắng quân sự.",
+  "words": 10
+ },
+ {
+  "id": 42,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 5,
+  "para_end": true,
+  "text": "Đó là dấu mốc chứng minh rằng:",
+  "tts": "Đó là dấu mốc chứng minh rằng:",
+  "words": 7
+ },
+ {
+  "id": 43,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 6,
+  "para_end": true,
+  "text": "Dân tộc Việt Nam có thể tự quyết định vận mệnh của chính mình.",
+  "tts": "Dân tộc Việt Nam có thể tự quyết định vận mệnh của chính mình.",
+  "words": 14
+ },
+ {
+  "id": 44,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 7,
+  "para_end": true,
+  "text": "Bạch Đằng năm 938, một dòng sông, một chiến thắng, mở ra kỷ nguyên độc lập.",
+  "tts": "Bạch Đằng năm chín trăm ba mươi tám, một dòng sông, một chiến thắng, mở ra kỷ nguyên độc lập.",
+  "words": 16
+ },
+ {
+  "id": 45,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 8,
+  "para_end": true,
+  "text": "Đây là Một Phút Sử Việt.",
+  "tts": "Đây là Một Phút Sử Việt.",
+  "words": 6
+ }
+]

@@ -3,7 +3,7 @@
 import { C, T, P, R, G, wrap, clamp, lerp, eo3, eio, eob, prog, FONT } from './lib.js';
 import { drawCharacter } from '../characters/rig.js';
 import { CAST } from '../characters/cast.js';
-import { H, rnd, cloud, flame, smoke, yuanShip, vietBoat, stake, hut, tree, soldier, flag, waves, drum, WI, wi } from './war.js';
+import { STYLE_HAN, H, rnd, cloud, flame, smoke, yuanShip, vietBoat, stake, hut, tree, soldier, flag, waves, drum, WI, wi } from './war.js';
 
 const ink = H.ink;
 const pop = (s, d = 0.45) => (s < 0 ? 0 : eob(s / d));
@@ -40,7 +40,8 @@ const vign = (a = 0.5) => `<defs><radialGradient id="vg"><stop offset=".55" stop
 // ----- the map used by several scenes -----
 const PINS = { TL: { x: 300, y: 640, t: 'THĂNG LONG' }, VK: { x: 560, y: 440, t: 'VẠN KIẾP' }, LS: { x: 600, y: 140, t: 'LẠNG SƠN' }, VD: { x: 925, y: 330, t: 'VÂN ĐỒN' }, BD: { x: 790, y: 565, t: 'BẠCH ĐẰNG' } };
 const map = (c, p) => {
-  const ZK = p.zoom ? p.zoom.k : 1, z = p.zoom && c.at(p.zoom.at) >= 0 ? eio(c.at(p.zoom.at) / 1.6) : 0, tg = PINS[p.zoom ? p.zoom.to : 'BD'];
+  const PT = { ...PINS, ...(p.points || {}) };
+  const ZK = p.zoom ? p.zoom.k : 1, z = p.zoom && c.at(p.zoom.at) >= 0 ? eio(c.at(p.zoom.at) / 1.6) : 0, tg = PT[p.zoom ? p.zoom.to : 'BD'];
   const k = lerp(1, ZK, z), cx = lerp(540, tg.x, z), cy = lerp(500, tg.y, z);
   let s = `<g transform="translate(540 500) scale(${k}) translate(${-cx} ${-cy})">`;
   s += R(20, 10, 1040, 980, 18, H.paper, { stroke: ink, sw: 8 });
@@ -58,7 +59,7 @@ const map = (c, p) => {
   // routes
   for (const r of p.routes || []) {
     const a = c.at(r.at) - (r.dl || 0); if (a < 0) continue;
-    const A = PINS[r.a], B = PINS[r.b], mx = (A.x + B.x) / 2 + (r.bend || 0) * (B.y - A.y) / 6, my = (A.y + B.y) / 2 - (r.bend || 0) * (B.x - A.x) / 6;
+    const A = PT[r.a], B = PT[r.b], mx = (A.x + B.x) / 2 + (r.bend || 0) * (B.y - A.y) / 6, my = (A.y + B.y) / 2 - (r.bend || 0) * (B.x - A.x) / 6;
     const u = eio(a / (r.dur || 1.4)), col = r.col || H.red, d = `M${A.x} ${A.y} Q${mx} ${my} ${B.x} ${B.y}`;
     s += `<path d="${d}" pathLength="1" fill="none" stroke="${ink}" stroke-width="${(r.w || 12) + 8}" stroke-linecap="round" stroke-dasharray="${u} 2"/><path d="${d}" pathLength="1" fill="none" stroke="${col}" stroke-width="${r.w || 12}" stroke-linecap="round" stroke-dasharray="${u} 2"/>`;
     if (u > 0.98) { const ang = Math.atan2(B.y - my, B.x - mx); s += `<path d="M${B.x} ${B.y} l${-Math.cos(ang - 0.5) * 44} ${-Math.sin(ang - 0.5) * 44} M${B.x} ${B.y} l${-Math.cos(ang + 0.5) * 44} ${-Math.sin(ang + 0.5) * 44}" stroke="${ink}" stroke-width="${(r.w || 12) + 8}" stroke-linecap="round" fill="none"/><path d="M${B.x} ${B.y} l${-Math.cos(ang - 0.5) * 44} ${-Math.sin(ang - 0.5) * 44} M${B.x} ${B.y} l${-Math.cos(ang + 0.5) * 44} ${-Math.sin(ang + 0.5) * 44}" stroke="${col}" stroke-width="${r.w || 12}" stroke-linecap="round" fill="none"/>`; }
@@ -66,7 +67,7 @@ const map = (c, p) => {
   }
   // pins
   for (const q of p.pins || []) {
-    const a = c.at(q.at) - (q.dl || 0); if (a < 0) continue; const P0 = PINS[q.id], kk = pop(a, 0.5), col = q.col || H.red, pu = (c.t * 1.3) % 1;
+    const a = c.at(q.at) - (q.dl || 0); if (a < 0) continue; const P0 = PT[q.id], kk = pop(a, 0.5), col = q.col || H.red, pu = (c.t * 1.3) % 1;
     s += `<g transform="translate(${P0.x} ${P0.y})">`;
     if (q.pulse) s += `<circle r="${30 + pu * 70}" fill="none" stroke="${col}" stroke-width="6" opacity="${1 - pu}"/><circle r="${30 + ((pu + 0.5) % 1) * 70}" fill="none" stroke="${col}" stroke-width="5" opacity="${1 - ((pu + 0.5) % 1)}"/>`;
     s += `<g transform="scale(${kk})"><path d="M0 0 C-34 -40 -30 -70 0 -76 C30 -70 34 -40 0 0Z" fill="${col}" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><circle cx="0" cy="-48" r="12" fill="#fff" stroke="${ink}" stroke-width="4"/></g>`;
@@ -94,7 +95,7 @@ export const SCENES_WAR = {
       s += waves(r.yb - 22, t, { amp: 5 + ri * 2, col: ['#122a39', '#10303f', '#0c2330', '#08161f'][ri], len: 90 + ri * 40, ph: ri, h: 40 });
       for (let i = 0; i < r.n; i++) {
         const bx = (i + 0.5) * (1080 / r.n) + (ri % 2) * 20 + c.lt * r.sp, x = vx + (((bx + 200) % 1500) - 200 - vx) * kz, y = vy + (r.yb + Math.sin(t * 1.3 + i + ri) * 4 - vy) * kz;
-        s += yuanShip({ x, y, s: r.sc * kz, t, seed: i, flag: true, op: 0.97 });
+        s += yuanShip({ x, y, s: r.sc * kz, t, seed: i, flag: true, op: 0.97, style: p.fleet === 'han' ? STYLE_HAN : null });
       }
     });
     for (let i = 0; i < 3; i++) s += `<rect x="0" y="${500 + i * 110 + Math.sin(t * 0.4 + i) * 12}" width="1080" height="${46 + i * 14}" fill="#c9d2dc" opacity="${0.10 - i * 0.02}"/>`;
@@ -275,7 +276,7 @@ export const SCENES_WAR = {
       const wTop = Wy - 8, rest = 478 + i * 2, y = Math.min(wTop + Math.sin(t * 1.6 + i) * (wTop < rest ? 4 : 0), rest), stuck = clamp((wTop - rest) / 120);
       const tl = [-9, 6, -13][i] * eo3(stuck) + (stuck > 0 ? 0 : Math.sin(t * 1.4 + i) * 1.2) + eio(prog(ph, 7.6, 10)) * [-6, 8, -9][i];
       const jit = (stuck > 0.2 ? Math.sin(t * 23 + i * 2) * 2.2 * clamp((ph - 4.2) / 1.2) : 0) + Math.sin(t * 31 + i * 5) * 4.5 * rage, jy = Math.cos(t * 27 + i) * 3 * rage;
-      shipSvg.push(yuanShip({ x: x + jit, y: y + jy, s: 0.8, t, seed: i, fire: fire0[i], burn: fire0[i] * 0.7, tilt: tl + Math.sin(t * 9 + i) * 1.6 * rage }));
+      shipSvg.push(yuanShip({ x: x + jit, y: y + jy, s: 0.8, t, seed: i, fire: fire0[i], burn: fire0[i] * 0.7, tilt: tl + Math.sin(t * 9 + i) * 1.6 * rage, style: p.fleet === 'han' ? STYLE_HAN : null }));
       stuckInfo.push(stuck); poses.push({ x: x + jit, y: y + jy, tl, i });
     }
     // stakes (drawn over the ships' hulls so tips pierce them) -- visible through the water overlay
@@ -285,7 +286,7 @@ export const SCENES_WAR = {
     if (ph > 2.4) for (const q of poses) for (let j = 0; j < 4; j++) {
       const dx = -95 + j * 62, pan = clamp((ph - 5.2) / 0.7), fall = clamp((ph - 8.0 - j * 0.3 - q.i * 0.25) / 0.9), a = q.tl * Math.PI / 180;
       const x = q.x + dx * Math.cos(a) + Math.sin(t * 6 + j + q.i) * 16 * pan + fall * (j % 2 ? 80 : -80), y = q.y - 40 + dx * Math.sin(a) - Math.abs(Math.sin(t * 9 + j)) * 14 * pan + fall * fall * 300;
-      deck += soldier({ x, y, s: 0.78, side: 'y', t, walk: 1.2 * pan, weapon: j % 2 ? 'sword' : 'spear', raise: pan, seed: j + q.i * 4, op: 1 - fall * 0.85, flip: j % 2 === 0 });
+      deck += soldier({ x, y, s: 0.78, side: p.fleet === 'han' ? 'h' : 'y', t, walk: 1.2 * pan, weapon: j % 2 ? 'sword' : 'spear', raise: pan, seed: j + q.i * 4, op: 1 - fall * 0.85, flip: j % 2 === 0 });
     }
     let debris = '';
     if (ph > 5.6) for (let i = 0; i < 18; i++) { const q = poses[i % poses.length] || { x: 540, y: 480 }, k = ((t * 1.1 + i * 0.173) % 1), x = q.x - 140 + ((i * 53) % 280) + (i % 2 ? 1 : -1) * k * 90, y = q.y + 10 - Math.sin(k * Math.PI) * 130 + k * k * 160; debris += `<g transform="translate(${x} ${y}) rotate(${k * 540 + i * 30})" opacity="${rage * (1 - k * 0.5)}"><rect x="-17" y="-4" width="34" height="8" fill="${H.wood}" stroke="${ink}" stroke-width="3"/></g>`; }
@@ -339,9 +340,9 @@ export const SCENES_WAR = {
     let s = sky('skd', '#2d2250', '#f2a35e', 0, 600) + `<circle cx="540" cy="560" r="${190 + Math.sin(t) * 6}" fill="#ffe3a0" opacity=".9"/>` + hills(580, '#241a2c', 50, 6) + hills(640, '#17141f', 30, 2);
     s += `<rect y="650" width="1080" height="350" fill="#102a3a"/>` + waves(658, t, { col: '#1b4660', amp: 5, h: 60 });
     s += `<rect x="400" y="660" width="280" height="340" fill="#ffe3a0" opacity=".28"/>`;
-    for (let i = 0; i < 4; i++) s += yuanShip({ x: 140 + i * 280 - ((t * 10) % 40), y: 700 + (i % 2) * 20, s: 0.34, t, flag: false, op: 0.55 });
+    for (let i = 0; i < 4; i++) s += yuanShip({ x: 140 + i * 280 - ((t * 10) % 40), y: 700 + (i % 2) * 20, s: 0.34, t, flag: false, op: 0.55, style: p.fleet === 'han' ? STYLE_HAN : null });
     for (let i = 0; i < 3; i++) s += `<rect y="${620 + i * 80 + Math.sin(t * 0.4 + i) * 10}" width="1080" height="46" fill="#e8dde0" opacity="${0.12 - i * 0.025}"/>`;
-    s += `<g transform="translate(540 330) scale(${0.6 + 0.4 * clamp(k)})" opacity="${clamp(k)}">${TX(0, -150, 'SÁNG SỚM', { size: 44, fill: H.gold, sw: 11, ls: 8 })}${TX(0, 0, p.date || '9.4.1288', { size: 190, fill: C.ivory, sw: 26 })}</g>`;
+    s += `<g transform="translate(540 330) scale(${0.6 + 0.4 * clamp(k)})" opacity="${clamp(k)}">${TX(0, -150, p.kicker || 'SÁNG SỚM', { size: 44, fill: H.gold, sw: 11, ls: 8 })}${TX(0, 0, p.date || '9.4.1288', { size: 190, fill: C.ivory, sw: 26 })}</g>`;
     if (p.lunar) { const k2 = pop(c.at(p.lunarAt ?? 0) - 0.5, 0.5); s += `<g opacity="${clamp(k2)}">${R(250, 420, 580, 66, 33, 'rgba(10,8,20,.7)', { stroke: H.gold, sw: 3 })}${TX(540, 466, p.lunar, { size: 34, fill: H.gold, sw: 8 })}</g>`; }
     return s + vign(0.5);
   },
@@ -411,4 +412,99 @@ export const SCENES_WAR = {
     s += `<g opacity="${clamp(k)}">${R(50, 760, 980, 210, 30, 'rgba(10,8,20,.85)', { stroke: H.gold, sw: 6 })}${TX(540, 840, p.l1 || '', { size: 74, fill: H.gold, sw: 14 })}${TX(540, 920, p.l2 || '', { size: 44, fill: C.ivory, sw: 10 })}</g>`;
     return s + vign(0.5);
   },
+
+  // ---------- big portrait of a commander ----------
+  hero(c, p) {
+    const t = c.t, k = pop(c.at(0), 0.7), smoke_ = p.bg === 'smoke';
+    let s = sky('skh', smoke_ ? '#241c2c' : '#1d1233', smoke_ ? '#9a5a44' : '#d2693f', 0, 640) + `<circle cx="540" cy="470" r="${190 + Math.sin(t * 1.4) * 6}" fill="#ffcf7a" opacity="${smoke_ ? 0.35 : 0.6}"/>` + hills(600, '#1b1420', 56, 5) + `<rect y="660" width="1080" height="340" fill="#0e2230"/>` + waves(666, t, { col: '#173a4d', amp: 5, h: 60 });
+    if (smoke_) { for (let i = 0; i < 6; i++) s += smoke(120 + i * 170, 700, t + i, 4, 1.6); for (let i = 0; i < 4; i++) s += flame(150 + i * 250, 690, 0.8, t, i); }
+    s += `<defs><radialGradient id="spot" cx=".3" cy=".3" r=".8"><stop offset="0" stop-color="#ffd98a" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1000" fill="url(#spot)"/>`;
+    s += `<g opacity="${clamp(k)}" transform="translate(0 ${(1 - clamp(k)) * 40})">${charAt(CAST[p.cast], { t, expr: p.expr || 'determined', pose: p.pose || 'hips', facing: 0.25 }, 280, 20, 520, 1040)}</g>`;
+    if (p.name) { const k2 = pop(c.at(p.nameAt ?? 0) - 0.3, 0.5); s += `<g opacity="${clamp(k2)}" transform="translate(0 ${(1 - clamp(k2)) * 30})">${R(60, 800, 960, 170, 28, 'rgba(10,8,20,.82)', { stroke: H.gold, sw: 5 })}${TX(540, 892, p.name, { size: 84, fill: H.gold, sw: 14 })}${p.sub ? TX(540, 944, p.sub, { size: 34, fill: C.ivory, sw: 9 }) : ''}</g>`; }
+    return s + vign(0.55) + labels(c, p);
+  },
+
+  // ---------- event cards: year | text | icon ----------
+  events(c, p) {
+    const its = p.items || [], n = its.length, h = Math.min(250, 900 / n - 24), y0 = (1000 - (n * h + (n - 1) * 24)) / 2;
+    let s = '';
+    its.forEach((it, i) => {
+      const a = c.at(it.at) - (it.dl || 0); if (a < 0) return; const k = pop(a, 0.5), y = y0 + i * (h + 24);
+      s += `<g opacity="${clamp(k)}" transform="translate(${(1 - clamp(k)) * -120} 0)">${R(40, y, 1000, h, 28, 'rgba(18,14,34,.92)', { stroke: it.col || H.gold2, sw: 6 })}${TX(200, y + h / 2 + 24, it.year, { size: it.year.length > 5 ? 38 : 92, fill: it.col || H.gold, sw: 14 })}${P(600, y + h / 2 - 4, it.text, { size: it.size || 38, fill: C.ivory, stroke: ink, sw: 9, max: it.max || 17, lh: 1.15 })}${wi(it.icon, 940, y + h / 2, Math.min(1.1, h / 190), it.iconCol)}${it.cross ? `<path d="M60 ${y + 20} L1020 ${y + h - 20}" stroke="${H.red}" stroke-width="14" stroke-linecap="round" opacity="${clamp(pop(a - 0.6, 0.35))}"/>` : ''}</g>`;
+    });
+    return s + labels(c, p);
+  },
+
+  // ---------- Cổ Loa at dawn (spiral citadel) ----------
+  coloa(c, p) {
+    const t = c.t, k = pop(c.at(0), 0.8);
+    let s = sky('skc', '#2d2250', '#f2a35e', 0, 600) + `<circle cx="540" cy="560" r="${170 + Math.sin(t) * 5}" fill="#ffe3a0" opacity=".9"/>` + hills(580, '#241a2c', 40, 3) + `<rect y="600" width="1080" height="400" fill="#2c4a2e"/><path d="M0 600 H1080" stroke="${ink}" stroke-width="5"/>`;
+    for (const [rx, ry, sw] of [[470, 150, 16], [340, 108, 15], [210, 66, 14]]) s += `<ellipse cx="540" cy="780" rx="${rx}" ry="${ry}" fill="none" stroke="${ink}" stroke-width="${sw + 8}"/><ellipse cx="540" cy="780" rx="${rx}" ry="${ry}" fill="none" stroke="#8a6a3a" stroke-width="${sw}"/><ellipse cx="540" cy="${780 - 4}" rx="${rx}" ry="${ry}" fill="none" stroke="#a88a52" stroke-width="4" opacity=".7"/>`;
+    s += `<rect x="470" y="690" width="140" height="90" fill="#a8483a" stroke="${ink}" stroke-width="6"/><path d="M450 698 L540 640 L630 698Z" fill="${H.crimson}" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/>` + flag(630, 700, t, { w: 70, h: 44, col: H.red, pole: 100 }) + flag(430, 706, t + 1, { w: 70, h: 44, col: H.red, pole: 100 });
+    s += `<g transform="translate(540 330) scale(${0.6 + 0.4 * clamp(k)})" opacity="${clamp(k)}">${wi('crown', 0, -120, 1.5)}${TX(0, 40, p.year || '939', { size: 170, fill: C.ivory, sw: 24 })}</g>`;
+    if (p.sub) { const k2 = pop(c.at(p.subAt ?? 0) - 0.5, 0.5); s += `<g opacity="${clamp(k2)}">${R(60, 880, 960, 100, 26, 'rgba(10,8,20,.8)', { stroke: H.gold, sw: 4 })}${TX(540, 948, p.sub, { size: 46, fill: H.gold, sw: 10 })}</g>`; }
+    return s + vign(0.5) + labels(c, p);
+  },
+
+  // ---------- closing card with the bronze drum ----------
+  endcard2(c, p) {
+    const t = c.t, k = pop(c.at(0), 0.8), hit = Math.max(0, Math.sin(t * 3.2)) * 0.06;
+    let s = sky('ske2', '#1d1233', '#c9633f', 0, 620) + `<circle cx="540" cy="470" r="${180 + Math.sin(t * 2) * 6}" fill="#ffcf7a" opacity=".55"/>`;
+    for (let i = 0; i < 14; i++) { const a = (i / 14) * Math.PI * 2 + t * 0.1; s += `<path d="M540 470 L${540 + Math.cos(a) * 900} ${470 + Math.sin(a) * 900}" stroke="#ffe3a0" stroke-width="10" opacity=".07"/>`; }
+    s += hills(620, '#1b1420', 50, 5) + `<rect y="660" width="1080" height="340" fill="#0e2230"/>` + waves(666, t, { col: '#173a4d', amp: 5, h: 60 });
+    s += `<g transform="translate(540 480) scale(${(2.8 + hit) * clamp(k)})">${WI.bronzedrum()}</g>`;
+    s += `<g opacity="${clamp(k)}">${R(50, 770, 980, 210, 30, 'rgba(10,8,20,.85)', { stroke: H.gold, sw: 6 })}${TX(540, 850, p.l1 || '', { size: 78, fill: H.gold, sw: 14 })}${TX(540, 930, p.l2 || '', { size: 46, fill: C.ivory, sw: 10 })}</g>`;
+    return s + vign(0.5);
+  },
+  // ---------- channel brand: full-frame 1080 x 1920 (BRAND.bare = no HUD / captions / hosts); uses the channel art in studio/assets/brand ----------
+  histintro(c, p) {
+    const t = c.lt, k = pop(t - 0.45, 0.8), zoom = 1 + 0.05 * clamp(t / 6);
+    let s = brandBg(t, c.d, 0.5) + `<circle cx="540" cy="800" r="${420 + Math.sin(t * 2) * 12}" fill="#ffb15a" opacity="${0.18 * clamp(k)}"/>`;
+    s += brandRays(t, 800, 0.09 * clamp(t / 0.6));
+    for (const [a0, w] of [[0.45, 14], [0.62, 8]]) { const r = t - a0; if (r > 0 && r < 1.5) s += `<circle cx="540" cy="800" r="${120 + r * 900}" fill="none" stroke="#ffe3a0" stroke-width="${w * (1 - r / 1.5)}" opacity="${1 - r / 1.5}"/>`; }
+    s += `<g transform="translate(540 820) scale(${(0.35 + 0.65 * clamp(k)) * zoom})" opacity="${clamp(k * 1.6)}"><circle r="528" fill="url(#lsh)"/><g mask="url(#lm)"><image href="/studio/assets/brand/logo.jpg" x="-480" y="-480" width="960" height="960" style="mix-blend-mode:screen"/></g></g>`;
+    const sw = prog(t, 1.7, 2.6); if (sw > 0 && sw < 1) { const sx = -300 + eio(sw) * 1700; s += `<g transform="translate(540 820)" mask="url(#lm)"><path d="M${sx - 540} -480 L${sx - 390} -480 L${sx - 630} 480 L${sx - 780} 480Z" fill="#fff6d0" opacity=".45" style="mix-blend-mode:screen"/></g>`; }
+    s += brandEmbers(t);
+    const fl = t > 0.45 && t < 0.95 ? (1 - (t - 0.45) / 0.5) * 0.55 : 0; if (fl) s += `<rect width="1080" height="1920" fill="#ffe9b0" opacity="${fl}"/>`;
+    s += tagline(t - 2.0, 1480);
+    return s + brandVig();
+  },
+  histoutro(c, p) {
+    const t = c.lt, k = pop(t - 0.1, 0.8), clickAt = p.clickAt ?? 3.4, clicked = t >= clickAt;
+    let s = brandBg(t, c.d, 0.45) + `<circle cx="540" cy="620" r="${360 + Math.sin(t * 2) * 10}" fill="#ffb15a" opacity="0.16"/>` + brandRays(t, 620, 0.08);
+    const r0 = t - 0.1; if (r0 > 0 && r0 < 1.2) s += `<circle cx="540" cy="620" r="${100 + r0 * 700}" fill="none" stroke="#ffe3a0" stroke-width="${10 * (1 - r0 / 1.2)}" opacity="${1 - r0 / 1.2}"/>`;
+    s += `<g transform="translate(540 620) scale(${(0.4 + 0.6 * clamp(k)) * 0.8333 * (1 + Math.max(0, Math.sin(t * 3.2)) * 0.012)})" opacity="${clamp(k * 1.6)}"><circle r="520" fill="url(#lsh)"/><g mask="url(#lm)"><image href="/studio/assets/brand/logo.jpg" x="-480" y="-480" width="960" height="960" style="mix-blend-mode:screen"/></g></g>`;
+    s += brandEmbers(t);
+    // subscribe button + bell
+    const bk = pop(t - 0.5, 0.5), press = clicked && t < clickAt + 0.18 ? 0.94 : 1, bw = 600, bx = 540 - bw / 2 - 70, by = 1130;
+    const col = clicked ? '#3b3b46' : '#d92b2b';
+    s += `<g transform="translate(${bx + bw / 2} ${by + 70}) scale(${clamp(bk) * press})" opacity="${clamp(bk)}"><rect x="${-bw / 2}" y="-70" width="${bw}" height="140" rx="70" fill="${col}" stroke="${ink}" stroke-width="8"/>${clicked ? `<path d="M-240 0 l30 30 l56 -64" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>${TX(40, 24, 'ĐÃ ĐĂNG KÝ', { size: 56, fill: '#fff', sw: 0, stroke: null })}` : TX(0, 24, 'ĐĂNG KÝ', { size: 64, fill: '#fff', sw: 0, stroke: null })}</g>`;
+    const bell = clicked ? Math.sin((t - clickAt) * 22) * 18 * Math.exp(-(t - clickAt) * 2.2) : 0;
+    s += `<g transform="translate(${bx + bw + 100} ${by + 70}) scale(${clamp(bk)})" opacity="${clamp(bk)}"><circle r="62" fill="#1d1a2b" stroke="${ink}" stroke-width="8"/><g transform="rotate(${bell} 0 -34)"><path d="M0 -40 C-30 -40 -34 -4 -40 18 H40 C34 -4 30 -40 0 -40Z" fill="#f6c453" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><circle cx="0" cy="26" r="9" fill="#f6c453" stroke="${ink}" stroke-width="5"/></g>${clicked ? `<circle cx="34" cy="-36" r="20" fill="#d92b2b" stroke="${ink}" stroke-width="5"/>${TX(34, -28, '1', { size: 26, fill: '#fff', sw: 0, stroke: null })}` : ''}</g>`;
+    const ap = eio(prog(t, clickAt - 1.5, clickAt - 0.1)), px = lerp(930, bx + bw - 50, ap), py = lerp(1380, by + 135, ap) + (clicked ? Math.min(0.18, t - clickAt) * 40 : 0);
+    if (t > clickAt - 1.6 && t < clickAt + 1.6) s += `<g transform="translate(${px} ${py}) rotate(-20)" opacity="${clamp((t - (clickAt - 1.6)) * 3) * clamp((clickAt + 1.6 - t) * 3)}"><path d="M0 0 L0 -70 Q0 -84 12 -84 Q24 -84 24 -70 V-40 Q24 -52 36 -52 Q48 -52 48 -40 V-34 Q48 -44 60 -44 Q72 -44 72 -32 V30 Q72 70 34 76 H18 Q-6 70 -22 40 L-30 22 Q-34 10 -22 8 Q-10 6 0 22Z" fill="#fff" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/></g>`;
+    if (clicked && t < clickAt + 0.7) s += `<circle cx="${bx + bw / 2}" cy="${by + 70}" r="${60 + (t - clickAt) * 500}" fill="none" stroke="#fff" stroke-width="6" opacity="${1 - (t - clickAt) / 0.7}"/>`;
+    const k3 = fade(t - (p.byeAt ?? 6.4), 0.6);
+    s += `<g opacity="${k3}">${R(90, 1440, 900, 130, 30, 'rgba(10,8,20,.85)', { stroke: H.gold, sw: 5 })}${TX(540, 1522, 'HẸN GẶP LẠI Ở TRANG SỬ KẾ TIẾP', { size: 46, fill: H.gold, sw: 10 })}</g>`;
+    s += tagline(t - 1.6, 1700, 0.8);
+    return s + brandVig();
+  },
 };
+
+// ---- brand helpers (used by histintro / histoutro)
+function brandBg(t, d, op) {
+  const lsh = '<defs><radialGradient id="mg"><stop offset=".84" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="lm" maskUnits="userSpaceOnUse" x="-500" y="-500" width="1000" height="1000"><circle r="470" fill="url(#mg)"/></mask><radialGradient id="lsh"><stop offset=".0" stop-color="#0a0810" stop-opacity=".95"/><stop offset=".82" stop-color="#0a0810" stop-opacity=".9"/><stop offset="1" stop-color="#0a0810" stop-opacity="0"/></radialGradient></defs>';
+  const pan = -200 - 1500 * clamp(t / Math.max(d, 1));
+  return lsh + `<rect width="1080" height="1920" fill="#07050c"/><defs><clipPath id="bgc"><rect width="1080" height="1130"/></clipPath></defs><g clip-path="url(#bgc)"><image href="/studio/assets/brand/banner.jpg" x="${pan}" y="0" width="3412" height="1920" preserveAspectRatio="none" opacity="${op * clamp(t / 0.5)}"/></g><defs><linearGradient id="bgf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07050c" stop-opacity=".85"/><stop offset=".35" stop-color="#07050c" stop-opacity=".25"/><stop offset=".5" stop-color="#07050c" stop-opacity=".3"/><stop offset=".6" stop-color="#07050c" stop-opacity="1"/><stop offset="1" stop-color="#07050c" stop-opacity="1"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#bgf)"/>`;
+}
+function brandRays(t, cy, op) {
+  let s = ''; for (let i = 0; i < 18; i++) { const a = (i / 18) * Math.PI * 2 + t * 0.1; s += `<path d="M540 ${cy} L${540 + Math.cos(a) * 1600} ${cy + Math.sin(a) * 1600} L${540 + Math.cos(a + 0.06) * 1600} ${cy + Math.sin(a + 0.06) * 1600}Z" fill="#ffe3a0" opacity="${op}"/>`; } return s;
+}
+function brandEmbers(t) {
+  let s = ''; for (let i = 0; i < 34; i++) { const x = (i * 97 + Math.sin(t * 0.8 + i) * 50) % 1080, y = 1950 - ((i * 211 + t * (70 + (i % 5) * 22)) % 2050), r = 2 + (i % 4); s += `<circle cx="${x}" cy="${y}" r="${r}" fill="#ffcf7a" opacity="${0.25 + 0.5 * ((i % 3) / 3)}"/>`; } return s;
+}
+function tagline(a, y, sc = 1) {
+  const k = pop(a, 0.6); if (k <= 0) return '';
+  return `<g transform="translate(540 ${y}) scale(${sc * clamp(k)})" opacity="${clamp(k * 2)}"><rect x="-480" y="-52" width="960" height="104" rx="8" fill="#7a1a17" stroke="#c9962b" stroke-width="5"/><rect x="-466" y="-40" width="932" height="80" rx="4" fill="none" stroke="#c9962b" stroke-width="2" opacity=".7"/>${T(0, 12, 'NGÀN NĂM SỬ VIỆT — HÀO HÙNG DÒNG CHẢY — RẠNG DANH DÂN TỘC', { size: 23, fill: '#f6d27a', weight: 700, ls: 1.2 })}</g>`;
+}
+function brandVig() { return `<defs><radialGradient id="hv"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#hv)"/>`; }

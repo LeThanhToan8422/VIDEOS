@@ -1,6 +1,6 @@
 // Scene plan: BẠCH ĐẰNG 1288. Beat ids in params are ABSOLUTE; S() converts them to segment-relative indices.
 export const BRAND = {
-  name: 'TRẬN ĐÁNH LỊCH SỬ', epNo: '01', epLabel: 'TRẬN 01', series: 'CÁC TRẬN ĐÁNH LỊCH SỬ VIỆT NAM', theme: 'history', accent: '#c8312b',
+  name: 'MỘT PHÚT SỬ VIỆT', epNo: '01', epLabel: 'TRẬN 01', series: 'CÁC TRẬN ĐÁNH LỊCH SỬ VIỆT NAM', theme: 'history', accent: '#c8312b',
   hosts: { L: { cast: 'hungdao', label: 'TRẦN HƯNG ĐẠO', col: '#f2c14e' }, R: { cast: 'omanhi', label: 'Ô MÃ NHI · NGUYÊN MÔNG', col: '#8fb0e0' } },
 };
 import { H } from '/studio/engine/war.js';

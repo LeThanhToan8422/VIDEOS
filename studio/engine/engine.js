@@ -48,9 +48,10 @@ function drawBg(t) {
 }
 
 window.renderAt = (t) => {
-  drawBg(t);
+  if (BR.bare) bg.innerHTML = ''; else drawBg(t);
   const sg = segAt(t), lt = t - sg.t0, d = sg.t1 - sg.t0;
   const ctx = { t, lt, d, u: clamp(lt / d), n: sg.ids.length, step: 0 };
+  if (BR.bare) { ctx.lt = t; ctx.d = TL.total; ctx.u = clamp(t / TL.total); }
   const rel = sg.ids.map(id => beatById[id].start - sg.t0);
   for (let i = 0; i < rel.length; i++) if (lt >= rel[i]) ctx.step = i;
   ctx.st = i => (i < 0 || i >= rel.length) ? d : rel[i];
@@ -59,6 +60,7 @@ window.renderAt = (t) => {
   let body = '';
   try { body = SCENES[sg.scene](ctx, sg.params || {}); let ui = ''; if (sg.cam) { body = body.replace(/<!--UI-->([\s\S]*?)<!--\/UI-->/g, (m, g) => { ui += g; return ''; }); }
     if (sg.cam) { const cm = sg.cam, e = eio(ctx.u), z0 = cm.z ? cm.z[0] + (cm.z[1] - cm.z[0]) * e : 1, pl = cm.pulse && ctx.lt >= (cm.pulse.from || 0) ? cm.pulse.amp * Math.exp(-(((ctx.lt - (cm.pulse.from || 0)) % cm.pulse.every)) * 9) : 0, z = z0 * (1 + pl), px = cm.x ? cm.x[0] + (cm.x[1] - cm.x[0]) * e : 0, py = cm.y ? cm.y[0] + (cm.y[1] - cm.y[0]) * e : 0, sk = cm.shake ? cm.shake * (cm.from == null || ctx.lt >= cm.from ? 1 : 0) : 0; body = `<g transform="translate(540 500) scale(${z}) translate(${-540 + px + Math.sin(t * 53) * sk} ${-500 + py + Math.cos(t * 47) * sk})">${body}</g>${ui}`; } } catch (e) { body = `<text x="40" y="80" fill="red" font-size="30">${sg.scene}: ${e.message}</text>`; console.log('scene error', sg.scene, e.message); }
+  if (BR.bare) { document.getElementById('stage').style.background = '#000'; scene.innerHTML = `<g>${body}</g>`; hud.innerHTML = ''; cap.textContent = ''; for (const k of ['L', 'R']) hostDiv[k].style.display = 'none'; document.getElementById('stage').style.opacity = clamp((TL.total - t) / 0.4); return; }
   scene.innerHTML = `<defs><clipPath id="stg"><rect width="1080" height="1000"/></clipPath></defs><g transform="translate(0 ${230 + (1 - enter) * 50})" opacity="${enter * (0.3 + 0.7 * leave)}"><g clip-path="url(#stg)">${body}</g></g>`;
 
   // ---- HUD: header, segment tag, progress
@@ -85,4 +87,6 @@ window.renderAt = (t) => {
   cap.textContent = text; cap.style.transform = `scale(${1 + 0.14 * Math.exp(-age * 16) * Math.cos(age * 26)})`;
   document.getElementById('stage').style.opacity = clamp(t / 0.3) * clamp((TL.total - t) / 0.7);
 };
-window.TL = TL; window.ready = true;
+window.TL = TL;
+window.KEEP = await Promise.all((BR.assets || []).map(async u => { const i = new Image(); i.src = u; try { await i.decode(); } catch (e) {} return i; }));
+window.ready = true;

@@ -1,0 +1,32 @@
+{
+ "cues": [
+  {
+   "type": "bed",
+   "from": 1,
+   "to": 1,
+   "chord": "hero",
+   "gain": 0.8,
+   "ramp": 0.8
+  },
+  {
+   "type": "boom",
+   "beat": 1,
+   "t": 0.0,
+   "gain": 0.8
+  },
+  {
+   "type": "knock",
+   "beat": 1,
+   "t": 1.8,
+   "every": 1,
+   "count": 1
+  },
+  {
+   "type": "drum",
+   "from": 1,
+   "to": 1,
+   "every": 1.4,
+   "gain": 0.4
+  }
+ ]
+}

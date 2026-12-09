@@ -1,0 +1,43 @@
+{
+ "cues": [
+  {
+   "type": "bed",
+   "from": 1,
+   "to": 1,
+   "chord": "hero",
+   "gain": 0.9,
+   "ramp": 0.8
+  },
+  {
+   "type": "horn",
+   "beat": 1,
+   "t": 0.0,
+   "dur": 2.6
+  },
+  {
+   "type": "boom",
+   "beat": 1,
+   "t": -0.05,
+   "gain": 1.0
+  },
+  {
+   "type": "boom",
+   "beat": 1,
+   "t": 0.15,
+   "gain": 0.8
+  },
+  {
+   "type": "drum",
+   "from": 1,
+   "to": 1,
+   "every": 0.6,
+   "gain": 0.5
+  },
+  {
+   "type": "swell",
+   "from": 1,
+   "to": 1,
+   "gain": 0.6
+  }
+ ]
+}

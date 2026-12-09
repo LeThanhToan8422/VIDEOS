@@ -49,4 +49,15 @@ export const CAST = {
     outfit: { type: 'armor', coat: '#34506f', accent: '#c9d3e0' },
     body: { width: 1.14, belly: 8 }, leg: '#1c2433',
   },
+  // --- Bạch Đằng 938: Ngô Quyền (Việt) và Hoằng Tháo (Nam Hán) ---
+  ngoquyen: {
+    name: 'Ngô Quyền', hat: { type: 'vhelm', color: '#8a6a3a' }, hair: null, glasses: null, mustache: '#3a2a20',
+    outfit: { type: 'armor', coat: '#2f2a4a', accent: '#d9a92b' },
+    body: { width: 1.06, belly: 0 }, leg: '#201a14',
+  },
+  hoangthao: {
+    name: 'Hoằng Tháo', hat: { type: 'hanhelm', color: '#7a8590' }, hair: null, glasses: null, mustache: '#1c1c1c',
+    outfit: { type: 'armor', coat: '#8e3326', accent: '#d8b45e' },
+    body: { width: 1.12, belly: 6 }, leg: '#2a1a16',
+  },
 };

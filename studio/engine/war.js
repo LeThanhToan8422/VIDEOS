@@ -1,6 +1,7 @@
 // Drawing primitives for the history series (ships, stakes, soldiers, fire, huts...). Everything is plain SVG strings.
 import { C, FONT, clamp, lerp, eo3, eio } from './lib.js';
 
+export const STYLE_HAN = { hull: '#4a2a22', sail: '#b8402e', flagCol: '#7a1f24', flagText: '漢', trim: '#d8b45e' };
 export const H = {
   ink: '#101010', night: '#0d0f1c', dusk1: '#1a1230', dusk2: '#5b2a3a', dawn1: '#3a2a52', dawn2: '#f08a4b',
   red: '#c8312b', crimson: '#8f1f24', gold: '#f2c14e', gold2: '#c9962b', paper: '#ead9ad', paper2: '#cdb67f', paper3: '#a88f58',
@@ -34,12 +35,13 @@ export function smoke(x, y, t, n = 5, s = 1) {
 }
 
 // Yuan (Mongol) warship, side view, facing right. origin = waterline centre. size ≈ 330 x 260
-export function yuanShip({ x = 0, y = 0, s = 1, flip = false, tilt = 0, fire = 0, t = 0, burn = 0, seed = 0, flag = true, op = 1 } = {}) {
-  const hull = `<path d="M-160 -34 Q-150 38 -96 46 H104 Q160 38 186 -52 L170 -34Z" fill="${H.yuanHull}" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M-160 -34 H170 L186 -52 H-170Z" fill="${H.gold2}" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M-130 -12 H150 M-110 10 H130" stroke="${ink}" stroke-width="3" opacity=".5"/>${[-100, -50, 0, 50, 100].map(px => `<circle cx="${px}" cy="-22" r="7" fill="${H.sail}" stroke="${ink}" stroke-width="3"/>`).join('')}`;
+export function yuanShip({ x = 0, y = 0, s = 1, flip = false, tilt = 0, fire = 0, t = 0, burn = 0, seed = 0, flag = true, op = 1, style = null } = {}) {
+  const st = style || {};
+  const hull = `<path d="M-160 -34 Q-150 38 -96 46 H104 Q160 38 186 -52 L170 -34Z"  fill="${st.hull || H.yuanHull}" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M-160 -34 H170 L186 -52 H-170Z" fill="${st.trim || H.gold2}" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M-130 -12 H150 M-110 10 H130" stroke="${ink}" stroke-width="3" opacity=".5"/>${[-100, -50, 0, 50, 100].map(px => `<circle cx="${px}" cy="-22" r="7" fill="${H.sail}" stroke="${ink}" stroke-width="3"/>`).join('')}`;
   const cab = `<path d="M-80 -52 V-92 H20 V-52Z" fill="${H.crimson}" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M-92 -92 H32 L-30 -122Z" fill="${H.gold2}" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/>`;
   const masts = `<path d="M-50 -52 V-250 M70 -52 V-216" stroke="${ink}" stroke-width="12" stroke-linecap="round"/><path d="M-50 -52 V-250 M70 -52 V-216" stroke="${H.wood}" stroke-width="6" stroke-linecap="round"/>`;
-  const sails = sail(-46, -240, 96, 150, H.sail, burn) + sail(74, -206, 80, 126, H.sail, burn);
-  const fl = flag ? `<path d="M-50 -250 V-282 L-6 -270 L-50 -258Z" fill="${H.yuan}" stroke="${ink}" stroke-width="3.5"/><text x="-34" y="-264" font-size="14" font-weight="900" fill="#fff" font-family="${FONT}">元</text>` : '';
+  const sails = sail(-46, -240, 96, 150, st.sail || H.sail, burn) + sail(74, -206, 80, 126, st.sail || H.sail, burn);
+  const fl = flag ? `<path d="M-50 -250 V-282 L-6 -270 L-50 -258Z" fill="${st.flagCol || H.yuan}" stroke="${ink}" stroke-width="3.5"/><text x="-34" y="-264" font-size="14" font-weight="900" fill="#fff" font-family="${FONT}">${st.flagText || '元'}</text>` : '';
   let fx = '';
   if (fire > 0) { for (let i = 0; i < 4; i++) fx += flame(-60 + i * 55, -60 - (i % 2) * 70 - 40 * fire, 0.5 + 0.6 * fire, t, seed + i); fx += smoke(-10, -230, t + seed, 4, 0.8 + fire * 0.6); }
   return `<g transform="translate(${x} ${y}) rotate(${tilt}) scale(${flip ? -s : s} ${s})" opacity="${op}">${masts}${sails}${fl}${cab}${hull}${fx}</g>`;
@@ -71,8 +73,8 @@ export function tree(x, y, s = 1, kind = 'palm') {
 
 // small soldier figure, ~70px tall, feet at (x, y). side: 'v' Đại Việt, 'y' Yuan
 export function soldier({ x = 0, y = 0, s = 1, side = 'v', t = 0, walk = 0, flip = false, weapon = 'spear', op = 1, seed = 0, raise = 0 } = {}) {
-  const col = side === 'v' ? H.red : H.yuan, ph = Math.sin(t * 8 + seed) * walk;
-  const hat = side === 'v' ? `<path d="M-15 -62 Q0 -84 15 -62Z" fill="${H.gold}" stroke="${ink}" stroke-width="3.5"/><path d="M0 -82 v-12" stroke="${H.red}" stroke-width="5" stroke-linecap="round"/>` : `<path d="M-14 -62 L0 -92 L14 -62Z" fill="${H.yuan}" stroke="${ink}" stroke-width="3.5" stroke-linejoin="round"/><path d="M-17 -62 H17" stroke="#f1ecdf" stroke-width="7" stroke-linecap="round"/>`;
+  const col = side === 'v' ? H.red : side === 'h' ? '#9a3a2a' : H.yuan, ph = Math.sin(t * 8 + seed) * walk;
+  const hat = side === 'h' ? `<path d="M-14 -62 Q0 -86 14 -62Z" fill="${H.steel}" stroke="${ink}" stroke-width="3.5"/><path d="M0 -84 v-10" stroke="${H.gold2}" stroke-width="5" stroke-linecap="round"/><path d="M-4 -80 q-12 8 -8 20" fill="none" stroke="${H.red}" stroke-width="4" stroke-linecap="round"/>` : side === 'v' ? `<path d="M-15 -62 Q0 -84 15 -62Z" fill="${H.gold}" stroke="${ink}" stroke-width="3.5"/><path d="M0 -82 v-12" stroke="${H.red}" stroke-width="5" stroke-linecap="round"/>` : `<path d="M-14 -62 L0 -92 L14 -62Z" fill="${H.yuan}" stroke="${ink}" stroke-width="3.5" stroke-linejoin="round"/><path d="M-17 -62 H17" stroke="#f1ecdf" stroke-width="7" stroke-linecap="round"/>`;
   const wp = weapon === 'spear' ? `<path d="M22 ${-10 - raise * 20} L30 -112" stroke="${H.wood2}" stroke-width="4.5" stroke-linecap="round"/><path d="M30 -112 l-5 -2 l7 -16 l5 16Z" fill="${H.steel}" stroke="${ink}" stroke-width="2.5"/>` : weapon === 'bow' ? `<path d="M22 -70 Q40 -40 22 -8" fill="none" stroke="${ink}" stroke-width="5" stroke-linecap="round"/><path d="M22 -70 L22 -8" stroke="#fff" stroke-width="1.5"/>` : weapon === 'sword' ? `<path d="M20 -46 L44 -${70 + raise * 20}" stroke="${H.steel}" stroke-width="6" stroke-linecap="round"/>` : '';
   return `<g transform="translate(${x} ${y}) scale(${flip ? -s : s} ${s})" opacity="${op}"><path d="M-8 -22 L${-12 + ph * 6} 0 M8 -22 L${12 - ph * 6} 0" stroke="${ink}" stroke-width="6" stroke-linecap="round"/><path d="M-16 -22 Q-18 -52 0 -54 Q18 -52 16 -22Z" fill="${col}" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/>${wp}<circle cx="0" cy="-60" r="14" fill="#fff" stroke="${ink}" stroke-width="4"/>${hat}</g>`;
 }
@@ -107,6 +109,9 @@ export const WI = {
   hourglass: (c = H.gold) => `<path d="M-34 -54 H34 M-34 54 H34" stroke="${ink}" stroke-width="14" stroke-linecap="round"/><path d="M-26 -50 Q-26 -6 0 0 Q-26 6 -26 50 H26 Q26 6 0 0 Q26 -6 26 -50Z" fill="${H.paper}" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M-18 40 Q0 20 18 40Z M-10 -44 H10 L0 -10Z" fill="${c}"/>`,
   target: (c = H.red) => `<circle r="50" fill="${H.paper}" stroke="${ink}" stroke-width="6"/><circle r="34" fill="${c}" stroke="${ink}" stroke-width="5"/><circle r="18" fill="${H.paper}" stroke="${ink}" stroke-width="5"/><circle r="7" fill="${c}"/>`,
   cross: (c = H.red) => `<circle r="46" fill="${c}" stroke="${ink}" stroke-width="6"/><path d="M-20 -20 L20 20 M20 -20 L-20 20" stroke="${ink}" stroke-width="12" stroke-linecap="round"/>`,
+  dagger: (c = H.steel) => `<path d="M-30 40 L30 -40" stroke="${ink}" stroke-width="22" stroke-linecap="round"/><path d="M-30 40 L30 -40" stroke="${c}" stroke-width="11" stroke-linecap="round"/><path d="M-8 -6 L16 16" stroke="${ink}" stroke-width="18" stroke-linecap="round"/><path d="M-8 -6 L16 16" stroke="${H.gold}" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="-44" r="14" fill="${H.red}" stroke="${ink}" stroke-width="4"/>`,
+  map: () => `<rect x="-52" y="-44" width="104" height="88" rx="8" fill="${H.paper}" stroke="${ink}" stroke-width="6"/><path d="M-30 20 Q-6 -24 12 -4 T36 -26" fill="none" stroke="#4d93b4" stroke-width="9" stroke-linecap="round"/><circle cx="-24" cy="-20" r="8" fill="${H.red}" stroke="${ink}" stroke-width="3"/>`,
+  bronzedrum: (c = H.gold2) => { let r = ''; for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; r += `<path d="M0 -4 L${Math.cos(a) * 40} ${-4 + Math.sin(a) * 13}" stroke="${ink}" stroke-width="3"/>`; } return `<path d="M-62 -6 Q-70 34 -50 60 H50 Q70 34 62 -6Z" fill="${c}" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M-66 14 H66 M-60 38 H60" stroke="${ink}" stroke-width="4" opacity=".6"/><ellipse cx="0" cy="-6" rx="74" ry="24" fill="${H.gold}" stroke="${ink}" stroke-width="6"/><ellipse cx="0" cy="-6" rx="52" ry="16" fill="none" stroke="${ink}" stroke-width="3.5"/>${r}`; },
   crown: (c = H.gold) => `<path d="M-52 30 L-60 -30 L-26 0 L0 -44 L26 0 L60 -30 L52 30Z" fill="${c}" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><rect x="-52" y="30" width="104" height="14" fill="${H.gold2}" stroke="${ink}" stroke-width="5"/>`,
 };
 export const wi = (name, x, y, s = 1, c, op = 1) => `<g transform="translate(${x} ${y}) scale(${s})" opacity="${op}">${WI[name](c)}</g>`;

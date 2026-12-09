@@ -194,4 +194,18 @@ Làm bằng cảnh 3D Three.js + nhân vật SVG + giọng VieNeu; **mã nguồn
 - Âm thanh: `studio/tools/sfx_ep.py <ep>` tổng hợp bằng numpy (trống, tù và, sóng, lửa, gõ cọc, nhạc nền) theo `episodes/<ep>/sfx.json` (mốc theo id nhịp) → `build/<ep>/sfx.wav`; ghép `amix` (giọng 1.0, sfx 0.55) + `alimiter`.
 - **Bài học**: (1) Node mặc định (16) không chạy được `render_ep.mjs`; dùng Node 22 (`C:/Users/as/AppData/Local/nvm/v22.22.2/node.exe`). (2) Đổi 1 câu thoại ⇒ chỉ chạy lại job Kaggle cho câu đó (chỉnh `LINES` + `enumerate(LINES, <id>)`), nhưng thời lượng đổi ⇒ phải xóa và render lại các khung từ nhịp đó trở đi. (3) Key 1 và 2 nghẽn QUEUED >100 lần; key 3 (lthkimchung) lên RUNNING ngay — khi nghẽn, hỏi người dùng đổi key. (4) Nhãn chữ đặt y≈90 hoặc ≈930, tránh đè ghim bản đồ. (5) Chưa có nhép miệng/mốc từng từ; âm thanh chỉ là tổng hợp đơn giản, nên thay bằng nhạc thật nếu có.
 
+### Nhánh `histories` — Trận 02 "Bạch Đằng 938" (2 phút 29 giây, id `bd938`)
+- Kịch bản người dùng gửi (storyboard 8 cảnh), tôi chia 45 nhịp / 5 phần. **Mốc đã kiểm**: 937 Dương Đình Nghệ bị Kiều Công Tiễn giết; 938 Ngô Quyền ra Đại La diệt Tiễn, rồi đánh thủy quân Nam Hán (Hoằng Tháo) trên sông Bạch Đằng; 939 xưng vương, đóng đô Cổ Loa. Không dùng tên "Đại Việt" (sai thời) → "quân ta".
+- Cặp người dẫn: `ngoquyen` (mũ vhelm, giáp tím) và `hoangthao` (mũ `hanhelm`, giáp đỏ, bụng to). Cảnh mới trong `scenes_war.js`: `hero`, `events` (thẻ năm), `coloa`, `endcard2`; `river` có `fleet:'han'` (thuyền buồm đỏ, cờ 漢), `warmap` có `points` tùy chỉnh.
+- Render 4.469 khung (~20 phút, 4 worker, ~3,9 fps); ghép `output/bd938/ngo_quyen_bach_dang_938.mp4`. SFX: `episodes/bd938/sfx.json` sửa từ tập 1 theo id nhịp.
+- **Bài học**: (1) Key 1 xếp hàng QUEUED 10+ lần, người dùng cho đổi key 3 (`KEY_IDX=2`) → RUNNING ngay lần đầu (kernel cũ trên key 1 phải xóa). (2) Ảnh tĩnh duyệt trước khi có giọng chỉ là ước lượng giờ; sau `timeline_ep.py` nên render lại vài ảnh với giờ thật.
+
+### Nhánh `histories` — Intro/outro kênh "MỘT PHÚT SỬ VIỆT"
+- Tên kênh đã chốt: **Một Phút Sử Việt** (thanh tiêu đề `BRAND.name`, câu kết). Ảnh nhận diện do người dùng cung cấp ở `studio/assets/brand/` (`logo.jpg` huy hiệu trống đồng + kiếm, `banner.jpg` ảnh nền, `logo_red.jpg`).
+- Intro (5,2 s) và outro (9,0 s) là hai "tập" nhỏ `episodes/hintro`, `episodes/houtro` (1 nhịp, `BRAND.bare:true` = engine bỏ HUD/phụ đề/người dẫn, cảnh phủ kín 1080x1920). Cảnh `histintro`, `histoutro` trong `scenes_war.js` dùng ảnh thật: logo trộn `mix-blend-mode:screen` + mặt nạ tròn `#lm` (nếu không sẽ lộ viền vuông), nền banner trượt chậm (cắt ở y<1130 để không lộ chữ tiêu đề), tia sáng, tàn lửa, tia chớp + sóng xung kích, vệt sáng quét, nút ĐĂNG KÝ → ĐÃ ĐĂNG KÝ + chuông (`clickAt` đặt theo chunk "đăng ký" trong timeline).
+- `BRAND.assets` = danh sách ảnh engine tải/giải mã trước khi `window.ready` (không có thì khung đầu tiên trắng). `render_ep.mjs` đã thêm mime jpg/png.
+- Giọng: một job Kaggle `episodes/hbrand/voice` (2 câu); chép `b001.wav` → `build/hintro/wavs/b001.wav`, `b002.wav` → `build/houtro/wavs/b001.wav`, rồi `timeline_ep.py` + `sfx_ep.py` cho từng tập nhỏ.
+- Ghép: `python -X utf8 studio/tools/attach_hist.py <ep> <body.mp4> <ra.mp4>` (intro + thân + outro). Thân = mux khung + voice + sfx như thường. Mỗi video lịch sử mới: render thân, ghép bằng lệnh này.
+- **Bài học**: key 1 xếp hàng QUEUED cả 80 lần ở cả hai job → hỏi người dùng, key 3 chạy ngay. Đổi `BRAND.name` buộc render lại toàn bộ khung (~25 phút/tập).
+
 *(Tập tiếp theo: thêm mục mới ở đây — ghi những gì làm được, bài học, và đánh dấu việc đã xong ở danh sách trên.)*

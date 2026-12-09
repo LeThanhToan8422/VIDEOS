@@ -86,6 +86,14 @@ const HATS = {
     <path d="M206 16 Q236 -8 258 4 Q238 10 216 24Z" fill="#e9e4d4" stroke="${OUT}" stroke-width="3.5"/>
     <path d="M100 138 Q200 114 300 138 Q314 166 300 180 Q200 158 100 180 Q86 166 100 138Z" fill="#f1ecdf" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
     <path d="M112 156 q12 12 24 0 q12 12 24 0 q12 12 24 0 q12 12 24 0 q12 12 24 0 q12 12 24 0 q12 12 24 0" fill="none" stroke="#b9ae92" stroke-width="4" stroke-linecap="round"/>`,
+  hanhelm: c => `
+    <path d="M110 152 Q112 70 200 52 Q288 70 290 152 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M212 54 Q284 72 290 152 L254 152 Q254 100 212 54Z" fill="${shade(c, -0.3)}" opacity=".7"/>
+    <path d="M200 52 V150 M150 70 Q146 110 150 150 M250 70 Q254 110 250 150" stroke="${shade(c, -0.35)}" stroke-width="4.5" fill="none"/>
+    <path d="M200 54 L192 8 L208 8Z" fill="#d8b45e" stroke="${OUT}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M200 20 q-30 18 -26 50 M200 20 q30 18 26 50" fill="none" stroke="#c8312b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M100 140 H300 V162 H100Z" fill="#d8b45e" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M102 162 Q90 206 112 226 L124 192Z M298 162 Q310 206 288 226 L276 192Z" fill="${shade(c, -0.1)}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>`,
   none: () => '',
 };
 
