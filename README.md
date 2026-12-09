@@ -2,7 +2,7 @@
 
 Series NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ (video dọc 9:16, 1080x1920, 30fps).
 
-> **Nhánh `histories`**: hướng nội dung khác — **các trận đánh lịch sử Việt Nam**, mỗi trận một video reel hoàn chỉnh dưới 3 phút (cùng pipeline và kiểu nhân vật vẽ bằng code). Tập đầu: `episodes/bd1288/` (Bạch Đằng 1288). Cảnh chiến trận ở `studio/engine/scenes_war.js` + `war.js`, âm thanh tổng hợp bằng `studio/tools/sfx_ep.py`. Xem mục 10 trong `docs/VIDEO_PLAYBOOK.md`.
+> **Nhánh `histories`**: hướng nội dung khác — **các trận đánh lịch sử Việt Nam**, mỗi trận một video reel hoàn chỉnh dưới 3 phút (cùng pipeline và kiểu nhân vật vẽ bằng code). Tập đầu: `episodes/bd1288/` (Bạch Đằng 1288). Cảnh chiến trận ở `studio/engine/scenes_war.js` + `war.js`, âm thanh tổng hợp bằng `studio/tools/sfx_ep.py`. Quy trình + danh sách trận đã làm: `docs/HISTORIES_RULES.md`; nhật ký trong `docs/VIDEO_PLAYBOOK.md`. Đã có: Bạch Đằng 1288 (`bd1288`), Bạch Đằng 938 (`bd938`); intro/outro kênh: `hintro`/`houtro`, ghép bằng `studio/tools/attach_hist.py`.
 
 ## Cấu trúc thư mục
 
