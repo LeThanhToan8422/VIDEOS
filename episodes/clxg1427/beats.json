@@ -1,0 +1,332 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 1427.",
+  "tts": "Năm một nghìn bốn trăm hai mươi bảy.",
+  "words": 2
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Hàng chục vạn quân viện binh của nhà Minh kéo vào nước ta, quyết cứu thành Đông Quan.",
+  "tts": "Hàng chục vạn quân viện binh của nhà Minh kéo vào nước ta, quyết cứu thành Đông Quan.",
+  "words": 18
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng chỉ trong một thời gian ngắn, đạo quân ấy đã tan vỡ.",
+  "tts": "Nhưng chỉ trong một thời gian ngắn, đạo quân ấy đã tan vỡ.",
+  "words": 13
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Người đứng sau chiến thắng là Bình Định vương Lê Lợi, cùng nghĩa quân Lam Sơn.",
+  "tts": "Người đứng sau chiến thắng là Bình Định vương Lê Lợi, cùng nghĩa quân Lam Sơn.",
+  "words": 16
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là trận Chi Lăng, Xương Giang năm 1427.",
+  "tts": "Đây là trận Chi Lăng, Xương Giang năm một nghìn bốn trăm hai mươi bảy.",
+  "words": 9
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, chống ách đô hộ của nhà Minh.",
+  "tts": "Từ năm một nghìn bốn trăm mười tám, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, chống ách đô hộ của nhà Minh.",
+  "words": 19
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": false,
+  "text": "Sau nhiều năm gian khổ, quân Lam Sơn chuyển sang phản công.",
+  "tts": "Sau nhiều năm gian khổ, quân Lam Sơn chuyển sang phản công.",
+  "words": 12
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuối năm 1426, quân ta thắng lớn ở Tốt Động, Chúc Động.",
+  "tts": "Cuối năm một nghìn bốn trăm hai mươi sáu, quân ta thắng lớn ở Tốt Động, Chúc Động.",
+  "words": 12
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Minh co về thành Đông Quan, nay là Hà Nội, và bị vây hãm.",
+  "tts": "Quân Minh co về thành Đông Quan, nay là Hà Nội, và bị vây hãm.",
+  "words": 15
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Tướng Vương Thông chỉ còn biết trông chờ viện binh từ phương Bắc.",
+  "tts": "Tướng Vương Thông chỉ còn biết trông chờ viện binh từ phương Bắc.",
+  "words": 13
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 4,
+  "para_end": false,
+  "text": "Vua Minh sai Liễu Thăng dẫn đại quân qua Quảng Tây, tiến vào Lạng Sơn.",
+  "tts": "Vua Minh sai Liễu Thăng dẫn đại quân qua Quảng Tây, tiến vào Lạng Sơn.",
+  "words": 15
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 4,
+  "para_end": true,
+  "text": "Mộc Thạnh dẫn một đạo quân khác từ Vân Nam.",
+  "tts": "Mộc Thạnh dẫn một đạo quân khác từ Vân Nam.",
+  "words": 10
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Kế hoạch của Lê Lợi",
+  "para": 0,
+  "para_end": true,
+  "text": "Lê Lợi hiểu rằng, phải đánh bại viện binh trước khi chúng đến được Đông Quan.",
+  "tts": "Lê Lợi hiểu rằng, phải đánh bại viện binh trước khi chúng đến được Đông Quan.",
+  "words": 16
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Kế hoạch của Lê Lợi",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông chọn ải Chi Lăng, một thung lũng hiểm trở, nhiều đầm lầy, làm nơi chặn đánh.",
+  "tts": "Ông chọn ải Chi Lăng, một thung lũng hiểm trở, nhiều đầm lầy, làm nơi chặn đánh.",
+  "words": 17
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Kế hoạch của Lê Lợi",
+  "para": 2,
+  "para_end": true,
+  "text": "Lê Sát, Lưu Nhân Chú cùng các tướng đem quân tinh nhuệ mai phục từ trước.",
+  "tts": "Lê Sát, Lưu Nhân Chú cùng các tướng đem quân tinh nhuệ mai phục từ trước.",
+  "words": 16
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Kế hoạch của Lê Lợi",
+  "para": 3,
+  "para_end": true,
+  "text": "Một cánh quân do Trần Lựu chỉ huy sẽ giả thua để dụ địch vào trận.",
+  "tts": "Một cánh quân do Trần Lựu chỉ huy sẽ giả thua để dụ địch vào trận.",
+  "words": 16
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Liễu Thăng cho quân tiến vào Lạng Sơn, đi đến đâu cũng thấy quân ta rút chạy.",
+  "tts": "Liễu Thăng cho quân tiến vào Lạng Sơn, đi đến đâu cũng thấy quân ta rút chạy.",
+  "words": 17
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Hắn chủ quan, càng thúc quân đuổi theo.",
+  "tts": "Hắn chủ quan, càng thúc quân đuổi theo.",
+  "words": 8
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Cho đến khi đại quân Minh dồn vào cánh đồng lầy trước ải Chi Lăng.",
+  "tts": "Cho đến khi đại quân Minh dồn vào cánh đồng lầy trước ải Chi Lăng.",
+  "words": 15
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Phục binh từ bốn phía đồng loạt đổ ra.",
+  "tts": "Phục binh từ bốn phía đồng loạt đổ ra.",
+  "words": 9
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân Minh sa lầy, hàng ngũ tan rã.",
+  "tts": "Quân Minh sa lầy, hàng ngũ tan rã.",
+  "words": 8
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Ngày 20 tháng 9 âm lịch năm 1427, Liễu Thăng bị chém ở núi Mã Yên.",
+  "tts": "Ngày hai mươi tháng chín âm lịch năm một nghìn bốn trăm hai mươi bảy, Liễu Thăng bị chém ở núi Mã Yên.",
+  "words": 16
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 6,
+  "para_end": true,
+  "text": "Bình Ngô đại cáo của Nguyễn Trãi ghi lại:",
+  "tts": "Bình Ngô đại cáo của Nguyễn Trãi ghi lại:",
+  "words": 9
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 7,
+  "para_end": true,
+  "text": "Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế;",
+  "tts": "Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế;",
+  "words": 10
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 8,
+  "para_end": true,
+  "text": "Ngày hai mươi, trận Mã Yên, Liễu Thăng cụt đầu.",
+  "tts": "Ngày hai mươi, trận Mã Yên, Liễu Thăng cụt đầu.",
+  "words": 10
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 9,
+  "para_end": true,
+  "text": "Mộc Thạnh nghe tin, hoảng sợ rút chạy.",
+  "tts": "Mộc Thạnh nghe tin, hoảng sợ rút chạy.",
+  "words": 8
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 10,
+  "para_end": true,
+  "text": "Quân Minh còn lại, do Thôi Tụ và Hoàng Phúc chỉ huy, tiếp tục bị vây đánh ở Xương Giang.",
+  "tts": "Quân Minh còn lại, do Thôi Tụ và Hoàng Phúc chỉ huy, tiếp tục bị vây đánh ở Xương Giang.",
+  "words": 20
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 11,
+  "para_end": true,
+  "text": "Hai tướng ấy bị bắt, đạo quân viện binh tan vỡ hoàn toàn.",
+  "tts": "Hai tướng ấy bị bắt, đạo quân viện binh tan vỡ hoàn toàn.",
+  "words": 13
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Mất hết hy vọng, Vương Thông xin giảng hòa.",
+  "tts": "Mất hết hy vọng, Vương Thông xin giảng hòa.",
+  "words": 9
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngày 10 tháng 12 năm 1427, hội thề Đông Quan được tổ chức.",
+  "tts": "Ngày mười tháng mười hai năm một nghìn bốn trăm hai mươi bảy, hội thề Đông Quan được tổ chức.",
+  "words": 13
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Lê Lợi đồng ý cho quân Minh rút về nước, để chấm dứt chiến tranh.",
+  "tts": "Lê Lợi đồng ý cho quân Minh rút về nước, để chấm dứt chiến tranh.",
+  "words": 15
+ },
+ {
+  "id": 32,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Năm 1428, Lê Lợi lên ngôi, lập nên nhà Hậu Lê.",
+  "tts": "Năm một nghìn bốn trăm hai mươi tám, Lê Lợi lên ngôi, lập nên nhà Hậu Lê.",
+  "words": 11
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Chi Lăng, Xương Giang năm 1427, trận quyết định chấm dứt ách đô hộ của nhà Minh.",
+  "tts": "Chi Lăng, Xương Giang năm một nghìn bốn trăm hai mươi bảy, trận quyết định chấm dứt ách đô hộ của nhà Minh.",
+  "words": 17
+ }
+]

@@ -515,6 +515,30 @@ export const SCENES_WAR = {
     return s + vign(0.45) + labels(c, p);
   },
 
+  // ---------- Chi Lăng 1427: marsh valley ambush (side view). ph: 0 quiet, 1-2 Ming column pursues decoys, 2.2+ ambush, 3+ rout ----------
+  valley(c, p) {
+    const t = c.t, f = keyed(c, p.ph, 0), GY = 740;
+    let s = sky('skv', '#3a4a5a', '#c9b48a', 0, 620) + cloud(240 + Math.sin(t * 0.2) * 20, 150, 1.1, '#3a3a4a', 0.6) + cloud(800, 230, 0.9, '#3a3a4a', 0.5);
+    s += hills(520, '#2a3a3c', 80, 3) + hills(580, '#1f3326', 55, 6);
+    // marsh in the middle of the valley
+    s += `<path d="M300 ${GY} Q540 ${GY - 26} 800 ${GY} L820 1000 H280Z" fill="#3c5a3a" stroke="${ink}" stroke-width="5"/><ellipse cx="560" cy="${GY + 70}" rx="230" ry="36" fill="#2e6b60" opacity=".85"/><ellipse cx="500" cy="${GY + 150}" rx="190" ry="30" fill="#2e6b60" opacity=".8"/>`;
+    for (let i = 0; i < 16; i++) { const x = 330 + i * 30 + (i % 3) * 6, y = GY + 20 + (i % 4) * 46; s += `<path d="M${x} ${y} q-4 -34 2 -56 M${x + 7} ${y} q4 -30 -2 -48" stroke="#6f8f3a" stroke-width="4" fill="none" stroke-linecap="round" transform="rotate(${Math.sin(t * 2 + i) * 4} ${x} ${y})"/>`; }
+    // side hills (foreground) with trees: ambush positions
+    s += `<path d="M-20 1010 V560 Q120 500 270 600 Q330 650 320 ${GY} V1010Z" fill="#35482c" stroke="${ink}" stroke-width="6"/><path d="M1100 1010 V560 Q960 500 810 600 Q750 650 760 ${GY} V1010Z" fill="#35482c" stroke="${ink}" stroke-width="6"/>`;
+    for (const [x, y, k] of [[60, 600, 1.3], [200, 590, 1.1], [120, 700, 1.0], [880, 590, 1.2], [1000, 600, 1.3], [940, 700, 1.0]]) s += tree(x, y, k);
+    // decoys (Lam Sơn feints retreat) and Ming column
+    const ming = clamp(f / 2.1), stall = clamp((f - 2.3) / 1.4), rout = clamp((f - 3.4) / 1.0), vanish = clamp((f - 4.6) / 0.8);
+    const head = lerp(-140, 520, eio(ming)) + stall * 20;
+    if (f > 0.2 && f < 2.3) for (let i = 0; i < 3; i++) s += soldier({ x: head + 220 + i * 46, y: GY - 30 + (i % 2) * 10, s: 0.8, side: 'v', t, walk: 1, flip: false, weapon: 'spear', seed: i + 50, op: 1 - clamp((f - 1.8) / 0.5) });
+    if (f > 0.2) for (let i = 0; i < 7; i++) { const x = head - i * 64 - rout * 40, y = GY - 30 + (i % 2) * 12 + stall * 16 + rout * Math.sin(i) * 6; if (x > -60) s += `<g transform="rotate(${rout * (i % 2 ? 14 : -12)} ${x} ${y})">${soldier({ x, y, s: 0.84, side: 'h', t, walk: stall < 0.5 ? 1 : 0, seed: i + 7, op: (1 - vanish) })}</g>`; }
+    if (f > 0.2) s += flag(head - 80 - rout * 40, GY - 170 + stall * 30 + rout * 40, t, { w: 100, h: 66, col: '#8a1f26', text: '明', pole: 200, ts: 42, op: 1 - vanish });
+    // ambush: Lam Sơn rushes down from both hills
+    const am = clamp((f - 2.2) / 1.0);
+    if (f > 2.2) for (const [sd, x0, x1] of [[0, 150, 330], [1, 930, 760]]) for (let i = 0; i < 5; i++) { const u = eio(clamp(am * 1.3 - i * 0.1)), x = lerp(x0 + (sd ? 1 : -1) * i * 14, x1 + (sd ? 1 : -1) * i * 20, u), y = lerp(600 + (i % 2) * 40, GY - 10 + (i % 3) * 12, u); s += soldier({ x, y, s: 0.9, side: 'v', t, walk: u < 1 ? 1 : 0, flip: sd === 1, weapon: i % 2 ? 'sword' : 'bow', seed: i + 80 + sd * 9 }); }
+    if (f > 2.3 && f < 4.2) for (let i = 0; i < 10; i++) { const u = (t * 1.3 + i / 10) % 1, left = i % 2 === 0, x0 = left ? 280 : 800, x = lerp(x0, 560 + (i % 5 - 2) * 40, u), y = lerp(620, GY - 40, u) - Math.sin(u * Math.PI) * 110, ang = Math.atan2(lerp(620, GY - 40, u + 0.02) - lerp(620, GY - 40, u) + 4, (left ? 1 : -1) * 6) * 180 / Math.PI; s += `<g transform="translate(${x} ${y}) rotate(${left ? ang : 180 - ang})"><path d="M-16 0 H14" stroke="${ink}" stroke-width="4"/><path d="M14 0 l-8 -5 v10Z" fill="${H.steel}" stroke="${ink}" stroke-width="2"/></g>`; }
+    return s + vign(0.45) + labels(c, p);
+  },
+
   // ---------- the poem "Nam quốc sơn hà" read at night on the river ----------
   poem(c, p) {
     const t = c.t;
@@ -528,8 +552,8 @@ export const SCENES_WAR = {
     for (let i = 0; i < 9; i++) { const x = 60 + i * 120; s += `<g transform="translate(${x} 752)"><path d="M-14 0 Q-14 -40 0 -44 Q14 -40 14 0Z" fill="#070914"/><circle cy="-52" r="10" fill="#070914"/><path d="M20 0 L26 -90" stroke="#070914" stroke-width="5"/>${i % 2 ? flame(-30, -30, 0.4, t, i) : ''}</g>`; }
     // scroll
     const k = pop(c.at(0), 0.7), lines = p.lines || [];
-    s += `<g transform="translate(540 430) scale(${0.7 + 0.3 * clamp(k)})" opacity="${clamp(k)}"><rect x="-440" y="-250" width="880" height="500" rx="18" fill="#e8d4a0" stroke="${ink}" stroke-width="7"/><rect x="-420" y="-230" width="840" height="460" rx="10" fill="none" stroke="#a8843c" stroke-width="3"/><rect x="-462" y="-264" width="40" height="528" rx="16" fill="#8a3a2a" stroke="${ink}" stroke-width="6"/><rect x="422" y="-264" width="40" height="528" rx="16" fill="#8a3a2a" stroke="${ink}" stroke-width="6"/>${T(0, -168, 'NAM QUỐC SƠN HÀ', { size: 38, fill: '#8a3a2a', weight: 900, ls: 4 })}`;
-    lines.forEach((l, i) => { const a = c.at(l.at) - (l.dl || 0); if (a < 0) return; const kk = clamp(a / 0.6), glow = clamp(1 - a / 2.4); s += `<g opacity="${kk}" transform="translate(0 ${(1 - kk) * 18})">${glow > 0 ? `<rect x="-400" y="${-110 + i * 84}" width="800" height="64" rx="12" fill="#ffd36a" opacity="${0.35 * glow}"/>` : ''}${T(0, -62 + i * 84, l.text, { size: 40, fill: '#2d1608', weight: 900 })}</g>`; });
+    s += `<g transform="translate(540 430) scale(${0.7 + 0.3 * clamp(k)})" opacity="${clamp(k)}"><rect x="-440" y="-250" width="880" height="500" rx="18" fill="#e8d4a0" stroke="${ink}" stroke-width="7"/><rect x="-420" y="-230" width="840" height="460" rx="10" fill="none" stroke="#a8843c" stroke-width="3"/><rect x="-462" y="-264" width="40" height="528" rx="16" fill="#8a3a2a" stroke="${ink}" stroke-width="6"/><rect x="422" y="-264" width="40" height="528" rx="16" fill="#8a3a2a" stroke="${ink}" stroke-width="6"/>${T(0, -168, p.title || 'NAM QUỐC SƠN HÀ', { size: 38, fill: '#8a3a2a', weight: 900, ls: 4 })}`;
+    lines.forEach((l, i) => { const a = c.at(l.at) - (l.dl || 0); if (a < 0) return; const kk = clamp(a / 0.6), glow = clamp(1 - a / 2.4); s += `<g opacity="${kk}" transform="translate(0 ${(1 - kk) * 18})">${glow > 0 ? `<rect x="-400" y="${-110 + i * 84}" width="800" height="64" rx="12" fill="#ffd36a" opacity="${0.35 * glow}"/>` : ''}${T(0, -62 + i * 84, l.text, { size: p.size || 40, fill: '#2d1608', weight: 900 })}</g>`; });
     s += `</g>`;
     return s + vign(0.55) + labels(c, p);
   },

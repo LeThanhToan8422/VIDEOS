@@ -71,4 +71,15 @@ export const CAST = {
     outfit: { type: 'armor', coat: '#2f4a7a', accent: '#d8b45e' },
     body: { width: 1.16, belly: 9 }, leg: '#1a2236',
   },
+  // --- Chi Lăng – Xương Giang 1427: Lê Lợi (Lam Sơn) và Liễu Thăng (tổng binh nhà Minh) ---
+  leloi: {
+    name: 'Lê Lợi', hat: { type: 'vhelm', color: '#d9a92b' }, hair: null, glasses: null, mustache: '#1c1c1c',
+    outfit: { type: 'armor', coat: '#9a2a22', accent: '#e8c25a' },
+    body: { width: 1.08, belly: 2 }, leg: '#2a1a16',
+  },
+  lieuthang: {
+    name: 'Liễu Thăng', hat: { type: 'hanhelm', color: '#6b7280' }, hair: null, glasses: null, mustache: '#26262a',
+    outfit: { type: 'armor', coat: '#3a3f55', accent: '#c9a24a' },
+    body: { width: 1.18, belly: 10 }, leg: '#1a1c28',
+  },
 };
