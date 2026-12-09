@@ -31,14 +31,31 @@ def span(i):
     elif part == 7: a, e = first[7], 195
     else: a, e = first[part], last_of
     return B[a]['start'], (B[e]['end'] if e != 195 else total)
+if EP == 'ep03':
+    # one short per part (cut from the raw video, timeline-aligned; no channel intro inside); the last also keeps the CTA part
+    SRC = f'output/{EP}/sau_dong_tien_{EP}_raw.mp4'
+    TITLES = ['Điều gì xảy ra nếu hàng triệu người cùng rút tiền?', 'Ngân hàng không giữ toàn bộ tiền gửi trong kho',
+              'Khi niềm tin biến thành cuộc đua rút tiền', 'Mất thanh khoản không giống với phá sản',
+              'Silicon Valley Bank sụp đổ nhanh đến mức nào?', 'Ngân hàng trung ương có cứu được ngân hàng bị rút tiền?',
+              'Ngân hàng sụp đổ, tiền gửi được bảo vệ đến đâu?', 'Một cuộc bank run không chỉ là chuyện của một ngân hàng',
+              'Kết luận: thứ ngân hàng cần nhất không chỉ là tiền']
+    SHORTS = [(t, p, None, None) for p, t in enumerate(TITLES, 1)]
+    parts = {p['part']: p for p in tl['parts']}
+    def span(i):
+        p = i + 1
+        s = B[first[p]]['start']
+        return s, (total if p == len(TITLES) else B[first[p + 1] - 1]['end'])
+    TAG, NEXT = 'TẬP 3 · ', 'Điều gì thực sự quyết định giá trị của đồng tiền mà chúng ta đang sử dụng mỗi ngày?'
+else:
+    TAG, NEXT = 'TẬP 2 · ', 'Điều gì xảy ra nếu hàng triệu người đồng loạt rút tiền khỏi ngân hàng?'
 N = len(SHORTS)
 for i, (title, *_r) in enumerate(SHORTS):
     s, e = span(i); k = i + 1
-    nxt = SHORTS[k][0] if k < N else 'Điều gì xảy ra nếu hàng triệu người đồng loạt rút tiền khỏi ngân hàng?'
-    intro, outro = brand.short_cards(TMP, k, N, title, nxt, 'NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ', 'TẬP 2 · ', SHORTS[i-1][0] if i else '')
+    nxt = SHORTS[k][0] if k < N else NEXT
+    intro, outro = brand.short_cards(TMP, k, N, title, nxt, 'NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ', TAG, SHORTS[i-1][0] if i else '')
     seg = f'{TMP}/s{k}_seg.mp4'
     subprocess.run([FF, '-y', '-ss', f'{s:.3f}', '-to', f'{e:.3f}', '-i', SRC, '-c:v', 'libx264', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '1', seg], check=True, capture_output=True)
     lst = f'{TMP}/s{k}.lst'; open(lst, 'w').write(''.join(f"file '{os.path.abspath(p).replace(chr(92),'/')}'\n" for p in (intro, seg, outro)))
-    out = f'{OUT}/ep02_short{k:02d}.mp4'
+    out = f'{OUT}/{EP}_short{k:02d}.mp4'
     subprocess.run([FF, '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', '-movflags', '+faststart', out], check=True, capture_output=True)
     print(k, f'{e-s+6:.0f}s', out, flush=True)

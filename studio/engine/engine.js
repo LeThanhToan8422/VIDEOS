@@ -20,7 +20,8 @@ function segAt(t) { let r = segs[0]; for (const s of segs) if (t >= s.t0) r = s;
 const partAt = t => { let p = TL.parts[0]; for (const x of TL.parts) if (t >= x.start) p = x; return p; };
 
 // ---- hosts (lower third characters)
-const HOSTS = { L: { cast: 'borrower', x: 90, facing: 0.45, flip: false }, R: { cast: 'banker', x: 560, facing: -0.45, flip: false } };
+const HC = BR.hosts || { L: { cast: 'borrower', label: 'NGƯỜI VAY', col: '#e8833a' }, R: { cast: 'banker', label: 'NGÂN HÀNG', col: '#f6c453' } };
+const HOSTS = { L: { cast: HC.L.cast, x: 90, facing: 0.45, flip: false }, R: { cast: HC.R.cast, x: 560, facing: -0.45, flip: false } };
 const hostDiv = {}; for (const k of ['L', 'R']) { const d = document.createElement('div'); d.style.cssText = 'position:absolute;width:440px;height:560px;bottom:-130px;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))'; chars.appendChild(d); hostDiv[k] = d; }
 const MOODS = { neutral: ['neutral', 'smug'], think: ['confused', 'suspicious'], shock: ['shock', 'shock'], happy: ['happy', 'proud'], worried: ['worried', 'scared'], serious: ['determined', 'determined'], tired: ['tired', 'worried'] };
 const POSE = { neutral: ['idle', 'idle'], think: ['think', 'crossed'], shock: ['shock', 'shock'], happy: ['cheer', 'thumb'], worried: ['facepalm', 'hips'], serious: ['hips', 'crossed'], tired: ['slump', 'slump'] };
@@ -59,7 +60,7 @@ window.renderAt = (t) => {
   for (const [k, i] of [['L', 0], ['R', 1]]) {
     if (sg.hosts === false || sg.hide) { hostDiv[k].style.display = 'none'; continue; }
     const H = HOSTS[k]; hostDiv[k].style.display = 'block'; hostDiv[k].style.left = H.x + 'px';
-    hostDiv[k].innerHTML = `<div style="position:absolute;left:50%;top:-6px;transform:translateX(-50%);background:${k === 'L' ? '#e8833a' : '#f6c453'};color:#0d1b36;font:900 26px 'Segoe UI Black',sans-serif;padding:4px 18px;border-radius:20px;border:4px solid #101010;white-space:nowrap">${k === 'L' ? 'NGƯỜI VAY' : 'NGÂN HÀNG'}</div>` + drawCharacter(CAST[H.cast], { t: t + i * 0.9, expr: mood[i], pose: pose[i], facing: H.facing, flip: H.flip });
+    hostDiv[k].innerHTML = `<div style="position:absolute;left:50%;top:-6px;transform:translateX(-50%);background:${HC[k].col};color:#0d1b36;font:900 26px 'Segoe UI Black',sans-serif;padding:4px 18px;border-radius:20px;border:4px solid #101010;white-space:nowrap">${HC[k].label}</div>` + drawCharacter(CAST[H.cast], { t: t + i * 0.9, expr: mood[i], pose: pose[i], facing: H.facing, flip: H.flip });
   }
 
   // ---- captions: 2-3 word chunks with pop

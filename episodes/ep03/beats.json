@@ -1,0 +1,2192 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 0,
+  "para_end": true,
+  "text": "Một buổi sáng bình thường.",
+  "tts": "Một buổi sáng bình thường.",
+  "words": 5
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 1,
+  "para_end": false,
+  "text": "Một người đàn ông mở điện thoại, kiểm tra tài khoản ngân hàng.",
+  "tts": "Một người đàn ông mở điện thoại, kiểm tra tài khoản ngân hàng.",
+  "words": 13
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 1,
+  "para_end": true,
+  "text": "Trên màn hình xuất hiện một tin nhắn: ngân hàng nơi anh gửi tiền đang gặp vấn đề.",
+  "tts": "Trên màn hình xuất hiện một tin nhắn: ngân hàng nơi anh gửi tiền đang gặp vấn đề.",
+  "words": 18
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 2,
+  "para_end": false,
+  "text": "Ban đầu, anh không quá lo lắng.",
+  "tts": "Ban đầu, anh không quá lo lắng.",
+  "words": 7
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng rồi anh đọc thêm một bài đăng khác.",
+  "tts": "Nhưng rồi anh đọc thêm một bài đăng khác.",
+  "words": 9
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 2,
+  "para_end": false,
+  "text": "Một người nói rằng họ không rút được tiền.",
+  "tts": "Một người nói rằng họ không rút được tiền.",
+  "words": 9
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 2,
+  "para_end": false,
+  "text": "Một người khác chụp màn hình giao dịch đang chờ xử lý.",
+  "tts": "Một người khác chụp màn hình giao dịch đang chờ xử lý.",
+  "words": 12
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 2,
+  "para_end": true,
+  "text": "Những bình luận bắt đầu xuất hiện:",
+  "tts": "Những bình luận bắt đầu xuất hiện:",
+  "words": 7
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 3,
+  "para_end": true,
+  "text": "\"Rút tiền ngay đi!\"",
+  "tts": "Rút tiền ngay đi!",
+  "words": 4
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 4,
+  "para_end": true,
+  "text": "\"Đừng để đến lúc không rút được nữa!\"",
+  "tts": "Đừng để đến lúc không rút được nữa!",
+  "words": 8
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 5,
+  "para_end": false,
+  "text": "Anh nhìn số dư tài khoản.",
+  "tts": "Anh nhìn số dư tài khoản.",
+  "words": 6
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 5,
+  "para_end": true,
+  "text": "Đó là tiền tiết kiệm của cả gia đình, tích lũy suốt nhiều năm.",
+  "tts": "Đó là tiền tiết kiệm của cả gia đình, tích lũy suốt nhiều năm.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 6,
+  "para_end": true,
+  "text": "Anh mở ứng dụng, nhấn nút chuyển tiền.",
+  "tts": "Anh mở ứng dụng, nhấn nút chuyển tiền.",
+  "words": 8
+ },
+ {
+  "id": 14,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 7,
+  "para_end": true,
+  "text": "Vài phút sau, hàng nghìn người khác cũng làm điều tương tự.",
+  "tts": "Vài phút sau, hàng nghìn người khác cũng làm điều tương tự.",
+  "words": 12
+ },
+ {
+  "id": 15,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 8,
+  "para_end": false,
+  "text": "Đến trưa, số lượng giao dịch tăng đột biến.",
+  "tts": "Đến trưa, số lượng giao dịch tăng đột biến.",
+  "words": 9
+ },
+ {
+  "id": 16,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 8,
+  "para_end": false,
+  "text": "Đến chiều, các chi nhánh bắt đầu đông người.",
+  "tts": "Đến chiều, các chi nhánh bắt đầu đông người.",
+  "words": 9
+ },
+ {
+  "id": 17,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 8,
+  "para_end": false,
+  "text": "Điện thoại tổng đài liên tục đổ chuông.",
+  "tts": "Điện thoại tổng đài liên tục đổ chuông.",
+  "words": 8
+ },
+ {
+  "id": 18,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 8,
+  "para_end": true,
+  "text": "Những người chưa từng nghĩ đến chuyện ngân hàng có thể gặp vấn đề, giờ cũng đang tìm cách rút tiền.",
+  "tts": "Những người chưa từng nghĩ đến chuyện ngân hàng có thể gặp vấn đề, giờ cũng đang tìm cách rút tiền.",
+  "words": 21
+ },
+ {
+  "id": 19,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 9,
+  "para_end": true,
+  "text": "Và điều đáng sợ nhất là: không ai muốn trở thành người cuối cùng đến lấy tiền.",
+  "tts": "Và điều đáng sợ nhất là: không ai muốn trở thành người cuối cùng đến lấy tiền.",
+  "words": 17
+ },
+ {
+  "id": 20,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 10,
+  "para_end": true,
+  "text": "Đây không còn đơn thuần là một đợt rút tiền thông thường.",
+  "tts": "Đây không còn đơn thuần là một đợt rút tiền thông thường.",
+  "words": 12
+ },
+ {
+  "id": 21,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 11,
+  "para_end": true,
+  "text": "Đó có thể là khởi đầu của một hiện tượng được gọi là Bank Run – rút tiền hàng loạt khỏi ngân hàng.",
+  "tts": "Đó có thể là khởi đầu của một hiện tượng được gọi là Banh Răn – rút tiền hàng loạt khỏi ngân hàng.",
+  "words": 23
+ },
+ {
+  "id": 22,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 12,
+  "para_end": false,
+  "text": "Nhưng tại sao một ngân hàng có thể quản lý hàng nghìn tỷ đồng, cho hàng triệu khách hàng vay tiền,",
+  "tts": "Nhưng tại sao một ngân hàng có thể quản lý hàng nghìn tỷ đồng, cho hàng triệu khách hàng vay tiền,",
+  "words": 21
+ },
+ {
+  "id": 23,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 12,
+  "para_end": true,
+  "text": "mà lại có nguy cơ không trả được tiền khi quá nhiều người cùng đến rút?",
+  "tts": "mà lại có nguy cơ không trả được tiền khi quá nhiều người cùng đến rút?",
+  "words": 16
+ },
+ {
+  "id": 24,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 13,
+  "para_end": true,
+  "text": "Chẳng phải tiền gửi của chúng ta vẫn đang nằm trong ngân hàng hay sao?",
+  "tts": "Chẳng phải tiền gửi của chúng ta vẫn đang nằm trong ngân hàng hay sao?",
+  "words": 15
+ },
+ {
+  "id": 25,
+  "part": 1,
+  "part_title": "MỘT BUỔI SÁNG, HÀNG TRIỆU NGƯỜI CÙNG MUỐN LẤY TIỀN RA",
+  "para": 14,
+  "para_end": true,
+  "text": "Và nếu điều này thực sự xảy ra, chuyện gì sẽ đến với tiền tiết kiệm, doanh nghiệp và cả nền kinh tế?",
+  "tts": "Và nếu điều này thực sự xảy ra, chuyện gì sẽ đến với tiền tiết kiệm, doanh nghiệp và cả nền kinh tế?",
+  "words": 23
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tưởng tượng một ngân hàng nhận được tổng cộng 100 tỷ đồng tiền gửi từ khách hàng.",
+  "tts": "Hãy tưởng tượng một ngân hàng nhận được tổng cộng một trăm tỷ đồng tiền gửi từ khách hàng.",
+  "words": 18
+ },
+ {
+  "id": 27,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 1,
+  "para_end": false,
+  "text": "Nếu ngân hàng giữ nguyên toàn bộ 100 tỷ trong két sắt, hoạt động của nó sẽ rất hạn chế.",
+  "tts": "Nếu ngân hàng giữ nguyên toàn bộ một trăm tỷ trong két sắt, hoạt động của nó sẽ rất hạn chế.",
+  "words": 20
+ },
+ {
+  "id": 28,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 1,
+  "para_end": true,
+  "text": "Bởi ngân hàng phải sử dụng nguồn vốn để cho vay, đầu tư vào tài sản tài chính và vận hành các hoạt động khác.",
+  "tts": "Bởi ngân hàng phải sử dụng nguồn vốn để cho vay, đầu tư vào tài sản tài chính và vận hành các hoạt động khác.",
+  "words": 25
+ },
+ {
+  "id": 29,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 2,
+  "para_end": false,
+  "text": "Đây chính là một phần bản chất của hoạt động ngân hàng:",
+  "tts": "Đây chính là một phần bản chất của hoạt động ngân hàng:",
+  "words": 12
+ },
+ {
+  "id": 30,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 2,
+  "para_end": true,
+  "text": "chuyển những khoản tiền có thể được rút trong ngắn hạn thành các khoản cho vay hoặc đầu tư có thời hạn dài hơn.",
+  "tts": "chuyển những khoản tiền có thể được rút trong ngắn hạn thành các khoản cho vay hoặc đầu tư có thời hạn dài hơn.",
+  "words": 24
+ },
+ {
+  "id": 31,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 3,
+  "para_end": true,
+  "text": "Ví dụ, khách hàng gửi tiền kỳ hạn 12 tháng, nhưng ngân hàng có thể sử dụng nguồn vốn đó để cho một doanh nghiệp vay trong nhiều năm.",
+  "tts": "Ví dụ, khách hàng gửi tiền kỳ hạn mười hai tháng, nhưng ngân hàng có thể sử dụng nguồn vốn đó để cho một doanh nghiệp vay trong nhiều năm.",
+  "words": 29
+ },
+ {
+  "id": 32,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 4,
+  "para_end": false,
+  "text": "Một người gửi tiết kiệm có thể muốn lấy tiền ngay hôm nay.",
+  "tts": "Một người gửi tiết kiệm có thể muốn lấy tiền ngay hôm nay.",
+  "words": 13
+ },
+ {
+  "id": 33,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng doanh nghiệp vay tiền có thể chỉ hoàn trả sau 3 năm, 5 năm, thậm chí lâu hơn.",
+  "tts": "Nhưng doanh nghiệp vay tiền có thể chỉ hoàn trả sau ba năm, năm năm, thậm chí lâu hơn.",
+  "words": 19
+ },
+ {
+  "id": 34,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 5,
+  "para_end": true,
+  "text": "Hai nhu cầu này không giống nhau.",
+  "tts": "Hai nhu cầu này không giống nhau.",
+  "words": 7
+ },
+ {
+  "id": 35,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngân hàng tồn tại bằng cách quản lý sự khác biệt đó.",
+  "tts": "Ngân hàng tồn tại bằng cách quản lý sự khác biệt đó.",
+  "words": 12
+ },
+ {
+  "id": 36,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 7,
+  "para_end": true,
+  "text": "Nó không cần giữ toàn bộ tiền gửi dưới dạng tiền mặt, bởi trong điều kiện bình thường, không phải tất cả khách hàng đều rút tiền cùng lúc.",
+  "tts": "Nó không cần giữ toàn bộ tiền gửi dưới dạng tiền mặt, bởi trong điều kiện bình thường, không phải tất cả khách hàng đều rút tiền cùng lúc.",
+  "words": 29
+ },
+ {
+  "id": 37,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 8,
+  "para_end": false,
+  "text": "Một phần tiền được giữ dưới dạng tài sản có tính thanh khoản cao để đáp ứng nhu cầu thanh toán.",
+  "tts": "Một phần tiền được giữ dưới dạng tài sản có tính thanh khoản cao để đáp ứng nhu cầu thanh toán.",
+  "words": 21
+ },
+ {
+  "id": 38,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 8,
+  "para_end": true,
+  "text": "Phần còn lại được phân bổ vào các khoản cho vay và đầu tư.",
+  "tts": "Phần còn lại được phân bổ vào các khoản cho vay và đầu tư.",
+  "words": 14
+ },
+ {
+  "id": 39,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 9,
+  "para_end": false,
+  "text": "Điều này không có nghĩa ngân hàng tùy ý sử dụng tiền gửi mà không có giới hạn.",
+  "tts": "Điều này không có nghĩa ngân hàng tùy ý sử dụng tiền gửi mà không có giới hạn.",
+  "words": 18
+ },
+ {
+  "id": 40,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 9,
+  "para_end": true,
+  "text": "Ngân hàng phải tuân thủ các yêu cầu về thanh khoản, vốn, quản trị rủi ro và những quy định giám sát của cơ quan quản lý.",
+  "tts": "Ngân hàng phải tuân thủ các yêu cầu về thanh khoản, vốn, quản trị rủi ro và những quy định giám sát của cơ quan quản lý.",
+  "words": 27
+ },
+ {
+  "id": 41,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 10,
+  "para_end": true,
+  "text": "Nhưng có một điểm quan trọng:",
+  "tts": "Nhưng có một điểm quan trọng:",
+  "words": 6
+ },
+ {
+  "id": 42,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 11,
+  "para_end": false,
+  "text": "Ngân hàng được thiết kế để đáp ứng nhu cầu rút tiền thông thường,",
+  "tts": "Ngân hàng được thiết kế để đáp ứng nhu cầu rút tiền thông thường,",
+  "words": 14
+ },
+ {
+  "id": 43,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 11,
+  "para_end": true,
+  "text": "chứ không phải để tất cả mọi người cùng rút toàn bộ tiền trong cùng một thời điểm.",
+  "tts": "chứ không phải để tất cả mọi người cùng rút toàn bộ tiền trong cùng một thời điểm.",
+  "words": 18
+ },
+ {
+  "id": 44,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 12,
+  "para_end": true,
+  "text": "Đó là lý do một ngân hàng có thể hoạt động bình thường trong nhiều năm, nhưng lại gặp khủng hoảng chỉ trong vài ngày, thậm chí vài giờ.",
+  "tts": "Đó là lý do một ngân hàng có thể hoạt động bình thường trong nhiều năm, nhưng lại gặp khủng hoảng chỉ trong vài ngày, thậm chí vài giờ.",
+  "words": 29
+ },
+ {
+  "id": 45,
+  "part": 2,
+  "part_title": "NGÂN HÀNG KHÔNG GIỮ TOÀN BỘ TIỀN GỬI CỦA BẠN TRONG KHO",
+  "para": 13,
+  "para_end": true,
+  "text": "Và đây chính là nghịch lý đầu tiên của hệ thống ngân hàng.",
+  "tts": "Và đây chính là nghịch lý đầu tiên của hệ thống ngân hàng.",
+  "words": 13
+ },
+ {
+  "id": 46,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy quay lại ngân hàng với 100 tỷ đồng tiền gửi ban đầu.",
+  "tts": "Hãy quay lại ngân hàng với một trăm tỷ đồng tiền gửi ban đầu.",
+  "words": 13
+ },
+ {
+  "id": 47,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 1,
+  "para_end": false,
+  "text": "Giả sử ngân hàng đã sử dụng phần lớn nguồn vốn để cho vay và đầu tư.",
+  "tts": "Giả sử ngân hàng đã sử dụng phần lớn nguồn vốn để cho vay và đầu tư.",
+  "words": 17
+ },
+ {
+  "id": 48,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 1,
+  "para_end": true,
+  "text": "Nó vẫn có tài sản, vẫn có các khoản vay đang được khách hàng trả nợ, vẫn có những khoản đầu tư có giá trị.",
+  "tts": "Nó vẫn có tài sản, vẫn có các khoản vay đang được khách hàng trả nợ, vẫn có những khoản đầu tư có giá trị.",
+  "words": 25
+ },
+ {
+  "id": 49,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng lượng tiền có thể sử dụng ngay lập tức chỉ là một phần nhỏ.",
+  "tts": "Nhưng lượng tiền có thể sử dụng ngay lập tức chỉ là một phần nhỏ.",
+  "words": 15
+ },
+ {
+  "id": 50,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 3,
+  "para_end": true,
+  "text": "Trong điều kiện bình thường, điều này không phải vấn đề.",
+  "tts": "Trong điều kiện bình thường, điều này không phải vấn đề.",
+  "words": 11
+ },
+ {
+  "id": 51,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng hôm nay, 10% khách hàng muốn rút tiền.",
+  "tts": "Nhưng hôm nay, mười phần trăm khách hàng muốn rút tiền.",
+  "words": 9
+ },
+ {
+  "id": 52,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 4,
+  "para_end": true,
+  "text": "Ngân hàng có thể đáp ứng.",
+  "tts": "Ngân hàng có thể đáp ứng.",
+  "words": 6
+ },
+ {
+  "id": 53,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 5,
+  "para_end": false,
+  "text": "Ngày mai, 30% khách hàng cùng muốn rút.",
+  "tts": "Ngày mai, ba mươi phần trăm khách hàng cùng muốn rút.",
+  "words": 8
+ },
+ {
+  "id": 54,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 5,
+  "para_end": true,
+  "text": "Ngân hàng bắt đầu phải huy động thêm nguồn tiền, thu hồi các khoản vay đến hạn, bán tài sản có thể chuyển đổi thành tiền.",
+  "tts": "Ngân hàng bắt đầu phải huy động thêm nguồn tiền, thu hồi các khoản vay đến hạn, bán tài sản có thể chuyển đổi thành tiền.",
+  "words": 26
+ },
+ {
+  "id": 55,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 6,
+  "para_end": true,
+  "text": "Rồi một tin đồn lan rộng.",
+  "tts": "Rồi một tin đồn lan rộng.",
+  "words": 6
+ },
+ {
+  "id": 56,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 7,
+  "para_end": true,
+  "text": "50% khách hàng muốn rút tiền.",
+  "tts": "năm mươi phần trăm khách hàng muốn rút tiền.",
+  "words": 6
+ },
+ {
+  "id": 57,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 8,
+  "para_end": true,
+  "text": "Lúc này, ngân hàng phải đối mặt với một cuộc chạy đua thực sự.",
+  "tts": "Lúc này, ngân hàng phải đối mặt với một cuộc chạy đua thực sự.",
+  "words": 14
+ },
+ {
+  "id": 58,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 9,
+  "para_end": false,
+  "text": "Nó có thể bán những tài sản đang nắm giữ, nhưng không phải tài sản nào cũng bán được ngay.",
+  "tts": "Nó có thể bán những tài sản đang nắm giữ, nhưng không phải tài sản nào cũng bán được ngay.",
+  "words": 20
+ },
+ {
+  "id": 59,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 9,
+  "para_end": true,
+  "text": "Một khoản vay mua nhà không thể biến thành tiền mặt chỉ bằng một thao tác trên điện thoại.",
+  "tts": "Một khoản vay mua nhà không thể biến thành tiền mặt chỉ bằng một thao tác trên điện thoại.",
+  "words": 19
+ },
+ {
+  "id": 60,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 10,
+  "para_end": true,
+  "text": "Một trái phiếu dài hạn cũng có thể phải bán với giá thấp hơn giá trị mà ngân hàng kỳ vọng nhận được nếu nắm giữ đến ngày đáo hạn.",
+  "tts": "Một trái phiếu dài hạn cũng có thể phải bán với giá thấp hơn giá trị mà ngân hàng kỳ vọng nhận được nếu nắm giữ đến ngày đáo hạn.",
+  "words": 30
+ },
+ {
+  "id": 61,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 11,
+  "para_end": true,
+  "text": "Nếu rất nhiều ngân hàng cùng bán một loại tài sản trong lúc thị trường hoảng loạn, giá của tài sản đó có thể tiếp tục giảm.",
+  "tts": "Nếu rất nhiều ngân hàng cùng bán một loại tài sản trong lúc thị trường hoảng loạn, giá của tài sản đó có thể tiếp tục giảm.",
+  "words": 27
+ },
+ {
+  "id": 62,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 12,
+  "para_end": false,
+  "text": "Ngân hàng càng cần tiền, càng phải bán tài sản nhanh.",
+  "tts": "Ngân hàng càng cần tiền, càng phải bán tài sản nhanh.",
+  "words": 11
+ },
+ {
+  "id": 63,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 12,
+  "para_end": true,
+  "text": "Càng bán nhanh trong thị trường xấu, càng có nguy cơ chịu lỗ lớn.",
+  "tts": "Càng bán nhanh trong thị trường xấu, càng có nguy cơ chịu lỗ lớn.",
+  "words": 14
+ },
+ {
+  "id": 64,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 13,
+  "para_end": true,
+  "text": "Và chính hành động nhằm tìm tiền để cứu ngân hàng đôi khi lại khiến tình hình tài chính của ngân hàng xấu đi.",
+  "tts": "Và chính hành động nhằm tìm tiền để cứu ngân hàng đôi khi lại khiến tình hình tài chính của ngân hàng xấu đi.",
+  "words": 24
+ },
+ {
+  "id": 65,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 14,
+  "para_end": true,
+  "text": "Đó là một vòng xoáy nguy hiểm.",
+  "tts": "Đó là một vòng xoáy nguy hiểm.",
+  "words": 7
+ },
+ {
+  "id": 66,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 15,
+  "para_end": true,
+  "text": "Nhưng tại sao mọi người lại cùng rút tiền?",
+  "tts": "Nhưng tại sao mọi người lại cùng rút tiền?",
+  "words": 9
+ },
+ {
+  "id": 67,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 16,
+  "para_end": true,
+  "text": "Bởi trong một cuộc khủng hoảng niềm tin, quyết định của mỗi người không còn chỉ dựa trên việc ngân hàng có tốt hay không.",
+  "tts": "Bởi trong một cuộc khủng hoảng niềm tin, quyết định của mỗi người không còn chỉ dựa trên việc ngân hàng có tốt hay không.",
+  "words": 25
+ },
+ {
+  "id": 68,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 17,
+  "para_end": true,
+  "text": "Nó còn dựa trên việc những người khác đang làm gì.",
+  "tts": "Nó còn dựa trên việc những người khác đang làm gì.",
+  "words": 11
+ },
+ {
+  "id": 69,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 18,
+  "para_end": true,
+  "text": "Nếu bạn tin ngân hàng vẫn ổn, bạn có thể bình tĩnh giữ tiền.",
+  "tts": "Nếu bạn tin ngân hàng vẫn ổn, bạn có thể bình tĩnh giữ tiền.",
+  "words": 14
+ },
+ {
+  "id": 70,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 19,
+  "para_end": true,
+  "text": "Nhưng nếu bạn nghĩ hàng triệu người khác sẽ rút tiền, bạn có thể quyết định rút trước, ngay cả khi ban đầu bạn không nghi ngờ ngân hàng.",
+  "tts": "Nhưng nếu bạn nghĩ hàng triệu người khác sẽ rút tiền, bạn có thể quyết định rút trước, ngay cả khi ban đầu bạn không nghi ngờ ngân hàng.",
+  "words": 29
+ },
+ {
+  "id": 71,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 20,
+  "para_end": true,
+  "text": "Đây là nghịch lý của Bank Run:",
+  "tts": "Đây là nghịch lý của Banh Răn:",
+  "words": 7
+ },
+ {
+  "id": 72,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 21,
+  "para_end": false,
+  "text": "Một ngân hàng có thể bị đẩy vào khủng hoảng không chỉ bởi những vấn đề tài chính của chính nó,",
+  "tts": "Một ngân hàng có thể bị đẩy vào khủng hoảng không chỉ bởi những vấn đề tài chính của chính nó,",
+  "words": 21
+ },
+ {
+  "id": 73,
+  "part": 3,
+  "part_title": "KHI NIỀM TIN BIẾN THÀNH MỘT CUỘC ĐUA RÚT TIỀN",
+  "para": 21,
+  "para_end": true,
+  "text": "mà còn bởi nỗi sợ rằng những người khác sẽ không còn tin tưởng nó.",
+  "tts": "mà còn bởi nỗi sợ rằng những người khác sẽ không còn tin tưởng nó.",
+  "words": 15
+ },
+ {
+  "id": 74,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 0,
+  "para_end": true,
+  "text": "Đến đây, chúng ta cần phân biệt hai khái niệm rất quan trọng: mất thanh khoản và mất khả năng thanh toán.",
+  "tts": "Đến đây, chúng ta cần phân biệt hai khái niệm rất quan trọng: mất thanh khoản và mất khả năng thanh toán.",
+  "words": 22
+ },
+ {
+  "id": 75,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 1,
+  "para_end": true,
+  "text": "Hãy tưởng tượng bạn sở hữu một căn nhà trị giá 5 tỷ đồng.",
+  "tts": "Hãy tưởng tượng bạn sở hữu một căn nhà trị giá năm tỷ đồng.",
+  "words": 14
+ },
+ {
+  "id": 76,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 2,
+  "para_end": false,
+  "text": "Bạn không nợ ai, tài sản của bạn có giá trị lớn.",
+  "tts": "Bạn không nợ ai, tài sản của bạn có giá trị lớn.",
+  "words": 12
+ },
+ {
+  "id": 77,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng sáng mai, có người yêu cầu bạn phải trả ngay 2 tỷ đồng tiền mặt.",
+  "tts": "Nhưng sáng mai, có người yêu cầu bạn phải trả ngay hai tỷ đồng tiền mặt.",
+  "words": 16
+ },
+ {
+  "id": 78,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 3,
+  "para_end": true,
+  "text": "Bạn không có sẵn 2 tỷ trong tài khoản.",
+  "tts": "Bạn không có sẵn hai tỷ trong tài khoản.",
+  "words": 9
+ },
+ {
+  "id": 79,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 4,
+  "para_end": false,
+  "text": "Bạn vẫn có căn nhà 5 tỷ.",
+  "tts": "Bạn vẫn có căn nhà năm tỷ.",
+  "words": 7
+ },
+ {
+  "id": 80,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng nếu không thể bán căn nhà ngay lập tức, bạn có thể không trả được khoản tiền đến hạn.",
+  "tts": "Nhưng nếu không thể bán căn nhà ngay lập tức, bạn có thể không trả được khoản tiền đến hạn.",
+  "words": 20
+ },
+ {
+  "id": 81,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 5,
+  "para_end": true,
+  "text": "Đó là vấn đề thanh khoản.",
+  "tts": "Đó là vấn đề thanh khoản.",
+  "words": 6
+ },
+ {
+  "id": 82,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngân hàng cũng có thể gặp tình huống tương tự.",
+  "tts": "Ngân hàng cũng có thể gặp tình huống tương tự.",
+  "words": 10
+ },
+ {
+  "id": 83,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 7,
+  "para_end": true,
+  "text": "Nó sở hữu nhiều khoản cho vay và tài sản tài chính, nhưng không thể chuyển tất cả thành tiền mặt ngay khi khách hàng đồng loạt rút tiền.",
+  "tts": "Nó sở hữu nhiều khoản cho vay và tài sản tài chính, nhưng không thể chuyển tất cả thành tiền mặt ngay khi khách hàng đồng loạt rút tiền.",
+  "words": 29
+ },
+ {
+  "id": 84,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 8,
+  "para_end": true,
+  "text": "Ngược lại, mất khả năng thanh toán là vấn đề nghiêm trọng hơn.",
+  "tts": "Ngược lại, mất khả năng thanh toán là vấn đề nghiêm trọng hơn.",
+  "words": 13
+ },
+ {
+  "id": 85,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 9,
+  "para_end": true,
+  "text": "Đó là khi giá trị thực tế của tài sản không còn đủ để bù đắp các nghĩa vụ nợ phải trả.",
+  "tts": "Đó là khi giá trị thực tế của tài sản không còn đủ để bù đắp các nghĩa vụ nợ phải trả.",
+  "words": 22
+ },
+ {
+  "id": 86,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 10,
+  "para_end": false,
+  "text": "Ví dụ, ngân hàng có tài sản trị giá 100 tỷ đồng nhưng tổng nghĩa vụ nợ lên tới 110 tỷ đồng.",
+  "tts": "Ví dụ, ngân hàng có tài sản trị giá một trăm tỷ đồng nhưng tổng nghĩa vụ nợ lên tới một trăm mười tỷ đồng.",
+  "words": 22
+ },
+ {
+  "id": 87,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 10,
+  "para_end": true,
+  "text": "Nếu giá trị này phản ánh đúng tình trạng kinh tế của ngân hàng, vốn chủ sở hữu đã bị âm 10 tỷ đồng.",
+  "tts": "Nếu giá trị này phản ánh đúng tình trạng kinh tế của ngân hàng, vốn chủ sở hữu đã bị âm mười tỷ đồng.",
+  "words": 24
+ },
+ {
+  "id": 88,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 11,
+  "para_end": false,
+  "text": "Ngân hàng không chỉ thiếu tiền mặt.",
+  "tts": "Ngân hàng không chỉ thiếu tiền mặt.",
+  "words": 7
+ },
+ {
+  "id": 89,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 11,
+  "para_end": true,
+  "text": "Nó còn có vấn đề về khả năng đáp ứng nghĩa vụ tài chính.",
+  "tts": "Nó còn có vấn đề về khả năng đáp ứng nghĩa vụ tài chính.",
+  "words": 14
+ },
+ {
+  "id": 90,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 12,
+  "para_end": true,
+  "text": "Hai tình trạng này có thể xuất hiện cùng nhau, nhưng không phải lúc nào cũng vậy.",
+  "tts": "Hai tình trạng này có thể xuất hiện cùng nhau, nhưng không phải lúc nào cũng vậy.",
+  "words": 17
+ },
+ {
+  "id": 91,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 13,
+  "para_end": false,
+  "text": "Một ngân hàng có thể có tài sản tốt, có khả năng sinh lời trong dài hạn,",
+  "tts": "Một ngân hàng có thể có tài sản tốt, có khả năng sinh lời trong dài hạn,",
+  "words": 17
+ },
+ {
+  "id": 92,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 13,
+  "para_end": true,
+  "text": "nhưng vẫn sụp đổ vì không thể huy động đủ tiền trong ngắn hạn.",
+  "tts": "nhưng vẫn sụp đổ vì không thể huy động đủ tiền trong ngắn hạn.",
+  "words": 14
+ },
+ {
+  "id": 93,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 14,
+  "para_end": false,
+  "text": "Ngược lại, một ngân hàng có thể có đủ tiền mặt tạm thời,",
+  "tts": "Ngược lại, một ngân hàng có thể có đủ tiền mặt tạm thời,",
+  "words": 13
+ },
+ {
+  "id": 94,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 14,
+  "para_end": true,
+  "text": "nhưng vẫn đang che giấu những khoản lỗ lớn khiến vốn chủ sở hữu suy giảm nghiêm trọng.",
+  "tts": "nhưng vẫn đang che giấu những khoản lỗ lớn khiến vốn chủ sở hữu suy giảm nghiêm trọng.",
+  "words": 18
+ },
+ {
+  "id": 95,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 15,
+  "para_end": true,
+  "text": "Đây là lý do cơ quan quản lý không thể chỉ nhìn vào số dư tiền mặt để đánh giá sức khỏe của một ngân hàng.",
+  "tts": "Đây là lý do cơ quan quản lý không thể chỉ nhìn vào số dư tiền mặt để đánh giá sức khỏe của một ngân hàng.",
+  "words": 26
+ },
+ {
+  "id": 96,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 16,
+  "para_end": false,
+  "text": "Họ phải xem xét cả chất lượng tài sản, khả năng thanh khoản, mức vốn tự có,",
+  "tts": "Họ phải xem xét cả chất lượng tài sản, khả năng thanh khoản, mức vốn tự có,",
+  "words": 17
+ },
+ {
+  "id": 97,
+  "part": 4,
+  "part_title": "MẤT THANH KHOẢN KHÔNG GIỐNG VỚI PHÁ SẢN",
+  "para": 16,
+  "para_end": true,
+  "text": "cấu trúc nguồn vốn và khả năng chịu đựng những kịch bản căng thẳng.",
+  "tts": "cấu trúc nguồn vốn và khả năng chịu đựng những kịch bản căng thẳng.",
+  "words": 14
+ },
+ {
+  "id": 98,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 0,
+  "para_end": true,
+  "text": "Tháng 3 năm 2023, thế giới chứng kiến một ví dụ đặc biệt rõ ràng về tốc độ của một cuộc Bank Run trong thời đại ngân hàng số.",
+  "tts": "Tháng ba năm hai nghìn không trăm hai mươi ba, thế giới chứng kiến một ví dụ đặc biệt rõ ràng về tốc độ của một cuộc Banh Răn trong thời đại ngân hàng số.",
+  "words": 29
+ },
+ {
+  "id": 99,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 1,
+  "para_end": true,
+  "text": "Đó là sự sụp đổ của Silicon Valley Bank, thường được gọi tắt là SVB, tại Mỹ.",
+  "tts": "Đó là sự sụp đổ của Si-li-côn Va-li Banh, thường được gọi tắt là ét vê bê, tại Mỹ.",
+  "words": 17
+ },
+ {
+  "id": 100,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngân hàng này có mối liên hệ rất lớn với các công ty công nghệ và doanh nghiệp khởi nghiệp.",
+  "tts": "Ngân hàng này có mối liên hệ rất lớn với các công ty công nghệ và doanh nghiệp khởi nghiệp.",
+  "words": 20
+ },
+ {
+  "id": 101,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 3,
+  "para_end": true,
+  "text": "Trong giai đoạn ngành công nghệ phát triển mạnh, SVB nhận được lượng tiền gửi rất lớn từ các công ty và quỹ đầu tư.",
+  "tts": "Trong giai đoạn ngành công nghệ phát triển mạnh, ét vê bê nhận được lượng tiền gửi rất lớn từ các công ty và quỹ đầu tư.",
+  "words": 25
+ },
+ {
+  "id": 102,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng cơ cấu tiền gửi này cũng tạo ra một điểm yếu: nhiều khách hàng có số dư rất lớn,",
+  "tts": "Nhưng cơ cấu tiền gửi này cũng tạo ra một điểm yếu: nhiều khách hàng có số dư rất lớn,",
+  "words": 20
+ },
+ {
+  "id": 103,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 4,
+  "para_end": true,
+  "text": "và phần lớn tiền gửi vượt quá hạn mức bảo hiểm tiền gửi thông thường tại Mỹ.",
+  "tts": "và phần lớn tiền gửi vượt quá hạn mức bảo hiểm tiền gửi thông thường tại Mỹ.",
+  "words": 17
+ },
+ {
+  "id": 104,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 5,
+  "para_end": true,
+  "text": "Trong khi đó, ngân hàng đã đầu tư một lượng đáng kể tiền gửi vào các loại chứng khoán có kỳ hạn dài.",
+  "tts": "Trong khi đó, ngân hàng đã đầu tư một lượng đáng kể tiền gửi vào các loại chứng khoán có kỳ hạn dài.",
+  "words": 23
+ },
+ {
+  "id": 105,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 6,
+  "para_end": false,
+  "text": "Khi lãi suất tăng mạnh, giá thị trường của những chứng khoán có lãi suất cố định trước đó giảm xuống.",
+  "tts": "Khi lãi suất tăng mạnh, giá thị trường của những chứng khoán có lãi suất cố định trước đó giảm xuống.",
+  "words": 21
+ },
+ {
+  "id": 106,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 6,
+  "para_end": true,
+  "text": "Đồng thời, hoạt động của ngành công nghệ chậm lại, khiến nhiều khách hàng bắt đầu cần sử dụng tiền.",
+  "tts": "Đồng thời, hoạt động của ngành công nghệ chậm lại, khiến nhiều khách hàng bắt đầu cần sử dụng tiền.",
+  "words": 20
+ },
+ {
+  "id": 107,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 7,
+  "para_end": true,
+  "text": "SVB phải đối mặt với áp lực rút tiền và những khoản lỗ tiềm tàng trên danh mục đầu tư.",
+  "tts": "ét vê bê phải đối mặt với áp lực rút tiền và những khoản lỗ tiềm tàng trên danh mục đầu tư.",
+  "words": 20
+ },
+ {
+  "id": 108,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 8,
+  "para_end": false,
+  "text": "Ngày 8 tháng 3 năm 2023, ngân hàng công bố việc bán một danh mục chứng khoán và ghi nhận khoản lỗ sau thuế khoảng 1,8 tỷ USD,",
+  "tts": "Ngày tám tháng ba năm hai nghìn không trăm hai mươi ba, ngân hàng công bố việc bán một danh mục chứng khoán và ghi nhận khoản lỗ sau thuế khoảng một phẩy tám tỷ đô la Mỹ,",
+  "words": 28
+ },
+ {
+  "id": 109,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 8,
+  "para_end": true,
+  "text": "đồng thời tìm cách huy động thêm vốn.",
+  "tts": "đồng thời tìm cách huy động thêm vốn.",
+  "words": 8
+ },
+ {
+  "id": 110,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 9,
+  "para_end": true,
+  "text": "Thông tin này làm gia tăng lo ngại.",
+  "tts": "Thông tin này làm gia tăng lo ngại.",
+  "words": 8
+ },
+ {
+  "id": 111,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 10,
+  "para_end": true,
+  "text": "Ngày hôm sau, khách hàng đồng loạt tìm cách rút tiền.",
+  "tts": "Ngày hôm sau, khách hàng đồng loạt tìm cách rút tiền.",
+  "words": 11
+ },
+ {
+  "id": 112,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 11,
+  "para_end": false,
+  "text": "Theo báo cáo của Cục Dự trữ Liên bang Mỹ, chỉ riêng ngày 9 tháng 3, SVB đã mất hơn 40 tỷ USD tiền gửi.",
+  "tts": "Theo báo cáo của Cục Dự trữ Liên bang Mỹ, chỉ riêng ngày chín tháng ba, ét vê bê đã mất hơn bốn mươi tỷ đô la Mỹ tiền gửi.",
+  "words": 25
+ },
+ {
+  "id": 113,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 11,
+  "para_end": true,
+  "text": "Ban lãnh đạo dự kiến có thể phải đối mặt với yêu cầu rút thêm hơn 100 tỷ USD vào ngày tiếp theo.",
+  "tts": "Ban lãnh đạo dự kiến có thể phải đối mặt với yêu cầu rút thêm hơn một trăm tỷ đô la Mỹ vào ngày tiếp theo.",
+  "words": 23
+ },
+ {
+  "id": 114,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 12,
+  "para_end": true,
+  "text": "Ngân hàng không thể đáp ứng làn sóng rút tiền đó.",
+  "tts": "Ngân hàng không thể đáp ứng làn sóng rút tiền đó.",
+  "words": 11
+ },
+ {
+  "id": 115,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 13,
+  "para_end": true,
+  "text": "Ngày 10 tháng 3 năm 2023, cơ quan quản lý tại California đóng cửa SVB.",
+  "tts": "Ngày mười tháng ba năm hai nghìn không trăm hai mươi ba, cơ quan quản lý tại Ca-li-phoóc-ni-a đóng cửa ét vê bê.",
+  "words": 15
+ },
+ {
+  "id": 116,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 14,
+  "para_end": true,
+  "text": "Hãy suy nghĩ về tốc độ của sự kiện này.",
+  "tts": "Hãy suy nghĩ về tốc độ của sự kiện này.",
+  "words": 10
+ },
+ {
+  "id": 117,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 15,
+  "para_end": false,
+  "text": "Một ngân hàng từng có hơn 200 tỷ USD tổng tài sản,",
+  "tts": "Một ngân hàng từng có hơn hai trăm tỷ đô la Mỹ tổng tài sản,",
+  "words": 12
+ },
+ {
+  "id": 118,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 15,
+  "para_end": true,
+  "text": "nhưng chỉ trong một thời gian cực ngắn đã rơi vào khủng hoảng thanh khoản nghiêm trọng và bị đóng cửa.",
+  "tts": "nhưng chỉ trong một thời gian cực ngắn đã rơi vào khủng hoảng thanh khoản nghiêm trọng và bị đóng cửa.",
+  "words": 21
+ },
+ {
+  "id": 119,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 16,
+  "para_end": true,
+  "text": "Điều đáng chú ý là khách hàng của SVB không cần phải xếp hàng hàng giờ trước cửa chi nhánh.",
+  "tts": "Điều đáng chú ý là khách hàng của ét vê bê không cần phải xếp hàng hàng giờ trước cửa chi nhánh.",
+  "words": 20
+ },
+ {
+  "id": 120,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 17,
+  "para_end": true,
+  "text": "Họ có thể chuyển tiền thông qua hệ thống ngân hàng trực tuyến.",
+  "tts": "Họ có thể chuyển tiền thông qua hệ thống ngân hàng trực tuyến.",
+  "words": 13
+ },
+ {
+  "id": 121,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 18,
+  "para_end": false,
+  "text": "Các nhà đầu tư, nhà sáng lập doanh nghiệp và những người quản lý tài chính có thể nhận thông tin gần như cùng lúc,",
+  "tts": "Các nhà đầu tư, nhà sáng lập doanh nghiệp và những người quản lý tài chính có thể nhận thông tin gần như cùng lúc,",
+  "words": 25
+ },
+ {
+  "id": 122,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 18,
+  "para_end": true,
+  "text": "rồi đưa ra quyết định gần như cùng lúc.",
+  "tts": "rồi đưa ra quyết định gần như cùng lúc.",
+  "words": 9
+ },
+ {
+  "id": 123,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 19,
+  "para_end": false,
+  "text": "Mạng xã hội và các nhóm liên lạc khiến thông tin lan truyền nhanh hơn.",
+  "tts": "Mạng xã hội và các nhóm liên lạc khiến thông tin lan truyền nhanh hơn.",
+  "words": 15
+ },
+ {
+  "id": 124,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 19,
+  "para_end": true,
+  "text": "Công nghệ giúp việc rút tiền trở nên nhanh hơn.",
+  "tts": "Công nghệ giúp việc rút tiền trở nên nhanh hơn.",
+  "words": 10
+ },
+ {
+  "id": 125,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 20,
+  "para_end": false,
+  "text": "Trong thời đại ngân hàng số, một cuộc Bank Run không nhất thiết phải bắt đầu bằng hàng dài người đứng trước cửa ngân hàng.",
+  "tts": "Trong thời đại ngân hàng số, một cuộc Banh Răn không nhất thiết phải bắt đầu bằng hàng dài người đứng trước cửa ngân hàng.",
+  "words": 25
+ },
+ {
+  "id": 126,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 20,
+  "para_end": true,
+  "text": "Nó có thể bắt đầu bằng hàng nghìn thông báo chuyển tiền trên màn hình điện thoại.",
+  "tts": "Nó có thể bắt đầu bằng hàng nghìn thông báo chuyển tiền trên màn hình điện thoại.",
+  "words": 17
+ },
+ {
+  "id": 127,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 21,
+  "para_end": false,
+  "text": "SVB cho thấy rủi ro không chỉ nằm ở việc ngân hàng có bao nhiêu tài sản,",
+  "tts": "ét vê bê cho thấy rủi ro không chỉ nằm ở việc ngân hàng có bao nhiêu tài sản,",
+  "words": 17
+ },
+ {
+  "id": 128,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 21,
+  "para_end": false,
+  "text": "mà còn ở việc tài sản đó có thể chuyển thành tiền nhanh đến đâu,",
+  "tts": "mà còn ở việc tài sản đó có thể chuyển thành tiền nhanh đến đâu,",
+  "words": 15
+ },
+ {
+  "id": 129,
+  "part": 5,
+  "part_title": "SILICON VALLEY BANK: MỘT NGÂN HÀNG LỚN CÓ THỂ SỤP ĐỔ NHANH ĐẾN MỨC NÀO?",
+  "para": 21,
+  "para_end": true,
+  "text": "tiền gửi có tập trung vào một nhóm khách hàng hay không, và ngân hàng có quản lý tốt rủi ro lãi suất hay không.",
+  "tts": "tiền gửi có tập trung vào một nhóm khách hàng hay không, và ngân hàng có quản lý tốt rủi ro lãi suất hay không.",
+  "words": 25
+ },
+ {
+  "id": 130,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 0,
+  "para_end": true,
+  "text": "Khi một ngân hàng bắt đầu thiếu tiền để đáp ứng các yêu cầu rút tiền, liệu nó có phải tự xoay xở cho đến khi cạn kiệt?",
+  "tts": "Khi một ngân hàng bắt đầu thiếu tiền để đáp ứng các yêu cầu rút tiền, liệu nó có phải tự xoay xở cho đến khi cạn kiệt?",
+  "words": 28
+ },
+ {
+  "id": 131,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 1,
+  "para_end": true,
+  "text": "Không hẳn.",
+  "tts": "Không hẳn.",
+  "words": 2
+ },
+ {
+  "id": 132,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 2,
+  "para_end": true,
+  "text": "Trong hệ thống tài chính hiện đại, ngân hàng trung ương có một vai trò đặc biệt: hỗ trợ thanh khoản cho hệ thống ngân hàng khi cần thiết.",
+  "tts": "Trong hệ thống tài chính hiện đại, ngân hàng trung ương có một vai trò đặc biệt: hỗ trợ thanh khoản cho hệ thống ngân hàng khi cần thiết.",
+  "words": 29
+ },
+ {
+  "id": 133,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 3,
+  "para_end": true,
+  "text": "Vai trò này thường được gọi là người cho vay cuối cùng – Lender of Last Resort.",
+  "tts": "Vai trò này thường được gọi là người cho vay cuối cùng – Len-đờ óp Lát Rét-zợt.",
+  "words": 17
+ },
+ {
+  "id": 134,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 4,
+  "para_end": false,
+  "text": "Hãy hình dung một ngân hàng đang gặp khó khăn tạm thời về dòng tiền,",
+  "tts": "Hãy hình dung một ngân hàng đang gặp khó khăn tạm thời về dòng tiền,",
+  "words": 15
+ },
+ {
+  "id": 135,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 4,
+  "para_end": true,
+  "text": "nhưng vẫn sở hữu những tài sản có chất lượng và có khả năng hoàn trả trong tương lai.",
+  "tts": "nhưng vẫn sở hữu những tài sản có chất lượng và có khả năng hoàn trả trong tương lai.",
+  "words": 19
+ },
+ {
+  "id": 136,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 5,
+  "para_end": false,
+  "text": "Ngân hàng trung ương có thể xem xét cung cấp hỗ trợ thanh khoản theo cơ chế và điều kiện pháp luật quy định,",
+  "tts": "Ngân hàng trung ương có thể xem xét cung cấp hỗ trợ thanh khoản theo cơ chế và điều kiện pháp luật quy định,",
+  "words": 24
+ },
+ {
+  "id": 137,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 5,
+  "para_end": true,
+  "text": "thường đi kèm yêu cầu về tài sản bảo đảm và các biện pháp kiểm soát rủi ro.",
+  "tts": "thường đi kèm yêu cầu về tài sản bảo đảm và các biện pháp kiểm soát rủi ro.",
+  "words": 18
+ },
+ {
+  "id": 138,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 6,
+  "para_end": true,
+  "text": "Mục tiêu là giúp ngân hàng có tiền đáp ứng những nghĩa vụ trước mắt, tránh việc phải bán tháo tài sản trong hoảng loạn.",
+  "tts": "Mục tiêu là giúp ngân hàng có tiền đáp ứng những nghĩa vụ trước mắt, tránh việc phải bán tháo tài sản trong hoảng loạn.",
+  "words": 25
+ },
+ {
+  "id": 139,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhưng cần hiểu rõ:",
+  "tts": "Nhưng cần hiểu rõ:",
+  "words": 4
+ },
+ {
+  "id": 140,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 8,
+  "para_end": true,
+  "text": "Hỗ trợ thanh khoản không đồng nghĩa với việc xóa bỏ mọi khoản lỗ của ngân hàng.",
+  "tts": "Hỗ trợ thanh khoản không đồng nghĩa với việc xóa bỏ mọi khoản lỗ của ngân hàng.",
+  "words": 17
+ },
+ {
+  "id": 141,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 9,
+  "para_end": true,
+  "text": "Nếu ngân hàng thực sự mất khả năng thanh toán, việc bơm thêm tiền không tự động khiến tài sản của nó có giá trị trở lại.",
+  "tts": "Nếu ngân hàng thực sự mất khả năng thanh toán, việc bơm thêm tiền không tự động khiến tài sản của nó có giá trị trở lại.",
+  "words": 27
+ },
+ {
+  "id": 142,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 10,
+  "para_end": false,
+  "text": "Cơ quan quản lý có thể phải áp dụng các biện pháp mạnh hơn: đặt ngân hàng vào diện kiểm soát đặc biệt,",
+  "tts": "Cơ quan quản lý có thể phải áp dụng các biện pháp mạnh hơn: đặt ngân hàng vào diện kiểm soát đặc biệt,",
+  "words": 23
+ },
+ {
+  "id": 143,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 10,
+  "para_end": true,
+  "text": "yêu cầu tái cơ cấu, tìm nhà đầu tư, chuyển giao bắt buộc hoặc xử lý theo phương án pháp luật cho phép.",
+  "tts": "yêu cầu tái cơ cấu, tìm nhà đầu tư, chuyển giao bắt buộc hoặc xử lý theo phương án pháp luật cho phép.",
+  "words": 23
+ },
+ {
+  "id": 144,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 11,
+  "para_end": false,
+  "text": "Nói cách khác, hỗ trợ thanh khoản có thể giúp một ngân hàng vượt qua cơn khát tiền mặt.",
+  "tts": "Nói cách khác, hỗ trợ thanh khoản có thể giúp một ngân hàng vượt qua cơn khát tiền mặt.",
+  "words": 19
+ },
+ {
+  "id": 145,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 11,
+  "para_end": true,
+  "text": "Nhưng nó không thể biến một ngân hàng mất khả năng thanh toán thành một ngân hàng khỏe mạnh chỉ bằng cách cho vay thêm.",
+  "tts": "Nhưng nó không thể biến một ngân hàng mất khả năng thanh toán thành một ngân hàng khỏe mạnh chỉ bằng cách cho vay thêm.",
+  "words": 25
+ },
+ {
+  "id": 146,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 12,
+  "para_end": false,
+  "text": "Và quan trọng hơn, nếu ngân hàng trung ương luôn cứu mọi ngân hàng bất kể họ quản trị rủi ro ra sao,",
+  "tts": "Và quan trọng hơn, nếu ngân hàng trung ương luôn cứu mọi ngân hàng bất kể họ quản trị rủi ro ra sao,",
+  "words": 23
+ },
+ {
+  "id": 147,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 12,
+  "para_end": false,
+  "text": "điều đó có thể tạo ra một vấn đề khác:",
+  "tts": "điều đó có thể tạo ra một vấn đề khác:",
+  "words": 10
+ },
+ {
+  "id": 148,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 12,
+  "para_end": true,
+  "text": "các ngân hàng sẽ có động cơ chấp nhận rủi ro lớn hơn vì tin rằng cuối cùng sẽ có người đứng ra giải cứu.",
+  "tts": "các ngân hàng sẽ có động cơ chấp nhận rủi ro lớn hơn vì tin rằng cuối cùng sẽ có người đứng ra giải cứu.",
+  "words": 25
+ },
+ {
+  "id": 149,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 13,
+  "para_end": true,
+  "text": "Vì vậy, hỗ trợ phải đi cùng giám sát, điều kiện và trách nhiệm.",
+  "tts": "Vì vậy, hỗ trợ phải đi cùng giám sát, điều kiện và trách nhiệm.",
+  "words": 14
+ },
+ {
+  "id": 150,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 14,
+  "para_end": true,
+  "text": "Lịch sử đã cho thấy vai trò này quan trọng như thế nào.",
+  "tts": "Lịch sử đã cho thấy vai trò này quan trọng như thế nào.",
+  "words": 13
+ },
+ {
+  "id": 151,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 15,
+  "para_end": false,
+  "text": "Năm 2007, ngân hàng Northern Rock tại Anh gặp khó khăn trong việc huy động vốn trên thị trường.",
+  "tts": "Năm hai nghìn không trăm linh bảy, ngân hàng Nó-then Rốc tại Anh gặp khó khăn trong việc huy động vốn trên thị trường.",
+  "words": 19
+ },
+ {
+  "id": 152,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 15,
+  "para_end": true,
+  "text": "Khi thông tin ngân hàng nhận hỗ trợ khẩn cấp từ Ngân hàng Anh được công bố, người gửi tiền bắt đầu xếp hàng rút tiền.",
+  "tts": "Khi thông tin ngân hàng nhận hỗ trợ khẩn cấp từ Ngân hàng Anh được công bố, người gửi tiền bắt đầu xếp hàng rút tiền.",
+  "words": 26
+ },
+ {
+  "id": 153,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 16,
+  "para_end": true,
+  "text": "Chính phủ Anh sau đó đưa ra bảo đảm đối với tiền gửi bán lẻ tại Northern Rock nhằm khôi phục niềm tin.",
+  "tts": "Chính phủ Anh sau đó đưa ra bảo đảm đối với tiền gửi bán lẻ tại Nó-then Rốc nhằm khôi phục niềm tin.",
+  "words": 23
+ },
+ {
+  "id": 154,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 17,
+  "para_end": false,
+  "text": "Đây là một ví dụ cho thấy khi niềm tin bị tổn thương, hỗ trợ tài chính thôi đôi khi chưa đủ.",
+  "tts": "Đây là một ví dụ cho thấy khi niềm tin bị tổn thương, hỗ trợ tài chính thôi đôi khi chưa đủ.",
+  "words": 22
+ },
+ {
+  "id": 155,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG CÓ THỂ CỨU MỘT NGÂN HÀNG ĐANG BỊ RÚT TIỀN KHÔNG?",
+  "para": 17,
+  "para_end": true,
+  "text": "Người gửi tiền còn cần biết liệu tiền của họ có được bảo vệ hay không.",
+  "tts": "Người gửi tiền còn cần biết liệu tiền của họ có được bảo vệ hay không.",
+  "words": 16
+ },
+ {
+  "id": 156,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 0,
+  "para_end": true,
+  "text": "Đây có lẽ là câu hỏi mà nhiều người quan tâm nhất.",
+  "tts": "Đây có lẽ là câu hỏi mà nhiều người quan tâm nhất.",
+  "words": 12
+ },
+ {
+  "id": 157,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 1,
+  "para_end": true,
+  "text": "Nếu ngân hàng gặp sự cố nghiêm trọng, người gửi tiền có mất toàn bộ tiền tiết kiệm hay không?",
+  "tts": "Nếu ngân hàng gặp sự cố nghiêm trọng, người gửi tiền có mất toàn bộ tiền tiết kiệm hay không?",
+  "words": 20
+ },
+ {
+  "id": 158,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 2,
+  "para_end": true,
+  "text": "Tại Việt Nam, một trong những cơ chế bảo vệ người gửi tiền là bảo hiểm tiền gửi.",
+  "tts": "Tại Việt Nam, một trong những cơ chế bảo vệ người gửi tiền là bảo hiểm tiền gửi.",
+  "words": 18
+ },
+ {
+  "id": 159,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Đây là chính sách bắt buộc đối với các tổ chức thuộc diện phải tham gia,",
+  "tts": "Đây là chính sách bắt buộc đối với các tổ chức thuộc diện phải tham gia,",
+  "words": 16
+ },
+ {
+  "id": 160,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 3,
+  "para_end": true,
+  "text": "nhằm bảo vệ quyền lợi hợp pháp của người gửi tiền và góp phần duy trì ổn định hệ thống tín dụng.",
+  "tts": "nhằm bảo vệ quyền lợi hợp pháp của người gửi tiền và góp phần duy trì ổn định hệ thống tín dụng.",
+  "words": 22
+ },
+ {
+  "id": 161,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 4,
+  "para_end": true,
+  "text": "Tuy nhiên, bảo hiểm tiền gửi không có nghĩa mọi khoản tiền trong tài khoản đều được hoàn trả vô điều kiện và không giới hạn.",
+  "tts": "Tuy nhiên, bảo hiểm tiền gửi không có nghĩa mọi khoản tiền trong tài khoản đều được hoàn trả vô điều kiện và không giới hạn.",
+  "words": 26
+ },
+ {
+  "id": 162,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo quy định hiện hành tại thời điểm thực hiện kịch bản này, Luật Bảo hiểm tiền gửi số 111/2025/QH15 có hiệu lực từ ngày 1 tháng 5 năm 2026.",
+  "tts": "Theo quy định hiện hành tại thời điểm thực hiện kịch bản này, Luật Bảo hiểm tiền gửi số một trăm mười một năm hai nghìn không trăm hai mươi lăm Quốc hội khóa mười lăm có hiệu lực từ ngày một tháng năm năm hai nghìn không trăm hai mươi sáu.",
+  "words": 30
+ },
+ {
+  "id": 163,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Thông tư 05/2026/TT-NHNN quy định từ ngày 13 tháng 7 năm 2026, hạn mức chi trả tối đa là 350 triệu đồng cho toàn bộ tiền gửi được bảo hiểm,",
+  "tts": "Thông tư số không năm năm hai nghìn không trăm hai mươi sáu của Ngân hàng Nhà nước quy định từ ngày mười ba tháng bảy năm hai nghìn không trăm hai mươi sáu, hạn mức chi trả tối đa là ba trăm năm mươi triệu đồng cho toàn bộ tiền gửi được bảo hiểm,",
+  "words": 30
+ },
+ {
+  "id": 164,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 6,
+  "para_end": true,
+  "text": "bao gồm cả gốc và lãi, của một người tại một tổ chức tham gia bảo hiểm tiền gửi khi phát sinh nghĩa vụ chi trả.",
+  "tts": "bao gồm cả gốc và lãi, của một người tại một tổ chức tham gia bảo hiểm tiền gửi khi phát sinh nghĩa vụ chi trả.",
+  "words": 26
+ },
+ {
+  "id": 165,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 7,
+  "para_end": true,
+  "text": "Điều đó có nghĩa nếu một cá nhân có nhiều sổ tiết kiệm tại cùng một ngân hàng, hạn mức không được tính riêng cho từng sổ.",
+  "tts": "Điều đó có nghĩa nếu một cá nhân có nhiều sổ tiết kiệm tại cùng một ngân hàng, hạn mức không được tính riêng cho từng sổ.",
+  "words": 27
+ },
+ {
+  "id": 166,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 8,
+  "para_end": true,
+  "text": "Ví dụ, bạn có ba sổ tiết kiệm tại cùng một tổ chức, tổng tiền gốc và lãi là 700 triệu đồng.",
+  "tts": "Ví dụ, bạn có ba sổ tiết kiệm tại cùng một tổ chức, tổng tiền gốc và lãi là bảy trăm triệu đồng.",
+  "words": 22
+ },
+ {
+  "id": 167,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 9,
+  "para_end": false,
+  "text": "Hạn mức bảo hiểm thông thường không phải là 350 triệu đồng cho mỗi sổ,",
+  "tts": "Hạn mức bảo hiểm thông thường không phải là ba trăm năm mươi triệu đồng cho mỗi sổ,",
+  "words": 15
+ },
+ {
+  "id": 168,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 9,
+  "para_end": true,
+  "text": "mà là tối đa 350 triệu đồng cho tổng các khoản tiền gửi được bảo hiểm của bạn tại tổ chức đó.",
+  "tts": "mà là tối đa ba trăm năm mươi triệu đồng cho tổng các khoản tiền gửi được bảo hiểm của bạn tại tổ chức đó.",
+  "words": 22
+ },
+ {
+  "id": 169,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 10,
+  "para_end": false,
+  "text": "Phần vượt hạn mức không đồng nghĩa chắc chắn mất trắng.",
+  "tts": "Phần vượt hạn mức không đồng nghĩa chắc chắn mất trắng.",
+  "words": 11
+ },
+ {
+  "id": 170,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 10,
+  "para_end": false,
+  "text": "Người gửi tiền có thể được xem xét quyền lợi trong quá trình xử lý tài sản của tổ chức tín dụng theo quy định pháp luật,",
+  "tts": "Người gửi tiền có thể được xem xét quyền lợi trong quá trình xử lý tài sản của tổ chức tín dụng theo quy định pháp luật,",
+  "words": 27
+ },
+ {
+  "id": 171,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 10,
+  "para_end": true,
+  "text": "nhưng việc thu hồi và thời gian nhận tiền có thể khác nhau.",
+  "tts": "nhưng việc thu hồi và thời gian nhận tiền có thể khác nhau.",
+  "words": 13
+ },
+ {
+  "id": 172,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 11,
+  "para_end": false,
+  "text": "Luật mới cũng quy định cơ chế để cơ quan có thẩm quyền quyết định hạn mức cao hơn trong những trường hợp đặc biệt,",
+  "tts": "Luật mới cũng quy định cơ chế để cơ quan có thẩm quyền quyết định hạn mức cao hơn trong những trường hợp đặc biệt,",
+  "words": 25
+ },
+ {
+  "id": 173,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 11,
+  "para_end": true,
+  "text": "nhằm bảo vệ người gửi tiền và an toàn hệ thống.",
+  "tts": "nhằm bảo vệ người gửi tiền và an toàn hệ thống.",
+  "words": 11
+ },
+ {
+  "id": 174,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 12,
+  "para_end": true,
+  "text": "Vì vậy, điều quan trọng là không nên nhầm lẫn giữa hạn mức bảo hiểm tiền gửi thông thường với khả năng Nhà nước áp dụng các biện pháp đặc biệt để xử lý một cuộc khủng hoảng.",
+  "tts": "Vì vậy, điều quan trọng là không nên nhầm lẫn giữa hạn mức bảo hiểm tiền gửi thông thường với khả năng Nhà nước áp dụng các biện pháp đặc biệt để xử lý một cuộc khủng hoảng.",
+  "words": 38
+ },
+ {
+  "id": 175,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 13,
+  "para_end": true,
+  "text": "Bảo hiểm tiền gửi là một lớp bảo vệ quan trọng, nhưng không phải tấm lá chắn vô hạn cho mọi khoản tiền.",
+  "tts": "Bảo hiểm tiền gửi là một lớp bảo vệ quan trọng, nhưng không phải tấm lá chắn vô hạn cho mọi khoản tiền.",
+  "words": 23
+ },
+ {
+  "id": 176,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 14,
+  "para_end": false,
+  "text": "Và đây cũng là lý do người gửi tiền nên hiểu rõ loại tiền gửi nào được bảo hiểm,",
+  "tts": "Và đây cũng là lý do người gửi tiền nên hiểu rõ loại tiền gửi nào được bảo hiểm,",
+  "words": 19
+ },
+ {
+  "id": 177,
+  "part": 7,
+  "part_title": "NẾU NGÂN HÀNG SỤP ĐỔ, TIỀN GỬI CỦA BẠN ĐƯỢC BẢO VỆ ĐẾN ĐÂU?",
+  "para": 14,
+  "para_end": true,
+  "text": "tổ chức mình gửi tiền có tham gia bảo hiểm hay không, cũng như hạn mức áp dụng tại thời điểm gửi tiền.",
+  "tts": "tổ chức mình gửi tiền có tham gia bảo hiểm hay không, cũng như hạn mức áp dụng tại thời điểm gửi tiền.",
+  "words": 23
+ },
+ {
+  "id": 178,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tưởng tượng ngân hàng nơi một doanh nghiệp gửi tiền bị khủng hoảng.",
+  "tts": "Hãy tưởng tượng ngân hàng nơi một doanh nghiệp gửi tiền bị khủng hoảng.",
+  "words": 14
+ },
+ {
+  "id": 179,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Doanh nghiệp đó có thể không trả được lương đúng hạn cho nhân viên.",
+  "tts": "Doanh nghiệp đó có thể không trả được lương đúng hạn cho nhân viên.",
+  "words": 14
+ },
+ {
+  "id": 180,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhà cung cấp có thể không nhận được tiền thanh toán.",
+  "tts": "Nhà cung cấp có thể không nhận được tiền thanh toán.",
+  "words": 11
+ },
+ {
+  "id": 181,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 1,
+  "para_end": true,
+  "text": "Những hợp đồng đang thực hiện có thể bị đình trệ.",
+  "tts": "Những hợp đồng đang thực hiện có thể bị đình trệ.",
+  "words": 11
+ },
+ {
+  "id": 182,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 2,
+  "para_end": true,
+  "text": "Một người lao động có thể không nhận được khoản lương đúng ngày.",
+  "tts": "Một người lao động có thể không nhận được khoản lương đúng ngày.",
+  "words": 13
+ },
+ {
+  "id": 183,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 3,
+  "para_end": true,
+  "text": "Một cửa hàng có thể thiếu tiền nhập hàng.",
+  "tts": "Một cửa hàng có thể thiếu tiền nhập hàng.",
+  "words": 9
+ },
+ {
+  "id": 184,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 4,
+  "para_end": true,
+  "text": "Một công ty đang cần vốn lưu động để duy trì sản xuất có thể không tiếp cận được khoản vay như dự kiến.",
+  "tts": "Một công ty đang cần vốn lưu động để duy trì sản xuất có thể không tiếp cận được khoản vay như dự kiến.",
+  "words": 24
+ },
+ {
+  "id": 185,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 5,
+  "para_end": true,
+  "text": "Và nếu nỗi lo lan sang các ngân hàng khác, người gửi tiền có thể bắt đầu nghi ngờ cả những tổ chức vốn không trực tiếp gặp vấn đề.",
+  "tts": "Và nếu nỗi lo lan sang các ngân hàng khác, người gửi tiền có thể bắt đầu nghi ngờ cả những tổ chức vốn không trực tiếp gặp vấn đề.",
+  "words": 30
+ },
+ {
+  "id": 186,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 6,
+  "para_end": true,
+  "text": "Đó là hiệu ứng lây lan trong hệ thống tài chính.",
+  "tts": "Đó là hiệu ứng lây lan trong hệ thống tài chính.",
+  "words": 11
+ },
+ {
+  "id": 187,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 7,
+  "para_end": false,
+  "text": "Một ngân hàng gặp sự cố có thể tạo ra tâm lý nghi ngờ đối với toàn bộ ngành ngân hàng.",
+  "tts": "Một ngân hàng gặp sự cố có thể tạo ra tâm lý nghi ngờ đối với toàn bộ ngành ngân hàng.",
+  "words": 21
+ },
+ {
+  "id": 188,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 7,
+  "para_end": false,
+  "text": "Các tổ chức tín dụng trở nên thận trọng hơn trong việc cho vay.",
+  "tts": "Các tổ chức tín dụng trở nên thận trọng hơn trong việc cho vay.",
+  "words": 14
+ },
+ {
+  "id": 189,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 7,
+  "para_end": false,
+  "text": "Doanh nghiệp khó tiếp cận vốn hơn.",
+  "tts": "Doanh nghiệp khó tiếp cận vốn hơn.",
+  "words": 7
+ },
+ {
+  "id": 190,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 7,
+  "para_end": true,
+  "text": "Hoạt động đầu tư và tiêu dùng có thể chậm lại.",
+  "tts": "Hoạt động đầu tư và tiêu dùng có thể chậm lại.",
+  "words": 11
+ },
+ {
+  "id": 191,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 8,
+  "para_end": true,
+  "text": "Một vấn đề ban đầu xuất phát từ thanh khoản của một ngân hàng có thể lan rộng thành vấn đề của nền kinh tế.",
+  "tts": "Một vấn đề ban đầu xuất phát từ thanh khoản của một ngân hàng có thể lan rộng thành vấn đề của nền kinh tế.",
+  "words": 25
+ },
+ {
+  "id": 192,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 9,
+  "para_end": true,
+  "text": "Đó là lý do ổn định ngân hàng không chỉ là việc bảo vệ một doanh nghiệp kinh doanh tiền tệ.",
+  "tts": "Đó là lý do ổn định ngân hàng không chỉ là việc bảo vệ một doanh nghiệp kinh doanh tiền tệ.",
+  "words": 21
+ },
+ {
+  "id": 193,
+  "part": 8,
+  "part_title": "MỘT CUỘC BANK RUN KHÔNG CHỈ LÀ VẤN ĐỀ CỦA MỘT NGÂN HÀNG",
+  "para": 10,
+  "para_end": true,
+  "text": "Nó còn là bảo vệ hệ thống thanh toán, dòng vốn của doanh nghiệp, tiền tiết kiệm của người dân và niềm tin vào nền kinh tế.",
+  "tts": "Nó còn là bảo vệ hệ thống thanh toán, dòng vốn của doanh nghiệp, tiền tiết kiệm của người dân và niềm tin vào nền kinh tế.",
+  "words": 27
+ },
+ {
+  "id": 194,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 0,
+  "para_end": true,
+  "text": "Quay lại câu hỏi ở đầu video.",
+  "tts": "Quay lại câu hỏi ở đầu video.",
+  "words": 7
+ },
+ {
+  "id": 195,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 1,
+  "para_end": true,
+  "text": "Điều gì xảy ra nếu hàng triệu người đồng loạt rút tiền khỏi ngân hàng?",
+  "tts": "Điều gì xảy ra nếu hàng triệu người đồng loạt rút tiền khỏi ngân hàng?",
+  "words": 15
+ },
+ {
+  "id": 196,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 2,
+  "para_end": false,
+  "text": "Câu trả lời là: ngân hàng có thể nhanh chóng rơi vào khủng hoảng thanh khoản, buộc phải huy động vốn khẩn cấp,",
+  "tts": "Câu trả lời là: ngân hàng có thể nhanh chóng rơi vào khủng hoảng thanh khoản, buộc phải huy động vốn khẩn cấp,",
+  "words": 23
+ },
+ {
+  "id": 197,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 2,
+  "para_end": true,
+  "text": "bán tài sản, tìm kiếm hỗ trợ từ ngân hàng trung ương hoặc đối mặt với những biện pháp xử lý đặc biệt.",
+  "tts": "bán tài sản, tìm kiếm hỗ trợ từ ngân hàng trung ương hoặc đối mặt với những biện pháp xử lý đặc biệt.",
+  "words": 23
+ },
+ {
+  "id": 198,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 3,
+  "para_end": true,
+  "text": "Nếu vấn đề chỉ là thiếu tiền mặt tạm thời, ngân hàng có thể được hỗ trợ và phục hồi.",
+  "tts": "Nếu vấn đề chỉ là thiếu tiền mặt tạm thời, ngân hàng có thể được hỗ trợ và phục hồi.",
+  "words": 20
+ },
+ {
+  "id": 199,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng nếu tài sản không đủ bù đắp nghĩa vụ nợ, cuộc khủng hoảng có thể trở thành mất khả năng thanh toán và dẫn đến sự sụp đổ.",
+  "tts": "Nhưng nếu tài sản không đủ bù đắp nghĩa vụ nợ, cuộc khủng hoảng có thể trở thành mất khả năng thanh toán và dẫn đến sự sụp đổ.",
+  "words": 29
+ },
+ {
+  "id": 200,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 5,
+  "para_end": true,
+  "text": "Một cuộc Bank Run cũng cho chúng ta thấy một sự thật rất đáng suy ngẫm.",
+  "tts": "Một cuộc Banh Răn cũng cho chúng ta thấy một sự thật rất đáng suy ngẫm.",
+  "words": 16
+ },
+ {
+  "id": 201,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngân hàng không chỉ vận hành bằng những khoản tiền gửi, khoản vay hay bảng cân đối kế toán.",
+  "tts": "Ngân hàng không chỉ vận hành bằng những khoản tiền gửi, khoản vay hay bảng cân đối kế toán.",
+  "words": 19
+ },
+ {
+  "id": 202,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 7,
+  "para_end": true,
+  "text": "Nó còn vận hành bằng niềm tin.",
+  "tts": "Nó còn vận hành bằng niềm tin.",
+  "words": 7
+ },
+ {
+  "id": 203,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 8,
+  "para_end": false,
+  "text": "Người gửi tiền tin rằng họ có thể lấy lại tiền khi cần.",
+  "tts": "Người gửi tiền tin rằng họ có thể lấy lại tiền khi cần.",
+  "words": 13
+ },
+ {
+  "id": 204,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 8,
+  "para_end": false,
+  "text": "Người đi vay tin rằng ngân hàng sẽ tiếp tục cung cấp tín dụng.",
+  "tts": "Người đi vay tin rằng ngân hàng sẽ tiếp tục cung cấp tín dụng.",
+  "words": 14
+ },
+ {
+  "id": 205,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 8,
+  "para_end": false,
+  "text": "Doanh nghiệp tin rằng hệ thống thanh toán sẽ hoạt động.",
+  "tts": "Doanh nghiệp tin rằng hệ thống thanh toán sẽ hoạt động.",
+  "words": 11
+ },
+ {
+  "id": 206,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 8,
+  "para_end": true,
+  "text": "Và toàn bộ nền kinh tế tin rằng dòng tiền sẽ tiếp tục luân chuyển.",
+  "tts": "Và toàn bộ nền kinh tế tin rằng dòng tiền sẽ tiếp tục luân chuyển.",
+  "words": 15
+ },
+ {
+  "id": 207,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 9,
+  "para_end": true,
+  "text": "Khi niềm tin ấy biến mất, vấn đề có thể lan nhanh hơn rất nhiều so với khả năng xử lý của một ngân hàng.",
+  "tts": "Khi niềm tin ấy biến mất, vấn đề có thể lan nhanh hơn rất nhiều so với khả năng xử lý của một ngân hàng.",
+  "words": 25
+ },
+ {
+  "id": 208,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 10,
+  "para_end": true,
+  "text": "Vì thế, một hệ thống ngân hàng an toàn không chỉ cần vốn lớn, tài sản tốt hay công nghệ hiện đại.",
+  "tts": "Vì thế, một hệ thống ngân hàng an toàn không chỉ cần vốn lớn, tài sản tốt hay công nghệ hiện đại.",
+  "words": 22
+ },
+ {
+  "id": 209,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 11,
+  "para_end": true,
+  "text": "Nó còn cần quản trị rủi ro nghiêm túc, giám sát hiệu quả, cơ chế bảo vệ người gửi tiền và khả năng ứng phó khi khủng hoảng xảy ra.",
+  "tts": "Nó còn cần quản trị rủi ro nghiêm túc, giám sát hiệu quả, cơ chế bảo vệ người gửi tiền và khả năng ứng phó khi khủng hoảng xảy ra.",
+  "words": 30
+ },
+ {
+  "id": 210,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 12,
+  "para_end": true,
+  "text": "Bởi đôi khi, điều khiến một ngân hàng sụp đổ không phải là nó không có tiền.",
+  "tts": "Bởi đôi khi, điều khiến một ngân hàng sụp đổ không phải là nó không có tiền.",
+  "words": 17
+ },
+ {
+  "id": 211,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 13,
+  "para_end": true,
+  "text": "Mà là quá nhiều người cùng tin rằng nó sắp hết tiền.",
+  "tts": "Mà là quá nhiều người cùng tin rằng nó sắp hết tiền.",
+  "words": 12
+ },
+ {
+  "id": 212,
+  "part": 9,
+  "part_title": "KẾT LUẬN: THỨ QUAN TRỌNG NHẤT MÀ NGÂN HÀNG CẦN CÓ KHÔNG CHỈ LÀ TIỀN",
+  "para": 14,
+  "para_end": true,
+  "text": "Và khi tất cả cùng hành động dựa trên nỗi sợ đó, nỗi sợ có thể biến thành hiện thực.",
+  "tts": "Và khi tất cả cùng hành động dựa trên nỗi sợ đó, nỗi sợ có thể biến thành hiện thực.",
+  "words": 20
+ },
+ {
+  "id": 213,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở tập tiếp theo của SAU ĐỒNG TIỀN, chúng ta sẽ tiếp tục khám phá một câu hỏi khác cũng rất đáng suy ngẫm:",
+  "tts": "Ở tập tiếp theo của SAU ĐỒNG TIỀN, chúng ta sẽ tiếp tục khám phá một câu hỏi khác cũng rất đáng suy ngẫm:",
+  "words": 24
+ },
+ {
+  "id": 214,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Điều gì thực sự quyết định giá trị của đồng tiền mà chúng ta đang sử dụng mỗi ngày?",
+  "tts": "Điều gì thực sự quyết định giá trị của đồng tiền mà chúng ta đang sử dụng mỗi ngày?",
+  "words": 19
+ },
+ {
+  "id": 215,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 2,
+  "para_end": true,
+  "text": "Tiền có giá trị vì được bảo đảm bằng vàng, vì có tài sản đứng sau, hay vì một lý do hoàn toàn khác?",
+  "tts": "Tiền có giá trị vì được bảo đảm bằng vàng, vì có tài sản đứng sau, hay vì một lý do hoàn toàn khác?",
+  "words": 24
+ },
+ {
+  "id": 216,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 3,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 217,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 3,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 218,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 4,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 219,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 4,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

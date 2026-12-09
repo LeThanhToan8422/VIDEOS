@@ -5,6 +5,7 @@ import { C, T, P, R, G, ic, ICON, arrow, clamp, lerp, eo3, eio, eob, prog, fmt, 
 
 const pop = (s, d = 0.45) => (s < 0 ? 0 : eob(s / d));           // pop-in scale 0..1(+overshoot)
 const fade = (s, d = 0.35) => (s < 0 ? 0 : clamp(s / d));
+const fmtN = n => (Math.round(n * 10) / 10).toLocaleString('vi-VN');
 const cardBox = (x, y, w, h, col = C.panel, o = {}) => R(x + 6, y + 10, w, h, o.r ?? 26, 'rgba(0,0,0,.35)') + R(x, y, w, h, o.r ?? 26, col, { stroke: o.stroke || C.line, sw: o.sw || 4 });
 
 export const SCENES = {
@@ -108,7 +109,7 @@ export const SCENES = {
     (p.cards || []).forEach(cd => { const a = c.at(cd.at ?? 0); if (a < 0) return; const k = pop(a, 0.5);
       let bal = cd.b0 ?? 0; if (cd.b1 != null) { const ca = c.at(cd.changeAt ?? cd.at ?? 0); bal = lerp(cd.b0 ?? 0, cd.b1, eio(prog(ca, 0.1, 1.4))); }
       const neg = bal < 0;
-      s += `<g transform="translate(${cd.x} ${cd.y}) scale(${0.8 + 0.2 * k})" opacity="${clamp(k)}">${cardBox(-230, -150, 460, 300, C.panel2, { stroke: cd.col || C.mint })}${ic(cd.icon || 'card', -150, -70, 0.8, cd.col || C.mint)}${T(-80, -78, cd.title, { size: 32, fill: C.ivory, anchor: 'start' })}${T(0, 40, (bal > 0 ? '+' : '') + fmt(bal) + ' đ', { size: 46, fill: neg ? C.coral : (cd.numCol || C.green), weight: 900 })}${cd.sub ? T(0, 100, cd.sub, { size: 26, fill: C.slate, weight: 700 }) : ''}</g>`; });
+      s += `<g transform="translate(${cd.x} ${cd.y}) scale(${0.8 + 0.2 * k})" opacity="${clamp(k)}">${cardBox(-230, -150, 460, 300, C.panel2, { stroke: cd.col || C.mint })}${ic(cd.icon || 'card', -150, -70, 0.8, cd.col || C.mint)}${T(-80, -78, cd.title, { size: 32, fill: C.ivory, anchor: 'start' })}${T(0, 40, (bal > 0 ? '+' : '') + (cd.unit === 'usd' ? fmtN(bal) + ' tỷ USD' : cd.unit === 'ty' ? fmtN(bal / 1e9) + ' tỷ đ' : fmt(bal) + ' đ'), { size: 46, fill: neg ? C.coral : (cd.numCol || C.green), weight: 900 })}${cd.sub ? T(0, 100, cd.sub, { size: 26, fill: C.slate, weight: 700 }) : ''}</g>`; });
     (p.links || []).forEach(l => { const a = c.at(l.at); if (a < 0) return; s += `<g opacity="${fade(a)}">${arrow(l.x1, l.y1, l.x2, l.y2, l.col || C.gold)}${l.label ? T((l.x1 + l.x2) / 2, (l.y1 + l.y2) / 2 - 20, l.label, { size: 28, fill: l.col || C.gold, stroke: C.ink, sw: 8 }) : ''}</g>`; });
     if (p.badge && c.at(p.badge.at) >= 0) { const k = pop(c.at(p.badge.at)); s += G(540, p.badge.y ?? 880, `<rect x="-380" y="-50" width="760" height="100" rx="50" fill="${p.badge.col || C.gold}" stroke="${C.ink}" stroke-width="6"/>` + T(0, 16, p.badge.text, { size: 40, fill: C.navy, weight: 900 }), { s: k }); }
     return s;
@@ -206,6 +207,49 @@ export const SCENES = {
     const btn = (x, y, icn, txt, col, at) => { const k = pop(c.at(at)); return G(x, y, `<rect x="-150" y="-70" width="300" height="140" rx="30" fill="${col}" stroke="${C.ink}" stroke-width="6"/>${icn}${T(0, 52, txt, { size: 30, fill: C.navy, weight: 900 })}`, { s: k }); };
     const like = `<path d="M-30 -10 h14 v36 h-14z M-12 -10 l22 -34 q10 -2 12 10 l-4 20 h26 q10 4 6 18 l-6 22 q-4 8 -14 8 h-42z" fill="${C.navy}"/>`;
     s += btn(250, 560, `<g transform="translate(0 -10) scale(.9)">${like}</g>`, 'LIKE', C.mint, p.likeAt ?? 1) + btn(540, 560, `<g transform="translate(0 -8)">${ic('bank', 0, 0, 0.5, C.navy)}</g>`, 'ĐĂNG KÝ', C.gold, p.subAt ?? 2) + btn(830, 560, `<g transform="translate(0 -8) scale(.9)"><path d="M0 -40 q-34 0 -34 30 v22 l-12 14 h92 l-12 -14 v-22 q0 -30 -34 -30z M-12 36 a14 14 0 0 0 24 0z" fill="${C.navy}"/></g>`, 'CHUÔNG', C.coral, p.bellAt ?? 3);
+    return s;
+  },
+  // ---------------- phone screen with notifications / messages ----------------
+  phone(c, p) {
+    let s = ''; const k = pop(Math.max(0, c.at(0)), 0.5);
+    s += `<g transform="translate(540 480) scale(${0.85 + 0.15 * k})" opacity="${clamp(k)}">`;
+    s += R(-250 + 8, -460 + 12, 500, 930, 64, 'rgba(0,0,0,.4)') + R(-250, -460, 500, 930, 64, '#0b1226', { stroke: C.slate, sw: 7 }) + R(-226, -430, 452, 870, 44, '#14355e') + R(-60, -450, 120, 14, 7, '#050a18');
+    s += T(0, -366, p.title || 'NGÂN HÀNG', { size: 34, fill: C.gold, weight: 900 }) + `<path d="M-200 -340 H200" stroke="${C.line}" stroke-width="4"/>`;
+    let y = -300;
+    (p.msgs || []).forEach(m => { const a = c.at(m.at); if (a < 0) return; const q = pop(a, 0.45); const h = m.h || 128;
+      s += `<g transform="translate(0 ${y + h / 2}) scale(${0.85 + 0.15 * q})" opacity="${clamp(q)}">${R(-200, -h / 2, 400, h, 20, C.panel2, { stroke: m.col || C.gold, sw: 4 })}${R(-200, -h / 2, 12, h, 6, m.col || C.gold)}${m.who ? T(-176, -h / 2 + 30, m.who, { size: 22, fill: m.col || C.gold, anchor: 'start', weight: 900 }) : ''}${P(-176, m.who ? -h / 2 + 66 : -8, m.text, { size: 27, anchor: 'start', max: 25, lh: 1.12, weight: 800 })}</g>`; y += h + 14; });
+    if (p.counter && c.at(p.counter.at) >= 0) { const a = c.at(p.counter.at); const v = lerp(0, p.counter.to, eio(prog(a, 0.1, 2.2))); s += `<g>${R(-200, 340, 400, 84, 22, C.coral, { stroke: C.ink, sw: 5 })}${T(0, 398, fmt(v) + ' ' + (p.counter.unit || 'giao dịch'), { size: 38, fill: C.navy, weight: 900 })}</g>`; }
+    s += `</g>`;
+    if (p.badge && c.at(p.badge.at) >= 0) { const q = pop(c.at(p.badge.at)); s += G(540, 960, `<rect x="-380" y="-40" width="760" height="80" rx="40" fill="${p.badge.col || C.coral}" stroke="${C.ink}" stroke-width="6"/>` + T(0, 13, p.badge.text, { size: 34, fill: C.navy, weight: 900 }), { s: q }); }
+    return s;
+  },
+
+  // ---------------- one bank's money split + withdrawal sweep ----------------
+  runbar(c, p) {
+    let s = ''; const X = 100, W = 880, Y = 195, H = 130;
+    s += T(540, 80, p.title || '100 TỶ ĐỒNG TIỀN GỬI', { size: 40, fill: C.gold, weight: 900 });
+    const segs = p.segs || [{ pct: 0.1, label: 'Dùng ngay được', col: C.gold }, { pct: 0.6, label: 'Cho vay dài hạn', col: C.mint }, { pct: 0.3, label: 'Chứng khoán, đầu tư', col: C.blue }];
+    const k = eo3(Math.max(0, c.at(p.at ?? 0)) / 0.8); let x = X;
+    segs.forEach(sg => { s += R(x, Y, W * sg.pct * k, H, 0, sg.col, { stroke: C.ink, sw: 5 }); if (k > 0.9) s += P(x + W * sg.pct / 2, Y + H + 40, sg.label, { size: 24, max: 13, lh: 1.05, fill: C.ivory }); x += W * sg.pct; });
+    // withdrawal sweep (latest active run)
+    let pct = 0, col = C.mint, lab = '';
+    (p.runs || []).forEach(r => { const a = c.at(r.at); if (a < 0) return; pct = lerp(pct, r.pct, eio(prog(a, 0, 0.9))); col = r.col; lab = r.pct * 100 + '%'; });
+    if (pct > 0) s += `<rect x="${X}" y="${Y - 16}" width="${W * pct}" height="${H + 32}" fill="${col}" opacity=".28" stroke="${col}" stroke-width="6" stroke-dasharray="14 10"/>` + T(X + W * pct, Y - 28, 'RÚT ' + Math.round(pct * 100) + '%', { size: 30, fill: col, stroke: C.ink, sw: 8, anchor: pct > 0.8 ? 'end' : 'start' });
+    let y = 470;
+    (p.runs || []).forEach(r => { const a = c.at(r.at); if (a < 0) return; const q = pop(a, 0.5);
+      s += `<g transform="translate(540 ${y + 70}) scale(${0.85 + 0.15 * q})" opacity="${clamp(q)}">${cardBox(-440, -70, 880, 140, C.panel2, { stroke: r.col })}${T(-330, 22, Math.round(r.pct * 100) + '%', { size: 66, fill: r.col, anchor: 'middle', stroke: C.ink, sw: 10 })}${P(-210, -6, r.text, { size: 34, anchor: 'start', max: 26, lh: 1.1 })}${ic(r.icon || 'check', 370, 0, 0.8)}</g>`; y += 170; });
+    return s;
+  },
+
+  // ---------------- vertical dated timeline ----------------
+  timeline(c, p) {
+    let s = ''; if (p.title) s += T(540, 70, p.title, { size: 40, fill: C.gold, weight: 900, ls: 2 });
+    const items = p.items || [], gap = p.gap || 215, y0 = 170;
+    let last = -1; items.forEach((it, i) => { if (c.at(it.at) >= 0) last = i; });
+    if (last >= 0) s += `<path d="M150 ${y0} V${y0 + last * gap}" stroke="${C.gold}" stroke-width="8" stroke-linecap="round"/>`;
+    items.forEach((it, i) => { const a = c.at(it.at); if (a < 0) return; const q = pop(a, 0.5); const y = y0 + i * gap;
+      s += `<g transform="translate(0 ${y})" opacity="${clamp(q)}"><circle cx="150" cy="0" r="${22 * q}" fill="${it.col || C.gold}" stroke="${C.ink}" stroke-width="6"/>${R(220, -70, 780, 150, 24, C.panel2, { stroke: it.col || C.gold, sw: 4 })}${T(244, -22, it.date, { size: 40, fill: it.col || C.gold, anchor: 'start', weight: 900 })}${P(244, 34, it.text, { size: 30, anchor: 'start', max: 36, lh: 1.1, weight: 800 })}</g>`; });
+    if (p.badge && c.at(p.badge.at) >= 0) { const q = pop(c.at(p.badge.at)); s += G(540, 940, `<rect x="-400" y="-44" width="800" height="88" rx="44" fill="${p.badge.col || C.coral}" stroke="${C.ink}" stroke-width="6"/>` + T(0, 13, p.badge.text, { size: 36, fill: C.navy, weight: 900 }), { s: q }); }
     return s;
   },
 };

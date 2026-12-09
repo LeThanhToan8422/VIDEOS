@@ -32,4 +32,10 @@ export const CAST = {
     outfit: { type: 'vest', coat: '#15305c', accent: '#f6c453' },
     body: { width: 1.0, belly: 0 }, leg: '#101820',
   },
+  // --- Tập 03 (bank run): người gửi tiết kiệm lớn tuổi, tích lũy nhiều năm ---
+  depositor: {
+    name: 'Người gửi tiết kiệm', hat: { type: 'none' }, hair: '#9a9a9a', glasses: 'round', mustache: '#6b6b6b',
+    outfit: { type: 'suspenders', coat: '#3f9d86', accent: '#7a3b2a' },
+    body: { width: 1.04, belly: 6 }, leg: '#33405a',
+  },
 };

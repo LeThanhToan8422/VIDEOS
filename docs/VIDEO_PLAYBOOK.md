@@ -180,4 +180,10 @@ Làm bằng cảnh 3D Three.js + nhân vật SVG + giọng VieNeu; **mã nguồn
 - **Bài học**: (1) đừng chạy hai render cùng lúc (trùng cổng); (2) kiểm tra khung cuối sau khi bị ngắt; (3) `drawtext` nhiều dòng không đáng tin → vẽ từng dòng; (4) nhân vật phải hợp chủ đề (đã sửa trước khi render); (5) shorts cần liên kết đầu/cuối.
 - **Việc làm tốt hơn ở tập 03**: giọng riêng cho nhân vật + nhép miệng; mốc từng từ bằng Whisper để phụ đề khớp tuyệt đối; nhạc nền/âm thanh hiệu ứng; chuyển động camera/parallax và chuyển cảnh; giọng đọc cho thẻ nối của shorts; kiểm tra tự động khung cuối và độ dài trước khi ghép.
 
+### Tập 03 — "Điều gì xảy ra nếu hàng triệu người đồng loạt rút tiền khỏi ngân hàng?" (Bank Run, 15 phút 18 giây + intro/outro = 15:39)
+- Kịch bản người dùng gửi (10 phần, 219 nhịp). `episodes/ep03/build_beats.py` tự tách nhịp + đổi số/thuật ngữ sang chữ đọc (SVB, Bank Run, số hiệu luật...) và sinh `voice/run.py`. Giọng Hải Đăng trên Kaggle.
+- Cặp người dẫn riêng qua `BRAND.hosts` trong plan.js (`depositor` NGƯỜI GỬI TIỀN + `banker`). Cảnh mới: `phone` (tin nhắn + bộ đếm), `runbar` (thanh tiền gửi bị rút x%), `timeline` (mốc thời gian, mỗi mục ≤ ~72 ký tự); thẻ tài khoản có `unit:'usd'|'ty'`.
+- Render 27.531 khung; ghép `output/ep03/sau_dong_tien_ep03.mp4`; 9 shorts (mỗi phần một short, short cuối gồm cả CTA) → `output/ep03/shorts/`. `make_shorts.py ep03` cắt từ video **raw** (khớp timeline, không chứa intro kênh).
+- **Bài học**: (1) Kaggle key 1 xếp hàng QUEUED qua 3 vòng × 80 lần; key 2 lên RUNNING ở lần thử ~45 → khi key mặc định nghẽn, hỏi người dùng cho dùng key kia (không tự đổi). (2) Chạy `kaggle_run.sh` bằng `run_in_background` thuần, đừng `nohup … &` (thoát ngay sau lần thử đầu). (3) Render chậm (2,7 fps) khi RAM trống < 1 GB vì Chrome/VS Code/Zalo; đóng bớt → 5,3 fps. Kiểm tra RAM trước khi render. (4) Shorts cắt từ video đã gắn intro sẽ lệch 5 s so với timeline → cắt từ raw. (5) Bật `bash -x` làm lộ khóa Kaggle — không dùng.
+
 *(Tập tiếp theo: thêm mục mới ở đây — ghi những gì làm được, bài học, và đánh dấu việc đã xong ở danh sách trên.)*
