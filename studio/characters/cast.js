@@ -82,4 +82,15 @@ export const CAST = {
     outfit: { type: 'armor', coat: '#3a3f55', accent: '#c9a24a' },
     body: { width: 1.18, belly: 10 }, leg: '#1a1c28',
   },
+  // --- Chương Dương – Hàm Tử 1285: Trần Quang Khải (nhà Trần) và Toa Đô (tướng Nguyên) ---
+  quangkhai: {
+    name: 'Trần Quang Khải', hat: { type: 'vhelm', color: '#c9a24a' }, hair: null, glasses: null, mustache: '#1c1c1c',
+    outfit: { type: 'armor', coat: '#8a3326', accent: '#e8c25a' },
+    body: { width: 1.04, belly: 0 }, leg: '#2a1a16',
+  },
+  toado: {
+    name: 'Toa Đô', hat: { type: 'mongol', color: '#3a4a6a' }, hair: null, glasses: null, mustache: '#26262a',
+    outfit: { type: 'armor', coat: '#2e4766', accent: '#c9d3e0' },
+    body: { width: 1.2, belly: 10 }, leg: '#1c2433',
+  },
 };

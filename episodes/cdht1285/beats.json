@@ -1,0 +1,302 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 1285.",
+  "tts": "Năm một nghìn hai trăm tám mươi lăm.",
+  "words": 2
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Nguyên Mông ồ ạt tràn vào nước ta lần thứ hai, và chiếm được kinh thành Thăng Long.",
+  "tts": "Quân Nguyên Mông ồ ạt tràn vào nước ta lần thứ hai, và chiếm được kinh thành Thăng Long.",
+  "words": 19
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng chỉ vài tháng sau, quân Trần đã phản công, giành lại kinh thành.",
+  "tts": "Nhưng chỉ vài tháng sau, quân Trần đã phản công, giành lại kinh thành.",
+  "words": 14
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Người cầm quân là Hưng Đạo Vương Trần Quốc Tuấn, cùng các tướng nhà Trần.",
+  "tts": "Người cầm quân là Hưng Đạo Vương Trần Quốc Tuấn, cùng các tướng nhà Trần.",
+  "words": 15
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là trận Chương Dương, Hàm Tử năm 1285.",
+  "tts": "Đây là trận Chương Dương, Hàm Tử năm một nghìn hai trăm tám mươi lăm.",
+  "words": 9
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối năm 1284, Trấn Nam vương Thoát Hoan dẫn đại quân Nguyên từ phía bắc tiến vào Đại Việt.",
+  "tts": "Cuối năm một nghìn hai trăm tám mươi bốn, Trấn Nam vương Thoát Hoan dẫn đại quân Nguyên từ phía bắc tiến vào Đại Việt.",
+  "words": 19
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Cùng lúc, tướng Toa Đô từ Chiêm Thành đánh ra từ phía nam, định hợp quân với Thoát Hoan.",
+  "tts": "Cùng lúc, tướng Toa Đô từ Chiêm Thành đánh ra từ phía nam, định hợp quân với Thoát Hoan.",
+  "words": 19
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Trần chủ động rút lui để bảo toàn lực lượng.",
+  "tts": "Quân Trần chủ động rút lui để bảo toàn lực lượng.",
+  "words": 11
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Đầu năm 1285, quân Nguyên vào Thăng Long, chỉ thấy một kinh thành trống rỗng.",
+  "tts": "Đầu năm một nghìn hai trăm tám mươi lăm, quân Nguyên vào Thăng Long, chỉ thấy một kinh thành trống rỗng.",
+  "words": 15
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng vua tôi nhà Trần chưa hề chịu thua.",
+  "tts": "Nhưng vua tôi nhà Trần chưa hề chịu thua.",
+  "words": 9
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Kế hoạch phản công",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Nguyên ở xa hậu phương, lương thực thiếu thốn, lại không quen khí hậu nóng ẩm.",
+  "tts": "Quân Nguyên ở xa hậu phương, lương thực thiếu thốn, lại không quen khí hậu nóng ẩm.",
+  "words": 17
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Kế hoạch phản công",
+  "para": 1,
+  "para_end": false,
+  "text": "Đó là cơ hội của quân Trần.",
+  "tts": "Đó là cơ hội của quân Trần.",
+  "words": 7
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Kế hoạch phản công",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo kế của Hưng Đạo Vương, quân ta đánh vào hai hướng của giặc, không để chúng hợp lại.",
+  "tts": "Theo kế của Hưng Đạo Vương, quân ta đánh vào hai hướng của giặc, không để chúng hợp lại.",
+  "words": 19
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Kế hoạch phản công",
+  "para": 2,
+  "para_end": true,
+  "text": "Ở phía nam, Trần Nhật Duật cùng Trần Quốc Toản, Nguyễn Khoái chặn đánh đạo quân của Toa Đô.",
+  "tts": "Ở phía nam, Trần Nhật Duật cùng Trần Quốc Toản, Nguyễn Khoái chặn đánh đạo quân của Toa Đô.",
+  "words": 19
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Kế hoạch phản công",
+  "para": 3,
+  "para_end": true,
+  "text": "Ở phía bắc, Trần Quang Khải chỉ huy quân chủ lực, chuẩn bị đánh thẳng vào quân Nguyên quanh Thăng Long.",
+  "tts": "Ở phía bắc, Trần Quang Khải chỉ huy quân chủ lực, chuẩn bị đánh thẳng vào quân Nguyên quanh Thăng Long.",
+  "words": 21
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Tại Hàm Tử, quân ta đánh bại đạo quân của Toa Đô.",
+  "tts": "Tại Hàm Tử, quân ta đánh bại đạo quân của Toa Đô.",
+  "words": 12
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Toa Đô buộc phải rút lui.",
+  "tts": "Toa Đô buộc phải rút lui.",
+  "words": 6
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Sang mùa hè năm 1285, quân Trần đánh vào bến Chương Dương, trên sông Hồng.",
+  "tts": "Sang mùa hè năm một nghìn hai trăm tám mươi lăm, quân Trần đánh vào bến Chương Dương, trên sông Hồng.",
+  "words": 15
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Thủy quân và bộ binh tấn công dồn dập, quân Nguyên tan vỡ.",
+  "tts": "Thủy quân và bộ binh tấn công dồn dập, quân Nguyên tan vỡ.",
+  "words": 13
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Toa Đô tử trận trong cuộc truy kích.",
+  "tts": "Toa Đô tử trận trong cuộc truy kích.",
+  "words": 8
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Trần tiến thẳng về Thăng Long, giành lại kinh thành.",
+  "tts": "Quân Trần tiến thẳng về Thăng Long, giành lại kinh thành.",
+  "words": 11
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 6,
+  "para_end": true,
+  "text": "Thoát Hoan phải bỏ thành, rút sang bờ bắc sông Hồng.",
+  "tts": "Thoát Hoan phải bỏ thành, rút sang bờ bắc sông Hồng.",
+  "words": 11
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 7,
+  "para_end": true,
+  "text": "Chiến thắng này, tương truyền, khiến Trần Quang Khải viết hai câu thơ:",
+  "tts": "Chiến thắng này, tương truyền, khiến Trần Quang Khải viết hai câu thơ:",
+  "words": 13
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 8,
+  "para_end": true,
+  "text": "Chương Dương cướp giáo giặc,",
+  "tts": "Chương Dương cướp giáo giặc,",
+  "words": 5
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 9,
+  "para_end": true,
+  "text": "Hàm Tử bắt quân thù.",
+  "tts": "Hàm Tử bắt quân thù.",
+  "words": 5
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Thăng Long được giải phóng, đạo quân Nguyên tháo chạy về nước.",
+  "tts": "Thăng Long được giải phóng, đạo quân Nguyên tháo chạy về nước.",
+  "words": 12
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Hai trận Chương Dương, Hàm Tử đã đảo ngược cục diện cuộc chiến.",
+  "tts": "Hai trận Chương Dương, Hàm Tử đã đảo ngược cục diện cuộc chiến.",
+  "words": 13
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Nó cũng chứng tỏ sức mạnh của tinh thần đoàn kết, từ vua tôi đến toàn dân.",
+  "tts": "Nó cũng chứng tỏ sức mạnh của tinh thần đoàn kết, từ vua tôi đến toàn dân.",
+  "words": 17
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Ba năm sau, quân Nguyên trở lại, và thất bại ở Bạch Đằng năm 1288.",
+  "tts": "Ba năm sau, quân Nguyên trở lại, và thất bại ở Bạch Đằng năm một nghìn hai trăm tám mươi tám.",
+  "words": 15
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Chương Dương, Hàm Tử năm 1285, trận phản công giành lại kinh thành.",
+  "tts": "Chương Dương, Hàm Tử năm một nghìn hai trăm tám mươi lăm, trận phản công giành lại kinh thành.",
+  "words": 13
+ }
+]

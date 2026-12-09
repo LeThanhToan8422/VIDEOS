@@ -56,5 +56,5 @@ export const PLAN = [
   S(30, 30, 'date', { date: '10.12.1427', kicker: 'HỘI THỀ ĐÔNG QUAN', fleet: 'none' }, { mood: 'lose' }),
   S(31, 31, 'events', { items: [{ at: 31, year: '1427', text: 'LÊ LỢI CHO QUÂN MINH RÚT VỀ NƯỚC', icon: 'flag', col: G_ }, { at: 31, dl: 2.4, year: 'KẾT THÚC', size: 34, text: 'CHIẾN TRANH ĐƯỢC CHẤM DỨT', icon: 'scroll', col: G_ }] }, { mood: 'lose' }),
   S(32, 32, 'events', { items: [{ at: 32, year: '1428', text: 'LÊ LỢI LÊN NGÔI · LẬP NHÀ HẬU LÊ', icon: 'crown', col: G_ }] }, { mood: 'lose' }),
-  S(33, 33, 'endcard2', { l1: 'CHI LĂNG · XƯƠNG GIANG 1427', l2: 'CHẤM DỨT ÁCH ĐÔ HỘ NHÀ MINH' }, { mood: 'lose', hosts: false }),
+  S(33, 33, 'endcard2', { l1: 'CHI LĂNG 1427', l2: 'CHẤM DỨT ÁCH ĐÔ HỘ NHÀ MINH' }, { mood: 'lose', hosts: false }),
 ];

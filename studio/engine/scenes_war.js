@@ -539,6 +539,29 @@ export const SCENES_WAR = {
     return s + vign(0.45) + labels(c, p);
   },
 
+  // ---------- Hàm Tử / Chương Dương 1285: fleets on the Hồng river. ph: 0 Yuan anchored, 1 Trần boats approach + reeds ambush, 2 clash, 3+ Yuan ships burn & sink ----------
+  riverbattle(c, p) {
+    const t = c.t, f = keyed(c, p.ph, 0), WY = 600;
+    let s = sky('skrb', '#2a2f4a', '#c27a5a', 0, 600) + cloud(220, 140, 1.3, '#3a3350', 0.7) + cloud(780, 100, 1.1, '#33304a', 0.7) + hills(560, '#1c2a3a', 50, 4);
+    s += `<rect y="${WY}" width="1080" height="400" fill="#15384a"/>` + waves(WY + 6, t, { col: '#1d4a60', amp: 7, h: 60 }) + waves(WY + 120, t, { col: '#173f55', amp: 9, len: 150, ph: 2, h: 280 });
+    // reed bank (far) with hidden Trần soldiers who pop out at f >= 1.2
+    for (let i = 0; i < 18; i++) { const x = 20 + i * 60 + (i % 3) * 8; s += `<path d="M${x} ${WY + 8} q-5 -44 3 -70 M${x + 9} ${WY + 8} q5 -38 -3 -60" stroke="#6f8f3a" stroke-width="5" fill="none" stroke-linecap="round" transform="rotate(${Math.sin(t * 2 + i) * 4} ${x} ${WY})"/>`; }
+    const sk = clamp((f - 1.1) / 0.6), burn = clamp((f - 2.4) / 1.2), sink = clamp((f - 3.3) / 1.3);
+    if (sk > 0) for (let i = 0; i < 8; i++) s += soldier({ x: 110 + i * 120, y: WY + 6 + (i % 2) * 8, s: 0.62, side: 'v', t, weapon: i % 2 ? 'bow' : 'spear', seed: i + 30, raise: i % 2 ? 1 : 0, op: sk });
+    // Yuan ships (anchored, then burning and sinking)
+    for (const [x, y, sc, sd] of [[260, 790, 0.62, 0], [560, 850, 0.7, 1], [850, 780, 0.6, 2]]) {
+      const lean = burn * (sd % 2 ? 9 : -9) + sink * (sd % 2 ? 22 : -22), yy = y + sink * 90 + Math.sin(t * 1.6 + sd) * 3;
+      s += yuanShip({ x: x + Math.sin(t * 0.7 + sd) * 4, y: yy, s: sc, t, tilt: lean, fire: burn, burn, seed: sd, flag: true, op: 1 - clamp((f - 4.4) / 0.8) });
+    }
+    // Trần boats come in from both sides
+    const ap = eio(clamp((f - 0.9) / 1.3));
+    if (f > 0.9) for (let i = 0; i < 4; i++) { const x0 = (i % 2 ? 1240 : -160) + (i % 2 ? i * 40 : -i * 40), x1 = [180, 960, 420, 720][i]; s += vietBoat({ x: lerp(x0, x1, ap), y: 700 + (i % 2) * 36, s: 0.42, t: t + i, flip: i % 2 === 0, row: 1, fire: burn > 0 ? 0.2 : 0, op: 1 - clamp((f - 4.8) / 0.6) }); }
+    // arrows
+    if (f > 1.5 && f < 3.6) for (let i = 0; i < 10; i++) { const u = (t * 1.3 + i / 10) % 1, x0 = 80 + (i % 5) * 220, x = lerp(x0, 260 + (i % 3) * 300, u), y = lerp(WY - 20, 800, u) - Math.sin(u * Math.PI) * 100; s += `<g transform="translate(${x} ${y}) rotate(${60 + Math.sin(i) * 8})"><path d="M-14 0 H12" stroke="${ink}" stroke-width="4"/><path d="M12 0 l-8 -5 v10Z" fill="${H.steel}" stroke="${ink}" stroke-width="2"/></g>`; }
+    if (burn > 0) { for (const x of [260, 560, 850]) s += smoke(x, 720, t + x, 4, 1.4 * burn) + flame(x, 780, 1.1 * burn, t, x); s += `<defs><radialGradient id="rbg"><stop offset="0" stop-color="#ff9a4a" stop-opacity=".5"/><stop offset="1" stop-color="#ff9a4a" stop-opacity="0"/></radialGradient></defs><circle cx="560" cy="760" r="${520 * burn}" fill="url(#rbg)"/>`; }
+    return s + vign(0.45) + labels(c, p);
+  },
+
   // ---------- the poem "Nam quốc sơn hà" read at night on the river ----------
   poem(c, p) {
     const t = c.t;
