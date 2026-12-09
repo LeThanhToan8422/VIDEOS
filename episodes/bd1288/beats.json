@@ -1,0 +1,402 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Nếu bạn là một vị tướng, phải đối đầu với đội quân từng chinh phục gần như cả thế giới, bạn sẽ chiến đấu như thế nào?",
+  "tts": "Nếu bạn là một vị tướng, phải đối đầu với đội quân từng chinh phục gần như cả thế giới, bạn sẽ chiến đấu như thế nào?",
+  "words": 27
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Trần Hưng Đạo đã có câu trả lời.",
+  "tts": "Trần Hưng Đạo đã có câu trả lời.",
+  "words": 8
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Ông không chọn đối đầu trực diện.",
+  "tts": "Ông không chọn đối đầu trực diện.",
+  "words": 7
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Ông biến cả một dòng sông thành chiến trường, biến thủy triều thành vũ khí, và biến sự tự tin của kẻ thù thành con đường dẫn đến diệt vong!",
+  "tts": "Ông biến cả một dòng sông thành chiến trường, biến thủy triều thành vũ khí, và biến sự tự tin của kẻ thù thành con đường dẫn đến diệt vong!",
+  "words": 30
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đó chính là trận Bạch Đằng năm 1288!",
+  "tts": "Đó chính là trận Bạch Đằng năm một nghìn hai trăm tám mươi tám!",
+  "words": 8
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối năm 1287, quân Nguyên Mông một lần nữa tràn vào Đại Việt với tham vọng khuất phục nhà Trần.",
+  "tts": "Cuối năm một nghìn hai trăm tám mươi bảy, quân Nguyên Mông một lần nữa tràn vào Đại Việt với tham vọng khuất phục nhà Trần.",
+  "words": 20
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Chúng chiếm được kinh thành Thăng Long, nhưng quân đội nhà Trần vẫn chưa bị tiêu diệt.",
+  "tts": "Chúng chiếm được kinh thành Thăng Long, nhưng quân đội nhà Trần vẫn chưa bị tiêu diệt.",
+  "words": 17
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân dân Đại Việt chủ động rút lui, thực hiện kế sách vườn không nhà trống, khiến quân Nguyên dần rơi vào cảnh thiếu lương thực và kiệt quệ.",
+  "tts": "Quân dân Đại Việt chủ động rút lui, thực hiện kế sách vườn không nhà trống, khiến quân Nguyên dần rơi vào cảnh thiếu lương thực và kiệt quệ.",
+  "words": 29
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Đặc biệt, đầu năm 1288, tại Vân Đồn, tướng Trần Khánh Dư đã đánh tan đoàn thuyền lương của Trương Văn Hổ.",
+  "tts": "Đặc biệt, đầu năm một nghìn hai trăm tám mươi tám, tại Vân Đồn, tướng Trần Khánh Dư đã đánh tan đoàn thuyền lương của Trương Văn Hổ.",
+  "words": 22
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 4,
+  "para_end": false,
+  "text": "Không còn nguồn tiếp tế quan trọng, quân Nguyên buộc phải rút khỏi Đại Việt:",
+  "tts": "Không còn nguồn tiếp tế quan trọng, quân Nguyên buộc phải rút khỏi Đại Việt:",
+  "words": 15
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 4,
+  "para_end": true,
+  "text": "bộ binh của Thoát Hoan rút theo đường bộ, còn thủy quân của Ô Mã Nhi rút theo đường sông.",
+  "tts": "bộ binh của Thoát Hoan rút theo đường bộ, còn thủy quân của Ô Mã Nhi rút theo đường sông.",
+  "words": 20
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 5,
+  "para_end": true,
+  "text": "Và đó cũng chính là lúc một cái bẫy khổng lồ đang chờ đợi họ!",
+  "tts": "Và đó cũng chính là lúc một cái bẫy khổng lồ đang chờ đợi họ!",
+  "words": 15
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Chuẩn bị trận địa",
+  "para": 0,
+  "para_end": true,
+  "text": "Đoán trước đường rút lui của thủy quân Nguyên do Ô Mã Nhi chỉ huy, Trần Hưng Đạo lựa chọn sông Bạch Đằng làm nơi quyết chiến.",
+  "tts": "Đoán trước đường rút lui của thủy quân Nguyên do Ô Mã Nhi chỉ huy, Trần Hưng Đạo lựa chọn sông Bạch Đằng làm nơi quyết chiến.",
+  "words": 27
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Chuẩn bị trận địa",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông tiếp nối kế đóng cọc của Ngô Quyền năm 938.",
+  "tts": "Ông tiếp nối kế đóng cọc của Ngô Quyền năm chín trăm ba mươi tám.",
+  "words": 11
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Chuẩn bị trận địa",
+  "para": 2,
+  "para_end": false,
+  "text": "Tại đây, quân dân nhà Trần bí mật đóng những bãi cọc gỗ vót nhọn,",
+  "tts": "Tại đây, quân dân nhà Trần bí mật đóng những bãi cọc gỗ vót nhọn,",
+  "words": 15
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Chuẩn bị trận địa",
+  "para": 2,
+  "para_end": true,
+  "text": "bịt sắt dưới lòng sông, kết hợp với thủy binh và bộ binh mai phục dọc hai bên bờ.",
+  "tts": "bịt sắt dưới lòng sông, kết hợp với thủy binh và bộ binh mai phục dọc hai bên bờ.",
+  "words": 19
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Chuẩn bị trận địa",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng điều đáng sợ nhất không chỉ nằm ở những chiếc cọc.",
+  "tts": "Nhưng điều đáng sợ nhất không chỉ nằm ở những chiếc cọc.",
+  "words": 12
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Chuẩn bị trận địa",
+  "para": 4,
+  "para_end": true,
+  "text": "Mà chính là thủy triều!",
+  "tts": "Mà chính là thủy triều!",
+  "words": 5
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Chuẩn bị trận địa",
+  "para": 5,
+  "para_end": false,
+  "text": "Khi nước dâng, những chiếc cọc gần như biến mất dưới mặt nước.",
+  "tts": "Khi nước dâng, những chiếc cọc gần như biến mất dưới mặt nước.",
+  "words": 13
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Chuẩn bị trận địa",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng khi nước rút, chúng sẽ trở thành chướng ngại chết người đối với những chiến thuyền lớn.",
+  "tts": "Nhưng khi nước rút, chúng sẽ trở thành chướng ngại chết người đối với những chiến thuyền lớn.",
+  "words": 18
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 0,
+  "para_end": true,
+  "text": "Sáng sớm ngày 9 tháng 4 năm 1288.",
+  "tts": "Sáng sớm ngày chín tháng bốn năm một nghìn hai trăm tám mươi tám.",
+  "words": 8
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 1,
+  "para_end": true,
+  "text": "Đoàn chiến thuyền của Ô Mã Nhi tiến vào sông Bạch Đằng.",
+  "tts": "Đoàn chiến thuyền của Ô Mã Nhi tiến vào sông Bạch Đằng.",
+  "words": 12
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Đại Việt cho thuyền nhẹ ra khiêu chiến, rồi giả vờ thua chạy, nhử đối phương tiến sâu vào khu vực đã bố trí trận địa.",
+  "tts": "Quân Đại Việt cho thuyền nhẹ ra khiêu chiến, rồi giả vờ thua chạy, nhử đối phương tiến sâu vào khu vực đã bố trí trận địa.",
+  "words": 27
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 3,
+  "para_end": true,
+  "text": "Và khi thủy triều bắt đầu rút...",
+  "tts": "Và khi thủy triều bắt đầu rút.",
+  "words": 7
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 4,
+  "para_end": true,
+  "text": "Cái bẫy chính thức khép lại!",
+  "tts": "Cái bẫy chính thức khép lại!",
+  "words": 6
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 5,
+  "para_end": false,
+  "text": "Những bãi cọc ngầm dần lộ ra.",
+  "tts": "Những bãi cọc ngầm dần lộ ra.",
+  "words": 7
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhiều chiến thuyền quân Nguyên mắc cạn, va vào cọc, đội hình trở nên hỗn loạn.",
+  "tts": "Nhiều chiến thuyền quân Nguyên mắc cạn, va vào cọc, đội hình trở nên hỗn loạn.",
+  "words": 16
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 6,
+  "para_end": true,
+  "text": "Đúng thời khắc ấy, quân thủy và quân bộ Đại Việt từ nhiều hướng đồng loạt đổ ra tiến công!",
+  "tts": "Đúng thời khắc ấy, quân thủy và quân bộ Đại Việt từ nhiều hướng đồng loạt đổ ra tiến công!",
+  "words": 20
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 7,
+  "para_end": false,
+  "text": "Tiếng trống trận vang dậy.",
+  "tts": "Tiếng trống trận vang dậy.",
+  "words": 5
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 7,
+  "para_end": false,
+  "text": "Lửa cháy trên sông.",
+  "tts": "Lửa cháy trên sông.",
+  "words": 4
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 7,
+  "para_end": true,
+  "text": "Những chiến thuyền khổng lồ bị dồn vào thế không thể xoay xở.",
+  "tts": "Những chiến thuyền khổng lồ bị dồn vào thế không thể xoay xở.",
+  "words": 13
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Cao trào",
+  "para": 8,
+  "para_end": true,
+  "text": "Đạo thủy quân xâm lược nhanh chóng tan vỡ!",
+  "tts": "Đạo thủy quân xâm lược nhanh chóng tan vỡ!",
+  "words": 9
+ },
+ {
+  "id": 33,
+  "part": 5,
+  "part_title": "Kết thúc",
+  "para": 0,
+  "para_end": false,
+  "text": "Ô Mã Nhi cùng nhiều tướng giặc bị bắt sống.",
+  "tts": "Ô Mã Nhi cùng nhiều tướng giặc bị bắt sống.",
+  "words": 10
+ },
+ {
+  "id": 34,
+  "part": 5,
+  "part_title": "Kết thúc",
+  "para": 0,
+  "para_end": true,
+  "text": "Hạm đội Nguyên Mông mất hơn bốn trăm chiến thuyền.",
+  "tts": "Hạm đội Nguyên Mông mất hơn bốn trăm chiến thuyền.",
+  "words": 10
+ },
+ {
+  "id": 35,
+  "part": 5,
+  "part_title": "Kết thúc",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuộc xâm lược Đại Việt lần thứ ba của quân Nguyên Mông chính thức thất bại.",
+  "tts": "Cuộc xâm lược Đại Việt lần thứ ba của quân Nguyên Mông chính thức thất bại.",
+  "words": 16
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Kết thúc",
+  "para": 2,
+  "para_end": true,
+  "text": "Một lần nữa, dòng sông Bạch Đằng trở thành nơi ghi dấu chiến công hiển hách của dân tộc Việt Nam.",
+  "tts": "Một lần nữa, dòng sông Bạch Đằng trở thành nơi ghi dấu chiến công hiển hách của dân tộc Việt Nam.",
+  "words": 21
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Kết thúc",
+  "para": 3,
+  "para_end": true,
+  "text": "Và chiến thắng ấy đã chứng minh một điều:",
+  "tts": "Và chiến thắng ấy đã chứng minh một điều:",
+  "words": 9
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Kết thúc",
+  "para": 4,
+  "para_end": true,
+  "text": "Sức mạnh không chỉ nằm ở quân số hay vũ khí.",
+  "tts": "Sức mạnh không chỉ nằm ở quân số hay vũ khí.",
+  "words": 11
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Kết thúc",
+  "para": 5,
+  "para_end": true,
+  "text": "Đôi khi, trí tuệ, sự kiên nhẫn và khả năng nắm bắt thời cơ mới là vũ khí quyết định vận mệnh của cả một cuộc chiến!",
+  "tts": "Đôi khi, trí tuệ, sự kiên nhẫn và khả năng nắm bắt thời cơ mới là vũ khí quyết định vận mệnh của cả một cuộc chiến!",
+  "words": 27
+ },
+ {
+  "id": 40,
+  "part": 5,
+  "part_title": "Kết thúc",
+  "para": 6,
+  "para_end": true,
+  "text": "Bạch Đằng năm 1288 – Hào khí ngàn năm không tắt!",
+  "tts": "Bạch Đằng năm một nghìn hai trăm tám mươi tám, Hào khí ngàn năm không tắt!",
+  "words": 11
+ }
+]

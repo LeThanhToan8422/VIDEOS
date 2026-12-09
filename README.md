@@ -2,6 +2,8 @@
 
 Series NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ (video dọc 9:16, 1080x1920, 30fps).
 
+> **Nhánh `histories`**: hướng nội dung khác — **các trận đánh lịch sử Việt Nam**, mỗi trận một video reel hoàn chỉnh dưới 3 phút (cùng pipeline và kiểu nhân vật vẽ bằng code). Tập đầu: `episodes/bd1288/` (Bạch Đằng 1288). Cảnh chiến trận ở `studio/engine/scenes_war.js` + `war.js`, âm thanh tổng hợp bằng `studio/tools/sfx_ep.py`. Xem mục 10 trong `docs/VIDEO_PLAYBOOK.md`.
+
 ## Cấu trúc thư mục
 
 ```
@@ -24,7 +26,8 @@ VIDEOS/
 │       ├── timeline_ep.py    wav + beats -> timeline.json, phụ đề, voice.wav
 │       ├── render_ep.mjs     render khung hình song song (Chrome headless)
 │       ├── brand.py          intro 5s + outro 16s của kênh (xu vàng ₫, nút ĐĂNG KÝ) và thẻ mở/cuối cho shorts
-│       └── make_shorts.py    cắt shorts từ video dài, thêm thẻ mở/cuối nối tập
+│       ├── make_shorts.py    cắt shorts từ video dài, thêm thẻ mở/cuối nối tập
+│       └── sfx_ep.py         (nhánh histories) trống trận, tù và, sóng, lửa, nhạc nền dâng cao -> build/<ep>/sfx.wav
 ├── build/<ep>/               (git bỏ qua) file trung gian: wavs/, timeline.json, voice.wav, frames/, stills/, shorts/
 ├── output/<ep>/              (git bỏ qua) thành phẩm: video dài .mp4 và shorts/
 └── .secrets/                 (git bỏ qua) khóa Kaggle

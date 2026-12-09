@@ -69,6 +69,23 @@ const HATS = {
     <path d="M128 150 L136 14 Q200 4 264 14 L272 150 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
     <path d="M132 124 H268 V146 H132Z" fill="#8a2b2b"/>
     <path d="M96 152 Q200 138 304 152 Q316 164 302 172 Q200 160 98 172 Q84 164 96 152Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>`,
+  // --- series "Các trận đánh lịch sử": mũ trụ tướng Đại Việt (lông đỏ), mũ lông Mông Cổ ---
+  vhelm: c => `
+    <path d="M104 152 Q98 74 200 58 Q302 74 296 152 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M214 60 Q292 76 296 152 L256 152 Q256 100 214 60Z" fill="${shade(c, -0.3)}" opacity=".7"/>
+    <path d="M126 134 Q130 88 172 72 Q150 104 150 134Z" fill="${shade(c, 0.4)}" opacity=".7"/>
+    <path d="M200 58 V150" stroke="${shade(c, -0.4)}" stroke-width="5"/>
+    <path d="M200 60 L190 4 Q202 22 206 -6 Q214 22 226 8 Q212 38 210 62Z" fill="#c8312b" stroke="${OUT}" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M98 140 H302 V164 H98Z" fill="${shade(c, 0.08)}" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="200" cy="152" r="11" fill="#c8312b" stroke="${OUT}" stroke-width="4"/>
+    <path d="M100 164 Q88 204 108 222 L122 192Z M300 164 Q312 204 292 222 L278 192Z" fill="${shade(c, -0.18)}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>`,
+  mongol: c => `
+    <path d="M118 152 Q126 74 200 22 Q274 74 282 152 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M214 28 Q276 78 282 152 L246 152 Q250 92 214 28Z" fill="${shade(c, -0.3)}" opacity=".65"/>
+    <circle cx="200" cy="20" r="10" fill="#c8312b" stroke="${OUT}" stroke-width="4"/>
+    <path d="M206 16 Q236 -8 258 4 Q238 10 216 24Z" fill="#e9e4d4" stroke="${OUT}" stroke-width="3.5"/>
+    <path d="M100 138 Q200 114 300 138 Q314 166 300 180 Q200 158 100 180 Q86 166 100 138Z" fill="#f1ecdf" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M112 156 q12 12 24 0 q12 12 24 0 q12 12 24 0 q12 12 24 0 q12 12 24 0 q12 12 24 0 q12 12 24 0" fill="none" stroke="#b9ae92" stroke-width="4" stroke-linecap="round"/>`,
   none: () => '',
 };
 
@@ -98,7 +115,15 @@ function outfit(type, o, w) {
     <path d="M200 380 V562" stroke="${OUT}" stroke-width="3.5" opacity=".55"/>
     ${[420, 460, 500, 540].map(y => `<circle cx="186" cy="${y}" r="5.5" fill="${ac}" stroke="${OUT}" stroke-width="2.5"/><circle cx="214" cy="${y}" r="5.5" fill="${ac}" stroke="${OUT}" stroke-width="2.5"/>`).join('')}
     <path d="M150 336 q22 -16 42 -10 v16 q-22 -6 -42 10Z M250 336 q-22 -16 -42 -10 v16 q22 -6 42 10Z" fill="${ac}" stroke="${OUT}" stroke-width="3"/>
-    <path d="M232 430 h32 v10 h-32Z M236 444 h24 v8 h-24Z" fill="${ac}" opacity=".9"/>` };
+    <path d="M232 430 h32 v10 h-32Z M236 444 h24 v8 h-24Z" fill="${ac}" opacity=".9"/>`,
+    armor: `
+    <path d="M166 324 Q200 350 234 324 L228 364 Q200 378 172 364Z" fill="${ac}" stroke="${OUT}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M146 342 Q200 330 254 342 L262 388 Q200 404 138 388Z" fill="${dk}" stroke="${OUT}" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M162 380 Q200 398 238 380 L234 474 Q200 492 166 474Z" fill="${lt}" stroke="${OUT}" stroke-width="4.5" stroke-linejoin="round"/>
+    ${[404, 428, 452].map((y, i) => [0, 1, 2].map(k => `<path d="M${176 + k * 22 - (i % 2) * 10} ${y} q11 14 22 0" fill="none" stroke="${dk}" stroke-width="3.5" stroke-linecap="round"/>`).join('')).join('')}
+    <circle cx="200" cy="392" r="12" fill="${ac}" stroke="${OUT}" stroke-width="4"/><path d="M200 384 V400 M192 392 H208" stroke="${OUT}" stroke-width="3"/>
+    <rect x="140" y="486" width="120" height="22" rx="6" fill="${ac}" stroke="${OUT}" stroke-width="4.5"/><circle cx="200" cy="497" r="10" fill="#fff6d0" stroke="${OUT}" stroke-width="3.5"/>
+    <path d="M152 510 L146 560 L176 566 L180 510Z M184 510 L184 568 L216 568 L216 510Z M220 510 L224 566 L254 560 L248 510Z" fill="${dk}" stroke="${OUT}" stroke-width="4" stroke-linejoin="round"/>` };
   return B[type] || B.workcoat;
 }
 

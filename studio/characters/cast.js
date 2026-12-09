@@ -38,4 +38,15 @@ export const CAST = {
     outfit: { type: 'suspenders', coat: '#3f9d86', accent: '#7a3b2a' },
     body: { width: 1.04, belly: 6 }, leg: '#33405a',
   },
+  // --- Series "Các trận đánh lịch sử" · Bạch Đằng 1288: hai bên của trận đánh ---
+  hungdao: {
+    name: 'Trần Hưng Đạo', hat: { type: 'vhelm', color: '#d9a92b' }, hair: null, glasses: null, mustache: '#8a8a8a',
+    outfit: { type: 'armor', coat: '#a9262c', accent: '#f2c14e' },
+    body: { width: 1.04, belly: 0 }, leg: '#2a1a14',
+  },
+  omanhi: {
+    name: 'Ô Mã Nhi', hat: { type: 'mongol', color: '#2c3f66' }, hair: null, glasses: null, mustache: '#26262a',
+    outfit: { type: 'armor', coat: '#34506f', accent: '#c9d3e0' },
+    body: { width: 1.14, belly: 8 }, leg: '#1c2433',
+  },
 };
