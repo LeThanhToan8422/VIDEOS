@@ -9,9 +9,10 @@ Kênh: **Một Phút Sử Việt** · loạt "Các trận đánh lịch sử Vi�
 |---|------|-----|---------------------|--------|-------|--------|-----------|
 | 01 | Bạch Đằng 1288 (kháng chiến Nguyên Mông lần 3) | 1288 | Trần Hưng Đạo `hungdao` · Ô Mã Nhi `omanhi` | `episodes/bd1288/` | `output/bd1288/bach_dang_1288.mp4` | 2:49 | xong, đã push |
 | 02 | Bạch Đằng 938 (Ngô Quyền đánh Nam Hán) | 938 | Ngô Quyền `ngoquyen` · Hoằng Tháo `hoangthao` | `episodes/bd938/` | `output/bd938/ngo_quyen_bach_dang_938.mp4` | 2:41 | xong, đã push |
+| 03 | Như Nguyệt 1077 (kháng chiến chống Tống) | 1077 | Lý Thường Kiệt `lythuongkiet` · Quách Quỳ `quachquy` | `episodes/nn1077/` | `output/nn1077/nhu_nguyet_1077.mp4` | ~2:47 | xong, chưa commit |
 
 Lưu ý tránh trùng: hai trận trên đều là Bạch Đằng nhưng khác năm/phe — **không** làm "Bạch Đằng" lần thứ ba (981 Lê Hoàn là trận khác, nếu muốn làm phải xác nhận với người dùng). Chương Dương/Hàm Tử (1285) thuộc cuộc kháng chiến Nguyên Mông nhưng là trận riêng, chưa làm.
-Gợi ý trận tiếp (CHƯA làm, mọi dữ kiện phải kiểm tra lại): Như Nguyệt 1077, Chương Dương – Hàm Tử 1285, Chi Lăng – Xương Giang 1427, Rạch Gầm – Xoài Mút 1785, Ngọc Hồi – Đống Đa 1789, khởi nghĩa Hai Bà Trưng 40–43.
+Gợi ý trận tiếp (CHƯA làm, mọi dữ kiện phải kiểm tra lại): Chương Dương – Hàm Tử 1285, Chi Lăng – Xương Giang 1427, Rạch Gầm – Xoài Mút 1785, Ngọc Hồi – Đống Đa 1789, khởi nghĩa Hai Bà Trưng 40–43.
 
 ## 2. Các bước (theo thứ tự)
 

@@ -60,4 +60,15 @@ export const CAST = {
     outfit: { type: 'armor', coat: '#8e3326', accent: '#d8b45e' },
     body: { width: 1.12, belly: 6 }, leg: '#2a1a16',
   },
+  // --- Như Nguyệt 1077: Lý Thường Kiệt (Đại Việt, râu bạc) và Quách Quỳ (chủ soái nhà Tống) ---
+  lythuongkiet: {
+    name: 'Lý Thường Kiệt', hat: { type: 'vhelm', color: '#c9a24a' }, hair: null, glasses: null, mustache: '#dcdcdc',
+    outfit: { type: 'armor', coat: '#1f5a4c', accent: '#e8c25a' },
+    body: { width: 1.04, belly: 0 }, leg: '#1c2a24',
+  },
+  quachquy: {
+    name: 'Quách Quỳ', hat: { type: 'hanhelm', color: '#5b6b86' }, hair: null, glasses: null, mustache: '#26262a',
+    outfit: { type: 'armor', coat: '#2f4a7a', accent: '#d8b45e' },
+    body: { width: 1.16, belly: 9 }, leg: '#1a2236',
+  },
 };

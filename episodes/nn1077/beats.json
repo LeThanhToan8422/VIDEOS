@@ -1,0 +1,422 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Đầu năm 1077.",
+  "tts": "Đầu năm một nghìn không trăm bảy mươi bảy.",
+  "words": 3
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Một đạo quân hùng hậu của nhà Tống đã tiến gần kinh thành Thăng Long.",
+  "tts": "Một đạo quân hùng hậu của nhà Tống đã tiến gần kinh thành Thăng Long.",
+  "words": 15
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng họ bị chặn lại, chỉ bởi một dòng sông.",
+  "tts": "Nhưng họ bị chặn lại, chỉ bởi một dòng sông.",
+  "words": 10
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Dòng sông ấy tên là Như Nguyệt, nay là một đoạn của sông Cầu.",
+  "tts": "Dòng sông ấy tên là Như Nguyệt, nay là một đoạn của sông Cầu.",
+  "words": 14
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Người giữ chiến tuyến là Thái úy Lý Thường Kiệt.",
+  "tts": "Người giữ chiến tuyến là Thái úy Lý Thường Kiệt.",
+  "words": 10
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 5,
+  "para_end": true,
+  "text": "Và tương truyền, tại nơi này, đã vang lên một bài thơ khẳng định chủ quyền của nước Nam.",
+  "tts": "Và tương truyền, tại nơi này, đã vang lên một bài thơ khẳng định chủ quyền của nước Nam.",
+  "words": 19
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 6,
+  "para_end": true,
+  "text": "Đây là trận Như Nguyệt năm 1077.",
+  "tts": "Đây là trận Như Nguyệt năm một nghìn không trăm bảy mươi bảy.",
+  "words": 7
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối thế kỷ mười một, vua Lý Nhân Tông còn nhỏ tuổi, triều đình có Thái úy Lý Thường Kiệt phò tá.",
+  "tts": "Cuối thế kỷ mười một, vua Lý Nhân Tông còn nhỏ tuổi, triều đình có Thái úy Lý Thường Kiệt phò tá.",
+  "words": 22
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Ở phương Bắc, nhà Tống đang chuẩn bị đem quân đánh Đại Việt.",
+  "tts": "Ở phương Bắc, nhà Tống đang chuẩn bị đem quân đánh Đại Việt.",
+  "words": 13
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Lý Thường Kiệt chọn cách đi trước một bước: tiên phát chế nhân, đánh trước để chặn thế giặc.",
+  "tts": "Lý Thường Kiệt chọn cách đi trước một bước: tiên phát chế nhân, đánh trước để chặn thế giặc.",
+  "words": 19
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": false,
+  "text": "Cuối năm 1075, quân ta tiến vào đất Tống, hạ châu Khâm và châu Liêm.",
+  "tts": "Cuối năm một nghìn không trăm bảy mươi lăm, quân ta tiến vào đất Tống, hạ châu Khâm và châu Liêm.",
+  "words": 15
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Rồi vây hãm thành Ung Châu, căn cứ tập kết quân của nhà Tống, hơn bốn mươi ngày.",
+  "tts": "Rồi vây hãm thành Ung Châu, căn cứ tập kết quân của nhà Tống, hơn bốn mươi ngày.",
+  "words": 18
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 4,
+  "para_end": true,
+  "text": "Kế hoạch xâm lược của Tống bị đảo lộn, quân ta chủ động rút về.",
+  "tts": "Kế hoạch xâm lược của Tống bị đảo lộn, quân ta chủ động rút về.",
+  "words": 15
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhà Tống nổi giận, cử Quách Quỳ làm chủ soái, Triệu Tiết làm phó, đem đại quân báo thù.",
+  "tts": "Nhà Tống nổi giận, cử Quách Quỳ làm chủ soái, Triệu Tiết làm phó, đem đại quân báo thù.",
+  "words": 19
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 6,
+  "para_end": true,
+  "text": "Đầu năm 1077, họ tiến vào Đại Việt.",
+  "tts": "Đầu năm một nghìn không trăm bảy mươi bảy, họ tiến vào Đại Việt.",
+  "words": 8
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Kế hoạch của Lý Thường Kiệt",
+  "para": 0,
+  "para_end": true,
+  "text": "Lý Thường Kiệt hiểu rằng, đối đầu trực diện với đại quân Tống là rất bất lợi.",
+  "tts": "Lý Thường Kiệt hiểu rằng, đối đầu trực diện với đại quân Tống là rất bất lợi.",
+  "words": 17
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Kế hoạch của Lý Thường Kiệt",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông chọn sông Như Nguyệt, con đường tất yếu để tiến về Thăng Long, làm nơi chặn giặc.",
+  "tts": "Ông chọn sông Như Nguyệt, con đường tất yếu để tiến về Thăng Long, làm nơi chặn giặc.",
+  "words": 18
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Kế hoạch của Lý Thường Kiệt",
+  "para": 2,
+  "para_end": false,
+  "text": "Dọc bờ nam, quân ta đắp lũy đất, cắm cọc tre dày nhiều tầng.",
+  "tts": "Dọc bờ nam, quân ta đắp lũy đất, cắm cọc tre dày nhiều tầng.",
+  "words": 14
+ },
+ {
+  "id": 19,
+  "part": 3,
+  "part_title": "Kế hoạch của Lý Thường Kiệt",
+  "para": 2,
+  "para_end": true,
+  "text": "Dưới lòng sông, những hàng chông ngầm đã được chôn sẵn.",
+  "tts": "Dưới lòng sông, những hàng chông ngầm đã được chôn sẵn.",
+  "words": 11
+ },
+ {
+  "id": 20,
+  "part": 3,
+  "part_title": "Kế hoạch của Lý Thường Kiệt",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngoài cửa sông Bạch Đằng, thủy quân ta chặn đánh thủy binh Tống.",
+  "tts": "Ngoài cửa sông Bạch Đằng, thủy quân ta chặn đánh thủy binh Tống.",
+  "words": 13
+ },
+ {
+  "id": 21,
+  "part": 3,
+  "part_title": "Kế hoạch của Lý Thường Kiệt",
+  "para": 4,
+  "para_end": true,
+  "text": "Kế hoạch rất rõ ràng: giữ vững phòng tuyến, để quân giặc tự kiệt sức.",
+  "tts": "Kế hoạch rất rõ ràng: giữ vững phòng tuyến, để quân giặc tự kiệt sức.",
+  "words": 15
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Giữa tháng một năm 1077, quân Tống đến bờ bắc sông Như Nguyệt.",
+  "tts": "Giữa tháng một năm một nghìn không trăm bảy mươi bảy, quân Tống đến bờ bắc sông Như Nguyệt.",
+  "words": 13
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ phải dừng lại trước dòng sông rộng và hàng lũy tre dày đặc.",
+  "tts": "Họ phải dừng lại trước dòng sông rộng và hàng lũy tre dày đặc.",
+  "words": 14
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": false,
+  "text": "Quân Tống nhiều lần tìm cách vượt sông, bằng cầu phao và bè lớn.",
+  "tts": "Quân Tống nhiều lần tìm cách vượt sông, bằng cầu phao và bè lớn.",
+  "words": 14
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng lần nào cũng bị đánh bật, cầu phao bị phá, bè lớn bị đẩy lùi.",
+  "tts": "Nhưng lần nào cũng bị đánh bật, cầu phao bị phá, bè lớn bị đẩy lùi.",
+  "words": 16
+ },
+ {
+  "id": 26,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Đường tiếp tế quá dài, khí hậu nóng ẩm, bệnh tật lan ra trong doanh trại.",
+  "tts": "Đường tiếp tế quá dài, khí hậu nóng ẩm, bệnh tật lan ra trong doanh trại.",
+  "words": 16
+ },
+ {
+  "id": 27,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Cuộc giằng co kéo dài nhiều tuần.",
+  "tts": "Cuộc giằng co kéo dài nhiều tuần.",
+  "words": 7
+ },
+ {
+  "id": 28,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Rồi vào một đêm, tương truyền, từ bờ nam vang lên giọng ngâm trầm hùng:",
+  "tts": "Rồi vào một đêm, tương truyền, từ bờ nam vang lên giọng ngâm trầm hùng:",
+  "words": 15
+ },
+ {
+  "id": 29,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 6,
+  "para_end": true,
+  "text": "Nam quốc sơn hà Nam đế cư,",
+  "tts": "Nam quốc sơn hà Nam đế cư,",
+  "words": 7
+ },
+ {
+  "id": 30,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 7,
+  "para_end": true,
+  "text": "Tiệt nhiên định phận tại thiên thư.",
+  "tts": "Tiệt nhiên định phận tại thiên thư.",
+  "words": 7
+ },
+ {
+  "id": 31,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 8,
+  "para_end": true,
+  "text": "Như hà nghịch lỗ lai xâm phạm,",
+  "tts": "Như hà nghịch lỗ lai xâm phạm,",
+  "words": 7
+ },
+ {
+  "id": 32,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 9,
+  "para_end": true,
+  "text": "Nhữ đẳng hành khan thủ bại hư.",
+  "tts": "Nhữ đẳng hành khan thủ bại hư.",
+  "words": 7
+ },
+ {
+  "id": 33,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 10,
+  "para_end": true,
+  "text": "Tiếng thơ làm quân ta phấn chấn, quân Tống hoang mang.",
+  "tts": "Tiếng thơ làm quân ta phấn chấn, quân Tống hoang mang.",
+  "words": 11
+ },
+ {
+  "id": 34,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 11,
+  "para_end": true,
+  "text": "Nắm đúng thời cơ, Lý Thường Kiệt tung quân vượt sông phản công vào các doanh trại Tống.",
+  "tts": "Nắm đúng thời cơ, Lý Thường Kiệt tung quân vượt sông phản công vào các doanh trại Tống.",
+  "words": 18
+ },
+ {
+  "id": 35,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 12,
+  "para_end": true,
+  "text": "Quân Tống thiệt hại nặng nề, đành chuyển sang thế phòng thủ.",
+  "tts": "Quân Tống thiệt hại nặng nề, đành chuyển sang thế phòng thủ.",
+  "words": 12
+ },
+ {
+  "id": 36,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Nhưng Lý Thường Kiệt không truy kích đến cùng.",
+  "tts": "Nhưng Lý Thường Kiệt không truy kích đến cùng.",
+  "words": 9
+ },
+ {
+  "id": 37,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông chủ động giảng hòa, để chấm dứt chiến tranh và bảo toàn lực lượng.",
+  "tts": "Ông chủ động giảng hòa, để chấm dứt chiến tranh và bảo toàn lực lượng.",
+  "words": 15
+ },
+ {
+  "id": 38,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": false,
+  "text": "Quách Quỳ đồng ý rút quân về nước.",
+  "tts": "Quách Quỳ đồng ý rút quân về nước.",
+  "words": 8
+ },
+ {
+  "id": 39,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Cuộc xâm lược lần này của nhà Tống đã thất bại.",
+  "tts": "Cuộc xâm lược lần này của nhà Tống đã thất bại.",
+  "words": 11
+ },
+ {
+  "id": 40,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Bài thơ Nam quốc sơn hà thường được xem là bản tuyên ngôn độc lập đầu tiên của dân tộc.",
+  "tts": "Bài thơ Nam quốc sơn hà thường được xem là bản tuyên ngôn độc lập đầu tiên của dân tộc.",
+  "words": 20
+ },
+ {
+  "id": 41,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Vừa đánh vừa đàm, biết tiến và biết dừng, đó là tầm nhìn của Lý Thường Kiệt.",
+  "tts": "Vừa đánh vừa đàm, biết tiến và biết dừng, đó là tầm nhìn của Lý Thường Kiệt.",
+  "words": 17
+ },
+ {
+  "id": 42,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 5,
+  "para_end": true,
+  "text": "Sông Như Nguyệt năm 1077, nơi sông núi nước Nam được khẳng định.",
+  "tts": "Sông Như Nguyệt năm một nghìn không trăm bảy mươi bảy, nơi sông núi nước Nam được khẳng định.",
+  "words": 13
+ }
+]

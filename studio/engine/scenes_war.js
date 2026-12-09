@@ -140,8 +140,8 @@ export const SCENES_WAR = {
     s += `<rect y="540" width="1080" height="460" fill="#0e2230"/>` + waves(548, t, { col: '#173a4d', amp: 6, h: 60 });
     for (let i = 0; i < 14; i++) s += stake(60 + i * 76, 700 + (i % 3) * 14, 150 + (i % 4) * 14, 0.9, { lean: (i % 5 - 2) * 2.5, op: 0.8 });
     s += waves(700, t, { col: 'rgba(20,70,96,.8)', amp: 8, h: 400, ph: 1 });
-    for (let i = 0; i < 3; i++) s += yuanShip({ x: 180 + i * 360, y: 560, s: 0.32, t, flag: false, op: 0.7 });
-    s += `<g transform="translate(540 250) scale(${0.7 + 0.3 * clamp(k)})" opacity="${clamp(k)}">${TX(0, -60, p.kicker || '', { size: 36, fill: H.gold, sw: 10, ls: 6 })}${TX(0, 70, p.big || '', { size: 130, fill: H.gold, sw: 20 })}${TX(0, 190, p.year || '', { size: 150, fill: H.red, sw: 22 })}</g>`;
+    if (p.ships !== false) for (let i = 0; i < 3; i++) s += yuanShip({ x: 180 + i * 360, y: 560, s: 0.32, t, flag: false, op: 0.7 });
+    s += `<g transform="translate(540 250) scale(${0.7 + 0.3 * clamp(k)})" opacity="${clamp(k)}">${TX(0, -60, p.kicker || '', { size: 36, fill: H.gold, sw: 10, ls: 6 })}${TX(0, 70, p.big || '', { size: 130, fill: H.gold, sw: 20 })}${TX(0, 222, p.year || '', { size: 150, fill: H.red, sw: 22 })}</g>`;
     if (p.sub && c.at(p.subAt ?? 0) >= 0) { const k2 = pop(c.at(p.subAt ?? 0), 0.6); s += `<g opacity="${clamp(k2)}">${R(60, 760, 960, 170, 26, 'rgba(10,8,20,.78)', { stroke: H.gold, sw: 4 })}${P(540, 830, p.sub, { size: 44, fill: C.ivory, stroke: ink, sw: 9, max: 24, lh: 1.15 })}</g>`; }
     return s + vign(0.55);
   },
@@ -153,7 +153,7 @@ export const SCENES_WAR = {
     s += `<rect y="640" width="1080" height="360" fill="#5a4330"/><path d="M0 640 H1080" stroke="${ink}" stroke-width="5"/>`;
     for (let i = 0; i < 10; i++) s += `<ellipse cx="${(i * 130 + t * 30) % 1200 - 60}" cy="${660 + (i % 3) * 14}" rx="120" ry="26" fill="#cfa77a" opacity="${0.16 * (1 - cf)}"/>`;
     s += `<g opacity="${1 - cf}">`;
-    for (let r = 0; r < 3; r++) for (let i = 0; i < 9; i++) { const x = ((i * 135 + t * (60 + r * 12) + r * 40) % 1300) - 120, y = 760 + r * 100, sc = 1.05 + r * 0.2; s += soldier({ x, y, s: sc, side: 'y', t, walk: 1, weapon: i % 3 ? 'spear' : 'sword', seed: i + r * 3 }); if (i % 4 === 0) s += flag(x + 40 * sc, y - 90 * sc, t + i, { w: 90, h: 56, col: H.yuan, text: '元', ts: 26, pole: 150 }); }
+    for (let r = 0; r < 3; r++) for (let i = 0; i < 9; i++) { const x = ((i * 135 + t * (60 + r * 12) + r * 40) % 1300) - 120, y = 760 + r * 100, sc = 1.05 + r * 0.2; s += soldier({ x, y, s: sc, side: p.side || 'y', t, walk: 1, weapon: i % 3 ? 'spear' : 'sword', seed: i + r * 3 }); if (i % 4 === 0) s += flag(x + 40 * sc, y - 90 * sc, t + i, { w: 90, h: 56, col: p.side === 'h' ? '#8a1f26' : H.yuan, text: p.side === 'h' ? '宋' : '元', ts: 26, pole: 150 }); }
     s += '</g>';
     if (cf > 0) {
       const k = cf;
@@ -340,7 +340,7 @@ export const SCENES_WAR = {
     let s = sky('skd', '#2d2250', '#f2a35e', 0, 600) + `<circle cx="540" cy="560" r="${190 + Math.sin(t) * 6}" fill="#ffe3a0" opacity=".9"/>` + hills(580, '#241a2c', 50, 6) + hills(640, '#17141f', 30, 2);
     s += `<rect y="650" width="1080" height="350" fill="#102a3a"/>` + waves(658, t, { col: '#1b4660', amp: 5, h: 60 });
     s += `<rect x="400" y="660" width="280" height="340" fill="#ffe3a0" opacity=".28"/>`;
-    for (let i = 0; i < 4; i++) s += yuanShip({ x: 140 + i * 280 - ((t * 10) % 40), y: 700 + (i % 2) * 20, s: 0.34, t, flag: false, op: 0.55, style: p.fleet === 'han' ? STYLE_HAN : null });
+    if (p.fleet !== 'none') for (let i = 0; i < 4; i++) s += yuanShip({ x: 140 + i * 280 - ((t * 10) % 40), y: 700 + (i % 2) * 20, s: 0.34, t, flag: false, op: 0.55, style: p.fleet === 'han' ? STYLE_HAN : null });
     for (let i = 0; i < 3; i++) s += `<rect y="${620 + i * 80 + Math.sin(t * 0.4 + i) * 10}" width="1080" height="46" fill="#e8dde0" opacity="${0.12 - i * 0.025}"/>`;
     s += `<g transform="translate(540 330) scale(${0.6 + 0.4 * clamp(k)})" opacity="${clamp(k)}">${TX(0, -150, p.kicker || 'SÁNG SỚM', { size: 44, fill: H.gold, sw: 11, ls: 8 })}${TX(0, 0, p.date || '9.4.1288', { size: 190, fill: C.ivory, sw: 26 })}</g>`;
     if (p.lunar) { const k2 = pop(c.at(p.lunarAt ?? 0) - 0.5, 0.5); s += `<g opacity="${clamp(k2)}">${R(250, 420, 580, 66, 33, 'rgba(10,8,20,.7)', { stroke: H.gold, sw: 3 })}${TX(540, 466, p.lunar, { size: 34, fill: H.gold, sw: 8 })}</g>`; }
@@ -456,6 +456,84 @@ export const SCENES_WAR = {
     s += `<g opacity="${clamp(k)}">${R(50, 770, 980, 210, 30, 'rgba(10,8,20,.85)', { stroke: H.gold, sw: 6 })}${TX(540, 850, p.l1 || '', { size: 78, fill: H.gold, sw: 14 })}${TX(540, 930, p.l2 || '', { size: 46, fill: C.ivory, sw: 10 })}</g>`;
     return s + vign(0.5);
   },
+  // ---------- Như Nguyệt 1077: cross-section of the river line (north bank = Song camp, south bank = Lý rampart) ----------
+  nnline(c, p) {
+    const t = c.t, f = keyed(c, p.ph, 0), nk = keyed(c, p.night, 0);
+    const WL = 700;                                   // waterline
+    let s = sky('sknn', '#3b4a6c', '#e1a77c', 0, 620) + `<g opacity="${nk}">${sky('sknn2', '#05061a', '#1b1c40', 0, 620)}`;
+    for (let i = 0; i < 40; i++) s += `<circle cx="${(i * 197) % 1080}" cy="${(i * 83) % 420}" r="${1 + (i % 3) * 0.7}" fill="#fff" opacity="${0.4 + 0.5 * Math.abs(Math.sin(t * 1.5 + i))}"/>`;
+    s += `<circle cx="860" cy="170" r="70" fill="#f3ecc8"/><circle cx="860" cy="170" r="110" fill="#f3ecc8" opacity=".12"/></g>`;
+    s += cloud(220 + Math.sin(t * 0.2) * 20, 150, 1.1, '#3a3050', 0.7) + cloud(760 + Math.sin(t * 0.15) * 20, 230, 0.9, '#3a3050', 0.6);
+    s += hills(560, '#2b3a46', 70, 2) + hills(590, '#223020', 45, 5);
+    // water body + hidden stakes + translucent top layer
+    s += `<rect x="320" y="${WL}" width="470" height="310" fill="#173a52"/>`;
+    const spk = fade(c.at(p.spikesAt ?? 99) + 0.01, 0.6) || (p.spikes ? 1 : 0);
+    for (let i = 0; i < 8; i++) s += stake(410 + i * 34, 905, 195, 0.8, { op: 0.9 });
+    s += `<rect x="320" y="${WL}" width="470" height="310" fill="#2a6a8c" opacity="${0.5 - 0.3 * spk}"/>` + waves(WL, t, { col: 'rgba(120,190,220,.45)', amp: 5, len: 90, h: 22, x0: 320, x1: 790 });
+    if (spk > 0) s += `<g opacity="${spk}">${TX(545, 936, 'BÃI CHÔNG NGẦM', { size: 30, fill: H.gold, sw: 8 })}</g>`;
+    // banks
+    s += `<path d="M-20 1010 V600 H290 Q340 612 362 700 Q382 780 400 930 V1010Z" fill="#6b4c32" stroke="${ink}" stroke-width="6"/><path d="M-20 600 H290 Q340 612 360 692 L-20 692Z" fill="#587a40" opacity=".9"/><path d="M-20 600 H290 Q340 612 362 700" fill="none" stroke="${ink}" stroke-width="7"/>`;
+    s += `<path d="M1100 1010 V600 H800 Q750 612 728 700 Q708 780 690 930 V1010Z" fill="#6b4c32" stroke="${ink}" stroke-width="6"/><path d="M1100 600 H800 Q750 612 730 692 L1100 692Z" fill="#587a40" opacity=".9"/><path d="M1100 600 H800 Q750 612 728 700" fill="none" stroke="${ink}" stroke-width="7"/>`;
+    // south bank (Lý): palisade of bamboo stakes in two rows + soldiers + flag
+    const wk = fade(c.at(p.wallAt ?? 0) + 0.01, 0.8);
+    for (let i = 0; i < 9; i++) s += stake(815 + i * 29, 606 - (i % 2) * 6, (96 + (i % 3) * 10) * clamp(wk), 0.85, { lean: -3 });
+    for (let i = 0; i < 6; i++) { const aim = (f > 2 && f < 3.3) ? 1 : 0; s += soldier({ x: 850 + i * 38, y: 598 + (i % 2) * 6, s: 0.78, side: 'v', t, flip: true, weapon: aim ? 'bow' : 'spear', seed: i, raise: aim }); }
+    s += flag(960, 596 - 76 - 24, t, { w: 100, h: 66, col: H.red, text: 'LÝ', pole: 250, ts: 34 });
+    // north bank (Song): tents, flag, soldiers
+    const fled = clamp((f - 6.2) / 1.0);
+    const burn = clamp((f - 6.4) / 0.6);
+    for (const [x, sc] of [[60, 1.1], [185, 0.95]]) s += `<g transform="translate(${x} 600) scale(${sc})"><path d="M-62 0 L0 -92 L62 0Z" fill="#b2433a" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/><path d="M-14 0 L0 -44 L14 0Z" fill="#3a1a18" stroke="${ink}" stroke-width="3"/></g>` + (burn > 0 ? flame(x, 560, 0.9 * burn, t, x) : '');
+    s += flag(262, 600 - 76 - 24, t, { w: 100, h: 66, col: '#8a1f26', text: '宋', pole: 220, ts: 42, op: 1 - fled });
+    for (let i = 0; i < 5; i++) { const x = 95 + i * 36 - fled * 330 - (i % 2) * fled * 60; if (x > -40) s += soldier({ x, y: 600 + (i % 2) * 6, s: 0.78, side: 'h', t, walk: fled > 0 ? 1 : 0, seed: i + 7, op: 1 - clamp((f - 7.6) / 0.6) }); }
+    // catapult on the north bank (stalemate phase)
+    if (f > 3.6 && f < 6.3) { const k = 1 - clamp((f - 5.9) / 0.4), arm = -40 + Math.max(0, Math.sin(t * 3.4)) * 90; s += `<g opacity="${k}" transform="translate(235 600)"><rect x="-34" y="-16" width="68" height="16" fill="${H.wood}" stroke="${ink}" stroke-width="4"/><circle cx="-22" cy="2" r="9" fill="${H.wood2}" stroke="${ink}" stroke-width="3"/><circle cx="22" cy="2" r="9" fill="${H.wood2}" stroke="${ink}" stroke-width="3"/><g transform="translate(0 -16) rotate(${arm})"><path d="M0 0 L58 -6" stroke="${ink}" stroke-width="12" stroke-linecap="round"/><path d="M0 0 L58 -6" stroke="${H.wood}" stroke-width="7" stroke-linecap="round"/><circle cx="62" cy="-6" r="8" fill="#8a8f98" stroke="${ink}" stroke-width="3"/></g></g>`; }
+    // stones flying north -> south, lost in the rampart
+    if (f > 3.8 && f < 6.0) for (let i = 0; i < 3; i++) { const u = ((t * 0.6 + i / 3) % 1), x = 270 + u * 520, y = 560 - Math.sin(u * Math.PI) * 190 + u * 30; s += `<circle cx="${x}" cy="${y}" r="9" fill="#8a8f98" stroke="${ink}" stroke-width="3"/>`; if (u > 0.9) s += `<circle cx="${x}" cy="${y}" r="${(u - 0.9) * 200}" fill="none" stroke="#e8dcc0" stroke-width="3" opacity="${1 - (u - 0.9) * 8}"/>`; }
+    // raft: built on the bank, then it crosses, then it sinks on the hidden stakes
+    if (f >= 1) {
+      let cx, cy, tilt = 0, op = 1, sc = 1;
+      if (f < 2) { cx = 335; cy = 692; sc = clamp(f - 1) * 0.9 + 0.1; } else if (f < 2.9) { cx = lerp(380, 565, eio((f - 2) / 0.9)); cy = WL + 4 + Math.sin(t * 5) * 3; } else { const k = f - 2.9; cx = 565 + k * 6; cy = WL + 4 + k * 200; tilt = k * 38; op = 1 - clamp((k - 0.6) / 0.5); }
+      if (op > 0) {
+        s += `<g transform="translate(${cx} ${cy}) rotate(${tilt}) scale(${sc})" opacity="${op}"><path d="M-84 0 H84" stroke="${ink}" stroke-width="22" stroke-linecap="round"/><path d="M-84 0 H84" stroke="${H.wood}" stroke-width="14" stroke-linecap="round"/>`;
+        for (let i = 0; i < 4; i++) s += soldier({ x: -54 + i * 36, y: -6, s: 0.62, side: 'h', t, seed: i + 20, walk: 0.4 });
+        s += `</g>`;
+      }
+      if (f > 2.9 && f < 3.8) for (let i = 0; i < 6; i++) { const u = clamp((f - 2.9 + i * 0.05) / 0.8), a = i * 1.05; s += `<circle cx="${cx + Math.cos(a) * 60 * u}" cy="${WL - Math.sin(u * Math.PI) * 70 - Math.abs(Math.sin(a)) * 30}" r="${6 - u * 3}" fill="#dff2fb" stroke="${ink}" stroke-width="2.5" opacity="${1 - u}"/>`; }
+      // arrow volleys
+      if (f > 2.0 && f < 3.3) for (let i = 0; i < 9; i++) { const u = (t * 1.4 + i / 9) % 1, x0 = 840 + (i % 3) * 40, y0 = 560, tx = cx, ty = WL - 10, x = lerp(x0, tx, u), y = lerp(y0, ty, u) - Math.sin(u * Math.PI) * 120, ang = Math.atan2(lerp(y0, ty, u + 0.02) - Math.sin((u + 0.02) * Math.PI) * 120 - y, lerp(x0, tx, u + 0.02) - x) * 57.3; s += `<g transform="translate(${x} ${y}) rotate(${ang})"><path d="M-18 0 H12" stroke="${ink}" stroke-width="5"/><path d="M12 0 l-5 -4 v8Z" fill="${H.steel}" stroke="${ink}" stroke-width="2"/></g>`; }
+    }
+    // Lý boats + soldiers crossing for the counter-attack (night)
+    if (f > 6 && f < 8.2) {
+      const u = eio(clamp((f - 6) / 1.3)), bx = lerp(720, 400, u);
+      for (let i = 0; i < 3; i++) s += vietBoat({ x: bx + i * 90, y: WL + 6 + i * 4, s: 0.4, t: t + i, flip: false, fire: 0.1 });
+      const ru = clamp((f - 7.1) / 0.8); if (ru > 0) for (let i = 0; i < 4; i++) s += soldier({ x: lerp(360, 150, ru) - i * 40, y: 600 + (i % 2) * 6, s: 0.78, side: 'v', t, walk: 1, flip: false, weapon: 'sword', seed: i + 40, op: clamp(ru * 3) });
+    }
+    if (burn > 0) s += smoke(150, 540, t, 5, 1.0 * burn) + smoke(300, 540, t + 1.3, 4, 0.8 * burn);
+    // night tint over everything except flames drawn above
+    s += `<rect width="1080" height="1000" fill="#05061a" opacity="${0.4 * nk}"/>`;
+    if (burn > 0) { s += `<defs><radialGradient id="fg"><stop offset="0" stop-color="#ff9a4a" stop-opacity=".55"/><stop offset="1" stop-color="#ff9a4a" stop-opacity="0"/></radialGradient></defs><circle cx="150" cy="570" r="${300 * burn}" fill="url(#fg)" opacity="${burn}"/>`; }
+    return s + vign(0.45) + labels(c, p);
+  },
+
+  // ---------- the poem "Nam quốc sơn hà" read at night on the river ----------
+  poem(c, p) {
+    const t = c.t;
+    let s = sky('skpo', '#05061a', '#222148', 0, 1000);
+    for (let i = 0; i < 60; i++) s += `<circle cx="${(i * 211) % 1080}" cy="${(i * 97) % 560}" r="${1 + (i % 3) * 0.7}" fill="#fff" opacity="${0.35 + 0.5 * Math.abs(Math.sin(t * 1.2 + i))}"/>`;
+    s += `<circle cx="880" cy="150" r="64" fill="#f3ecc8"/><circle cx="880" cy="150" r="120" fill="#f3ecc8" opacity=".1"/>` + hills(640, '#0d1022', 60, 3);
+    s += `<rect y="760" width="1080" height="240" fill="#0d1d33"/>` + waves(766, t, { col: '#152b4a', amp: 5, h: 240 });
+    for (let i = 0; i < 7; i++) { const x = 90 + i * 150; s += `<path d="M${x} 766 q4 40 0 120" stroke="#ffb35a" stroke-width="10" opacity=".18" stroke-linecap="round"/>`; }
+    // silhouettes of the Lý line on the south bank with torches
+    s += `<path d="M0 760 Q540 740 1080 760 V800 H0Z" fill="#070914"/>`;
+    for (let i = 0; i < 9; i++) { const x = 60 + i * 120; s += `<g transform="translate(${x} 752)"><path d="M-14 0 Q-14 -40 0 -44 Q14 -40 14 0Z" fill="#070914"/><circle cy="-52" r="10" fill="#070914"/><path d="M20 0 L26 -90" stroke="#070914" stroke-width="5"/>${i % 2 ? flame(-30, -30, 0.4, t, i) : ''}</g>`; }
+    // scroll
+    const k = pop(c.at(0), 0.7), lines = p.lines || [];
+    s += `<g transform="translate(540 430) scale(${0.7 + 0.3 * clamp(k)})" opacity="${clamp(k)}"><rect x="-440" y="-250" width="880" height="500" rx="18" fill="#e8d4a0" stroke="${ink}" stroke-width="7"/><rect x="-420" y="-230" width="840" height="460" rx="10" fill="none" stroke="#a8843c" stroke-width="3"/><rect x="-462" y="-264" width="40" height="528" rx="16" fill="#8a3a2a" stroke="${ink}" stroke-width="6"/><rect x="422" y="-264" width="40" height="528" rx="16" fill="#8a3a2a" stroke="${ink}" stroke-width="6"/>${T(0, -168, 'NAM QUỐC SƠN HÀ', { size: 38, fill: '#8a3a2a', weight: 900, ls: 4 })}`;
+    lines.forEach((l, i) => { const a = c.at(l.at) - (l.dl || 0); if (a < 0) return; const kk = clamp(a / 0.6), glow = clamp(1 - a / 2.4); s += `<g opacity="${kk}" transform="translate(0 ${(1 - kk) * 18})">${glow > 0 ? `<rect x="-400" y="${-110 + i * 84}" width="800" height="64" rx="12" fill="#ffd36a" opacity="${0.35 * glow}"/>` : ''}${T(0, -62 + i * 84, l.text, { size: 40, fill: '#2d1608', weight: 900 })}</g>`; });
+    s += `</g>`;
+    return s + vign(0.55) + labels(c, p);
+  },
+
   // ---------- channel brand: full-frame 1080 x 1920 (BRAND.bare = no HUD / captions / hosts); uses the channel art in studio/assets/brand ----------
   histintro(c, p) {
     const t = c.lt, k = pop(t - 0.45, 0.8), zoom = 1 + 0.05 * clamp(t / 6);
