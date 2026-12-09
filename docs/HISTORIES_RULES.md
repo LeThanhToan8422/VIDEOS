@@ -14,7 +14,26 @@ Kênh: **Một Phút Sử Việt** · loạt "Các trận đánh lịch sử Vi�
 | 05 | Chương Dương – Hàm Tử (kháng chiến Nguyên Mông lần 2) | 1285 | Trần Quang Khải `quangkhai` · Toa Đô `toado` | `episodes/cdht1285/` | `output/cdht1285/chuong_duong_ham_tu_1285.mp4` | 2:05 | xong, đã push |
 
 Lưu ý tránh trùng: hai trận trên đều là Bạch Đằng nhưng khác năm/phe — **không** làm "Bạch Đằng" lần thứ ba (981 Lê Hoàn là trận khác, nếu muốn làm phải xác nhận với người dùng). Chương Dương/Hàm Tử (1285) thuộc cuộc kháng chiến Nguyên Mông nhưng là trận riêng, chưa làm.
-Gợi ý trận tiếp (CHƯA làm, mọi dữ kiện phải kiểm tra lại): Rạch Gầm – Xoài Mút 1785, Ngọc Hồi – Đống Đa 1789, khởi nghĩa Hai Bà Trưng 40–43.
+## 1b. LỘ TRÌNH SERIES "Các trận đánh lịch sử Việt Nam" (làm theo THỨ TỰ này)
+
+Khi người dùng nói "làm tập tiếp" thì lấy **dòng đầu tiên chưa làm** trong bảng. Mỗi trận vẫn phải qua quy trình ở mục 2 (kiểm chứng ≥2 nguồn uy tín, không bịa số liệu); năm/tên ở đây chỉ là gợi ý **phải kiểm tra lại** khi làm. Làm xong thì chuyển dòng sang bảng mục 1 và đánh dấu ✅ ở đây.
+
+Thứ tự theo "mùa": mùa 1 (tập 01–05) đã xong (Nguyên Mông, Tống, Nam Hán, Minh). Mùa 2 đi từ thời Bắc thuộc đến Lý, Trần; mùa 3 từ Hồ, Lê đến Tây Sơn; mùa 4 là thời cận–hiện đại.
+
+| Tập | Trận | Năm | Hai phe (người dẫn gợi ý) | Ghi chú / điểm cần kiểm chứng kỹ |
+|-----|------|-----|---------------------------|----------------------------------|
+| 06 | Khởi nghĩa Hai Bà Trưng (Mê Linh – Lãng Bạc) | 40–43 | Trưng Trắc · Mã Viện | Năm khởi nghĩa 40 và thất bại 43 (sử cũ vs. sử hiện đại); nơi cuối cùng (Cấm Khê / Lãng Bạc) và cái chết của hai Bà còn tranh cãi → "tương truyền". Cần hình ảnh nữ tướng mới (cast), voi trận. |
+| 07 | Lê Hoàn đại phá quân Tống (Bạch Đằng – Chi Lăng) | 981 | Lê Hoàn · Hầu Nhân Bảo | Chi tiết hai trận (Bạch Đằng 981, Chi Lăng 981) nguồn lệch nhau; trùng địa danh với tập 02/04 → phải nhấn "khác năm, khác phe, khác tướng"; hỏi người dùng nếu muốn đổi tên. |
+| 08 | Lý Thường Kiệt tiến công Ung Châu (đánh trước chặn giặc) | 1075–1076 | Lý Thường Kiệt · Tô Giám | Tiền đề của tập 03; tránh lặp lại nội dung (tập 03 đã nói ngắn gọn). Ngày tháng: đối chiếu lịch âm/dương. |
+| 09 | Đông Bộ Đầu (kháng chiến Nguyên Mông lần 1) | 1258 | Trần Thái Tông · Ngột Lương Hợp Thai | Ngày 29/1/1258 hay lịch âm; quân số bỏ; "đầu thần chưa rơi xuống đất" là lời Trần Thủ Độ — chỉ đơn nguồn trước, kiểm tra. |
+| 10 | Bô Cô (Hậu Trần) | 1408 | Trần Quý Khoáng · Trương Phụ | Chọn trận có đủ nguồn; người dẫn: Trần Quý Khoáng (Trùng Quang) / Giản Định Đế (khác nhau theo trận). Phải phân biệt hai trận Bô Cô – Đông Bộ Đầu cùng thời kỳ. |
+| 11 | Tốt Động – Chúc Động (khởi nghĩa Lam Sơn) | 1426 | Lê Lợi · Vương Thông | Tiền đề của tập 04; ngày/tháng (cuối 1426) lệch giữa nguồn → chỉ nói "cuối năm". |
+| 12 | Rạch Gầm – Xoài Mút | 1785 | Nguyễn Huệ · Xiêm | Năm 1785; số quân Xiêm bỏ; tránh nói quá về "5 vạn". |
+| 13 | Ngọc Hồi – Đống Đa | 1789 | Quang Trung (Nguyễn Huệ) · Tôn Sĩ Nghị | Ngày giáp Tết Kỷ Dậu (âm lịch) → đối chiếu dương lịch; lời hiệu triệu và lời Hoàng Lê nhất thống chí là nguồn thứ cấp. |
+| 14 | Trận Cầu Giấy (Hà Nội) | 1873 | Nguyễn Tri Phương / Hoàng Tá Viêm · Francis Garnier | Ngày 21/12/1873; nguồn tiếng Pháp và tiếng Việt cần đối chiếu. |
+| 15 | Điện Biên Phủ | 1954 | Võ Nguyên Giáp · Christian de Castries | Nhiều giai đoạn (13/3–7/5/1954); chỉ nêu mốc chắc chắn; số liệu quân bỏ; trận lớn → có thể cần video nhịp nhiều hơn (nhưng vẫn < 3 phút). |
+
+Ứng viên dự phòng (đưa vào bảng khi người dùng muốn): Bà Triệu (248), Lý Nam Đế – Triệu Quang Phục (thế kỷ 6), Phùng Hưng (791), Dương Đình Nghệ – giành quyền tự chủ (931), Vạn Kiếp (1285–1288) — **không** trùng nội dung tập 01/05, Đông Bộ Đầu → đã có tập 09.
 
 ## 2. Các bước (theo thứ tự)
 
