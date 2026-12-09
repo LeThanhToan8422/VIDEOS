@@ -50,7 +50,7 @@ export const PLAN = [
   S(28, 32, 'river', {
     sky: 'dawn', lv: [{ at: 28, v: 0 }], ph: [{ at: 28, v: 5.4, to: 6.6 }, { at: 29, v: 6.6, to: 7.6 }, { at: 30, v: 7.6, to: 8.4 }, { at: 31, v: 8.4, to: 9.2 }, { at: 32, v: 9.2, to: 10 }],
     labels: [{ at: 28, text: 'THỦY BỘ ĐẠI VIỆT ĐỒNG LOẠT TIẾN CÔNG!', y: 92, size: 42, max: 26, fill: G_ }, { at: 29, text: 'TIẾNG TRỐNG TRẬN VANG DẬY', y: 92, size: 46, max: 24, fill: G_ }, { at: 30, text: 'LỬA CHÁY TRÊN SÔNG', y: 92, size: 54, max: 20, fill: R_ }, { at: 31, text: 'KHÔNG THỂ XOAY XỞ', y: 92, size: 52, max: 20 }, { at: 32, text: 'THỦY QUÂN XÂM LƯỢC TAN VỠ!', y: 92, size: 48, max: 22, fill: G_ }],
-  }, { mood: 'crash', cam: { z: [1.08, 1.16], shake: 5 } }),
+  }, { mood: 'crash', cam: { z: [1.06, 1.2], shake: 7, pulse: { every: 0.38, amp: 0.045, from: 4.95 } } }),
 
   // ===== PHẦN 5 · Kết thúc =====
   S(33, 34, 'result', { capAt: 33, shipsAt: 34 }, { mood: 'lose' }),

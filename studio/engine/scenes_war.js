@@ -261,37 +261,69 @@ export const SCENES_WAR = {
     // trees + far-bank figures
     for (let i = 0; i < 9; i++) s += tree(50 + i * 125 + (i % 2) * 30, 424, 0.35 + (i % 3) * 0.06, i % 2 ? 'palm' : 'bamboo');
     const ast = clamp((ph - 5.2) / 1.0);
-    if (ast > 0) for (let i = 0; i < 12; i++) { const k = clamp(ast * 1.4 - i * 0.05); if (k > 0) s += soldier({ x: 80 + i * 86 + (i % 2) * 20, y: 430, s: 0.62, side: 'v', t, weapon: i % 3 ? 'spear' : 'bow', raise: Math.sin(t * 5 + i) * 0.5 + 0.5, op: k }); }
-    if (ast > 0) s += drum(980, 392, 0.5, Math.max(0, Math.sin(t * 7)));
+    if (ast > 0) for (let i = 0; i < 26; i++) { const k = clamp(ast * 1.6 - i * 0.03); if (k > 0) s += soldier({ x: 40 + i * 41 + (i % 2) * 12 + Math.sin(t * 4 + i) * 5, y: 432 + (i % 3) * 7, s: 0.74, side: 'v', t, walk: 1.4, weapon: i % 3 ? 'spear' : 'bow', raise: Math.sin(t * 6 + i) * 0.5 + 0.5, op: k }); }
+    if (ast > 0) s += drum(980, 392, 0.55, Math.max(0, Math.sin(t * 16.5)));
     // water body + bed
     s += `<rect y="${Wy}" width="1080" height="${1000 - Wy}" fill="#0f3347"/>`;
     s += `<rect y="800" width="1080" height="200" fill="${H.mud}"/><path d="M0 800 Q270 784 540 802 T1080 790" fill="none" stroke="${ink}" stroke-width="5"/>`;
     // ships (stop positions over the stakes)
     const ids = p.ships || [0, 1, 2], stop = [250, 580, 910], fire0 = [0, 1, 2].map(i => clamp((ph - 7.0 - i * 0.55) / 1.1));
-    const shipSvg = [], stuckInfo = [];
+    const shipSvg = [], stuckInfo = [], poses = [];
+    const rage = clamp((ph - 5.4) / 1.2);
     for (const i of ids) {
       const a0 = 0.15 + i * 0.35, x0 = -280 - i * 120, x = lerp(x0, stop[i], eio(prog(ph, a0, a0 + 2.3 - i * 0.2)));
       const wTop = Wy - 8, rest = 478 + i * 2, y = Math.min(wTop + Math.sin(t * 1.6 + i) * (wTop < rest ? 4 : 0), rest), stuck = clamp((wTop - rest) / 120);
       const tl = [-9, 6, -13][i] * eo3(stuck) + (stuck > 0 ? 0 : Math.sin(t * 1.4 + i) * 1.2) + eio(prog(ph, 7.6, 10)) * [-6, 8, -9][i];
-      shipSvg.push(yuanShip({ x, y, s: 0.8, t, seed: i, fire: fire0[i], burn: fire0[i] * 0.7, tilt: tl }));
-      stuckInfo.push(stuck);
+      const jit = (stuck > 0.2 ? Math.sin(t * 23 + i * 2) * 2.2 * clamp((ph - 4.2) / 1.2) : 0) + Math.sin(t * 31 + i * 5) * 4.5 * rage, jy = Math.cos(t * 27 + i) * 3 * rage;
+      shipSvg.push(yuanShip({ x: x + jit, y: y + jy, s: 0.8, t, seed: i, fire: fire0[i], burn: fire0[i] * 0.7, tilt: tl + Math.sin(t * 9 + i) * 1.6 * rage }));
+      stuckInfo.push(stuck); poses.push({ x: x + jit, y: y + jy, tl, i });
     }
     // stakes (drawn over the ships' hulls so tips pierce them) -- visible through the water overlay
     const xs = Array.from({ length: 12 }, (_, i) => 80 + i * 88);
     const stakesSvg = xs.map((x, i) => stake(x, 806, 286, 0.9, { lean: ((i * 7) % 5 - 2) * 2 })).join('');
-    s += shipSvg.join('') + stakesSvg;
+    let deck = '';
+    if (ph > 2.4) for (const q of poses) for (let j = 0; j < 4; j++) {
+      const dx = -95 + j * 62, pan = clamp((ph - 5.2) / 0.7), fall = clamp((ph - 8.0 - j * 0.3 - q.i * 0.25) / 0.9), a = q.tl * Math.PI / 180;
+      const x = q.x + dx * Math.cos(a) + Math.sin(t * 6 + j + q.i) * 16 * pan + fall * (j % 2 ? 80 : -80), y = q.y - 40 + dx * Math.sin(a) - Math.abs(Math.sin(t * 9 + j)) * 14 * pan + fall * fall * 300;
+      deck += soldier({ x, y, s: 0.78, side: 'y', t, walk: 1.2 * pan, weapon: j % 2 ? 'sword' : 'spear', raise: pan, seed: j + q.i * 4, op: 1 - fall * 0.85, flip: j % 2 === 0 });
+    }
+    let debris = '';
+    if (ph > 5.6) for (let i = 0; i < 18; i++) { const q = poses[i % poses.length] || { x: 540, y: 480 }, k = ((t * 1.1 + i * 0.173) % 1), x = q.x - 140 + ((i * 53) % 280) + (i % 2 ? 1 : -1) * k * 90, y = q.y + 10 - Math.sin(k * Math.PI) * 130 + k * k * 160; debris += `<g transform="translate(${x} ${y}) rotate(${k * 540 + i * 30})" opacity="${rage * (1 - k * 0.5)}"><rect x="-17" y="-4" width="34" height="8" fill="${H.wood}" stroke="${ink}" stroke-width="3"/></g>`; }
+    s += shipSvg.join('') + deck + debris + stakesSvg;
     // Viet light boats (lure, then assault)
     const vb = [];
     const lure = prog(ph, 1.0, 3.0); if (ph > 1.0 && ph < 3.4) vb.push({ x: lerp(1300, 760, eio(prog(ph, 1, 2.2))) + (ph > 2.3 ? lerp(0, 600, eio(prog(ph, 2.3, 3.2))) : 0), flip: ph < 2.3 });
     if (ph > 1.0 && ph < 3.4) vb.push({ x: lerp(1500, 980, eio(prog(ph, 1.2, 2.3))) + (ph > 2.4 ? lerp(0, 600, eio(prog(ph, 2.4, 3.3))) : 0), flip: ph < 2.4 });
     for (const v of vb) s += vietBoat({ x: v.x, y: Wy - 4 + Math.sin(t * 2 + v.x) * 3, s: 0.6, flip: v.flip, t, row: 1, seed: 3 });
-    if (ph > 5.6) for (let i = 0; i < 3; i++) { const sp = prog(ph, 5.6 + i * 0.3, 7.4 + i * 0.3); if (sp < 1) s += vietBoat({ x: lerp(1350, [330, 640, 920][i], eio(sp)), y: Math.max(Wy, 660) + 24 + i * 6, s: 0.62, flip: true, t, row: 1, seed: i }); else s += vietBoat({ x: [330, 640, 920][i], y: Math.max(Wy, 660) + 24 + i * 6 + Math.sin(t * 2 + i) * 3, s: 0.62, flip: true, t, row: 0.4, seed: i }); }
     // fire arrows from the bank
     if (ast > 0.2) for (let i = 0; i < 7; i++) { const k = ((t * 0.8 + i * 0.29) % 1), x0 = 120 + i * 130, tx = stop[i % 3] + (i % 2) * 30, x = lerp(x0, tx, k), y = lerp(420, 400, k) - Math.sin(k * Math.PI) * 130 + k * k * 90; s += `<g transform="translate(${x} ${y}) rotate(${-30 + k * 80})" opacity="${ast}"><path d="M-26 0 H12" stroke="${H.wood2}" stroke-width="4"/><path d="M12 0 l-6 -5 v10Z" fill="${H.steel}"/><g transform="translate(-26 0) scale(.28)">${flame(0, 8, 1, t, i)}</g></g>`; }
     // water overlay (translucent so submerged stakes show through)
     s += waves(Wy, t, { col: 'rgba(24,96,128,.62)', amp: 7, h: 400, ph: 0.4 });
     s += `<path d="M0 ${Wy} q60 -9 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0" fill="none" stroke="#cfeaf4" stroke-width="4" opacity=".55" transform="translate(${Math.sin(t) * 10} 0)"/>`;
     for (let i = 0; i < 4; i++) { const j = ((t * 0.22 + i / 4) % 1); s += `<circle cx="${120 + i * 270}" cy="${Wy + 60 + j * 90}" r="${5 + (i % 2) * 3}" fill="#bfe6f2" opacity="${0.5 * (1 - j)}"/>`; }
+    // ---- assault layer (drawn over the water): boats ramming from both sides, troops charging along the near bank
+    if (ph > 5.3) {
+      const yb = Math.max(Wy, 650);
+      for (let i = 0; i < 6; i++) {
+        const fromL = i % 2 === 0, sp = prog(ph, 5.4 + i * 0.16, 6.8 + i * 0.16), tx = [190, 410, 640, 850, 300, 760][i] + (sp >= 1 ? Math.sin(t * 3.4 + i) * 14 : 0), x = lerp(fromL ? -260 : 1340, tx, eio(sp)), y = yb + 26 + (i % 3) * 24 + Math.sin(t * 2.6 + i) * 4;
+        if (sp < 1) for (let k = 0; k < 4; k++) s += `<ellipse cx="${x + (fromL ? -150 : 150) - (fromL ? 1 : -1) * k * 34}" cy="${y + 28}" rx="${26 + k * 6}" ry="7" fill="none" stroke="#e8f6fb" stroke-width="4" opacity="${0.7 - k * 0.15}"/>`;
+        s += vietBoat({ x, y, s: 0.86, flip: !fromL, t, row: sp < 1 ? 1.8 : 0.9, seed: i, fire: ph > 8.6 && i % 3 === 0 ? 0.35 : 0 });
+        for (let k = 0; k < 3; k++) s += soldier({ x: x + (k - 1) * 60, y: y - 46 + Math.abs(Math.sin(t * 7 + k + i)) * -5, s: 0.74, side: 'v', t, walk: 0, weapon: k === 1 ? 'sword' : 'spear', raise: 1, seed: k + i, flip: !fromL });
+      }
+      s += `<defs><linearGradient id="nb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c4a2e"/><stop offset="1" stop-color="#14261a"/></linearGradient></defs><path d="M0 925 Q270 908 540 922 T1080 914 V1010 H0Z" fill="url(#nb)" stroke="${ink}" stroke-width="5"/>`;
+      for (let i = 0; i < 16; i++) {
+        const side = i % 2, tgt = side ? 1080 - 80 - (i >> 1) * 64 : 80 + (i >> 1) * 64, sp = prog(ph, 5.5 + (i >> 1) * 0.12, 6.9 + (i >> 1) * 0.12), x = lerp(side ? 1180 : -100, tgt, eio(sp)) + (sp >= 1 ? Math.sin(t * 5 + i) * 10 : 0);
+        s += soldier({ x, y: 978 - Math.abs(Math.sin(t * 9 + i)) * 12 * (sp < 1 ? 1 : 0.4), s: 1.5, side: 'v', t, walk: sp < 1 ? 2 : 0.5, weapon: i % 3 ? 'spear' : 'sword', raise: 1, seed: i, flip: !!side });
+      }
+    }
+    // blaze glow, embers, speed lines, impact flash
+    const blaze = clamp((ph - 6.8) / 2.2);
+    if (blaze > 0) {
+      s += `<defs><radialGradient id="bz" cx=".5" cy=".35" r=".7"><stop offset="0" stop-color="#ff9a3c" stop-opacity=".5"/><stop offset="1" stop-color="#ff5a1c" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1000" fill="url(#bz)" opacity="${blaze}"/>`;
+      for (let i = 0; i < 26; i++) { const k = ((t * 0.5 + i * 0.137) % 1); s += `<circle cx="${(i * 97 + Math.sin(t * 2 + i) * 30) % 1080}" cy="${700 - k * 620}" r="${2 + (i % 3)}" fill="${i % 2 ? H.fire2 : H.fire}" opacity="${blaze * (1 - k)}"/>`; }
+    }
+    if (ph > 5.4 && ph < 7.2) { const a = clamp((7.2 - ph) / 1.8) * 0.5; for (let i = 0; i < 24; i++) { const an = i / 24 * Math.PI * 2 + 0.1, r0 = 360 + (i % 3) * 40; s += `<path d="M${540 + Math.cos(an) * r0} ${500 + Math.sin(an) * r0} L${540 + Math.cos(an) * 900} ${500 + Math.sin(an) * 900}" stroke="#fff" stroke-width="${3 + (i % 3) * 2}" opacity="${a * 0.5}"/>`; } }
+    const fl0 = clamp(1 - (ph - 5.4) * 5); if (ph >= 5.4 && fl0 > 0) s += `<rect width="1080" height="1000" fill="#fff" opacity="${fl0 * 0.55}"/>`;
     // smoke over ships when burning
     // tide gauge
     if (p.gauge !== false) {
