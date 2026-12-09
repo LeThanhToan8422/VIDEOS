@@ -4,14 +4,14 @@
   {
    "type": "bed",
    "from": 1,
-   "to": 45,
+   "to": 44,
    "chord": "dark",
    "gain": 0.5
   },
   {
    "type": "bed",
    "from": 37,
-   "to": 45,
+   "to": 44,
    "chord": "hero",
    "gain": 0.8,
    "ramp": 1.5
@@ -19,7 +19,7 @@
   {
    "type": "sea",
    "from": 1,
-   "to": 45,
+   "to": 44,
    "gain": 0.3
   },
   {

@@ -95,5 +95,3 @@ Bạch Đằng không chỉ là một chiến thắng quân sự.
 Dân tộc Việt Nam có thể tự quyết định vận mệnh của chính mình.
 
 Bạch Đằng năm 938, một dòng sông, một chiến thắng, mở ra kỷ nguyên độc lập.
-
-Đây là Một Phút Sử Việt.

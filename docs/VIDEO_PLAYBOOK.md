@@ -206,6 +206,7 @@ Làm bằng cảnh 3D Three.js + nhân vật SVG + giọng VieNeu; **mã nguồn
 - `BRAND.assets` = danh sách ảnh engine tải/giải mã trước khi `window.ready` (không có thì khung đầu tiên trắng). `render_ep.mjs` đã thêm mime jpg/png.
 - Giọng: một job Kaggle `episodes/hbrand/voice` (2 câu); chép `b001.wav` → `build/hintro/wavs/b001.wav`, `b002.wav` → `build/houtro/wavs/b001.wav`, rồi `timeline_ep.py` + `sfx_ep.py` cho từng tập nhỏ.
 - Ghép: `python -X utf8 studio/tools/attach_hist.py <ep> <body.mp4> <ra.mp4>` (intro + thân + outro). Thân = mux khung + voice + sfx như thường. Mỗi video lịch sử mới: render thân, ghép bằng lệnh này.
+- **Không lặp lại intro/outro trong thân video**: bỏ câu "Đây là Một Phút Sử Việt" và dòng phụ ghi tên kênh ở thẻ kết (tập 2 chỉ còn thẻ "BẠCH ĐẰNG 938 · MỞ RA KỶ NGUYÊN ĐỘC LẬP"). Thân video kết bằng câu chốt của trận; tên kênh chỉ do intro/outro nói.
 - **Bài học**: key 1 xếp hàng QUEUED cả 80 lần ở cả hai job → hỏi người dùng, key 3 chạy ngay. Đổi `BRAND.name` buộc render lại toàn bộ khung (~25 phút/tập).
 
 *(Tập tiếp theo: thêm mục mới ở đây — ghi những gì làm được, bài học, và đánh dấu việc đã xong ở danh sách trên.)*

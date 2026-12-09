@@ -58,5 +58,5 @@ export const PLAN = [
   S(39, 40, 'coloa', { year: '939', sub: 'NGÔ QUYỀN XƯNG VƯƠNG · ĐÓNG ĐÔ CỔ LOA', subAt: 39, labels: [{ at: 40, text: 'KỶ NGUYÊN ĐỘC LẬP · TỰ CHỦ', y: 92, size: 46, max: 24, fill: G_ }] }, { mood: 'lose' }),
   S(41, 41, 'banner', { icon: 'sword', glow: H.gold, lines: [{ at: 41, text: 'KHÔNG CHỈ LÀ MỘT CHIẾN THẮNG QUÂN SỰ', size: 54, max: 18 }] }, { mood: 'lose' }),
   S(42, 43, 'banner', { icon: 'flag', glow: H.red, lines: [{ at: 42, text: 'DẤU MỐC CHỨNG MINH', size: 50, max: 20 }, { at: 43, text: 'DÂN TỘC VIỆT NAM TỰ QUYẾT ĐỊNH VẬN MỆNH CỦA MÌNH', size: 46, max: 20, fill: G_ }] }, { mood: 'lose' }),
-  S(44, 45, 'endcard2', { l1: 'BẠCH ĐẰNG 938', l2: 'MỘT PHÚT SỬ VIỆT' }, { mood: 'lose', hosts: false }),
+  S(44, 44, 'endcard2', { l1: 'BẠCH ĐẰNG 938', l2: 'MỞ RA KỶ NGUYÊN ĐỘC LẬP' }, { mood: 'lose', hosts: false }),
 ];
