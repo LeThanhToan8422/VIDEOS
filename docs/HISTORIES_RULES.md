@@ -17,7 +17,12 @@ Gợi ý trận tiếp (CHƯA làm, mọi dữ kiện phải kiểm tra lại): 
 ## 2. Các bước (theo thứ tự)
 
 1. **Chọn trận**: đối chiếu bảng trên. Người dùng thường gửi sẵn kịch bản + storyboard 8 cảnh; "cải thiện hoặc làm theo ý bạn" nghĩa là được tự sửa kịch bản.
-2. **Kiểm chứng lịch sử (bắt buộc)**: người dùng nhấn mạnh "không được phép sai các mốc lịch sử". Tra web (WebSearch) mọi năm/tên/địa danh/diễn biến trước khi viết lời đọc.
+2. **Kiểm chứng lịch sử (bắt buộc, luôn luôn đúng mốc)**: người dùng nhấn mạnh "không được phép sai các mốc lịch sử". Kể cả khi kịch bản do người dùng gửi, vẫn phải kiểm lại từng năm/tên/địa danh/diễn biến trước khi viết lời đọc.
+   - **Nguồn uy tín**: ưu tiên sử liệu gốc và công trình sử học (Đại Việt sử ký toàn thư, Việt sử lược, Tống sử/Nguyên sử qua bản dịch/nghiên cứu), Wikipedia có chú thích dẫn nguồn, báo/tạp chí của cơ quan nhà nước hoặc viện nghiên cứu (Viện Sử học, tạp chí chuyên ngành, báo Nhân Dân, Quân đội nhân dân…). Không dựa vào blog/mạng xã hội/video không dẫn nguồn.
+   - **Đối chiếu ít nhất 2 nguồn độc lập** cho mỗi mốc ngày/năm và sự kiện chính; dùng WebSearch rồi đọc trang gốc (agent `web-fetch`) khi cần ngày chính xác. Không tin bản tóm tắt tự động: đọc văn bản gốc.
+   - Mốc nào chỉ có 1 nguồn hoặc các nguồn lệch nhau (quân số, thương vong, ngày chính xác, tác giả...) thì **bỏ hoặc nói chung/"tương truyền"**, không chọn bừa. Đổi lịch âm/dương phải kiểm lại.
+   - **Lưu nguồn**: ghi các nguồn đã dùng và những điểm đã sửa/bỏ vào mục "Mốc đã kiểm" của nhật ký playbook (hoặc `episodes/<id>/sources.md`). Khi báo cáo cho người dùng, nêu rõ mốc nào đã đối chiếu, mốc nào bỏ vì nguồn bất đồng.
+   - Không dùng tên/khái niệm thời sau cho thời trước (938 không gọi "Đại Việt").
    - Không dùng tên thời sau cho thời trước (938 không gọi "Đại Việt" → "quân ta"/"quân của Ngô Quyền").
    - Chi tiết các nguồn bất đồng (ai bắt tướng địch, số quân...) thì **bỏ hoặc nói chung**, không chọn bừa.
    - Ghi những điểm đã sửa trong nhật ký playbook.
