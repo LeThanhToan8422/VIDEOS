@@ -77,3 +77,9 @@ Thứ tự theo "mùa": mùa 1 (tập 01–05) đã xong (Nguyên Mông, Tống,
 - Nhãn bị cắt khi zoom camera → bọc `UI`.
 - Logo trộn `screen` lộ viền vuông nếu thiếu mặt nạ tròn; ảnh phải nằm trong `BRAND.assets` để được tải trước (không thì khung đầu trắng).
 - Lời đọc thay đổi mà quên chạy lại timeline/sfx → lệch âm thanh với hình.
+
+## Đăng mạng xã hội (MANDATORY)
+
+- **Mọi bài đăng, ở mọi nền tảng (YouTube, Facebook, TikTok, ...), PHẢI có thumbnail/ảnh bìa** (`output/<ep>/thumbnail_v.jpg`); thumbnail là một phần thu hút người xem. Không đăng video thiếu thumbnail.
+- Buffer API không nhận ảnh bìa riêng cho Facebook và TikTok (`thumbnailUrl` bị từ chối; `thumbnailOffset` chỉ hỗ trợ Instagram/TikTok/Pinterest). Cách làm: chèn `thumbnail_v.jpg` làm 0,2 s đầu video (`publish_tiktok.bake`). `publish_facebook.py` (Reels lên fanpage Một Phút Sử Việt) dùng cách này và dừng nếu thiếu ảnh bìa.
+- Gói Buffer free: tối đa 10 bài chờ mỗi kênh.
