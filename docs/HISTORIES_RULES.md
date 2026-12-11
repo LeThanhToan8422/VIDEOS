@@ -12,11 +12,21 @@ Kênh: **Một Phút Sử Việt** · loạt "Các trận đánh lịch sử Vi�
 | 03 | Như Nguyệt 1077 (kháng chiến chống Tống) | 1077 | Lý Thường Kiệt `lythuongkiet` · Quách Quỳ `quachquy` | `episodes/ep03_nn1077/` | `output/ep03_nn1077/ep03_nhu_nguyet_1077.mp4` | ~2:47 | xong, đã push |
 | 04 | Chi Lăng – Xương Giang (khởi nghĩa Lam Sơn) | 1427 | Lê Lợi `leloi` · Liễu Thăng `lieuthang` | `episodes/ep04_clxg1427/` | `output/ep04_clxg1427/ep04_chi_lang_xuong_giang_1427.mp4` | 2:17 | xong, đã push |
 | 05 | Chương Dương – Hàm Tử (kháng chiến Nguyên Mông lần 2) | 1285 | Trần Quang Khải `quangkhai` · Toa Đô `toado` | `episodes/ep05_cdht1285/` | `output/ep05_cdht1285/ep05_chuong_duong_ham_tu_1285.mp4` | 2:05 | xong, đã push |
+| 06 | Khởi nghĩa Hai Bà Trưng (Mê Linh – Lãng Bạc) | 40–43 | Trưng Trắc · Mã Viện | `episodes/ep06_hbt40/` | `output/ep06_hbt40/ep06_hai_ba_trung_40.mp4` | 2:02 | xong, đã đăng (https://youtu.be/fiUOxUG9VV4) |
+| 07 | Lê Hoàn đại phá quân Tống (Bạch Đằng – Chi Lăng) | 981 | Lê Hoàn · Hầu Nhân Bảo | `episodes/ep07_lh981/` | `output/ep07_lh981/ep07_le_hoan_981.mp4` | 2:07 | xong, đã đăng (https://youtu.be/2Y6mK-A0XRo) |
+| 08 | Lý Thường Kiệt tiến công Ung Châu | 1075–1076 | Lý Thường Kiệt · Tô Giám | `episodes/ep08_uc1075/` | `output/ep08_uc1075/ep08_ung_chau_1075.mp4` | 2:03 | xong, đã đăng (https://youtu.be/Wpu5JlptQ4Q) |
+| 09 | Đông Bộ Đầu (kháng chiến Nguyên Mông lần 1) | 1258 | Trần Thái Tông · Ngột Lương Hợp Thai | `episodes/ep09_dbd1258/` | `output/ep09_dbd1258/ep09_dong_bo_dau_1258.mp4` | 2:10 | xong, đã đăng (https://youtu.be/bbLOMxiww84) |
+| 10 | Bô Cô (Hậu Trần) | 1408 | Giản Định Đế · Mộc Thạnh | `episodes/ep10_bc1408/` | `output/ep10_bc1408/ep10_bo_co_1408.mp4` | 2:01 | xong, đã đăng (https://youtu.be/aRipRZZ_hjs) |
+| 11 | Tốt Động – Chúc Động (khởi nghĩa Lam Sơn) | 1426 | Lê Lợi · Vương Thông | `episodes/ep11_tdcd1426/` | `output/ep11_tdcd1426/ep11_tot_dong_chuc_dong_1426.mp4` | 2:07 | xong, đã đăng (https://youtu.be/JPAkYhj7EgA) |
+| 12 | Rạch Gầm – Xoài Mút | 1785 | Nguyễn Huệ · quân Xiêm (Chiêu Tăng) | `episodes/ep12_rgxm1785/` | `output/ep12_rgxm1785/ep12_rach_gam_xoai_mut_1785.mp4` | 2:04 | xong, đã đăng (https://youtu.be/f4jep4GQX3E) |
+| 13 | Ngọc Hồi – Đống Đa | 1789 | Quang Trung · Tôn Sĩ Nghị | `episodes/ep13_nhdd1789/` | `output/ep13_nhdd1789/ep13_ngoc_hoi_dong_da_1789.mp4` | 2:06 | xong, đã đăng (https://youtu.be/-qFHrPlnzqE) |
+| 14 | Cầu Giấy lần thứ nhất | 1873 | Hoàng Tá Viêm · Francis Garnier | `episodes/ep14_cg1873/` | `output/ep14_cg1873/ep14_cau_giay_1873.mp4` | 2:08 | xong, đã đăng (https://youtu.be/ftew8CrCyTg) |
+| 15 | Điện Biên Phủ | 1954 | Võ Nguyên Giáp · Christian de Castries | `episodes/ep15_dbp1954/` | `output/ep15_dbp1954/ep15_dien_bien_phu_1954.mp4` | 2:06 | xong, đã đăng (https://youtu.be/Paf_zfRkvO4) |
 
 Lưu ý tránh trùng: hai trận trên đều là Bạch Đằng nhưng khác năm/phe — **không** làm "Bạch Đằng" lần thứ ba (981 Lê Hoàn là trận khác, nếu muốn làm phải xác nhận với người dùng). Chương Dương/Hàm Tử (1285) thuộc cuộc kháng chiến Nguyên Mông nhưng là trận riêng, chưa làm.
 ## 1b. LỘ TRÌNH SERIES "Các trận đánh lịch sử Việt Nam" (làm theo THỨ TỰ này)
 
-Khi người dùng nói "làm tập tiếp" thì lấy **dòng đầu tiên chưa làm** trong bảng. Mỗi trận vẫn phải qua quy trình ở mục 2 (kiểm chứng ≥2 nguồn uy tín, không bịa số liệu); năm/tên ở đây chỉ là gợi ý **phải kiểm tra lại** khi làm. Làm xong thì chuyển dòng sang bảng mục 1 và đánh dấu ✅ ở đây.
+**Tập 06–15 đã làm xong (xem mục 1).** Khi người dùng nói "làm tập tiếp" thì lấy trận kế tiếp trong danh sách dự phòng (hỏi người dùng chọn). Mỗi trận vẫn phải qua quy trình ở mục 2 (kiểm chứng ≥2 nguồn uy tín, không bịa số liệu); năm/tên ở đây chỉ là gợi ý **phải kiểm tra lại** khi làm. Làm xong thì chuyển dòng sang bảng mục 1 và đánh dấu ✅ ở đây.
 
 Thứ tự theo "mùa": mùa 1 (tập 01–05) đã xong (Nguyên Mông, Tống, Nam Hán, Minh). Mùa 2 đi từ thời Bắc thuộc đến Lý, Trần; mùa 3 từ Hồ, Lê đến Tây Sơn; mùa 4 là thời cận–hiện đại.
 

@@ -20,26 +20,26 @@ Trạng thái: ✅ xong và đã đăng · 🛠 đang làm · ⬜ chưa làm
 
 | # | Trận | Năm | Hai phe | Mã tập | Trạng thái |
 |---|------|-----|---------|--------|-----------|
-| 06 | Khởi nghĩa Hai Bà Trưng (Mê Linh – Lãng Bạc) | 40–43 | Trưng Trắc · Mã Viện | `ep06_hbt40` | 🛠 |
-| 07 | Lê Hoàn đại phá quân Tống | 981 | Lê Hoàn · Hầu Nhân Bảo | `ep07_lh981` | 🛠 |
-| 08 | Lý Thường Kiệt tiến công Ung Châu | 1075–1076 | Lý Thường Kiệt · Tô Giám | `ep08_uc1075` | 🛠 |
-| 09 | Đông Bộ Đầu | 1258 | Trần Thái Tông · Ngột Lương Hợp Thai | `ep09_dbd1258` | 🛠 |
-| 10 | Bô Cô (Hậu Trần) | cuối 1408 | Giản Định Đế · Mộc Thạnh (Trương Phụ không có mặt ở trận này) | `ep10_bc1408` | 🛠 |
+| 06 | Khởi nghĩa Hai Bà Trưng (Mê Linh – Lãng Bạc) | 40–43 | Trưng Trắc · Mã Viện | `ep06_hbt40` | ✅ |
+| 07 | Lê Hoàn đại phá quân Tống | 981 | Lê Hoàn · Hầu Nhân Bảo | `ep07_lh981` | ✅ |
+| 08 | Lý Thường Kiệt tiến công Ung Châu | 1075–1076 | Lý Thường Kiệt · Tô Giám | `ep08_uc1075` | ✅ |
+| 09 | Đông Bộ Đầu | 1258 | Trần Thái Tông · Ngột Lương Hợp Thai | `ep09_dbd1258` | ✅ |
+| 10 | Bô Cô (Hậu Trần) | cuối 1408 | Giản Định Đế · Mộc Thạnh (Trương Phụ không có mặt ở trận này) | `ep10_bc1408` | ✅ |
 
 ## Mùa 3 — từ Lam Sơn đến Tây Sơn
 
 | # | Trận | Năm | Hai phe | Mã tập | Trạng thái |
 |---|------|-----|---------|--------|-----------|
-| 11 | Tốt Động – Chúc Động | 1426 | Lê Lợi · Vương Thông | `ep11_tdcd1426` | ⬜ |
-| 12 | Rạch Gầm – Xoài Mút | 1785 | Nguyễn Huệ · quân Xiêm | `ep12_rgxm1785` | ⬜ |
-| 13 | Ngọc Hồi – Đống Đa | 1789 | Quang Trung · Tôn Sĩ Nghị | `ep13_nhdd1789` | ⬜ |
+| 11 | Tốt Động – Chúc Động | 1426 | Lê Lợi · Vương Thông | `ep11_tdcd1426` | ✅ |
+| 12 | Rạch Gầm – Xoài Mút | 1785 | Nguyễn Huệ · quân Xiêm | `ep12_rgxm1785` | ✅ |
+| 13 | Ngọc Hồi – Đống Đa | 1789 | Quang Trung · Tôn Sĩ Nghị | `ep13_nhdd1789` | ✅ |
 
 ## Mùa 4 — cận đại và hiện đại
 
 | # | Trận | Năm | Hai phe | Mã tập | Trạng thái |
 |---|------|-----|---------|--------|-----------|
-| 14 | Trận Cầu Giấy (Hà Nội) | 1873 | Nguyễn Tri Phương / Hoàng Tá Viêm · Francis Garnier | `ep14_cg1873` | ⬜ |
-| 15 | Điện Biên Phủ | 1954 | Võ Nguyên Giáp · Christian de Castries | `ep15_dbp1954` | ⬜ |
+| 14 | Trận Cầu Giấy (Hà Nội) | 1873 | Nguyễn Tri Phương / Hoàng Tá Viêm · Francis Garnier | `ep14_cg1873` | ✅ |
+| 15 | Điện Biên Phủ | 1954 | Võ Nguyên Giáp · Christian de Castries | `ep15_dbp1954` | ✅ |
 
 Chi tiết cần kiểm chứng kỹ của từng dòng (ngày âm/dương, quân số, tên tướng...) nằm ở mục 1b của `docs/HISTORIES_RULES.md`.
 
@@ -56,4 +56,5 @@ Chi tiết cần kiểm chứng kỹ của từng dòng (ngày âm/dương, quâ
 
 - Mỗi trận có mã tập riêng ở `episodes/<mã>/` (script, beats, plan, voice, sfx, sources); sản phẩm cuối ở `output/<mã>/`.
 - Hai người dẫn = hai phe của trận, nhân vật vẽ bằng code trong `studio/characters/cast.js`.
-- Đăng YouTube: xem `docs/PUBLISHING.md` ở nhánh master (kênh Một Phút Sử Việt dùng `PUBLISH_CHANNEL=histories`).
+- Đăng YouTube: xem `docs/PUBLISHING.md` (công cụ `studio/tools/publish.py` trên nhánh này, chỉ kênh Một Phút Sử Việt).
+- Tiến độ: cả 15 tập đã xong và đã đăng lên kênh (11/12/2026).
