@@ -1,0 +1,333 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/studio/node_modules/three/build/three.module.js"}}</script>
+</head><body>
+<script type="module">
+// THỬ NGHIỆM: cảnh 3D low-poly (Three.js) + nhân vật 2D SVG đứng trong cảnh — Bạch Đằng 1288.
+import * as THREE from 'three';
+import { drawCharacter } from '/studio/characters/rig.js';
+import { CAST } from '/studio/characters/cast.js';
+
+const W = 1080, H_PX = 1920;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H_PX);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.08;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const FOG = new THREE.Color('#dfe3d2');
+scene.fog = new THREE.Fog(FOG, 110, 460);
+const cam = new THREE.PerspectiveCamera(56, W / H_PX, 0.5, 900);
+
+// ---------- tiện ích
+let seed = 1337; const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const lerp = (a, b, t) => a + (b - a) * t, eio = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+const col = c => new THREE.Color(c);
+const std = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, flatShading: true, roughness: .9, metalness: 0, ...o });
+
+// ---------- địa hình: sông chạy theo trục X, bờ nam (gần camera) z>0, núi phía bắc z<0
+const RIVER_W = 28, WATER_Y = -0.7;
+const center = x => Math.sin(x * 0.011) * 12;
+function Hgt(x, z) {
+  const d = z - center(x), ad = Math.abs(d);
+  let h;
+  if (ad < RIVER_W) h = -3.2 + Math.pow(ad / RIVER_W, 2.6) * 3.0;
+  else {
+    const e = ad - RIVER_W;
+    h = -0.2 + e * 0.015 + Math.sin(x * 0.07 + z * 0.05) * .5 * sm(0, 20, e) + Math.sin(x * 0.17 - z * 0.11) * .3 * sm(0, 20, e);
+    if (d < 0) h += Math.pow(Math.max(0, e - 45), 1.2) * .3 * (.75 + .25 * Math.sin(x * 0.045)) + Math.sin(x * .09) * 2 * sm(40, 100, e);
+    else h += Math.pow(Math.max(0, e - 110), 1.2) * .2;
+  }
+  return h;
+}
+const terr = new THREE.PlaneGeometry(560, 330, 140, 82); terr.rotateX(-Math.PI / 2); terr.translate(0, 0, -10);
+{
+  const p = terr.attributes.position, cols = new Float32Array(p.count * 3);
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), z = p.getZ(i), h = Hgt(x, z); p.setY(i, h);
+    const d = z - center(x); let c;
+    const sand = col('#d8bd82'), g1 = col('#86b84a'), g2 = col('#4f8f3a'), rock = col('#7c8a78'), bed = col('#7b8a6a');
+    if (h < -0.9) c = bed.clone(); else if (h < 0.5) c = sand.clone().lerp(g1, sm(-0.7, 0.05, h));
+    else { c = g1.clone().lerp(g2, sm(0.5, 14, h)); if (d < 0) c.lerp(rock, sm(18, 46, h)); }
+    c.offsetHSL((rnd() - .5) * .015, 0, (rnd() - .5) * .05);
+    cols.set([c.r, c.g, c.b], i * 3);
+  }
+  terr.setAttribute('color', new THREE.BufferAttribute(cols, 3)); terr.computeVertexNormals();
+}
+const terrain = new THREE.Mesh(terr.toNonIndexed(), std('#fff', { vertexColors: true })); terrain.receiveShadow = true; terrain.castShadow = true; scene.add(terrain);
+terrain.geometry.computeVertexNormals();
+
+// ---------- nước
+const wg = new THREE.PlaneGeometry(560, 2 * RIVER_W + 30, 110, 22); wg.rotateX(-Math.PI / 2);
+const wbase = wg.attributes.position.array.slice();
+// uốn theo dòng sông
+for (let i = 0; i < wg.attributes.position.count; i++) wg.attributes.position.setZ(i, wg.attributes.position.getZ(i) + center(wg.attributes.position.getX(i)));
+const wbaseZ = wg.attributes.position.array.slice();
+const water = new THREE.Mesh(wg.toNonIndexed(), new THREE.MeshStandardMaterial({ color: '#2d8ea6', flatShading: true, roughness: .28, metalness: .05, transparent: true, opacity: .9 }));
+water.receiveShadow = true; scene.add(water);
+const wpos = water.geometry.attributes.position;
+const wsrc = wpos.array.slice();
+function animateWater(t) {
+  for (let i = 0; i < wpos.count; i++) {
+    const x = wsrc[i * 3], z = wsrc[i * 3 + 2];
+    wpos.setY(i, WATER_Y + .16 * Math.sin(x * .22 + t * 1.6) + .12 * Math.cos(z * .35 + t * 1.2 + x * .05));
+  }
+  wpos.needsUpdate = true; water.geometry.computeVertexNormals();
+}
+
+// ---------- bầu trời + mặt trời + mây
+{
+  const sg = new THREE.SphereGeometry(700, 32, 16), pc = [], pp = sg.attributes.position;
+  const top = col('#5fa9e6'), mid = col('#cfe3f0'), hor = col('#ffd9a0');
+  for (let i = 0; i < pp.count; i++) { const y = pp.getY(i) / 700; const c = y < .12 ? hor.clone().lerp(mid, sm(-.05, .12, y)) : mid.clone().lerp(top, sm(.12, .75, y)); pc.push(c.r, c.g, c.b); }
+  sg.setAttribute('color', new THREE.Float32BufferAttribute(pc, 3));
+  const sky = new THREE.Mesh(sg, new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.BackSide, fog: false })); scene.add(sky);
+  const sun = new THREE.Mesh(new THREE.CircleGeometry(34, 32), new THREE.MeshBasicMaterial({ color: '#fff1c4', fog: false, transparent: true, opacity: .95 }));
+  sun.position.set(-170, 120, -520); sun.lookAt(0, 0, 0); scene.add(sun);
+  for (let i = 0; i < 11; i++) {
+    const g = new THREE.Group(); const n = 3 + (rnd() * 3 | 0);
+    for (let k = 0; k < n; k++) { const s = new THREE.Mesh(new THREE.IcosahedronGeometry(14 + rnd() * 10, 0), new THREE.MeshBasicMaterial({ color: '#fff7ea', fog: false, transparent: true, opacity: .93 })); s.position.set(k * 17 - n * 8, rnd() * 5, rnd() * 8); s.scale.y = .55; g.add(s); }
+    g.position.set(-340 + rnd() * 680, 120 + rnd() * 50, -420 - rnd() * 100); scene.add(g);
+  }
+}
+// ---------- núi xa
+for (let i = 0; i < 16; i++) {
+  const m = new THREE.Mesh(new THREE.ConeGeometry(55 + rnd() * 50, 55 + rnd() * 60, 6), std(col('#5f8a78').lerp(col('#8fb0b0'), rnd() * .6)));
+  m.position.set(-420 + i * 56 + rnd() * 30, 8, -235 - rnd() * 60); m.rotation.y = rnd() * 3; scene.add(m);
+}
+
+// ---------- ánh sáng
+scene.add(new THREE.HemisphereLight('#cfe4ff', '#9a7a4a', 1.25));
+const sunL = new THREE.DirectionalLight('#ffe2b0', 2.5); sunL.position.set(-70, 62, 70); sunL.target.position.set(0, 0, 25);
+sunL.castShadow = true; sunL.shadow.mapSize.set(2048, 2048); const sc = sunL.shadow.camera; sc.left = -90; sc.right = 90; sc.top = 70; sc.bottom = -70; sc.near = 10; sc.far = 260; sunL.shadow.bias = -.0006; sunL.shadow.normalBias = .4;
+scene.add(sunL, sunL.target);
+
+// ---------- cây + cỏ + lau sậy (instanced)
+const clear = (x, z) => (x > -48 && x < 40 && z > 22 && z < 75);
+function scatter(n, geo, mat, fn, scaleFn, castShadow = true) {
+  const im = new THREE.InstancedMesh(geo, mat, n), m = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(); let k = 0;
+  for (let tries = 0; k < n && tries < n * 30; tries++) {
+    const x = -270 + rnd() * 540, z = -150 + rnd() * 300, h = Hgt(x, z); const info = fn(x, z, h); if (!info) continue;
+    const s = scaleFn(); e.set(0, rnd() * 6.28, 0); q.setFromEuler(e); m.compose(new THREE.Vector3(x, h, z), q, new THREE.Vector3(s, s * (.9 + rnd() * .3), s));
+    im.setMatrixAt(k, m); im.setColorAt(k, col(info).offsetHSL((rnd() - .5) * .03, 0, (rnd() - .5) * .07)); k++;
+  }
+  im.count = k; im.castShadow = castShadow; im.receiveShadow = true; scene.add(im); return im;
+}
+{ // thân cây (nâu) + tán (xanh)
+  const trunk = new THREE.CylinderGeometry(.25, .35, 2, 5); trunk.translate(0, 1, 0);
+  const leaf = new THREE.ConeGeometry(1.8, 4.6, 6); leaf.translate(0, 4.2, 0);
+  const okTree = (x, z, h) => { const d = z - center(x); if (Math.abs(d) < RIVER_W + 4 || h > 22 || clear(x, z)) return null; return rnd() < .5 ? '#2f7a3a' : '#3d8a3c'; };
+  const st = seed; // cùng một bộ vị trí cho thân và tán
+  seed = st; scatter(520, trunk, std('#6b4a2c'), (x, z, h) => okTree(x, z, h) && '#6b4a2c', () => .9 + rnd() * .5);
+  seed = st; scatter(520, leaf, std('#fff'), okTree, () => .9 + rnd() * .5);
+}
+scatter(900, new THREE.ConeGeometry(.16, 1.5, 4).translate(0, .75, 0), std('#fff'), (x, z, h) => { const d = Math.abs(z - center(x)); return (d > RIVER_W - 2 && d < RIVER_W + 16 && !clear(x, z)) ? '#5da03a' : null; }, () => 1 + rnd() * 1.3, false);
+scatter(1600, new THREE.ConeGeometry(.12, .8, 4).translate(0, .4, 0), std('#fff'), (x, z, h) => (h > .2 && h < 9 && z > 0 && !clear(x, z) && Math.abs(z - center(x)) < 90) ? '#78b844' : null, () => .8 + rnd() * 1.2, false);
+scatter(120, new THREE.DodecahedronGeometry(.8, 0), std('#8d8d86'), (x, z, h) => (h > -0.3 && h < 14 && !clear(x, z)) ? '#8d8d86' : null, () => .6 + rnd() * 1.6);
+
+// ---------- thuyền (thân cong, mũi/đuôi cao, tô màu theo dải)
+function hullGeo(L, Wd, Hh, bow, rise, keel = .5) {
+  const sh = new THREE.Shape(); sh.moveTo(-L / 2, -Wd / 2); sh.lineTo(L / 2 - L * bow, -Wd / 2); sh.quadraticCurveTo(L / 2 - L * bow * .35, -Wd / 2, L / 2, 0); sh.quadraticCurveTo(L / 2 - L * bow * .35, Wd / 2, L / 2 - L * bow, Wd / 2); sh.lineTo(-L / 2, Wd / 2); sh.closePath();
+  const g = new THREE.ExtrudeGeometry(sh, { depth: Hh, bevelEnabled: false, steps: 5, curveSegments: 8 }); g.rotateX(-Math.PI / 2);
+  const p = g.attributes.position, cs = [];
+  const dark = col('#4e3320'), mid = col('#a06a3a'), band = col('#dba844'), lite = col('#bf8a52');
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), y = p.getY(i), z = p.getZ(i), t = y / Hh;
+    p.setZ(i, z * (keel + (1 - keel) * Math.pow(t, .7)));
+    p.setY(i, y + Math.pow(Math.abs(x) / (L / 2), 2.2) * rise * t + (x < 0 ? 0 : 0));
+    let c = t < .22 ? dark : t < .78 ? (Math.floor(t * 9) % 2 ? mid : lite) : band; cs.push(c.r, c.g, c.b);
+  }
+  g.setAttribute('color', new THREE.Float32BufferAttribute(cs, 3)); g.computeVertexNormals(); return g;
+}
+function hullMesh(L, Wd, Hh, bow, rise, keel) { const m = new THREE.Mesh(hullGeo(L, Wd, Hh, bow, rise, keel), std('#fff', { vertexColors: true })); m.castShadow = true; m.receiveShadow = true; return m; }
+function box(w, h, d, c, x, y, z, o = {}) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), std(c, o)); m.position.set(x, y, z); m.castShadow = true; m.receiveShadow = true; return m; }
+function flag(c, x, y, z, w = 2.6, h = 1.6) { const gg = new THREE.PlaneGeometry(w, h, 6, 1); gg.translate(w / 2, 0, 0); const f = new THREE.Mesh(gg, new THREE.MeshStandardMaterial({ color: c, side: THREE.DoubleSide, flatShading: true })); f.position.set(x, y, z); f.userData.flag = true; f.userData.w = w; return f; }
+function sail(w, h, c, ribs = 6) {
+  const g = new THREE.Group(), pg = new THREE.PlaneGeometry(w, h, 8, ribs); const pp = pg.attributes.position;
+  for (let i = 0; i < pp.count; i++) { const u = pp.getX(i) / w + .5, v = pp.getY(i) / h + .5; pp.setZ(i, Math.sin(u * Math.PI) * w * .16 * (.55 + .45 * Math.sin(v * Math.PI))); pp.setX(i, pp.getX(i) * (.7 + .3 * v)); }
+  pg.computeVertexNormals(); const m = new THREE.Mesh(pg, new THREE.MeshStandardMaterial({ color: c, side: THREE.DoubleSide, flatShading: true, roughness: 1 })); m.castShadow = true; m.receiveShadow = true; g.add(m);
+  for (let k = 0; k <= ribs; k++) { const v = k / ribs - .5; const bw = w * (.7 + .3 * (v + .5)); const r = new THREE.Mesh(new THREE.CylinderGeometry(.07, .07, bw, 5), std('#5b3d26')); r.rotation.z = Math.PI / 2; r.position.set(0, v * h, w * .16 * (.55 + .45 * Math.sin((v + .5) * Math.PI)) * 1.02 * 0 + .02); g.add(r); }
+  return g;
+}
+function roofPagoda(w, h, c) { const g = new THREE.Group(); const r = new THREE.Mesh(new THREE.ConeGeometry(w * .78, h, 4), std(c)); r.rotation.y = Math.PI / 4; r.position.y = h / 2; r.castShadow = true; g.add(r); for (const [sx, sz] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]) { const t = new THREE.Mesh(new THREE.ConeGeometry(.28, .9, 4), std('#e8c04c')); t.position.set(sx * w * .52, .15, sz * w * .52); t.rotation.set(sz * .5, 0, -sx * .5); g.add(t); } return g; }
+function yuanShip(S = 1) {
+  const g = new THREE.Group(), L = 26 * S, Wd = 7.4 * S, Hh = 2.8 * S, rise = 2.4 * S;
+  g.add(hullMesh(L, Wd, Hh, .3, rise, .5));
+  const deckY = Hh * .94;
+  g.add(box(L * .78, .22, Wd * .78, '#b8844e', -L * .04, deckY, 0));
+  // hàng khiên tròn hai bên mạn
+  const shieldCols = ['#c8312b', '#e0b13c', '#f1ead6', '#2f4f8f'];
+  for (const sd of [-1, 1]) for (let k = 0; k < 9; k++) {
+    const x = -L * .36 + k * (L * .62 / 8); const t = Math.pow(Math.abs(x) / (L / 2), 2.2);
+    const sh = new THREE.Mesh(new THREE.CylinderGeometry(.62 * S, .62 * S, .14, 12), std(shieldCols[k % 4])); sh.rotation.x = Math.PI / 2;
+    sh.position.set(x, Hh * .8 + t * rise * .8 + .35 * S, sd * (Wd / 2 - .02) * .98); sh.castShadow = true; g.add(sh);
+    const bs = new THREE.Mesh(new THREE.CylinderGeometry(.16 * S, .16 * S, .18, 8), std('#3a2a1a')); bs.rotation.x = Math.PI / 2; bs.position.copy(sh.position); bs.position.z += sd * .06; g.add(bs);
+  }
+  // lan can mạn thuyền
+  for (const sd of [-1, 1]) g.add(box(L * .64, .12, .12, '#6b4a2c', -L * .04, deckY + 1.0 * S, sd * Wd * .4));
+  // đài mũi
+  g.add(box(L * .16, 1.1 * S, Wd * .6, '#a5302b', L * .3, deckY + .55 * S, 0)); g.add(box(L * .17, .15, Wd * .64, '#e0b13c', L * .3, deckY + 1.15 * S, 0));
+  // cabin hai tầng ở đuôi
+  g.add(box(6.4 * S, 2.4 * S, 4.6 * S, '#a5302b', -L * .24, deckY + 1.2 * S, 0));
+  g.add(box(6.8 * S, .28 * S, 4.9 * S, '#e0b13c', -L * .24, deckY + 2.5 * S, 0));
+  g.add(box(4.6 * S, 1.8 * S, 3.4 * S, '#c43d32', -L * .24, deckY + 3.5 * S, 0));
+  const rf = roofPagoda(5.2 * S, 2.2 * S, '#d9a93f'); rf.position.set(-L * .24, deckY + 4.4 * S, 0); g.add(rf);
+  // cột buồm + buồm có nan
+  for (const [mx, mh, sw, sc] of [[L * .12, 15.5, 6.8, '#f0dfae'], [-L * .02, 12.5, 5.6, '#e9d6a0']]) {
+    const mast = new THREE.Mesh(new THREE.CylinderGeometry(.17 * S, .24 * S, mh * S, 6), std('#5b3d26')); mast.position.set(mx, deckY + mh * S / 2, 0); mast.castShadow = true; g.add(mast);
+    const sl = sail(sw * S, (mh - 3) * .86 * S, sc); sl.position.set(mx + .55 * S, deckY + mh * S * .55, 0); sl.rotation.y = Math.PI / 2 + .1; g.add(sl);
+  }
+  const fl = flag('#27406e', L * .12, deckY + 16.2 * S, 0, 3.4 * S, 1.5 * S); fl.rotation.y = Math.PI; g.add(fl);
+  const fl2 = flag('#c8312b', L * .36, deckY + 3.4 * S, 0, 2.2 * S, 1.2 * S); g.add(fl2);
+  const fp = new THREE.Mesh(new THREE.CylinderGeometry(.07, .07, 4.4 * S, 5), std('#5b3d26')); fp.position.set(L * .36, deckY + 2.2 * S, 0); g.add(fp);
+  // mắt thuyền
+  for (const sd of [-1, 1]) { const eye = new THREE.Mesh(new THREE.CircleGeometry(.5 * S, 14), new THREE.MeshBasicMaterial({ color: '#fff' })); eye.position.set(L * .4, Hh * .72 + rise * .22, sd * (Wd * .28 + .02)); eye.rotation.y = sd > 0 ? 0 : Math.PI; g.add(eye);
+    const pu = new THREE.Mesh(new THREE.CircleGeometry(.24 * S, 10), new THREE.MeshBasicMaterial({ color: '#111' })); pu.position.copy(eye.position); pu.position.z += sd * .02; pu.rotation.y = eye.rotation.y; g.add(pu); }
+  // mái chèo (động)
+  const oars = [];
+  for (const sd of [-1, 1]) for (let k = 0; k < 6; k++) { const o = new THREE.Group(); const sh = new THREE.Mesh(new THREE.CylinderGeometry(.07 * S, .07 * S, 6 * S, 5), std('#8a5a30')); sh.position.y = -2 * S; const bl = box(.14, 1.4 * S, .7 * S, '#6b4a2c', 0, -5 * S, 0); o.add(sh, bl); o.position.set(-L * .28 + k * (L * .5 / 5), Hh * .78, sd * (Wd / 2 + .15)); o.rotation.x = sd * .9; o.userData = { sd, ph: k * .8 }; g.add(o); oars.push(o); }
+  // sóng bọt hai bên mũi + vệt nước
+  const foam = new THREE.Mesh(new THREE.PlaneGeometry(L * 1.05, Wd * 1.9), new THREE.MeshBasicMaterial({ color: '#fff', transparent: true, opacity: .32, depthWrite: false })); foam.rotation.x = -Math.PI / 2; foam.position.y = .8 * S + .06; foam.userData.foam = true; g.add(foam);
+  g.userData = { L, S, oars, deckY, waterY: 0, anim: t => { for (const o of oars) o.rotation.x = o.userData.sd * (.7 + .25 * Math.sin(t * 2.6 + o.userData.ph)); } };
+  return g;
+}
+function vietBoat(S = 1) {
+  const g = new THREE.Group(), L = 13 * S, Wd = 2.8 * S, Hh = 1.1 * S;
+  g.add(hullMesh(L, Wd, Hh, .34, 1.6 * S, .45));
+  g.add(box(L * .84, .12, Wd * .72, '#c8a066', 0, Hh * .85, 0));
+  // mái che cong bằng tre
+  const arch = new THREE.Mesh(new THREE.CylinderGeometry(1.35 * S, 1.35 * S, L * .42, 10, 1, true, 0, Math.PI), new THREE.MeshStandardMaterial({ color: '#c7a15a', flatShading: true, side: THREE.DoubleSide, roughness: 1 }));
+  arch.rotation.set(0, 0, Math.PI / 2); arch.rotation.order = 'ZYX'; arch.rotateX(Math.PI / 2); arch.position.set(-L * .08, Hh * .9, 0); arch.castShadow = true; g.add(arch);
+  for (let k = 0; k < 5; k++) { const rib = new THREE.Mesh(new THREE.TorusGeometry(1.36 * S, .05, 4, 12, Math.PI), std('#6b4a2c')); rib.rotation.y = Math.PI / 2; rib.position.set(-L * .08 - L * .19 + k * L * .095, Hh * .9, 0); g.add(rib); }
+  const fl = flag('#c8312b', L * .34, Hh + 3.4 * S, 0, 2 * S, 1.2 * S); g.add(fl);
+  const mast = new THREE.Mesh(new THREE.CylinderGeometry(.08, .1, 4 * S, 5), std('#5b3d26')); mast.position.set(L * .34, Hh + 1.8 * S, 0); g.add(mast);
+  const pad = new THREE.Mesh(new THREE.CylinderGeometry(.06, .06, 3.6 * S, 5), std('#6b4a2c')); pad.position.set(-L * .4, Hh + .9 * S, Wd * .5); pad.rotation.x = .5; g.add(pad);
+  g.userData = { anim: () => { } }; return g;
+}
+const ships = [];
+for (let i = 0; i < 4; i++) { const s = yuanShip(i === 0 ? 1.0 : .9); scene.add(s); ships.push({ g: s, off: -i * 32, lane: [-8, -17, -3, -13][i], ph: i * 1.7 }); }
+const vboats = [];
+for (const [x, z, r] of [[6, -21, .1], [22, -23.5, -.05], [-12, -22.5, .15], [40, -22, -.1]]) { const b = vietBoat(1.5); b.position.set(x, WATER_Y - .3, center(x) + z); b.rotation.y = r; scene.add(b); vboats.push({ g: b, ph: x }); }
+// lá ngụy trang che thuyền phục kích
+for (const b of vboats) for (let k = 0; k < 7; k++) { const l = new THREE.Mesh(new THREE.ConeGeometry(1.2, 3.2, 5), std(rnd() < .5 ? '#3f8a3b' : '#52a043')); l.position.set(b.g.position.x + (rnd() - .5) * 14, WATER_Y + 1, b.g.position.z + 3 + rnd() * 3); l.scale.y = 1 + rnd(); l.castShadow = true; scene.add(l); }
+
+// ---------- cọc ngầm + sóng bọt
+const stakeMat = std('#6a4a2b'), tipMat = std('#3a3a3f', { metalness: .3 });
+const foams = [];
+for (let row = 0; row < 7; row++) for (let k = 0; k < 9; k++) {
+  const x = 24 + row * 6.2 + (k % 2) * 2, z = center(x) - RIVER_W * .8 + (k + rnd() * .5) * (RIVER_W * 1.6 / 8);
+  const grp = new THREE.Group(); const h = 6.5 + rnd() * 1.4;
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(.34, .4, h, 6), stakeMat); body.position.y = h / 2 - 3.1; body.castShadow = true; grp.add(body);
+  const tip = new THREE.Mesh(new THREE.ConeGeometry(.34, 1.4, 6), tipMat); tip.position.y = h - 3.1 + .7; tip.castShadow = true; grp.add(tip);
+  grp.position.set(x, WATER_Y, z); grp.rotation.set((rnd() - .5) * .16, 0, (rnd() - .5) * .16); scene.add(grp);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(.6, 1.15, 14), new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: .55, side: THREE.DoubleSide, depthWrite: false }));
+  ring.rotation.x = -Math.PI / 2; ring.position.set(x, WATER_Y + .12, z); scene.add(ring); foams.push({ r: ring, ph: rnd() * 6 });
+}
+
+// ---------- lều + cờ trại Đại Việt bên bờ nam
+for (const [x, z, s] of [[-36, 36, 1.2], [-31, 47, 1], [-44, 44, 1.3], [26, 40, 1.1], [30, 52, 1]]) {
+  const h = Hgt(x, z); const t = new THREE.Mesh(new THREE.ConeGeometry(3.4 * s, 4.2 * s, 4), std(rnd() < .5 ? '#e8d9b4' : '#d7c294')); t.position.set(x, h + 2.1 * s, z); t.rotation.y = rnd(); t.castShadow = true; t.receiveShadow = true; scene.add(t);
+  const pole = new THREE.Mesh(new THREE.CylinderGeometry(.08, .08, 5, 4), std('#5b3d26')); pole.position.set(x + 2.6 * s, h + 2.5, z); scene.add(pole);
+  const f = flag('#c8312b', x + 3.7 * s, h + 4.3, z); f.scale.setScalar(.9); f.userData.flag = true; scene.add(f);
+}
+
+// ---------- nhân vật 2D đứng trong cảnh 3D
+const VSOLD = { name: 'Quân Đại Việt', hat: { type: 'vhelm', color: '#8a6a2a' }, hair: null, glasses: null, mustache: null, outfit: { type: 'armor', coat: '#a9262c', accent: '#f2c14e' }, body: { width: 1, belly: 0 }, leg: '#2a1a14' };
+const YSOLD = { name: 'Quân Nguyên', hat: { type: 'mongol', color: '#5a4630' }, hair: null, glasses: null, mustache: '#222', outfit: { type: 'armor', coat: '#34456b', accent: '#c9a24a' }, body: { width: 1.05, belly: 0 }, leg: '#1a2030' };
+async function tex(def, S) {
+  const svg = drawCharacter(def, { t: 0.3, ...S }).replace('width="100%" height="100%"', 'width="512" height="1024"');
+  const img = new Image(); img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg); await img.decode();
+  const c = document.createElement('canvas'); c.width = 512; c.height = 1024; c.getContext('2d').drawImage(img, 0, 0, 512, 1024);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+const blobTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'), g = x.createRadialGradient(64, 64, 4, 64, 64, 62); g.addColorStop(0, 'rgba(10,10,20,.62)'); g.addColorStop(1, 'rgba(10,10,20,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
+const SUN2D = new THREE.Vector2(-0.62, 0.78); // hướng nắng trong mặt phẳng ảnh (trái-trên)
+function spriteMat(map) {
+  const mat = new THREE.ShaderMaterial({
+    uniforms: THREE.UniformsUtils.merge([THREE.UniformsLib.fog, { map: { value: map }, texel: { value: new THREE.Vector2(1 / 512, 1 / 1024) }, sun: { value: SUN2D },
+      sunCol: { value: new THREE.Color('#fff0cf') }, shadeCol: { value: new THREE.Color('#7d86c4') }, rimCol: { value: new THREE.Color('#ffcf85') }, bounce: { value: new THREE.Color('#9acb5f') } }]),
+    vertexShader: `varying vec2 vUv;
+#include <fog_pars_vertex>
+void main(){ vUv = uv; vec4 mvPosition = modelViewMatrix * vec4(position,1.0); gl_Position = projectionMatrix * mvPosition;
+#include <fog_vertex>
+}`,
+    fragmentShader: `uniform sampler2D map; uniform vec2 texel; uniform vec2 sun; uniform vec3 sunCol; uniform vec3 shadeCol; uniform vec3 rimCol; uniform vec3 bounce; varying vec2 vUv;
+#include <fog_pars_fragment>
+void main(){
+  vec4 c = texture2D(map, vUv); if (c.a < 0.04) discard;
+  // làm mờ alpha để ước lượng pháp tuyến 2D của hình
+  float aL = texture2D(map, vUv - vec2(texel.x*9.0,0.0)).a, aR = texture2D(map, vUv + vec2(texel.x*9.0,0.0)).a;
+  float aD = texture2D(map, vUv - vec2(0.0,texel.y*9.0)).a, aU = texture2D(map, vUv + vec2(0.0,texel.y*9.0)).a;
+  vec2 n2 = normalize(vec2(aL - aR, aD - aU) + vec2(1e-4));
+  float edge = clamp(length(vec2(aR - aL, aU - aD)) * 1.1, 0.0, 1.0);
+  float facing = dot(n2, sun);
+  // đổ bóng hai tông: phía hướng nắng sáng ấm, phía kia ngả xanh tím; chuyển mềm theo bề ngang thân và hướng pháp tuyến
+  float x = (vUv.x - 0.5) * 2.0;
+  float lit = smoothstep(-0.25, 0.45, -x * sun.x * 1.1 + facing * edge * 0.6 + 0.12);
+  vec3 col = c.rgb * mix(shadeCol, sunCol, lit);
+  // bóng đất phản chiếu ở chân + tối nhẹ phần thấp
+  col = mix(col, col * bounce * 1.05, smoothstep(0.16, 0.0, vUv.y) * 0.55);
+  // viền sáng phía mặt trời
+  float rim = clamp(facing * edge * 1.6, 0.0, 1.0);
+  col += rimCol * rim * 0.62 * c.a;
+  gl_FragColor = vec4(col, c.a);
+  #include <tonemapping_fragment>
+  #include <colorspace_fragment>
+  #include <fog_fragment>
+}`,
+    transparent: true, side: THREE.DoubleSide, fog: true });
+  mat.map = map; mat.alphaTest = .5; return mat;
+}
+const bills = [];
+function bill(t, h, pos, o = {}) {
+  const geo = new THREE.PlaneGeometry(h * .5, h); geo.translate(0, h / 2 - h * .035, 0);
+  const m = new THREE.Mesh(geo, spriteMat(t)); m.castShadow = true; m.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: t, alphaTest: .5 });
+  m.position.copy(pos); scene.add(m);
+  let sh = null; if (!o.noShadow) { sh = new THREE.Mesh(new THREE.PlaneGeometry(h * .36, h * .16), new THREE.MeshBasicMaterial({ map: blobTex, transparent: true, depthWrite: false })); sh.rotation.x = -Math.PI / 2; scene.add(sh); }
+  const b = { m, sh, base: pos.clone(), h, ph: o.ph || 0, follow: o.follow || null, off: o.off || null }; bills.push(b); return b;
+}
+let HUNG, OMA;
+const texHung = await tex(CAST.hungdao, { expr: 'determined', pose: 'point', facing: 0 });
+const texOma = await tex(CAST.omanhi, { expr: 'angry', pose: 'hips', facing: 0 });
+const texV = await tex(VSOLD, { expr: 'determined', pose: 'idle', facing: 0 });
+const texV2 = await tex(VSOLD, { expr: 'angry', pose: 'cheer', facing: 0 });
+const texY = await tex(YSOLD, { expr: 'worried', pose: 'idle', facing: 0 });
+{
+  const gz = x => Hgt(x, 37);
+  HUNG = bill(texHung, 6.0, new THREE.Vector3(-4, gz(-4), 37), { ph: 0 });
+  for (const [x, z, t] of [[-10, 34, texV], [3, 36, texV2], [-16, 39, texV2]]) bill(t, 4.5 + rnd() * .5, new THREE.Vector3(x, Hgt(x, z), z), { ph: rnd() * 6 });
+  OMA = bill(texOma, 5.6, new THREE.Vector3(), { follow: 0, off: new THREE.Vector3(-7, 3.4, .5), noShadow: true });
+  for (let i = 0; i < 4; i++) { bill(texY, 4.4, new THREE.Vector3(), { follow: i, off: new THREE.Vector3(L2(i) * .15 + 4, 3.1, (i % 2 ? 1.4 : -1.4)), noShadow: true, ph: i }); }
+}
+function L2(i) { return i === 0 ? 27.6 : 24; }
+
+// ---------- cập nhật theo thời gian t (giây)
+const camPath = t => {
+  const u = eio(Math.min(1, t / 9));
+  return { pos: new THREE.Vector3(lerp(-13, -9, u), lerp(5.6, 6.8, u), lerp(50, 47, u)), look: new THREE.Vector3(lerp(5, 15, u), lerp(5.2, 3.6, u), lerp(24, 6, u)) };
+};
+window.renderAt = t => {
+  animateWater(t);
+  const cp = camPath(t); cam.position.copy(cp.pos); cam.lookAt(cp.look);
+  ships.forEach((s, i) => {
+    const x = -8 + s.off + t * 4.4, z = center(x) + s.lane;
+    s.g.position.set(x, WATER_Y - .8 * s.g.userData.S + .12 * Math.sin(t * 1.7 + s.ph), z);
+    s.g.rotation.set(.03 * Math.sin(t * 1.3 + s.ph), -Math.atan2(center(x + 1) - center(x - 1), 2) * .9, .025 * Math.sin(t * 1.1 + s.ph * 2));
+    s.g.userData.anim(t);
+  });
+  vboats.forEach(b => { b.g.position.y = WATER_Y - .3 + .1 * Math.sin(t * 1.5 + b.ph); b.g.rotation.z = .02 * Math.sin(t * 1.2 + b.ph); });
+  scene.traverse(o => { if (o.userData.flag) { const pa = o.geometry.attributes.position, w = o.userData.w; if (!o.userData.base) o.userData.base = pa.array.slice(); for (let i = 0; i < pa.count; i++) { const x = o.userData.base[i * 3]; pa.setZ(i, Math.sin(t * 5 + x * 1.6 + o.position.x) * .18 * (x / w)); } pa.needsUpdate = true; } });
+  foams.forEach(f => { const k = (t * .7 + f.ph) % 1; f.r.scale.setScalar(.9 + k * .8); f.r.material.opacity = .6 * (1 - k); });
+  for (const b of bills) {
+    if (b.follow !== null) { const s = ships[b.follow].g; const p = new THREE.Vector3(b.off.x, b.off.y, b.off.z).applyEuler(s.rotation).add(s.position); b.m.position.copy(p); }
+    else { b.m.position.copy(b.base); b.m.position.y = b.base.y + .04 * Math.abs(Math.sin(t * 2.2 + b.ph)); }
+    b.m.rotation.y = Math.atan2(cam.position.x - b.m.position.x, cam.position.z - b.m.position.z);
+    b.m.scale.set(1, 1 + .012 * Math.sin(t * 3 + b.ph), 1);
+    if (b.sh) { b.sh.position.set(b.m.position.x, b.m.position.y + b.h * .035 + .06, b.m.position.z + b.h * .015); }
+  }
+  renderer.render(scene, cam);
+};
+window.renderAt(0); window.READY = true;
+</script></body></html>
