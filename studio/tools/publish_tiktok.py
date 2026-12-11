@@ -1,0 +1,218 @@
+"""Đăng SHORTS kênh SAU ĐỒNG TIỀN lên TikTok qua Buffer (nhánh master; tham khảo bản nhánh histories).
+Luồng: short -> GitHub Release (repo public, link trực tiếp) -> Buffer createPost (kênh TikTok) -> TikTok tự đăng đúng giờ.
+Chạy từ gốc repo:
+  python -X utf8 studio/tools/publish_tiktok.py channels                       # liệt kê kênh Buffer (để chọn channel_name)
+  python -X utf8 studio/tools/publish_tiktok.py status
+  python -X utf8 studio/tools/publish_tiktok.py run [--ep ep04] [--limit 10] [--every 15]   # CHẠY THỬ
+  python -X utf8 studio/tools/publish_tiktok.py run --go ...                                # gửi thật
+  python -X utf8 studio/tools/publish_tiktok.py fix --go                                    # đặt lại giờ cho bài đã xếp lịch
+Khóa (git bỏ qua): .secrets/buffer.json {"token", "channel_name"}, .secrets/github.json {"token"} (quyền repo).
+Nguồn: publish/queue.json (các mục kind=short: file, caption). Caption đã có hashtag.
+Gói Buffer free: tối đa 10 bài chờ mỗi kênh -> --limit 10. Ảnh bìa: chèn output/<ep>/shorts_thumbs/shortKK.jpg làm 0,2 s đầu.
+Quy tắc: chỉ --go khi người dùng yêu cầu. Trạng thái: publish/tiktok_state.json (khóa = id short, vd ep04-s01).
+"""
+import argparse, datetime as dt, json, os, sys, time
+import requests
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+os.chdir(ROOT)
+STATE = 'publish/tiktok_state.json'
+REPO = 'LeThanhToan8422/VIDEOS'
+TAG = 'tiktok-media-sdt'
+BUF = 'https://api.buffer.com'
+
+
+def jload(p, d=None):
+    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else d
+
+
+def jsave(p, d):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
+def secret(name):
+    return (jload(f'.secrets/{name}.json') or sys.exit(f'Chưa có .secrets/{name}.json'))['token']
+
+
+def shorts():
+    """danh sách short theo thứ tự hàng đợi; chỉ lấy short có file và caption"""
+    q = (jload('publish/queue.json') or sys.exit('chưa có publish/queue.json'))['items']
+    return [i for i in q if i['kind'] == 'short' and os.path.exists(i['file']) and i.get('caption')]
+
+
+def thumb_of(it):
+    p = f"output/{it['ep']}/shorts_thumbs/short{int(it['id'].rsplit('-s', 1)[1]):02d}.jpg"
+    return p if os.path.exists(p) else None
+
+
+def gql(query, variables=None):
+    r = requests.post(BUF, json={'query': query, 'variables': variables or {}},
+                      headers={'Authorization': 'Bearer ' + secret('buffer')}, timeout=60)
+    r.raise_for_status(); d = r.json()
+    if d.get('errors'): raise RuntimeError(json.dumps(d['errors'], ensure_ascii=False)[:400])
+    return d['data']
+
+
+def channel():
+    org = gql('{ account { organizations { id } } }')['account']['organizations'][0]['id']
+    tt = [c for c in gql('query($o:OrganizationId!){ channels(input:{organizationId:$o}){ id name service } }', {'o': org})['channels']
+          if c['service'] == 'tiktok']
+    want = (jload('.secrets/buffer.json') or {}).get('channel_name', '').lower()
+    if not want: sys.exit('Thiếu "channel_name" trong .secrets/buffer.json. Kênh TikTok có: ' + ', '.join(c['name'] for c in tt))
+    for c in tt:
+        if c['name'].lower() == want: return org, c['id']
+    sys.exit(f'SAI KÊNH: cần {want}, Buffer có: ' + ', '.join(c['name'] for c in tt))
+
+
+def gh(method, url, **kw):
+    h = {'Authorization': 'Bearer ' + secret('github'), 'Accept': 'application/vnd.github+json'}
+    h.update(kw.pop('headers', {}))
+    return requests.request(method, url, headers=h, timeout=kw.pop('timeout', 120), **kw)
+
+
+def release_id():
+    r = gh('GET', f'https://api.github.com/repos/{REPO}/releases/tags/{TAG}')
+    if r.status_code == 200: return r.json()['id'], r.json()['upload_url'].split('{')[0]
+    r = gh('POST', f'https://api.github.com/repos/{REPO}/releases', json={
+        'tag_name': TAG, 'name': 'TikTok media', 'body': 'Video công khai để Buffer tải về đăng TikTok.', 'prerelease': True})
+    r.raise_for_status(); return r.json()['id'], r.json()['upload_url'].split('{')[0]
+
+
+def bake(it):
+    """bản riêng cho TikTok: chèn ảnh bìa làm 0,2 s đầu (API không nhận ảnh bìa tùy chỉnh)"""
+    import subprocess
+    path = it['file']; th = thumb_of(it); out = f"build/tiktok_video/{it['id']}.mp4"
+    if not th: return path
+    if os.path.exists(out) and os.path.getmtime(out) >= max(os.path.getmtime(path), os.path.getmtime(th)): return out
+    os.makedirs('build/tiktok_video', exist_ok=True)
+    w, h = (int(x) for x in subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
+                                                      '-of', 'csv=p=0', path], text=True).strip().split(',')[:2])
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-framerate', '30', '-t', '0.2', '-i', th, '-i', path,
+                    '-f', 'lavfi', '-t', '0.2', '-i', 'anullsrc=r=48000:cl=mono',
+                    '-filter_complex', f'[0:v]scale={w}:{h},format=yuv420p,setsar=1[a];[1:v]format=yuv420p,setsar=1[b];[a][2:a][b][1:a]concat=n=2:v=1:a=1[v][au]',
+                    '-map', '[v]', '-map', '[au]', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', '-r', '30',
+                    '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out], check=True)
+    return out
+
+
+def upload_media(it):
+    rid, up = release_id()
+    path = bake(it); name = f"{it['id']}_tt.mp4"
+    for a in gh('GET', f'https://api.github.com/repos/{REPO}/releases/{rid}/assets?per_page=100').json():
+        if a['name'] == name: return a['browser_download_url']
+    with open(path, 'rb') as f:
+        r = gh('POST', f'{up}?name={name}', data=f, headers={'Content-Type': 'video/mp4'}, timeout=900)
+    r.raise_for_status(); return r.json()['browser_download_url']
+
+
+def video_asset(url):
+    return [{'video': {'url': url, 'metadata': {'thumbnailOffset': 100}}}]  # khung ở 0,1 s = ảnh bìa đã chèn
+
+
+def caption(it):
+    t = it['caption'].strip()
+    return t, t.split(' #')[0][:90]
+
+
+def slots(start, per_day, n, every=0):
+    """per_day mốc/ngày: 12:00 và 20:00 (giờ VN) nếu 2, 19:00 nếu 1"""
+    if every:  # cách nhau every phút, bắt đầu từ mốc 15 phút gần nhất kể từ start
+        t = dt.datetime.fromisoformat(start).replace(second=0, microsecond=0)
+        t += dt.timedelta(minutes=(-t.minute) % 15)
+        return [t + dt.timedelta(minutes=every * i) for i in range(n)]
+    hours = {1: [19], 2: [12, 20], 3: [8, 13, 20]}.get(per_day, [19])
+    t0 = dt.datetime.fromisoformat(start)
+    day, i, out = t0.replace(hour=0, minute=0, second=0, microsecond=0), 0, []
+    while len(out) < n:
+        for h in hours:
+            s = day.replace(hour=h)
+            if s >= t0 and len(out) < n: out.append(s)
+        day += dt.timedelta(days=1)
+    return out
+
+
+MUT = '''mutation($i: CreatePostInput!){ createPost(input:$i){ __typename
+  ... on PostActionSuccess { post { id status dueAt } }
+  ... on MutationError { message } } }'''
+
+
+def cmd_channels(a):
+    org = gql('{ account { organizations { id } } }')['account']['organizations'][0]['id']
+    for c in gql('query($o:OrganizationId!){ channels(input:{organizationId:$o}){ id name service } }', {'o': org})['channels']:
+        print(c['service'], c['name'], c['id'])
+
+
+def cmd_status(a):
+    st = jload(STATE, {})
+    for it in shorts():
+        ep = it['id']; s = st.get(ep, {})
+        print(f"{ep:10} {s.get('state', '-'):9} {str(s.get('dueAt', ''))[:16]:16} {s.get('post', '')}")
+
+
+def cmd_run(a):
+    st = jload(STATE, {})
+    todo = [i for i in shorts() if (not a.ep or i['ep'] == a.ep) and st.get(i['id'], {}).get('state') != 'queued']
+    if a.limit: todo = todo[:a.limit]
+    when = slots(a.start, a.per_day, len(todo), a.every)
+    org = ch = None
+    if a.go: org, ch = channel(); print('Kênh TikTok OK')
+    for it, due in zip(todo, when):
+        ep = it['id']; text, title = caption(it); f = it['file']
+        print(f"{'GỬI' if a.go else 'CHẠY THỬ'} {ep}  hẹn {due.isoformat(timespec='minutes')}  {os.path.getsize(f) / 1e6:.0f} MB  {title[:55]}")
+        if not a.go: continue
+        try:
+            url = upload_media(it); thumb = bool(thumb_of(it))
+            v = {'channelId': ch, 'text': text, 'assets': video_asset(url), 'mode': 'customScheduled',
+                 'dueAt': due.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'), 'schedulingType': 'automatic',
+                 'needsApproval': False, 'aiAssisted': False,
+                 'metadata': {'tiktok': {'title': title, 'isAiGenerated': True}}}
+            r = gql(MUT, {'i': v})['createPost']
+            if r['__typename'] != 'PostActionSuccess': raise RuntimeError(r.get('message'))
+            st[ep] = {'state': 'queued', 'post': r['post']['id'], 'dueAt': r['post']['dueAt'], 'media': url, 'thumb': thumb}
+            print('  OK', r['post']['id'])
+        except Exception as e:  # noqa
+            st[ep] = {'state': 'error', 'error': str(e)[:300]}; print('  LỖI:', e)
+        jsave(STATE, st); time.sleep(1)
+    if not a.go: print('\n(chạy thử: chưa gửi gì. Thêm --go để gửi thật.)')
+
+
+EDIT = '''mutation($i: EditPostInput!){ editPost(input:$i){ __typename
+  ... on PostActionSuccess { post { id status dueAt } }
+  ... on MutationError { message } } }'''
+
+
+def cmd_fix(a):
+    """đặt lại giờ (mốc gần nhất từ bây giờ) + ảnh bìa cho các bài đã xếp lịch, chưa đăng"""
+    st = jload(STATE, {})
+    its = [i for i in shorts() if st.get(i['id'], {}).get('state') == 'queued' and (not a.ep or i['ep'] == a.ep)]
+    when = slots(a.start, a.per_day, len(its), a.every)
+    for it, due in zip(its, when):
+        ep = it['id']; s = st[ep]; url = upload_media(it); thumb = bool(thumb_of(it))
+        print(f"{'SỬA' if a.go else 'CHẠY THỬ'} {ep}  {str(s.get('dueAt'))[:16]} -> {due.isoformat(timespec='minutes')}  ảnh bìa: {'có' if thumb else 'KHÔNG'}")
+        if not a.go: continue
+        v = {'id': s['post'], 'assets': video_asset(url), 'mode': 'customScheduled',
+             'dueAt': due.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')}
+        try:
+            r = gql(EDIT, {'i': v})['editPost']
+            if r['__typename'] != 'PostActionSuccess': raise RuntimeError(r.get('message'))
+            s.update({'dueAt': r['post']['dueAt'], 'thumb': thumb, 'media': url}); print('  OK')
+        except Exception as e:  # noqa
+            print('  LỖI:', e)
+        jsave(STATE, st); time.sleep(1)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sp = p.add_subparsers(required=True)
+    sp.add_parser('status').set_defaults(f=cmd_status)
+    sp.add_parser('channels').set_defaults(f=cmd_channels)
+    r = sp.add_parser('run'); r.add_argument('--ep'); r.add_argument('--limit', type=int, default=10)
+    r.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes'))
+    r.add_argument('--per-day', type=int, default=2); r.add_argument('--every', type=int, default=15, help='đăng liên tiếp cách nhau N phút (bỏ qua --per-day)'); r.add_argument('--go', action='store_true'); r.set_defaults(f=cmd_run)
+    x = sp.add_parser('fix'); x.add_argument('--ep'); x.add_argument('--per-day', type=int, default=2); x.add_argument('--every', type=int, default=15); x.add_argument('--go', action='store_true')
+    x.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); x.set_defaults(f=cmd_fix)
+    a = p.parse_args(); a.f(a)
+
+
+if __name__ == '__main__':
+    main()

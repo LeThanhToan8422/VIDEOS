@@ -47,3 +47,11 @@ Công cụ: `studio/tools/publish.py` (chạy từ gốc repo, `python -X utf8 .
 - Code tải lên YouTube/Facebook/TikTok được viết theo tài liệu API, **chưa thử với tài khoản thật** (chưa có khóa). Lần đầu hãy chạy `--go --limit 1 --ep <một tập>` và kiểm tra bài trên Studio trước khi chạy cả lô.
 - Mô tả của short có `{long_url}`: được thay bằng link YouTube của video dài nếu video đó đã được tải lên trước.
 - Đăng công khai là quyết định của người dùng: Claude chỉ chạy `run --go` khi được bảo.
+
+# Đăng TikTok qua Buffer — `studio/tools/publish_tiktok.py`
+Thay cho đường TikTok API trực tiếp (hộp nháp). Port từ nhánh `histories`, dùng chung repo GitHub `LeThanhToan8422/VIDEOS`.
+- Luồng: short trong `publish/queue.json` -> GitHub Release `tiktok-media-sdt` (repo phải **public**; tag riêng, không đụng `tiktok-media` của histories) -> Buffer `createPost` -> TikTok tự đăng.
+- Khóa (git bỏ qua): `.secrets/buffer.json` `{"token": "...", "channel_name": "<tên kênh TikTok trong Buffer>"}`, `.secrets/github.json` `{"token": "ghp_..."}` (quyền repo). Lệnh `channels` liệt kê tên kênh. Tool dừng nếu tên không khớp.
+- Lệnh: `channels`, `status`, `run [--ep epNN] [--limit 10] [--every 15] [--go]`, `fix --go`. Mặc định chạy thử.
+- Caption = trường `caption` của short (đã có hashtag). Ảnh bìa: chèn `output/<ep>/shorts_thumbs/shortKK.jpg` làm 0,2 s đầu video (bản `build/tiktok_video/`).
+- Quy tắc như bản histories: mốc gần nhất từ bây giờ, cách nhau 15', nhãn AI bật, tối đa 10 bài chờ/kênh (gói free), giữ release đến khi đăng xong, chỉ `--go` khi người dùng bảo. `publish.py` không còn đẩy TikTok.

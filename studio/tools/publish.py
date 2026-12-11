@@ -241,7 +241,7 @@ def cmd_plan(a):
 
 
 def platforms_for(it):
-    return ['youtube', 'facebook'] if it['kind'] == 'long' else ['youtube', 'facebook', 'tiktok']
+    return ['youtube', 'facebook']  # TikTok: dùng publish_tiktok.py (Buffer)
 
 
 def cmd_status(a):
