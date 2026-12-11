@@ -15,18 +15,21 @@ import { CAST } from '/studio/characters/cast.js';
 const EP = new URLSearchParams(location.search).get('ep');
 // pal: [nền tối, nền sáng, ánh sáng sau người hùng, màu nhấn chữ năm]; hx/ex: biểu cảm người hùng / kẻ địch; land: nền dưới (spear|ship)
 const T = {
-  bd1288: { year: '1288', lines: ['BẠCH ĐẰNG', 'CÁI BẪY CỌC NGẦM', 'NHẤN CHÌM GIẶC!'], pal: ['#04141f', '#0f4c5c', '#46d7ff', '#ffd400'], ground: 'ship' },
-  bd938: { year: '938', lines: ['BẠCH ĐẰNG', 'NGÔ QUYỀN ĐÁNH', 'TAN NAM HÁN!'], pal: ['#1c1204', '#7a5410', '#ffc24a', '#ffd400'], ground: 'ship' },
-  nn1077: { year: '1077', lines: ['NHƯ NGUYỆT', 'DÒNG SÔNG CHẶN', 'QUÂN TỐNG!'], pal: ['#0a1630', '#1f3f8a', '#6aa8ff', '#ffd400'], ground: 'spear' },
-  clxg1427: { year: '1427', lines: ['CHI LĂNG', 'CẠM BẪY DIỆT', 'VIỆN BINH MINH!'], pal: ['#0e1a0c', '#2b5a2a', '#9be85a', '#ffd400'], ground: 'spear' },
-  cdht1285: { year: '1285', lines: ['CHƯƠNG DƯƠNG', 'HÀM TỬ', 'GIÀNH LẠI KINH THÀNH!'], pal: ['#12102e', '#3f2d86', '#b79bff', '#ffd400'], ground: 'ship' },
-  hbt40: { year: '40', lines: ['HAI BÀ TRƯNG', 'HAI NỮ TƯỚNG', 'CHỐNG QUÂN HÁN!'], pal: ['#2a0610', '#8a1a2a', '#ff6a4a', '#ffd400'], ground: 'spear' },
-  lh981: { year: '981', lines: ['LÊ HOÀN', 'VUA TRẺ ĐẠI PHÁ', 'QUÂN TỐNG!'], pal: ['#071a2c', '#12557a', '#58d6ff', '#ffd400'], ground: 'spear' },
-  uc1075: { year: '1075', lines: ['UNG CHÂU', 'ĐÁNH TRƯỚC', 'CHẶN GIẶC!'], pal: ['#1c0c04', '#9a3c12', '#ffa040', '#ffd400'], ground: 'spear' },
-  dbd1258: { year: '1258', lines: ['ĐÔNG BỘ ĐẦU', 'PHẢN CÔNG', 'GIÀNH LẠI THĂNG LONG!'], pal: ['#0e1116', '#4b5666', '#d7e6f7', '#ffd400'], ground: 'ship' },
-  tdcd1426: { year: '1426', lines: ['TỐT ĐỘNG', 'BẪY GIỮA ĐỒNG LẦY', 'BẺ GÃY QUÂN MINH!'], pal: ['#06181a', '#1f6b5a', '#7dffcf', '#ffd400'], ground: 'spear' },
-  rgxm1785: { year: '1785', lines: ['RẠCH GẦM', 'MAI PHỤC SÔNG TIỀN', 'ĐẠI PHÁ QUÂN XIÊM!'], pal: ['#1a0818', '#7a1f55', '#ff7ac8', '#ffd400'], ground: 'ship' },
-  bc1408: { year: '1408', lines: ['BÔ CÔ', 'HẬU TRẦN ĐÁNH', 'TAN QUÂN MINH!'], pal: ['#1b0a2e', '#8a2f3a', '#ffa14a', '#ffd400'], ground: 'ship' },
+  ep01_bd1288: { year: '1288', lines: ['BẠCH ĐẰNG', 'CÁI BẪY CỌC NGẦM', 'NHẤN CHÌM GIẶC!'], pal: ['#04141f', '#0f4c5c', '#46d7ff', '#ffd400'], ground: 'ship' },
+  ep02_bd938: { year: '938', lines: ['BẠCH ĐẰNG', 'NGÔ QUYỀN ĐÁNH', 'TAN NAM HÁN!'], pal: ['#1c1204', '#7a5410', '#ffc24a', '#ffd400'], ground: 'ship' },
+  ep03_nn1077: { year: '1077', lines: ['NHƯ NGUYỆT', 'DÒNG SÔNG CHẶN', 'QUÂN TỐNG!'], pal: ['#0a1630', '#1f3f8a', '#6aa8ff', '#ffd400'], ground: 'spear' },
+  ep04_clxg1427: { year: '1427', lines: ['CHI LĂNG', 'CẠM BẪY DIỆT', 'VIỆN BINH MINH!'], pal: ['#0e1a0c', '#2b5a2a', '#9be85a', '#ffd400'], ground: 'spear' },
+  ep05_cdht1285: { year: '1285', lines: ['CHƯƠNG DƯƠNG', 'HÀM TỬ', 'GIÀNH LẠI KINH THÀNH!'], pal: ['#12102e', '#3f2d86', '#b79bff', '#ffd400'], ground: 'ship' },
+  ep06_hbt40: { year: '40', lines: ['HAI BÀ TRƯNG', 'HAI NỮ TƯỚNG', 'CHỐNG QUÂN HÁN!'], pal: ['#2a0610', '#8a1a2a', '#ff6a4a', '#ffd400'], ground: 'spear' },
+  ep07_lh981: { year: '981', lines: ['LÊ HOÀN', 'VUA TRẺ ĐẠI PHÁ', 'QUÂN TỐNG!'], pal: ['#071a2c', '#12557a', '#58d6ff', '#ffd400'], ground: 'spear' },
+  ep08_uc1075: { year: '1075', lines: ['UNG CHÂU', 'ĐÁNH TRƯỚC', 'CHẶN GIẶC!'], pal: ['#1c0c04', '#9a3c12', '#ffa040', '#ffd400'], ground: 'spear' },
+  ep09_dbd1258: { year: '1258', lines: ['ĐÔNG BỘ ĐẦU', 'PHẢN CÔNG', 'GIÀNH LẠI THĂNG LONG!'], pal: ['#0e1116', '#4b5666', '#d7e6f7', '#ffd400'], ground: 'ship' },
+  ep11_tdcd1426: { year: '1426', lines: ['TỐT ĐỘNG', 'BẪY GIỮA ĐỒNG LẦY', 'BẺ GÃY QUÂN MINH!'], pal: ['#06181a', '#1f6b5a', '#7dffcf', '#ffd400'], ground: 'spear' },
+  ep12_rgxm1785: { year: '1785', lines: ['RẠCH GẦM', 'MAI PHỤC SÔNG TIỀN', 'ĐẠI PHÁ QUÂN XIÊM!'], pal: ['#1a0818', '#7a1f55', '#ff7ac8', '#ffd400'], ground: 'ship' },
+  ep13_nhdd1789: { year: '1789', lines: ['NGỌC HỒI', 'ĐỐNG ĐA', 'ĐẠI PHÁ QUÂN THANH!'], pal: ['#2b0903', '#c2410c', '#ffd24a', '#ffd400'], ground: 'spear' },
+  ep14_cg1873: { year: '1873', lines: ['CẦU GIẤY', 'Ổ PHỤC KÍCH', 'GARNIER TỬ TRẬN!'], pal: ['#0c1a12', '#2d5a3a', '#b7f07a', '#ffd400'], ground: 'spear' },
+  ep15_dbp1954: { year: '1954', lines: ['ĐIỆN BIÊN PHỦ', '56 NGÀY ĐÊM', 'ĐÁNH CHẮC TIẾN CHẮC!'], pal: ['#07121a', '#1c4a5c', '#ff8a3d', '#ffd400'], ground: 'spear' },
+  ep10_bc1408: { year: '1408', lines: ['BÔ CÔ', 'HẬU TRẦN ĐÁNH', 'TAN QUÂN MINH!'], pal: ['#1b0a2e', '#8a2f3a', '#ffa14a', '#ffd400'], ground: 'ship' },
 }[EP];
 const BR = (await import(`/episodes/${EP}/plan.js`)).BRAND;
 const [C0, C1, GL, YC] = T.pal;

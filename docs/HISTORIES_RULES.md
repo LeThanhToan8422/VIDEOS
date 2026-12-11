@@ -7,11 +7,11 @@ Kênh: **Một Phút Sử Việt** · loạt "Các trận đánh lịch sử Vi�
 
 | # | Trận | Năm | Hai phe (người dẫn) | Mã tập | Video | Độ dài | Trạng thái |
 |---|------|-----|---------------------|--------|-------|--------|-----------|
-| 01 | Bạch Đằng 1288 (kháng chiến Nguyên Mông lần 3) | 1288 | Trần Hưng Đạo `hungdao` · Ô Mã Nhi `omanhi` | `episodes/bd1288/` | `output/bd1288/bach_dang_1288.mp4` | 2:49 | xong, đã push |
-| 02 | Bạch Đằng 938 (Ngô Quyền đánh Nam Hán) | 938 | Ngô Quyền `ngoquyen` · Hoằng Tháo `hoangthao` | `episodes/bd938/` | `output/bd938/ngo_quyen_bach_dang_938.mp4` | 2:41 | xong, đã push |
-| 03 | Như Nguyệt 1077 (kháng chiến chống Tống) | 1077 | Lý Thường Kiệt `lythuongkiet` · Quách Quỳ `quachquy` | `episodes/nn1077/` | `output/nn1077/nhu_nguyet_1077.mp4` | ~2:47 | xong, đã push |
-| 04 | Chi Lăng – Xương Giang (khởi nghĩa Lam Sơn) | 1427 | Lê Lợi `leloi` · Liễu Thăng `lieuthang` | `episodes/clxg1427/` | `output/clxg1427/chi_lang_xuong_giang_1427.mp4` | 2:17 | xong, đã push |
-| 05 | Chương Dương – Hàm Tử (kháng chiến Nguyên Mông lần 2) | 1285 | Trần Quang Khải `quangkhai` · Toa Đô `toado` | `episodes/cdht1285/` | `output/cdht1285/chuong_duong_ham_tu_1285.mp4` | 2:05 | xong, đã push |
+| 01 | Bạch Đằng 1288 (kháng chiến Nguyên Mông lần 3) | 1288 | Trần Hưng Đạo `hungdao` · Ô Mã Nhi `omanhi` | `episodes/ep01_bd1288/` | `output/ep01_bd1288/ep01_bach_dang_1288.mp4` | 2:49 | xong, đã push |
+| 02 | Bạch Đằng 938 (Ngô Quyền đánh Nam Hán) | 938 | Ngô Quyền `ngoquyen` · Hoằng Tháo `hoangthao` | `episodes/ep02_bd938/` | `output/ep02_bd938/ep02_ngo_quyen_bach_dang_938.mp4` | 2:41 | xong, đã push |
+| 03 | Như Nguyệt 1077 (kháng chiến chống Tống) | 1077 | Lý Thường Kiệt `lythuongkiet` · Quách Quỳ `quachquy` | `episodes/ep03_nn1077/` | `output/ep03_nn1077/ep03_nhu_nguyet_1077.mp4` | ~2:47 | xong, đã push |
+| 04 | Chi Lăng – Xương Giang (khởi nghĩa Lam Sơn) | 1427 | Lê Lợi `leloi` · Liễu Thăng `lieuthang` | `episodes/ep04_clxg1427/` | `output/ep04_clxg1427/ep04_chi_lang_xuong_giang_1427.mp4` | 2:17 | xong, đã push |
+| 05 | Chương Dương – Hàm Tử (kháng chiến Nguyên Mông lần 2) | 1285 | Trần Quang Khải `quangkhai` · Toa Đô `toado` | `episodes/ep05_cdht1285/` | `output/ep05_cdht1285/ep05_chuong_duong_ham_tu_1285.mp4` | 2:05 | xong, đã push |
 
 Lưu ý tránh trùng: hai trận trên đều là Bạch Đằng nhưng khác năm/phe — **không** làm "Bạch Đằng" lần thứ ba (981 Lê Hoàn là trận khác, nếu muốn làm phải xác nhận với người dùng). Chương Dương/Hàm Tử (1285) thuộc cuộc kháng chiến Nguyên Mông nhưng là trận riêng, chưa làm.
 ## 1b. LỘ TRÌNH SERIES "Các trận đánh lịch sử Việt Nam" (làm theo THỨ TỰ này)

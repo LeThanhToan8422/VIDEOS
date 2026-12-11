@@ -12,10 +12,10 @@ Công cụ: `studio/tools/publish.py` (chỉ YouTube, chỉ kênh Một Phút S�
 
 ## Quy trình một trận
 ```bash
-python -X utf8 studio/tools/publish.py add hbt40 --title "..." --desc-file mo_ta.txt --tags "a,b,c" --at 2026-12-12T20:00:00+07:00
-python -X utf8 studio/tools/publish.py run --ep hbt40            # chạy thử, kiểm ảnh bìa: có
-python -X utf8 studio/tools/publish.py run --ep hbt40 --go       # gửi thật (sau khi người dùng duyệt)
-python -X utf8 studio/tools/publish.py thumbs --ep hbt40 --force # đặt lại ảnh bìa cho video đã tải
+python -X utf8 studio/tools/publish.py add ep06_hbt40 --title "..." --desc-file mo_ta.txt --tags "a,b,c" --at 2026-12-12T20:00:00+07:00
+python -X utf8 studio/tools/publish.py run --ep ep06_hbt40            # chạy thử, kiểm ảnh bìa: có
+python -X utf8 studio/tools/publish.py run --ep ep06_hbt40 --go       # gửi thật (sau khi người dùng duyệt)
+python -X utf8 studio/tools/publish.py thumbs --ep ep06_hbt40 --force # đặt lại ảnh bìa cho video đã tải
 python -X utf8 studio/tools/publish.py status
 ```
 - Video lấy từ `output/<ep>/*.mp4`, ảnh bìa dọc `output/<ep>/thumbnail_v.jpg` (xem `docs/VIDEO_PLAYBOOK.md` mục 5.1).

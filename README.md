@@ -16,7 +16,7 @@ VIDEOS/
 ├── CLAUDE.md                 quy tắc dự án (Kaggle, quy trình trận đánh)
 ├── Series.md                 lộ trình series
 ├── docs/                     HISTORIES_RULES.md, VIDEO_PLAYBOOK.md, PUBLISHING.md ...
-├── episodes/                 DỮ LIỆU TỪNG TRẬN (mỗi trận một thư mục, mã như hbt40, lh981 ...)
+├── episodes/                 DỮ LIỆU TỪNG TRẬN (mỗi trận một thư mục, mã như ep06_hbt40, ep07_lh981 ...)
 │   ├── <ep>/script.md        kịch bản
 │   ├── <ep>/sources.md       nguồn đã kiểm, mốc bị bỏ/bất đồng
 │   ├── <ep>/build_beats.py   script.md -> beats.json (+ job giọng voice/)
@@ -35,14 +35,14 @@ VIDEOS/
 
 Quy ước: **mọi lệnh chạy từ gốc repo**; dữ liệu riêng của trận nằm trong `episodes/<ep>/`, code dùng chung trong `studio/`, file sinh ra chỉ nằm trong `build/` và `output/`.
 
-## Quy trình một trận (ví dụ hbt40)
+## Quy trình một trận (ví dụ ep06_hbt40)
 
 ```bash
-python episodes/hbt40/build_beats.py        # (chạy trong episodes/hbt40) script -> beats.json + voice/run.py
-bash   studio/tools/kaggle_run.sh hbt40     # giọng trên Kaggle -> build/hbt40/wavs/
-python studio/tools/timeline_ep.py hbt40    # timeline + voice.wav
-node   studio/tools/render_ep.mjs hbt40 still 5,60,120   # xem khung tĩnh trước
-bash   build/go_h.sh hbt40 8181 hai_ba_trung_40.mp4      # render + ghép giọng + intro/outro + kiểm độ dài
+python episodes/ep06_hbt40/build_beats.py        # (chạy trong episodes/ep06_hbt40) script -> beats.json + voice/run.py
+bash   studio/tools/kaggle_run.sh ep06_hbt40     # giọng trên Kaggle -> build/ep06_hbt40/wavs/
+python studio/tools/timeline_ep.py ep06_hbt40    # timeline + voice.wav
+node   studio/tools/render_ep.mjs ep06_hbt40 still 5,60,120   # xem khung tĩnh trước
+bash   build/go_h.sh ep06_hbt40 8181 ep06_hai_ba_trung_40.mp4      # render + ghép giọng + intro/outro + kiểm độ dài
 ```
 
 Chi tiết từng bước và quy tắc: `docs/HISTORIES_RULES.md`.

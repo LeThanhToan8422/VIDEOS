@@ -12,7 +12,7 @@ Heavy image/video/TTS rendering runs on Kaggle GPU. Keys are in `.secrets/kaggle
 4. Run only one retry loop at a time. Parallel loops hit the "Maximum batch GPU session count of 2" error. Stop old loops before starting a new one.
 5. Use ONE key per job (default: key 1; the user may ask for another with `KEY_IDX=1`, key 2 = minhaydoi). Do NOT rotate between keys on your own when a job queues; just delete and re-push on the same key.
 
-Ready-made script: `studio/tools/kaggle_run.sh` (usage: `bash studio/tools/kaggle_run.sh hbt40`) (push, check, delete and re-push while QUEUED, then wait for COMPLETE).
+Ready-made script: `studio/tools/kaggle_run.sh` (usage: `bash studio/tools/kaggle_run.sh ep06_hbt40`) (push, check, delete and re-push while QUEUED, then wait for COMPLETE).
 
 ## Video studio
 

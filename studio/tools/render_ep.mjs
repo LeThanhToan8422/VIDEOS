@@ -1,6 +1,6 @@
 // run from repo root:
-// usage: node studio/tools/render_ep.mjs hbt40 still 5,60,120
-//        node studio/tools/render_ep.mjs hbt40 frames <workers> [fromSec] [toSec]   -> build/<ep>/frames/f%06d.jpg
+// usage: node studio/tools/render_ep.mjs ep06_hbt40 still 5,60,120
+//        node studio/tools/render_ep.mjs ep06_hbt40 frames <workers> [fromSec] [toSec]   -> build/<ep>/frames/f%06d.jpg
 import http from 'http'; import fs from 'fs'; import path from 'path';
 import puppeteer from 'puppeteer-core';
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '../..'); process.chdir(root); const FPS = 30;

@@ -1,5 +1,5 @@
 #!/bin/bash
-# usage (from anywhere): bash studio/tools/kaggle_run.sh hbt40        (job in episodes/hbt40/voice -> build/hbt40/wavs)
+# usage (from anywhere): bash studio/tools/kaggle_run.sh ep06_hbt40        (job in episodes/ep06_hbt40/voice -> build/ep06_hbt40/wavs)
 #                        bash studio/tools/kaggle_run.sh hbrand       (channel intro/outro voice -> build/hbrand/wavs)
 # Key: KEY_IDX env (0 = key 1 = default; 1 = key 2 e.g. minhaydoi). Use ONE key per job; never rotate automatically. OUTDIR env overrides the download dir. Push; if not RUNNING after ~8s -> delete + re-push; at RUNNING wait for COMPLETE, then download wavs to build/<ep>/wavs.
 ARG=${1:?usage: kaggle_run.sh <ep>}

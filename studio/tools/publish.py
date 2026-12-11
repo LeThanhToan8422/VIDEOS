@@ -1,10 +1,10 @@
 """Đăng video kênh MỘT PHÚT SỬ VIỆT lên YouTube (nhánh histories). Chỉ YouTube, chỉ kênh này.
 Chạy từ gốc repo:
   python -X utf8 studio/tools/publish.py status                      # xem hàng đợi publish/queue_histories.json
-  python -X utf8 studio/tools/publish.py add hbt40 --title "..." --desc-file mo_ta.txt --tags "a,b,c" [--at 2026-12-12T20:00:00+07:00]
-  python -X utf8 studio/tools/publish.py run [--ep hbt40] [--limit N]          # CHẠY THỬ: chỉ liệt kê, không gửi gì
-  python -X utf8 studio/tools/publish.py run --go [--ep hbt40] [--limit N]      # gửi thật (kiểm tên kênh trước)
-  python -X utf8 studio/tools/publish.py thumbs [--ep hbt40] [--force]          # đặt lại ảnh bìa cho video đã tải
+  python -X utf8 studio/tools/publish.py add ep06_hbt40 --title "..." --desc-file mo_ta.txt --tags "a,b,c" [--at 2026-12-12T20:00:00+07:00]
+  python -X utf8 studio/tools/publish.py run [--ep ep06_hbt40] [--limit N]          # CHẠY THỬ: chỉ liệt kê, không gửi gì
+  python -X utf8 studio/tools/publish.py run --go [--ep ep06_hbt40] [--limit N]      # gửi thật (kiểm tên kênh trước)
+  python -X utf8 studio/tools/publish.py thumbs [--ep ep06_hbt40] [--force]          # đặt lại ảnh bìa cho video đã tải
   python -X utf8 studio/tools/publish.py auth                                    # cấp quyền lại nếu token hết hạn (CHỌN ĐÚNG KÊNH)
 Khóa: .secrets/publish.json (git bỏ qua) = {"youtube": {client_id, client_secret, refresh_token}}.
 Quy tắc: không đăng khi chưa cho người dùng xem video + ảnh bìa + tiêu đề/mô tả; chỉ --go khi người dùng yêu cầu.

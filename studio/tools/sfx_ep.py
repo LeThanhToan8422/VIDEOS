@@ -1,5 +1,5 @@
 """Synthesise drums, horn, sea, fire, pads... for an episode from episodes/<ep>/sfx.json (cues in beat ids) -> build/<ep>/sfx.wav.
-usage (repo root): python studio/tools/sfx_ep.py bd1288
+usage (repo root): python studio/tools/sfx_ep.py ep01_bd1288
 Nothing is downloaded: everything is generated with numpy (deterministic)."""
 import json, sys, os, wave
 import numpy as np

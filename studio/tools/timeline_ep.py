@@ -1,5 +1,5 @@
 """Build build/<ep>/timeline.json (+ voice.wav when real wavs exist).
-usage (from repo root): python studio/tools/timeline_ep.py hbt40 [wav_dir]
+usage (from repo root): python studio/tools/timeline_ep.py ep06_hbt40 [wav_dir]
 Uses real per-beat wavs (b001.wav ...) if present, otherwise estimated durations."""
 import json, sys, os, re, wave, array
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))

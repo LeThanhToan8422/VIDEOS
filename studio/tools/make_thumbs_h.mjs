@@ -1,5 +1,5 @@
 // kênh Một Phút Sử Việt: ảnh bìa dọc 9:16 cho từng trận. Chạy từ gốc repo (nhánh histories), cần Node 22.
-// usage: node studio/tools/make_thumbs_h.mjs hbt40 lh981 ...  -> output/<ep>/thumbnail_v.jpg
+// usage: node studio/tools/make_thumbs_h.mjs ep06_hbt40 ep07_lh981 ...  -> output/<ep>/thumbnail_v.jpg
 import http from 'http'; import fs from 'fs'; import path from 'path';
 import puppeteer from 'puppeteer-core';
 const mine = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '../..');
