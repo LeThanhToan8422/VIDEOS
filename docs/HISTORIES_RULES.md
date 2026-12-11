@@ -22,6 +22,7 @@ Kênh: **Một Phút Sử Việt** · loạt "Các trận đánh lịch sử Vi�
 | 13 | Ngọc Hồi – Đống Đa | 1789 | Quang Trung · Tôn Sĩ Nghị | `episodes/ep13_nhdd1789/` | `output/ep13_nhdd1789/ep13_ngoc_hoi_dong_da_1789.mp4` | 2:06 | xong, đã đăng (https://youtu.be/-qFHrPlnzqE) |
 | 14 | Cầu Giấy lần thứ nhất | 1873 | Hoàng Tá Viêm · Francis Garnier | `episodes/ep14_cg1873/` | `output/ep14_cg1873/ep14_cau_giay_1873.mp4` | 2:08 | xong, đã đăng (https://youtu.be/ftew8CrCyTg) |
 | 15 | Điện Biên Phủ | 1954 | Võ Nguyên Giáp · Christian de Castries | `episodes/ep15_dbp1954/` | `output/ep15_dbp1954/ep15_dien_bien_phu_1954.mp4` | 2:06 | xong, đã đăng (https://youtu.be/Paf_zfRkvO4) |
+| 16 | Vân Đồn | 1288 | Trần Khánh Dư · Trương Văn Hổ | `episodes/ep16_vd1288/` | `output/ep16_vd1288/ep16_van_don_1288.mp4` | 2:08 | xong, đã đăng (https://youtu.be/os5ixGgjO4M), cảnh 3D low-poly |
 
 Lưu ý tránh trùng: hai trận trên đều là Bạch Đằng nhưng khác năm/phe — **không** làm "Bạch Đằng" lần thứ ba (981 Lê Hoàn là trận khác, nếu muốn làm phải xác nhận với người dùng). Chương Dương/Hàm Tử (1285) thuộc cuộc kháng chiến Nguyên Mông nhưng là trận riêng, chưa làm.
 ## 1b. LỘ TRÌNH SERIES "Các trận đánh lịch sử Việt Nam" (làm theo THỨ TỰ này)

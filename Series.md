@@ -40,6 +40,7 @@ Trạng thái: ✅ xong và đã đăng · 🛠 đang làm · ⬜ chưa làm
 |---|------|-----|---------|--------|-----------|
 | 14 | Trận Cầu Giấy (Hà Nội) | 1873 | Nguyễn Tri Phương / Hoàng Tá Viêm · Francis Garnier | `ep14_cg1873` | ✅ |
 | 15 | Điện Biên Phủ | 1954 | Võ Nguyên Giáp · Christian de Castries | `ep15_dbp1954` | ✅ |
+| 16 | Vân Đồn | 1288 | Trần Khánh Dư · Trương Văn Hổ | `ep16_vd1288` | ✅ (cảnh 3D low-poly) |
 
 Chi tiết cần kiểm chứng kỹ của từng dòng (ngày âm/dương, quân số, tên tướng...) nằm ở mục 1b của `docs/HISTORIES_RULES.md`.
 
@@ -57,4 +58,4 @@ Chi tiết cần kiểm chứng kỹ của từng dòng (ngày âm/dương, quâ
 - Mỗi trận có mã tập riêng ở `episodes/<mã>/` (script, beats, plan, voice, sfx, sources); sản phẩm cuối ở `output/<mã>/`.
 - Hai người dẫn = hai phe của trận, nhân vật vẽ bằng code trong `studio/characters/cast.js`.
 - Đăng YouTube: xem `docs/PUBLISHING.md` (công cụ `studio/tools/publish.py` trên nhánh này, chỉ kênh Một Phút Sử Việt).
-- Tiến độ: cả 15 tập đã xong và đã đăng lên kênh (11/12/2026).
+- Tiến độ: cả 16 tập đã xong và đã đăng lên kênh (11/12/2026). Tập 16 (Vân Đồn 1288) là tập đầu theo phong cách nhân vật 2D trong thế giới 3D low-poly.
