@@ -111,8 +111,18 @@ def video_asset(url):
 
 
 def caption(it):
-    t = it['caption'].strip()
-    return t, t.split(' #')[0][:90]
+    """kiểu caption như bên histories: tiêu đề / 1-2 câu giới thiệu / hashtag + #fyp"""
+    import re
+    c = it['caption'].strip(); head, _, tags = c.partition(' #'); tags = ('#' + tags).split() if tags else []
+    d = it.get('description', '').split('\n\n')
+    m = re.match(r'\*\*\[(Tập \d+) – Phần (\d+/\d+)\]', d[0]) if d else None
+    intro = d[1].replace('Đây là phần', 'Phần').strip() if len(d) > 1 else ''
+    intro = intro.split('\n')[0].strip()
+    tag = f' ({m.group(1)} – phần {m.group(2)})' if m else ''
+    for t in ('#fyp', '#TikTokHocTap'):
+        if t not in tags: tags.append(t)
+    body = f"{head}{tag}\n\n{intro}\nXem đủ các phần trên kênh SAU ĐỒNG TIỀN.\nNội dung giáo dục, không phải lời khuyên đầu tư. Giọng đọc AI.\n\n{' '.join(tags)}"
+    return body, head[:90]
 
 
 def slots(start, per_day, n, every=0):
