@@ -40,7 +40,8 @@ def shorts():
     """danh sách short theo thứ tự hàng đợi; chỉ lấy short có file và caption"""
     q = (jload('publish/queue.json') or sys.exit('chưa có publish/queue.json'))['items']
     out = [i for i in q if i['kind'] == 'short' and os.path.exists(i['file']) and i.get('caption')]
-    for l in q:  # mỗi tập: 9 short rồi video hoàn chỉnh = 10 bài (đủ 1 lô Buffer free), xong tập này mới sang tập khác
+    for l in (q if SERVICE != 'tiktok' else []):  # TikTok chỉ nhận short (video dài > 10' bị Buffer từ chối)
+        # mỗi tập: 9 short rồi video hoàn chỉnh = 10 bài (đủ 1 lô Buffer free), xong tập này mới sang tập khác
         if l['kind'] == 'long' and os.path.exists(l['file']):
             n = max([k for k, i in enumerate(out) if i['ep'] == l['ep']] or [-1])
             if n >= 0: out.insert(n + 1, l)

@@ -62,3 +62,4 @@ Thay cho đường TikTok API trực tiếp (hộp nháp). Port từ nhánh `his
 3. Giờ: hôm nay, mốc 15' gần nhất từ bây giờ, nối liền cách nhau 15'. Không xếp bài của tập khác vào slot còn thừa (đã từng lỡ xếp ep05-s01, đã xóa bằng `deletePost`).
 4. Caption video dài: tiêu đề + danh sách các phần (🔹) + miễn trừ + hashtag; ảnh bìa `thumbnail_v.jpg` chèn 0,2 s đầu.
 5. **TikTok qua Buffer từ chối video > 10 phút** ("Video must be no longer than 10 minutes"). Video dài ep04 dài 12:00 nên không lên TikTok được; Facebook nhận bình thường. Với TikTok một lô chỉ có 9 short (trừ khi video dài <= 10').
+6. **Chốt (user, 2026-12-11): TikTok không đăng bản đầy đủ**, chỉ 9 short mỗi tập; video đầy đủ chỉ đăng Facebook (+ YouTube). Không cần chuẩn bị bản rút gọn.
