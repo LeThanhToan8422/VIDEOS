@@ -17,6 +17,7 @@ import requests
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 os.chdir(ROOT)
 STATE = 'publish/tiktok_state.json'
+SERVICE = 'tiktok'  # hoặc 'facebook' (--platform facebook): cùng luồng, đăng dạng reel, trạng thái publish/facebook_state.json
 REPO = 'LeThanhToan8422/VIDEOS'
 TAG = 'tiktok-media-sdt'
 BUF = 'https://api.buffer.com'
@@ -57,9 +58,9 @@ def gql(query, variables=None):
 def channel():
     org = gql('{ account { organizations { id } } }')['account']['organizations'][0]['id']
     tt = [c for c in gql('query($o:OrganizationId!){ channels(input:{organizationId:$o}){ id name service } }', {'o': org})['channels']
-          if c['service'] == 'tiktok']
-    want = (jload('.secrets/buffer.json') or {}).get('channel_name', '').lower()
-    if not want: sys.exit('Thiếu "channel_name" trong .secrets/buffer.json. Kênh TikTok có: ' + ', '.join(c['name'] for c in tt))
+          if c['service'] == SERVICE]
+    want = (jload('.secrets/buffer.json') or {}).get('channel_name' if SERVICE == 'tiktok' else 'facebook_channel_name', '').lower()
+    if not want: sys.exit(f'Thiếu tên kênh {SERVICE} trong .secrets/buffer.json. Kênh có: ' + ', '.join(c['name'] for c in tt))
     for c in tt:
         if c['name'].lower() == want: return org, c['id']
     sys.exit(f'SAI KÊNH: cần {want}, Buffer có: ' + ', '.join(c['name'] for c in tt))
@@ -166,7 +167,7 @@ def cmd_run(a):
     if a.limit: todo = todo[:a.limit]
     when = slots(a.start, a.per_day, len(todo), a.every)
     org = ch = None
-    if a.go: org, ch = channel(); print('Kênh TikTok OK')
+    if a.go: org, ch = channel(); print('Kênh OK:', SERVICE)
     for it, due in zip(todo, when):
         ep = it['id']; text, title = caption(it); f = it['file']
         print(f"{'GỬI' if a.go else 'CHẠY THỬ'} {ep}  hẹn {due.isoformat(timespec='minutes')}  {os.path.getsize(f) / 1e6:.0f} MB  {title[:55]}")
@@ -176,7 +177,7 @@ def cmd_run(a):
             v = {'channelId': ch, 'text': text, 'assets': video_asset(url), 'mode': 'customScheduled',
                  'dueAt': due.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'), 'schedulingType': 'automatic',
                  'needsApproval': False, 'aiAssisted': False,
-                 'metadata': {'tiktok': {'title': title, 'isAiGenerated': True}}}
+                 'metadata': ({'tiktok': {'title': title, 'isAiGenerated': True}} if SERVICE == 'tiktok' else {'facebook': {'type': 'reel'}})}
             r = gql(MUT, {'i': v})['createPost']
             if r['__typename'] != 'PostActionSuccess': raise RuntimeError(r.get('message'))
             st[ep] = {'state': 'queued', 'post': r['post']['id'], 'dueAt': r['post']['dueAt'], 'media': url, 'thumb': thumb}
@@ -221,7 +222,12 @@ def main():
     r.add_argument('--per-day', type=int, default=2); r.add_argument('--every', type=int, default=15, help='đăng liên tiếp cách nhau N phút (bỏ qua --per-day)'); r.add_argument('--go', action='store_true'); r.set_defaults(f=cmd_run)
     x = sp.add_parser('fix'); x.add_argument('--ep'); x.add_argument('--per-day', type=int, default=2); x.add_argument('--every', type=int, default=15); x.add_argument('--go', action='store_true')
     x.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); x.set_defaults(f=cmd_fix)
-    a = p.parse_args(); a.f(a)
+    for q in (p, *sp.choices.values()): q.add_argument('--platform', choices=['tiktok', 'facebook'], default='tiktok')
+    a = p.parse_args()
+    global SERVICE, STATE
+    SERVICE = a.platform
+    if SERVICE == 'facebook': STATE = 'publish/facebook_state.json'
+    a.f(a)
 
 
 if __name__ == '__main__':
