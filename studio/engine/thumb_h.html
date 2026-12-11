@@ -22,6 +22,10 @@ const T = {
   cdht1285: { year: '1285', lines: ['CHƯƠNG DƯƠNG', 'HÀM TỬ', 'GIÀNH LẠI KINH THÀNH!'], pal: ['#12102e', '#3f2d86', '#b79bff', '#ffd400'], ground: 'ship' },
   hbt40: { year: '40', lines: ['HAI BÀ TRƯNG', 'HAI NỮ TƯỚNG', 'CHỐNG QUÂN HÁN!'], pal: ['#2a0610', '#8a1a2a', '#ff6a4a', '#ffd400'], ground: 'spear' },
   lh981: { year: '981', lines: ['LÊ HOÀN', 'VUA TRẺ ĐẠI PHÁ', 'QUÂN TỐNG!'], pal: ['#071a2c', '#12557a', '#58d6ff', '#ffd400'], ground: 'spear' },
+  uc1075: { year: '1075', lines: ['UNG CHÂU', 'ĐÁNH TRƯỚC', 'CHẶN GIẶC!'], pal: ['#1c0c04', '#9a3c12', '#ffa040', '#ffd400'], ground: 'spear' },
+  dbd1258: { year: '1258', lines: ['ĐÔNG BỘ ĐẦU', 'PHẢN CÔNG', 'GIÀNH LẠI THĂNG LONG!'], pal: ['#0e1116', '#4b5666', '#d7e6f7', '#ffd400'], ground: 'ship' },
+  tdcd1426: { year: '1426', lines: ['TỐT ĐỘNG', 'BẪY GIỮA ĐỒNG LẦY', 'BẺ GÃY QUÂN MINH!'], pal: ['#06181a', '#1f6b5a', '#7dffcf', '#ffd400'], ground: 'spear' },
+  rgxm1785: { year: '1785', lines: ['RẠCH GẦM', 'MAI PHỤC SÔNG TIỀN', 'ĐẠI PHÁ QUÂN XIÊM!'], pal: ['#1a0818', '#7a1f55', '#ff7ac8', '#ffd400'], ground: 'ship' },
   bc1408: { year: '1408', lines: ['BÔ CÔ', 'HẬU TRẦN ĐÁNH', 'TAN QUÂN MINH!'], pal: ['#1b0a2e', '#8a2f3a', '#ffa14a', '#ffd400'], ground: 'ship' },
 }[EP];
 const BR = (await import(`/episodes/${EP}/plan.js`)).BRAND;
@@ -69,6 +73,9 @@ spark.style.filter = 'drop-shadow(0 8px 14px rgba(0,0,0,.7))'; el.appendChild(sp
 // ---- nhãn tên hai bên
 const nm = (h, side, col) => { const n = document.createElement('div'); n.className = 'tag'; n.textContent = h.label.split(' · ')[0]; n.style.cssText += `;top:1810px;background:${col};z-index:6;transform:rotate(${side === 'L' ? -3 : 3}deg)`; el.appendChild(n); if (side === 'L') n.style.left = '46px'; else n.style.left = (1034 - n.offsetWidth) + 'px'; };
 nm(BR.hosts.L, 'L', '#ffd44a'); nm(BR.hosts.R, 'R', '#f0a090');
+{ const tg = [...document.querySelectorAll('.tag')]; let fz = 42; // hai nhãn tên không được chạm nhau
+  const place = () => { tg[0].style.left = '46px'; tg[1].style.left = (1034 - tg[1].offsetWidth) + 'px'; };
+  while (fz > 26 && tg[0].offsetLeft + tg[0].offsetWidth + 24 > 1034 - tg[1].offsetWidth) { fz -= 2; tg.forEach(t => t.style.fontSize = fz + 'px'); place(); } }
 // ---- chữ năm khổng lồ (điểm nhấn số 1)
 const yr = document.createElement('div'); yr.className = 'stroke'; yr.textContent = T.year; yr.style.cssText = `top:150px;font-size:360px;letter-spacing:-6px;color:${YC};-webkit-text-stroke:34px #0a0a0a;text-shadow:0 14px 0 #000;z-index:3`;
 el.appendChild(yr); let ys = 360; while (yr.offsetWidth > 1000 && ys > 120) { ys -= 8; yr.style.fontSize = ys + 'px'; } yr.style.left = (1080 - yr.offsetWidth) / 2 + 'px';
