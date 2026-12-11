@@ -1,43 +1,6 @@
 // Cast: each character is plain data. To add a character, add an entry here — no new drawing code needed
 // unless you want a brand-new hat/outfit style (add it in rig.js HATS / OUTFITS).
 export const CAST = {
-  engineer: {
-    name: 'Kỹ sư', hat: { type: 'hardhat', color: '#f4a81c' }, hair: null, glasses: 'round', mustache: null,
-    outfit: { type: 'workcoat', coat: '#27456e', accent: '#c0392b' },
-    body: { width: 1.0, belly: 0 }, leg: '#1b1b1b',
-  },
-  passenger: {
-    name: 'Hành khách', hat: { type: 'flatcap', color: '#6b4a2f' }, hair: '#5b3a29', glasses: null, mustache: null,
-    outfit: { type: 'suspenders', coat: '#2f8a78', accent: '#c0392b' },
-    body: { width: 1.0, belly: 0 }, leg: '#1b1b1b',
-  },
-  boss: {
-    name: 'Ông chủ', hat: { type: 'bowler', color: '#2a2a30' }, hair: '#8a8a8a', glasses: null, mustache: '#3a2a20',
-    outfit: { type: 'vest', coat: '#d6a521', accent: '#1b1b1b' },
-    body: { width: 1.12, belly: 14 }, leg: '#1b1b1b',
-  },
-  captain: {
-    name: 'Cơ trưởng', hat: { type: 'captain', color: '#1f3a6a' }, hair: '#6a6a6a', glasses: null, mustache: null,
-    outfit: { type: 'uniform', coat: '#1f3a6a', accent: '#d9b44a' },
-    body: { width: 1.0, belly: 0 }, leg: '#1b1b1b',
-  },
-  // --- Series SAU ĐỒNG TIỀN (banking): characters chosen to fit the story ---
-  borrower: {
-    name: 'Người vay mua nhà', hat: { type: 'none' }, hair: '#3b2a20', glasses: null, mustache: null,
-    outfit: { type: 'suspenders', coat: '#e8833a', accent: '#2a4a7a' },
-    body: { width: 1.0, belly: 0 }, leg: '#2a3a5a',
-  },
-  banker: {
-    name: 'Nhân viên ngân hàng', hat: { type: 'none' }, hair: '#1d1d22', glasses: 'round', mustache: null,
-    outfit: { type: 'vest', coat: '#15305c', accent: '#f6c453' },
-    body: { width: 1.0, belly: 0 }, leg: '#101820',
-  },
-  // --- Tập 03 (bank run): người gửi tiết kiệm lớn tuổi, tích lũy nhiều năm ---
-  depositor: {
-    name: 'Người gửi tiết kiệm', hat: { type: 'none' }, hair: '#9a9a9a', glasses: 'round', mustache: '#6b6b6b',
-    outfit: { type: 'suspenders', coat: '#3f9d86', accent: '#7a3b2a' },
-    body: { width: 1.04, belly: 6 }, leg: '#33405a',
-  },
   // --- Series "Các trận đánh lịch sử" · Bạch Đằng 1288: hai bên của trận đánh ---
   hungdao: {
     name: 'Trần Hưng Đạo', hat: { type: 'vhelm', color: '#d9a92b' }, hair: null, glasses: null, mustache: '#8a8a8a',

@@ -12,13 +12,14 @@ Heavy image/video/TTS rendering runs on Kaggle GPU. Keys are in `.secrets/kaggle
 4. Run only one retry loop at a time. Parallel loops hit the "Maximum batch GPU session count of 2" error. Stop old loops before starting a new one.
 5. Use ONE key per job (default: key 1; the user may ask for another with `KEY_IDX=1`, key 2 = minhaydoi). Do NOT rotate between keys on your own when a job queues; just delete and re-push on the same key.
 
-Ready-made script: `studio/tools/kaggle_run.sh` (usage: `bash studio/tools/kaggle_run.sh ep02`) (push, check, delete and re-push while QUEUED, then wait for COMPLETE).
+Ready-made script: `studio/tools/kaggle_run.sh` (usage: `bash studio/tools/kaggle_run.sh hbt40`) (push, check, delete and re-push while QUEUED, then wait for COMPLETE).
 
 ## Video studio
 
-**Before making any video, read `docs/VIDEO_PLAYBOOK.md` (how we do voice, characters, scenes, render, shorts). After every video, update its Journal (section 9) and improve the sections that changed, so each video is better than the last.**
+**Before making any video, read `docs/VIDEO_PLAYBOOK.md` (how we do voice, characters, scenes, render, thumbnails). After every video, update its Journal (section 9) and improve the sections that changed, so each video is better than the last.**
 
-- Layout (see README.md): shared code in `studio/` (`engine/`, `characters/`, `tools/`), per-episode data in `episodes/<ep>/` (script, beats, `plan.js`, `voice/` Kaggle job), generated files only in `build/<ep>/` and `output/<ep>/`. Run every command from the repo root. Pipeline: Kaggle voice -> `timeline_ep.py` -> `render_ep.mjs` (2D SVG motion graphics, parallel frame render via headless Chrome) -> ffmpeg mux -> `make_shorts.py`. Final videos go to `output/<ep>/`. Only episode 02 source is kept; 3D plane-video code was removed (see git history).
+- Layout (see README.md): shared code in `studio/` (`engine/`, `characters/`, `tools/`), per-battle data in `episodes/<ep>/` (script, sources, beats, `plan.js`, `voice/` Kaggle job), generated files only in `build/<ep>/` and `output/<ep>/`. Run every command from the repo root. Pipeline: Kaggle voice -> `timeline_ep.py` -> `render_ep.mjs` (2D SVG motion graphics, parallel frame render via headless Chrome) -> ffmpeg mux -> `attach_hist.py` (intro/outro). Final videos go to `output/<ep>/`.
+- This branch is only for the channel Một Phút Sử Việt. The channel SAU ĐỒNG TIỀN lives on branch `master`; keep its code, episodes and branding out of this branch.
 - Characters are code-drawn SVG (`studio/characters/`), not AI images, and must fit each video's story. Review stills before full renders.
 
 ## Branch `histories` — Vietnamese battle reels (MANDATORY)

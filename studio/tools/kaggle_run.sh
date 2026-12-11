@@ -1,8 +1,8 @@
 #!/bin/bash
-# usage (from anywhere): bash studio/tools/kaggle_run.sh ep02        (job in episodes/ep02/voice -> build/ep02/wavs)
-#                        bash studio/tools/kaggle_run.sh brand/voice (channel intro/outro voice -> build/brand/wavs)
+# usage (from anywhere): bash studio/tools/kaggle_run.sh hbt40        (job in episodes/hbt40/voice -> build/hbt40/wavs)
+#                        bash studio/tools/kaggle_run.sh hbrand       (channel intro/outro voice -> build/hbrand/wavs)
 # Key: KEY_IDX env (0 = key 1 = default; 1 = key 2 e.g. minhaydoi). Use ONE key per job; never rotate automatically. OUTDIR env overrides the download dir. Push; if not RUNNING after ~8s -> delete + re-push; at RUNNING wait for COMPLETE, then download wavs to build/<ep>/wavs.
-ARG=${1:-ep02}
+ARG=${1:?usage: kaggle_run.sh <ep>}
 cd "$(dirname "$0")/../.."
 if [ -f "$ARG/kernel-metadata.json" ]; then DIR=$ARG; EP=$(dirname "$ARG"); else EP=$ARG; DIR=episodes/$EP/voice; fi
 export KAGGLE_API_TOKEN=$(python -c "import json;print(json.load(open('.secrets/kaggle_keys.json'))['keys'][${KEY_IDX:-0}])")

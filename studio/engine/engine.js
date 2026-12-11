@@ -1,14 +1,13 @@
 // Episode engine: layout (header / stage / captions / hosts / progress), background, segment scheduling.
-import { SCENES } from './scenes.js';
 import { SCENES_WAR } from './scenes_war.js';
 import { wi } from './war.js';
-Object.assign(SCENES, SCENES_WAR);
+const SCENES = SCENES_WAR;
 import { C, T, R, ic, clamp, lerp, eo3, eio, FONT } from './lib.js';
 import { drawCharacter } from '../characters/rig.js';
 import { CAST } from '../characters/cast.js';
 
 const q = new URLSearchParams(location.search);
-const EP = q.get('ep') || 'ep02';
+const EP = q.get('ep');
 const TL = await (await fetch(`/build/${EP}/timeline.json`)).json();
 const PLAN = (await import(`/episodes/${EP}/plan.js`)).PLAN;
 const BR = (await import(`/episodes/${EP}/plan.js`)).BRAND;
@@ -23,7 +22,7 @@ function segAt(t) { let r = segs[0]; for (const s of segs) if (t >= s.t0) r = s;
 const partAt = t => { let p = TL.parts[0]; for (const x of TL.parts) if (t >= x.start) p = x; return p; };
 
 // ---- hosts (lower third characters)
-const HC = BR.hosts || { L: { cast: 'borrower', label: 'NGƯỜI VAY', col: '#e8833a' }, R: { cast: 'banker', label: 'NGÂN HÀNG', col: '#f6c453' } };
+const HC = BR.hosts || { L: { cast: 'hungdao', label: 'ĐẠI VIỆT', col: '#f2c14e' }, R: { cast: 'omanhi', label: 'QUÂN XÂM LƯỢC', col: '#e59a8a' } };
 const HOSTS = { L: { cast: HC.L.cast, x: 90, facing: 0.45, flip: false }, R: { cast: HC.R.cast, x: 560, facing: -0.45, flip: false } };
 const hostDiv = {}; for (const k of ['L', 'R']) { const d = document.createElement('div'); d.style.cssText = 'position:absolute;width:440px;height:560px;bottom:-130px;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))'; chars.appendChild(d); hostDiv[k] = d; }
 const MOODS = { neutral: ['neutral', 'smug'], think: ['confused', 'suspicious'], shock: ['shock', 'shock'], happy: ['happy', 'proud'], worried: ['worried', 'scared'], serious: ['determined', 'determined'], tired: ['tired', 'worried'], hungry: ['smug', 'tired'],
@@ -66,7 +65,7 @@ window.renderAt = (t) => {
   // ---- HUD: header, segment tag, progress
   const part = partAt(t);
   const AC = BR.accent || C.gold;
-  let h = BR.theme === 'history' ? `<g transform="translate(60 92)">${wi('flag', 14, -4, 0.52)}${T(50, 14, BR.name, { size: 34, fill: C.gold, anchor: 'start', stroke: C.ink, sw: 10 })}</g>` : `<g transform="translate(60 92)">${ic('coin', 0, 0, 0.5, C.gold, '₫')}${T(46, 14, BR.name, { size: 36, fill: C.gold, anchor: 'start', stroke: C.ink, sw: 10 })}</g>`;
+  let h = `<g transform="translate(60 92)">${wi('flag', 14, -4, 0.52)}${T(50, 14, BR.name, { size: 34, fill: C.gold, anchor: 'start', stroke: C.ink, sw: 10 })}</g>`;
   h += T(1020, 84, BR.epLabel || `TẬP ${BR.epNo}`, { size: 30, fill: C.ivory, anchor: 'end', weight: 900, ls: 3 });
   h += T(1020, 124, BR.series, { size: 18, fill: C.slate, anchor: 'end', weight: 700, ls: 1 });
   h += `<rect x="60" y="150" width="${960}" height="6" rx="3" fill="rgba(255,255,255,.1)"/><rect x="60" y="150" width="${960 * clamp(t / TL.total)}" height="6" rx="3" fill="${AC}"/>`;

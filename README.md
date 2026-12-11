@@ -1,50 +1,48 @@
-# VIDEOS — SAU ĐỒNG TIỀN
+# VIDEOS — MỘT PHÚT SỬ VIỆT (nhánh `histories`)
 
-Series NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ (video dọc 9:16, 1080x1920, 30fps).
+Kênh **Một Phút Sử Việt**, loạt "Các trận đánh lịch sử Việt Nam": mỗi trận một video reel 9:16 hoàn chỉnh (1080x1920, 30fps), tổng (intro + thân + outro) dưới 3 phút, không cắt shorts. Hoạt họa 2D SVG, nhân vật vẽ bằng code.
 
-> **Nhánh `histories`**: hướng nội dung khác — **các trận đánh lịch sử Việt Nam**, mỗi trận một video reel hoàn chỉnh dưới 3 phút (cùng pipeline và kiểu nhân vật vẽ bằng code). Tập đầu: `episodes/bd1288/` (Bạch Đằng 1288). Cảnh chiến trận ở `studio/engine/scenes_war.js` + `war.js`, âm thanh tổng hợp bằng `studio/tools/sfx_ep.py`. Quy trình + danh sách trận đã làm: `docs/HISTORIES_RULES.md`; nhật ký trong `docs/VIDEO_PLAYBOOK.md`. Đã có: Bạch Đằng 1288 (`bd1288`), Bạch Đằng 938 (`bd938`), Như Nguyệt 1077 (`nn1077`); intro/outro kênh: `hintro`/`houtro`, ghép bằng `studio/tools/attach_hist.py`.
+> Mỗi nhánh là một kênh riêng. Kênh SAU ĐỒNG TIỀN nằm ở nhánh `master`; nhánh này **không** chứa mã hay dữ liệu của kênh đó.
+
+## Đọc trước khi làm
+- `docs/HISTORIES_RULES.md` — quy trình, nhận diện kênh, quy tắc kiểm chứng sử liệu, **danh sách trận đã làm**.
+- `docs/VIDEO_PLAYBOOK.md` — cách làm giọng, nhân vật, cảnh, render, ảnh bìa + nhật ký từng trận.
+- `Series.md` — lộ trình các trận.
 
 ## Cấu trúc thư mục
 
 ```
 VIDEOS/
-├── CLAUDE.md                 quy tắc dự án (Kaggle, quy trình video)
-├── docs/VIDEO_PLAYBOOK.md    sổ tay làm video + nhật ký từng tập
-├── brand/                    nhận diện kênh dùng chung: loi.json (lời intro/outro), voice/ (job Kaggle giọng Hải Đăng)
-├── episodes/                 DỮ LIỆU TỪNG TẬP (mỗi tập một thư mục)
-│   └── ep02/
-│       ├── script.md         kịch bản gốc
-│       ├── build_beats.py    script.md -> beats.json (chia nhịp, chuẩn hóa số cho TTS)
-│       ├── beats.json        các nhịp (mỗi nhịp = một câu đọc)
-│       ├── plan.js           kế hoạch cảnh/nhân vật theo nhịp của tập này
-│       └── voice/            job Kaggle sinh giọng (run.py + kernel-metadata.json)
-├── studio/                   CODE DÙNG CHUNG cho mọi tập
-│   ├── engine/               engine đồ họa 2D SVG (engine.js, scenes.js, lib.js, ep.html)
+├── CLAUDE.md                 quy tắc dự án (Kaggle, quy trình trận đánh)
+├── Series.md                 lộ trình series
+├── docs/                     HISTORIES_RULES.md, VIDEO_PLAYBOOK.md, PUBLISHING.md ...
+├── episodes/                 DỮ LIỆU TỪNG TRẬN (mỗi trận một thư mục, mã như hbt40, lh981 ...)
+│   ├── <ep>/script.md        kịch bản
+│   ├── <ep>/sources.md       nguồn đã kiểm, mốc bị bỏ/bất đồng
+│   ├── <ep>/build_beats.py   script.md -> beats.json (+ job giọng voice/)
+│   ├── <ep>/plan.js          kế hoạch cảnh/nhân vật theo nhịp
+│   └── hintro/ houtro/ hbrand/   intro, outro và giọng nhận diện kênh (đã dựng sẵn)
+├── studio/                   CODE DÙNG CHUNG
+│   ├── engine/               engine 2D SVG (engine.js, scenes_war.js, war.js, lib.js, ep.html, thumb_h.html)
 │   ├── characters/           nhân vật vẽ bằng code (cast.js, rig.js, expressions.js)
-│   └── tools/                công cụ dòng lệnh
-│       ├── kaggle_run.sh     đẩy job giọng lên Kaggle, tự xử lý QUEUED, tải wav về
-│       ├── timeline_ep.py    wav + beats -> timeline.json, phụ đề, voice.wav
-│       ├── render_ep.mjs     render khung hình song song (Chrome headless)
-│       ├── brand.py          intro 5s + outro 16s của kênh (xu vàng ₫, nút ĐĂNG KÝ) và thẻ mở/cuối cho shorts
-│       ├── make_shorts.py    cắt shorts từ video dài, thêm thẻ mở/cuối nối tập
-│       └── sfx_ep.py         (nhánh histories) trống trận, tù và, sóng, lửa, nhạc nền dâng cao -> build/<ep>/sfx.wav
-├── build/<ep>/               (git bỏ qua) file trung gian: wavs/, timeline.json, voice.wav, frames/, stills/, shorts/
-├── output/<ep>/              (git bỏ qua) thành phẩm: video dài .mp4 và shorts/
-└── .secrets/                 (git bỏ qua) khóa Kaggle
+│   ├── assets/brand/         logo, banner của kênh
+│   └── tools/                kaggle_run.sh, voice_run.py (mẫu job giọng), timeline_ep.py, sfx_ep.py,
+│                             render_ep.mjs, attach_hist.py (gắn intro/outro), make_thumbs*.mjs
+├── build/<ep>/               (git bỏ qua) wavs, timeline.json, frames ...
+├── output/<ep>/              (git bỏ qua) video .mp4 và ảnh bìa
+└── .secrets/                 (git bỏ qua) khóa Kaggle và đăng bài
 ```
 
-Quy ước: **mọi lệnh chạy từ gốc repo**; dữ liệu riêng của tập nằm trong `episodes/<ep>/`, code dùng chung trong `studio/`, file sinh ra chỉ nằm trong `build/` và `output/`.
+Quy ước: **mọi lệnh chạy từ gốc repo**; dữ liệu riêng của trận nằm trong `episodes/<ep>/`, code dùng chung trong `studio/`, file sinh ra chỉ nằm trong `build/` và `output/`.
 
-## Quy trình một tập (ví dụ ep02)
+## Quy trình một trận (ví dụ hbt40)
 
 ```bash
-python episodes/ep02/build_beats.py                      # 1. kịch bản -> beats.json
-bash   studio/tools/kaggle_run.sh ep02                   # 2. giọng trên Kaggle -> build/ep02/wavs/
-python studio/tools/timeline_ep.py ep02                  # 3. timeline + voice.wav
-node   studio/tools/render_ep.mjs ep02 still 5,60,120    # 4. xem khung tĩnh trước
-node   studio/tools/render_ep.mjs ep02 frames 3          # 5. render toàn bộ (chạy tiếp được nếu bị ngắt)
-ffmpeg -framerate 30 -i build/ep02/frames/f%06d.jpg -i build/ep02/voice.wav   -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -shortest output/ep02/sau_dong_tien_ep02.mp4   # 6. ghép
-python -X utf8 studio/tools/make_shorts.py ep02          # 7. shorts -> output/ep02/shorts/
+python episodes/hbt40/build_beats.py        # (chạy trong episodes/hbt40) script -> beats.json + voice/run.py
+bash   studio/tools/kaggle_run.sh hbt40     # giọng trên Kaggle -> build/hbt40/wavs/
+python studio/tools/timeline_ep.py hbt40    # timeline + voice.wav
+node   studio/tools/render_ep.mjs hbt40 still 5,60,120   # xem khung tĩnh trước
+bash   build/go_h.sh hbt40 8181 hai_ba_trung_40.mp4      # render + ghép giọng + intro/outro + kiểm độ dài
 ```
 
-Tập mới: thêm `episodes/epNN/` (script, beats, plan.js, voice/), nhân vật mới vào `studio/characters/cast.js`.
+Chi tiết từng bước và quy tắc: `docs/HISTORIES_RULES.md`.

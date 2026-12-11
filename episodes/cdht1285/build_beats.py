@@ -72,7 +72,7 @@ for P in parts:
             beats.append({'id': bid, 'part': P['part'], 'part_title': P['title'], 'para': pi, 'para_end': j == len(merged) - 1, 'text': s.replace('“', '').replace('”', ''), 'tts': tts_text(s), 'words': nw(s)})
 json.dump(beats, open('beats.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 # Kaggle voice job: LINES embedded (re-run this script after any script change)
-tpl = open('../ep02/voice/run.py', encoding='utf-8').read()
+tpl = open('../../studio/tools/voice_run.py', encoding='utf-8').read()
 tpl = re.sub(r'^LINES = .*$', lambda m: 'LINES = ' + json.dumps([b['tts'] for b in beats], ensure_ascii=False), tpl, count=1, flags=re.M)
 open('voice/run.py', 'w', encoding='utf-8').write(tpl)
 json.dump({"id": "minchill/hist-cdht1285-voice", "title": "hist cdht1285 voice", "code_file": "run.py", "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True}, open('voice/kernel-metadata.json', 'w'))

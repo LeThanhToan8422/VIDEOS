@@ -1,27 +1,26 @@
-# VIDEO PLAYBOOK — Cách làm video SAU ĐỒNG TIỀN (pipeline 2D)
+# VIDEO PLAYBOOK — Cách làm video MỘT PHÚT SỬ VIỆT (pipeline 2D, nhánh `histories`)
 
-> Tài liệu sống. **Trước khi làm video mới: đọc hết. Sau mỗi video: cập nhật mục 9 (Nhật ký) và sửa mục nào đã cải tiến.**
+> Tài liệu sống. **Trước khi làm video mới: đọc hết (và `docs/HISTORIES_RULES.md`). Sau mỗi video: cập nhật mục 9 (Nhật ký) và sửa mục nào đã cải tiến.**
 > Cấu trúc thư mục và các lệnh nhanh: xem `README.md`. **Mọi lệnh chạy từ gốc repo.**
 
-Kênh **SAU ĐỒNG TIỀN** ("Hiểu về tiền. Hiểu về cuộc sống."), series **NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ**. Phong cách: phim tài liệu kể chuyện tiếng Việt, **đồ họa động 2D vẽ bằng SVG** (sơ đồ, thẻ chữ, số đếm, biểu tượng) + hai nhân vật dẫn dắt vẽ bằng code + giọng kể + phụ đề từng cụm từ. Chỉ làm video dọc 9:16 (1080x1920, 30fps).
-Mỗi tập gồm: **1 video dài** (10–13 phút, cho YouTube/Facebook) + **nhiều short** cắt từ các phần (cho Shorts/Reels/TikTok).
+Kênh **MỘT PHÚT SỬ VIỆT**, loạt **CÁC TRẬN ĐÁNH LỊCH SỬ VIỆT NAM**. Phong cách: kể chuyện tiếng Việt, **đồ họa động 2D vẽ bằng code (SVG)**, nhân vật hoạt hình, video dọc 9:16 (1080x1920, 30 fps).
+Mỗi trận gồm: **một reel hoàn chỉnh dưới 3 phút** (intro + thân + outro), không cắt shorts. Mỗi nhánh git là một kênh riêng; kênh SAU ĐỒNG TIỀN ở nhánh `master`.
 
 ---
 
-## 0. Quy trình một tập (checklist)
+## 0. Quy trình một trận (checklist)
 
-1. **Kịch bản** → `episodes/<ep>/script.md` (người dùng cung cấp; chia thành các PHẦN có tiêu đề). Giữ nguyên lời văn, chỉ bỏ rác trích dẫn web (vd "Ngân hàng Anh+1").
-2. **Chia nhịp** → `python episodes/<ep>/build_beats.py` ra `beats.json` (mỗi nhịp = một câu đọc, kèm bản `tts` đã chuẩn hóa số/viết tắt).
-3. **Giọng** → `bash studio/tools/kaggle_run.sh <ep>` (mục 1), ra `build/<ep>/wavs/b001.wav…`.
-4. **Timeline** → `python studio/tools/timeline_ep.py <ep>` ra `build/<ep>/timeline.json` + `voice.wav` (mục 3).
+1. **Kịch bản + nguồn** → `episodes/<ep>/script.md` và `sources.md` (kiểm chứng ≥ 2 nguồn uy tín, xem `docs/HISTORIES_RULES.md`). Mốc/nguồn bất đồng thì bỏ hoặc ghi "tương truyền".
+2. **Chia nhịp** → `python build_beats.py` (chạy trong `episodes/<ep>/`) ra `beats.json` (mỗi nhịp = một câu đọc, kèm bản `tts` đã chuẩn hóa) và job giọng `voice/` (mẫu `studio/tools/voice_run.py`).
+3. **Giọng** → `bash studio/tools/kaggle_run.sh <ep>` (mục 1), ra `build/<ep>/wavs/`.
+4. **Timeline** → `python studio/tools/timeline_ep.py <ep>` ra `build/<ep>/timeline.json` + `voice.wav` (mục 3); tiếng nền/hiệu ứng: `studio/tools/sfx_ep.py`.
 5. **Thiết kế cảnh** → viết `episodes/<ep>/plan.js` (mục 4). Cần nhân vật mới thì thêm vào `studio/characters/cast.js` (mục 2) — **nhân vật phải hợp câu chuyện**.
-6. **Xem khung tĩnh trước**: `node studio/tools/render_ep.mjs <ep> still 5,60,120,…` → `build/<ep>/stills/`. Chỉ render toàn bộ khi ảnh tĩnh đã đẹp và đã được duyệt.
-7. **Render toàn bộ**: `node studio/tools/render_ep.mjs <ep> frames 3` (mục 5). Chạy nền; bị ngắt thì chạy lại đúng lệnh đó, khung đã có sẽ được bỏ qua.
-8. **Ghép tiếng** bằng ffmpeg (mục 5) → `output/<ep>/sau_dong_tien_<ep>_raw.mp4`, rồi **thêm intro/outro kênh** (mục 5.1) → `sau_dong_tien_<ep>.mp4`. Kiểm tra độ dài, âm lượng, vài khung hình.
-9. **Shorts**: `python -X utf8 studio/tools/make_shorts.py <ep>` → `output/<ep>/shorts/` (mục 6).
-10. **Cập nhật tài liệu này (mục 9)**, commit; chỉ push khi người dùng yêu cầu.
+6. **Xem khung tĩnh trước**: `node studio/tools/render_ep.mjs <ep> still 5,60,120,…` → `build/<ep>/stills/`. Chỉ render toàn bộ khi ảnh tĩnh đã đẹp.
+7. **Render + ghép**: `bash build/go_h.sh <ep> <PORT> <tên>.mp4` (render, ghép giọng, gắn intro/outro bằng `attach_hist.py`, kiểm độ dài < 180 s) → `output/<ep>/`.
+8. **Ảnh bìa** (mục 5.1) → `output/<ep>/thumbnail_v.jpg`.
+9. **Cập nhật tài liệu này (mục 9)** và bảng trận trong `docs/HISTORIES_RULES.md`; commit/push chỉ khi người dùng yêu cầu.
 
-Quy tắc làm việc với người dùng: chia giai đoạn, đưa ảnh trước/sau để duyệt từng giai đoạn; không đổi hướng lớn (vd chuyển sang ảnh AI) khi chưa được yêu cầu; nhân vật phải hợp nội dung (mục 2.1).
+Quy tắc làm việc với người dùng: chia giai đoạn, đưa ảnh trước/sau để duyệt từng giai đoạn; không đổi hướng lớn (vd chuyển sang ảnh AI) khi chưa được yêu cầu.
 
 ---
 
@@ -29,7 +28,7 @@ Quy tắc làm việc với người dùng: chia giai đoạn, đưa ảnh trư�
 
 ### 1.1 Người kể chuyện — VieNeu-TTS giọng "Hải Đăng"
 - Mô hình mã nguồn mở `vieneu` (pip), 48 kHz, giọng nam miền Bắc đọc tin/kể chuyện (có 25 giọng cài sẵn: `Vieneu().list_preset_voices()`).
-- Chạy trên **GPU Kaggle**: `episodes/<ep>/voice/run.py` (+ `kernel-metadata.json`, id dạng `minchill/sdt-<ep>-voice`). `run.py` **nhúng cứng** mảng `LINES` lấy từ trường `tts` của `beats.json` — **đổi kịch bản thì phải sinh lại `LINES`**. Mỗi nhịp một file `b{id:03d}.wav`.
+- Chạy trên **GPU Kaggle**: `episodes/<ep>/voice/run.py` (+ `kernel-metadata.json`, id dạng `minchill/hist-<ep>-voice`; `build_beats.py` sinh từ mẫu `studio/tools/voice_run.py`). `run.py` **nhúng cứng** mảng `LINES` lấy từ trường `tts` của `beats.json` — **đổi kịch bản thì phải sinh lại `LINES`**. Mỗi nhịp một file `b{id:03d}.wav`.
 - Hạn chế: VieNeu **không trả mốc thời gian từng từ**.
 
 ### 1.2 Quy tắc Kaggle (bắt buộc, chi tiết trong `CLAUDE.md`)
@@ -39,7 +38,6 @@ Quy tắc làm việc với người dùng: chia giai đoạn, đưa ảnh trư�
 
 ### 1.3 Chưa làm
 - Giọng riêng cho từng nhân vật (mỗi nhân vật một giọng VieNeu) và nhép miệng theo biên độ âm thanh (rig đã có tham số `talk` 0–1 nhưng chưa nối với âm thanh).
-- Giọng đọc cho thẻ mở/cuối của shorts (hiện chỉ có chữ).
 - Nhạc nền và hiệu ứng âm thanh (hiện chỉ có giọng đọc).
 
 ---
@@ -50,8 +48,7 @@ Nhân vật **vẽ bằng code SVG** (người dùng đã chọn hướng này, 
 
 ### 2.1 Quy tắc: nhân vật phải hợp câu chuyện
 Không dùng lại dàn nhân vật của chủ đề khác, không tạo nhân vật tùy ý. Trước mỗi tập tự hỏi "ai thật sự xuất hiện trong câu chuyện này?" rồi thêm mục `cast` phù hợp (nghề, trang phục, màu, đạo cụ) kèm nhãn vai trên màn hình.
-- ep02 (ngân hàng): `borrower` (áo cam, dây đeo, người vay mua nhà → nhãn "NGƯỜI VAY") và `banker` (vest xanh navy, cà vạt vàng, kính → nhãn "NGÂN HÀNG"). Lần đầu từng dùng nhầm nhân vật máy bay, đã thay trước khi render.
-- `cast.js` còn các nhân vật cũ (`engineer`, `passenger`, `boss`, `captain`) của video thử máy bay; không dùng cho series tiền tệ.
+- Mỗi trận có cặp người dẫn riêng (`BRAND.hosts` trong `plan.js`): bên Đại Việt và bên đối phương, ví dụ `trungtrac`/`maviem`, `lehoan`/`haunhanbao`, `giandinh`/`mocthanh`. Tướng phải **có mặt thật tại trận** theo nguồn đã kiểm (vd Trương Phụ không có ở Bô Cô).
 
 ### 2.2 Phong cách
 Thân hình quả trứng, đầu tròn trắng to chồng lên thân (không cổ), chân tay que đen, tay trắng tròn, **nét mực vẽ tay hơi rung** (`feTurbulence` + `feDisplacementMap`, đổi seed mỗi 1/8 giây), đổ bóng cel bên phải, nhiều chi tiết trang phục. Thiết kế gốc, không sao chép nhân vật cụ thể của kênh khác.
@@ -64,7 +61,7 @@ Thân hình quả trứng, đầu tròn trắng to chồng lên thân (không c�
 - `drawCharacter(CAST.x, { t, expr, pose, facing (-1..1, xoay 3/4), talk (0..1), prop, walk, flip, view:'head'|'full' })`.
 
 ### 2.4 Cách engine dùng nhân vật (`studio/engine/engine.js`)
-Hai **người dẫn** cố định ở dải dưới màn hình: trái = `borrower`, phải = `banker`, quay nhẹ vào nhau (`facing ±0.45`), có nhãn vai phía trên. Biểu cảm/tư thế đổi theo `mood` của từng đoạn (bảng `MOODS`/`POSE` trong engine):
+Hai **người dẫn** cố định ở dải dưới màn hình: trái = tướng Đại Việt, phải = tướng đối phương (`BRAND.hosts`), quay nhẹ vào nhau (`facing ±0.45`), có nhãn vai phía trên. Biểu cảm/tư thế đổi theo `mood` của từng đoạn (bảng `MOODS`/`POSE` trong engine):
 `neutral, think, shock, happy, worried, serious, tired` (mỗi mood cho một cặp biểu cảm trái/phải). Đoạn nào đặt `hosts: false` thì ẩn cả hai.
 
 ### 2.5 Hạn chế đã biết
@@ -75,7 +72,7 @@ Chu kỳ đi/chạy còn cứng; chưa squash/stretch mạnh; nhân vật ngồi
 ## 3. Dòng thời gian và phụ đề — `studio/tools/timeline_ep.py`
 
 Đầu vào: `beats.json` + `build/<ep>/wavs/`. Đầu ra: `build/<ep>/timeline.json` và `voice.wav`.
-- Cắt khoảng lặng đầu/cuối từng wav (ngưỡng biên độ 300), rồi xếp nối tiếp: mở đầu `LEAD = 0.5s`; khoảng nghỉ **0.2s** giữa các nhịp, **0.6s** khi hết đoạn văn (`para_end`); thêm 1.2s cuối. Tổng thời lượng theo giọng, không cố định (ep02: 791s = 13,2 phút, 195 nhịp).
+- Cắt khoảng lặng đầu/cuối từng wav (ngưỡng biên độ 300), rồi xếp nối tiếp: mở đầu `LEAD = 0.5s`; khoảng nghỉ **0.2s** giữa các nhịp, **0.6s** khi hết đoạn văn (`para_end`); thêm 1.2s cuối. Tổng thời lượng theo giọng, không cố định (một trận khoảng 110–125 s).
 - `timeline.json`: `beats[{id,part,start,end,speech_end}]`, `parts[{part,title,start}]` (tiêu đề rút gọn ≤ 30 ký tự cho nhãn PHẦN), `chunks[{s,e,text}]` (phụ đề).
 - **Phụ đề**: nhóm 2–3 từ một cụm, chia thời gian trong cửa sổ đọc theo **số ký tự** (không có mốc từng từ thật) nên có thể lệch nhẹ; hiệu ứng "nảy" khi xuất hiện. Hiển thị ở y=1245 (chữ trắng viền đen dày, Segoe UI Black 96px).
 - Nếu chưa có wav thật, script ước lượng 0.34s/từ để dựng thử.
@@ -119,7 +116,7 @@ Xuất `BRAND = { name, epNo, series }` và `PLAN = [ S(from, to, 'tênCảnh', 
 
 Thư viện vẽ (`lib.js`): bảng màu `C` (navy/vàng/mint/san hô/xanh/tím…), `T` (chữ), `P` (đoạn chữ tự xuống dòng), `R` (hình chữ nhật), `G` (nhóm biến đổi), `arrow`, `ic(name,…)` với 20 biểu tượng (`bank, house, coin, bag, shield, lock, card, phone, doc, factory, balloon, person, check, cross, q, gov, globe, scale, seed`), và hàm easing (`eo3, eio, eob`), `prog`, `fmt/fmtD` (số kiểu Việt). **Muốn cảnh/biểu tượng mới: thêm vào `scenes.js` / `ICON`** để mọi tập dùng chung.
 
-### 4.4 Nguyên tắc thiết kế cảnh (rút từ ep02)
+### 4.4 Nguyên tắc thiết kế cảnh
 - Một ý một cảnh; chữ ngắn, `max` ký tự mỗi dòng để tự xuống dòng; mỗi phần tử hiện đúng nhịp nó được nhắc đến (`at`).
 - Phụ đề ở y≈1245 nên **phần cảnh phải nằm phía trên** (cảnh được dời xuống 230px dưới HUD); người dẫn ở dải dưới.
 - Lỗi trong một cảnh không làm hỏng cả video: engine in dòng đỏ tên cảnh + lỗi vào khung (và console) — luôn xem ảnh tĩnh trước.
@@ -131,20 +128,13 @@ Thư viện vẽ (`lib.js`): bảng màu `C` (navy/vàng/mint/san hô/xanh/tím�
 
 - `node studio/tools/render_ep.mjs <ep> still 5,60,120` → `build/<ep>/stills/t<giây>.png`.
 - `node studio/tools/render_ep.mjs <ep> frames <số worker> [từGiây] [đếnGiây]` → `build/<ep>/frames/f%06d.jpg` (JPEG chất lượng 92). Mở N cửa sổ Chrome headless, mỗi cửa sổ gọi `renderAt(t)` rồi chụp màn hình. Khung đã tồn tại thì bỏ qua → **chạy tiếp được sau khi bị ngắt**.
-- Tốc độ tham khảo: ~5,8 khung/giây với 3 worker (ep02: 23.742 khung ≈ 70 phút).
+- Tốc độ tham khảo: ~5,8 khung/giây với 3 worker (một trận ~3.300 khung ≈ 16 phút với 4 worker).
 - **Không chạy hai bản render cùng lúc**: cổng HTTP 8140 (đổi bằng biến `PORT`) sẽ báo `EADDRINUSE`. Kiểm tra `tasklist | grep node` trước. Sau khi bị ngắt đột ngột, kiểm tra khung cuối không bị cụt (file < 2 KB).
 - Ghép: `ffmpeg -framerate 30 -i build/<ep>/frames/f%06d.jpg -i build/<ep>/voice.wav -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart output/<ep>/sau_dong_tien_<ep>.mp4`. ffmpeg lấy từ `imageio_ffmpeg.get_ffmpeg_exe()`.
-- Kiểm tra cuối: `ffmpeg -i … -af volumedetect -f null -` (ep02: trung bình −20 dB, đỉnh 0 dB), độ dài khớp `timeline.json`, xem vài khung, nghe đối chiếu phụ đề.
+- Kiểm tra cuối: `ffmpeg -i … -af volumedetect -f null -` (tham khảo: trung bình khoảng −20 dB, đỉnh 0 dB), độ dài khớp `timeline.json`, xem vài khung, nghe đối chiếu phụ đề.
 - Đổi giọng/timeline ⇒ thời lượng đổi ⇒ **phải render lại toàn bộ** (xóa `build/<ep>/frames/`).
 
-### 5.1 Intro / outro của kênh — `studio/tools/brand.py`
-Nhận diện cố định của kênh SAU ĐỒNG TIỀN, **chỉ dùng cho kênh này**, chuyển từ dự án VIDEO-ANIMATION (nơi nó được dựng bằng Python + PIL/numpy, không cần Chrome): **intro 5 s** (xu vàng khắc ₫ rơi, lật, chạm "ting" → tên kênh vàng kim loại + khẩu hiệu "Hiểu câu chuyện phía sau mỗi đồng tiền") và **outro 16 s** (xu xoay, "Cảm ơn bạn đã xem", nút ĐĂNG KÝ bấm → ĐÃ ĐĂNG KÝ, chuông rung).
-- Lời ở `brand/loi.json`; giọng **Hải Đăng** (cùng giọng video) sinh bằng `bash studio/tools/kaggle_run.sh brand/voice` → `build/brand/wavs/`. Tiếng xu tự tổng hợp bằng numpy.
-- Quy trình (chỉ làm lại khi đổi lời/hình): `brand.py voice` (cắt khoảng lặng, ra `intro.wav/outro.wav/coin.wav`) → `brand.py still` (xem khung mẫu) → `brand.py build` (ra `build/brand/intro.mp4, outro.mp4`, 1080x1920, 30 fps) → `brand.py attach <raw.mp4> <ra.mp4>` (mã hoá lại để khớp định dạng; video thêm 21 s).
-- Hoạt hình thiết kế ở 24 khung/giây, xuất 30 bằng cách lấy mẫu khung phân số (không giật).
-- Thẻ mở/cuối của shorts (mục 6) dùng cùng phong cách (`brand.short_cards`). Short **không** gắn intro/outro dài.
-
-### 5.2 Ảnh bìa dọc kênh Một Phút Sử Việt (nhánh `histories`) — `studio/engine/thumb_h.html`
+### 5.1 Ảnh bìa dọc kênh Một Phút Sử Việt (nhánh `histories`) — `studio/engine/thumb_h.html`
 Ảnh bìa 1080×1920 cho từng trận. Mục tiêu: nhìn một giây đã biết **năm nào, ai đánh ai, ai thắng**, nổi bật giữa feed.
 - **Chạy**: từ repo **master** (script ghi vào `output/<ep>/` của master, đọc trang HTML trong worktree `../VIDEOS_hist`), bắt buộc **Node 22** (Node mặc định v16 lỗi `ReadableStream`): `PORT=8190 <node22> studio/tools/make_thumbs_h.mjs <mã tập>...` rồi chép `thumbnail_v.jpg` sang `output/<ep>/` của worktree. Mỗi tập thêm **một dòng** vào bảng `T` trong `thumb_h.html`: `year`, `lines` (3 dòng), `pal` (4 màu), `ground` (`spear`|`ship`), tùy chọn `hx`/`ex` (biểu cảm người hùng/kẻ địch).
 - **Số trận lấy từ `BRAND.epNo` trong `plan.js`**, không gõ tay (đã từng ghi sai bc1408 là 08, thực tế là 10).
@@ -156,46 +146,15 @@ Nhận diện cố định của kênh SAU ĐỒNG TIỀN, **chỉ dùng cho kê
 
 ---
 
-## 6. Shorts — `studio/tools/make_shorts.py`
-
-- Cắt từ video dài theo **các PHẦN** (ranh giới nhịp), đoạn quá dài (>~150 s) thì tách đôi ở ranh giới ý. ep02: 8 short (88–140 s), phần 5 tách thành hai. Danh sách ở mảng `SHORTS` đầu file.
-- **Mỗi short phải liên kết với các short khác ở đầu và cuối (yêu cầu của người dùng)**:
-  - Thẻ mở đầu 3 s: "SAU ĐỒNG TIỀN · TẬP N · PHẦN k/M", tên phần này, và "Trước đó: <tên phần trước>" (short đầu ghi "Mở đầu tập N").
-  - Thẻ cuối 3 s: "PHẦN k/M · HẾT" + "Tiếp theo: <tên phần sau>"; short cuối dẫn sang tập kế (ep02 → ep03: "Điều gì xảy ra nếu hàng triệu người đồng loạt rút tiền khỏi ngân hàng?").
-- Thẻ dựng bằng `brand.short_cards` (cùng nhận diện với intro/outro: xu vàng xoay, tia sáng, bụi vàng, chữ vàng kim loại, chấm tiến độ phần; thẻ mở 4 s, thẻ cuối 5 s, tiếng xu). **Bài học:** bản đầu dùng `drawtext` trên nền navy trơn trông nghèo nàn và `line_spacing` làm vỡ bố cục — đã bỏ.
-- Thêm tập mới: sửa `SHORTS`, tên tập, câu dẫn sang tập sau trong script.
-- Nâng cấp mong muốn: đọc thành tiếng câu nối; cắt short ngắn hơn (<60 s) nếu người dùng muốn.
-
----
-
 ## 7. Công cụ và môi trường
-Node (`puppeteer-core`, Chrome cài sẵn ở `C:/Program Files/Google/Chrome`), Python (`kaggle`, `imageio-ffmpeg`), Windows/PowerShell/Git Bash. Phông Segoe UI Black có sẵn trên Windows (cần cho cả engine và thẻ shorts).
+Node (`puppeteer-core`, Chrome cài sẵn ở `C:/Program Files/Google/Chrome`), Python (`kaggle`, `imageio-ffmpeg`), Windows/PowerShell/Git Bash. Phông Segoe UI Black có sẵn trên Windows (cần cho engine và ảnh bìa).
 
 ## 8. Git
-Repo: https://github.com/LeThanhToan8422/VIDEOS (nhánh `master`). Không commit: `.secrets/`, `node_modules/`, `build/`, `output/`, `reference/`, `*.mp4 *.wav *.mp3`. Chỉ commit/push khi người dùng yêu cầu.
+Repo: https://github.com/LeThanhToan8422/VIDEOS (nhánh `histories`). Không commit: `.secrets/`, `node_modules/`, `build/`, `output/`, `reference/`, `*.mp4 *.wav *.mp3`. Chỉ commit/push khi người dùng yêu cầu.
 
 ---
 
 ## 9. Nhật ký các tập
-
-### Video thử — "Vì sao cửa sổ máy bay hình tròn" (vụ Comet 1954), 45 s (pipeline 3D cũ)
-Làm bằng cảnh 3D Three.js + nhân vật SVG + giọng VieNeu; **mã nguồn 3D đã xóa** (xem git history, commit `aebb40d`). Chỉ giữ lại hệ nhân vật. Bài học mang sang: nhân vật dạng dữ liệu, VieNeu "Hải Đăng" trên Kaggle, chia giai đoạn để duyệt. Render 3D quá chậm cho video dài (~35 khung/phút) nên chủ đề tài chính chuyển sang đồ họa 2D.
-
-### Tập 02 — "Ngân hàng có thể cho vay nhiều tiền hơn số tiền đang có không?" (13 phút 11 giây)
-- Kịch bản do người dùng cung cấp (8 phần, 195 nhịp, ~3.300 từ); giọng VieNeu "Hải Đăng" trên Kaggle (key 1); 2D SVG với 15 loại cảnh, hai người dẫn `borrower`/`banker`.
-- Render 23.742 khung (~70 phút, 3 worker), bị ngắt giữa chừng và chạy tiếp được nhờ cơ chế bỏ qua khung đã có. Ghép: `output/ep02/sau_dong_tien_ep02.mp4` (171 MB).
-- 8 shorts có thẻ mở/cuối nối tiếp nhau → `output/ep02/shorts/`.
-- Đã thêm intro 5 s + outro 16 s của kênh vào video dài (813 s tổng; xem mục 5.1) và đổi thẻ short sang phong cách thương hiệu.
-- Đã sắp xếp lại source (engine / characters / tools tách khỏi dữ liệu từng tập; build/ và output/ theo tập).
-- **Bài học**: (1) đừng chạy hai render cùng lúc (trùng cổng); (2) kiểm tra khung cuối sau khi bị ngắt; (3) `drawtext` nhiều dòng không đáng tin → vẽ từng dòng; (4) nhân vật phải hợp chủ đề (đã sửa trước khi render); (5) shorts cần liên kết đầu/cuối.
-- **Việc làm tốt hơn ở tập 03**: giọng riêng cho nhân vật + nhép miệng; mốc từng từ bằng Whisper để phụ đề khớp tuyệt đối; nhạc nền/âm thanh hiệu ứng; chuyển động camera/parallax và chuyển cảnh; giọng đọc cho thẻ nối của shorts; kiểm tra tự động khung cuối và độ dài trước khi ghép.
-
-### Tập 03 — "Điều gì xảy ra nếu hàng triệu người đồng loạt rút tiền khỏi ngân hàng?" (Bank Run, 15 phút 18 giây + intro/outro = 15:39)
-- Kịch bản người dùng gửi (10 phần, 219 nhịp). `episodes/ep03/build_beats.py` tự tách nhịp + đổi số/thuật ngữ sang chữ đọc (SVB, Bank Run, số hiệu luật...) và sinh `voice/run.py`. Giọng Hải Đăng trên Kaggle.
-- Cặp người dẫn riêng qua `BRAND.hosts` trong plan.js (`depositor` NGƯỜI GỬI TIỀN + `banker`). Cảnh mới: `phone` (tin nhắn + bộ đếm), `runbar` (thanh tiền gửi bị rút x%), `timeline` (mốc thời gian, mỗi mục ≤ ~72 ký tự); thẻ tài khoản có `unit:'usd'|'ty'`.
-- Render 27.531 khung; ghép `output/ep03/sau_dong_tien_ep03.mp4`; 9 shorts (mỗi phần một short, short cuối gồm cả CTA) → `output/ep03/shorts/`. `make_shorts.py ep03` cắt từ video **raw** (khớp timeline, không chứa intro kênh).
-- **Bài học**: (1) Kaggle key 1 xếp hàng QUEUED qua 3 vòng × 80 lần; key 2 lên RUNNING ở lần thử ~45 → khi key mặc định nghẽn, hỏi người dùng cho dùng key kia (không tự đổi). (2) Chạy `kaggle_run.sh` bằng `run_in_background` thuần, đừng `nohup … &` (thoát ngay sau lần thử đầu). (3) Render chậm (2,7 fps) khi RAM trống < 1 GB vì Chrome/VS Code/Zalo; đóng bớt → 5,3 fps. Kiểm tra RAM trước khi render. (4) Shorts cắt từ video đã gắn intro sẽ lệch 5 s so với timeline → cắt từ raw. (5) Bật `bash -x` làm lộ khóa Kaggle — không dùng.
-
 
 ### Nhánh `histories` — Trận 01 "Bạch Đằng 1288" (2 phút 35 giây, 1 video reel, không có shorts/intro/outro)
 - Hướng mới: **các trận đánh lịch sử Việt Nam**, mỗi trận một reel hoàn chỉnh < 3 phút. Người dùng đưa kịch bản + chỉ dẫn đạo diễn 8 cảnh; **mốc lịch sử không được sai** → kiểm chứng bằng nguồn web trước khi đọc. Đã sửa: Thăng Long chỉ bị chiếm (không "thất thủ"); thêm Thoát Hoan rút đường bộ / Ô Mã Nhi đường sông; "giả vờ thua chạy"; Vân Đồn "đầu năm 1288"; "lần thứ ba của **quân Nguyên Mông**" (1258 là Mông Cổ, trước khi có nhà Nguyên); không nêu tên người bắt Ô Mã Nhi (sử liệu khác nhau). Ngày 9/4/1288 = mồng 8 tháng 3 âm lịch.
@@ -236,6 +195,6 @@ Làm bằng cảnh 3D Three.js + nhân vật SVG + giọng VieNeu; **mã nguồn
 - Bài học: (1) Hai vòng lặp `kaggle_run` chạy song song (một vòng cũ còn sót) gây "Maximum batch GPU session count of 2": trước khi đẩy lại luôn dừng mọi vòng cũ VÀ xóa kernel cũ trên cả key 1. Kernel tập trước bị bỏ lại QUEUED trên key 1 cũng chiếm chỗ. (2) Đừng chạy `python - <<E` rỗng (mở REPL treo). (3) Tên người phải kiểm: Thoát Hoan là Trấn Nam vương. (4) Render bị ngắt (tắt máy) → chạy lại lệnh `frames`, nó tiếp tục từ khung còn thiếu. (5) Nhãn tiêu đề cuộn thơ ≤ ~22 ký tự. (6) **Khung hero phải đúng người mà lời đọc đang nhắc** (nhịp 4 đọc "Hưng Đạo Vương" mà hình là Trần Quang Khải — người dùng phát hiện, đã sửa): khi viết plan, đối chiếu từng cảnh hero/events với câu đọc cùng nhịp. (8) **Duyệt cả video bằng bảng ảnh một khung mỗi nhịp** (ghép từ `frames/`, xem cạnh lời đọc) trước khi giao: bắt được cờ sai phe (Nguyên phải dùng `side` mặc định cờ 元; nhà Minh `side:'h'` + `flagText:'明'`; nhà Tống 宋), cọc Bạch Đằng lọt vào thẻ tiêu đề/cảnh thắng của trận không có cọc (`stakes:false`), chữ tiêu đề tràn (`bigSize`), kicker `date` quá dài. (7) Không ghi đè được file mp4 đang mở trong IDE (Permission denied): ghi ra tên `_v2` rồi đổi tên.
 
 ### Nhánh `histories` — Ảnh bìa (2026-12-11, trận 06/07/10)
-- Thiết kế lại ảnh bìa theo mục 5.2 (năm khổng lồ + hai mặt cận cảnh + VS + bảng màu riêng). Bản cũ (hai nhân vật toàn thân, đầu tách thân, nền phẳng, chữ nhỏ) kém nổi bật nên bỏ. Bài học: số trận phải lấy từ `plan.js`; chữ ảnh bìa phải khớp đối thủ được vẽ; script ảnh bìa chạy ở master bằng Node 22. Ảnh 06/07/10 đã làm; 08, 09, 11–15 làm sau khi render xong.
+- Thiết kế lại ảnh bìa theo mục 5.1 (năm khổng lồ + hai mặt cận cảnh + VS + bảng màu riêng). Bản cũ (hai nhân vật toàn thân, đầu tách thân, nền phẳng, chữ nhỏ) kém nổi bật nên bỏ. Bài học: số trận phải lấy từ `plan.js`; chữ ảnh bìa phải khớp đối thủ được vẽ; script ảnh bìa chạy ở master bằng Node 22. Ảnh 06/07/10 đã làm; 08, 09, 11–15 làm sau khi render xong.
 
 *(Tập tiếp theo: thêm mục mới ở đây — ghi những gì làm được, bài học, và đánh dấu việc đã xong ở danh sách trên.)*

@@ -1,7 +1,7 @@
 import subprocess, sys, json, time
 subprocess.check_call([sys.executable,"-m","pip","install","-q","vieneu"])
 from vieneu import Vieneu
-LINES = ["Sau Đồng Tiền. Hiểu câu chuyện phía sau mỗi đồng tiền.", "Cảm ơn bạn đã xem Sau Đồng Tiền. Nếu thấy video hữu ích, hãy đăng ký kênh, để cùng mình hiểu câu chuyện phía sau mỗi đồng tiền."]  # b001 = intro, b002 = outro (from brand/loi.json)
+LINES = []  # build_beats.py của từng tập thay dòng này bằng lời đọc (trường tts của beats.json)
 v = Vieneu()
 out = []
 for i, t in enumerate(LINES, 1):

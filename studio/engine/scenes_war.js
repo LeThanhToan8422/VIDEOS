@@ -1,4 +1,4 @@
-// Scene components for the history series (battles). Same contract as scenes.js: (ctx, params) => SVG in a 1080 x 1000 stage.
+// Scene components for the history series (battles). Contract: (ctx, params) => SVG in a 1080 x 1000 stage.
 // ctx = { t, lt, d, u, n, step, at(i), st(i) }   at(i) = seconds since beat i began (-1 if not yet), st(i) = local start time of beat i
 import { C, T, P, R, G, wrap, clamp, lerp, eo3, eio, eob, prog, FONT } from './lib.js';
 import { drawCharacter } from '../characters/rig.js';
