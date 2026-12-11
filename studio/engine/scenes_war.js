@@ -124,7 +124,7 @@ export const SCENES_WAR = {
     (p.rows || []).forEach((r, i) => {
       const a = c.at(r.at) - (r.dl || 0); if (a < 0) return; const k = pop(a, 0.5), y = 40 + i * 320;
       s += `<g opacity="${clamp(k)}" transform="translate(${(1 - clamp(k)) * -80} 0)">`;
-      s += R(30, y, 420, 270, 28, 'rgba(20,14,36,.9)', { stroke: H.gold2, sw: 5 }) + wi(r.a.icon, 240, y + 100, 1.3, r.a.col) + TX(240, y + 220, r.a.text, { size: 38, fill: C.ivory, sw: 9 });
+      s += R(30, y, 420, 270, 28, 'rgba(20,14,36,.9)', { stroke: H.gold2, sw: 5 }) + wi(r.a.icon, 240, y + 100, 1.3, r.a.col) + (r.a.text.length <= 16 ? TX(240, y + 220, r.a.text, { size: 38, fill: C.ivory, sw: 9 }) : P(240, y + 205, r.a.text, { size: 36, fill: C.ivory, sw: 9, stroke: ink, max: 15, lh: 1.15 }));
       s += `<path d="M470 ${y + 135} H590" stroke="${ink}" stroke-width="26" stroke-linecap="round"/><path d="M470 ${y + 135} H590 M556 ${y + 100} L592 ${y + 135} L556 ${y + 170}" fill="none" stroke="${H.gold}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>`;
       s += R(630, y, 420, 270, 28, 'rgba(60,20,28,.92)', { stroke: H.red, sw: 6 }) + wi(r.b.icon, 840, y + 100, 1.3, r.b.col) + P(840, y + 205, r.b.text, { size: 36, fill: H.gold, sw: 9, stroke: ink, max: 15, lh: 1.15 });
       s += '</g>';
