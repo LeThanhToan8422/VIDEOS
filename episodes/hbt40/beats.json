@@ -1,0 +1,312 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 40.",
+  "tts": "Năm bốn mươi.",
+  "words": 2
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Một người phụ nữ dựng cờ khởi nghĩa, đánh đuổi thái thú nhà Hán khỏi đất Giao Chỉ.",
+  "tts": "Một người phụ nữ dựng cờ khởi nghĩa, đánh đuổi thái thú nhà Hán khỏi đất Giao Chỉ.",
+  "words": 18
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng chỉ ít năm sau, đại quân nhà Hán kéo sang trả thù.",
+  "tts": "Nhưng chỉ ít năm sau, đại quân nhà Hán kéo sang trả thù.",
+  "words": 13
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Người dẫn đầu cuộc nổi dậy là Trưng Trắc, cùng em gái là Trưng Nhị.",
+  "tts": "Người dẫn đầu cuộc nổi dậy là Trưng Trắc, cùng em gái là Trưng Nhị.",
+  "words": 15
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là cuộc khởi nghĩa Hai Bà Trưng, từ năm 40 đến năm 43.",
+  "tts": "Đây là cuộc khởi nghĩa Hai Bà Trưng, từ năm bốn mươi đến năm bốn mươi ba.",
+  "words": 14
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Lúc ấy, đất Giao Chỉ của người Lạc Việt nằm dưới ách đô hộ của nhà Đông Hán.",
+  "tts": "Lúc ấy, đất Giao Chỉ của người Lạc Việt nằm dưới ách đô hộ của nhà Đông Hán.",
+  "words": 18
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Thái thú Tô Định nổi tiếng tham lam, tàn bạo, bóc lột dân chúng.",
+  "tts": "Thái thú Tô Định nổi tiếng tham lam, tàn bạo, bóc lột dân chúng.",
+  "words": 14
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Lòng căm giận dồn nén, cho đến mùa xuân năm 40.",
+  "tts": "Lòng căm giận dồn nén, cho đến mùa xuân năm bốn mươi.",
+  "words": 11
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": false,
+  "text": "Trưng Trắc và Trưng Nhị dựng cờ khởi nghĩa.",
+  "tts": "Trưng Trắc và Trưng Nhị dựng cờ khởi nghĩa.",
+  "words": 9
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Các thủ lĩnh khắp nơi nô nức hưởng ứng.",
+  "tts": "Các thủ lĩnh khắp nơi nô nức hưởng ứng.",
+  "words": 9
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 4,
+  "para_end": true,
+  "text": "Nghĩa quân đánh chiếm các thành, Tô Định phải bỏ chạy về phương bắc.",
+  "tts": "Nghĩa quân đánh chiếm các thành, Tô Định phải bỏ chạy về phương bắc.",
+  "words": 14
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 5,
+  "para_end": true,
+  "text": "Cuộc nổi dậy lan sang cả Cửu Chân và Nhật Nam.",
+  "tts": "Cuộc nổi dậy lan sang cả Cửu Chân và Nhật Nam.",
+  "words": 11
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 6,
+  "para_end": false,
+  "text": "Theo sử cũ, Hai Bà lấy lại được 65 thành.",
+  "tts": "Theo sử cũ, Hai Bà lấy lại được sáu mươi lăm thành.",
+  "words": 10
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 6,
+  "para_end": true,
+  "text": "Trưng Trắc lên làm vua, đóng đô ở Mê Linh.",
+  "tts": "Trưng Trắc lên làm vua, đóng đô ở Mê Linh.",
+  "words": 10
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 0,
+  "para_end": true,
+  "text": "Nhưng vua Hán Quang Vũ không chịu bỏ mất Giao Chỉ.",
+  "tts": "Nhưng vua Hán Quang Vũ không chịu bỏ mất Giao Chỉ.",
+  "words": 11
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông sai Phục Ba tướng quân Mã Viện, đem quân thủy bộ sang đàn áp.",
+  "tts": "Ông sai Phục Ba tướng quân Mã Viện, đem quân thủy bộ sang đàn áp.",
+  "words": 15
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 2,
+  "para_end": true,
+  "text": "Về phía Hai Bà, quân từ Mê Linh kéo ra, quyết đón đánh giặc ở Lãng Bạc.",
+  "tts": "Về phía Hai Bà, quân từ Mê Linh kéo ra, quyết đón đánh giặc ở Lãng Bạc.",
+  "words": 17
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 3,
+  "para_end": true,
+  "text": "Tương truyền, bên cạnh Hai Bà có nhiều nữ tướng cùng cầm quân.",
+  "tts": "Tương truyền, bên cạnh Hai Bà có nhiều nữ tướng cùng cầm quân.",
+  "words": 13
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 42, hai bên giao chiến ở Lãng Bạc.",
+  "tts": "Năm bốn mươi hai, hai bên giao chiến ở Lãng Bạc.",
+  "words": 9
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Nghĩa quân thất thế, nhiều thủ lĩnh tan rã hoặc hàng giặc.",
+  "tts": "Nghĩa quân thất thế, nhiều thủ lĩnh tan rã hoặc hàng giặc.",
+  "words": 12
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Hai Bà phải lui về Cấm Khê, tiếp tục chống cự.",
+  "tts": "Hai Bà phải lui về Cấm Khê, tiếp tục chống cự.",
+  "words": 11
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Mã Viện đuổi theo, đánh tới cùng.",
+  "tts": "Mã Viện đuổi theo, đánh tới cùng.",
+  "words": 7
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Sang năm 43, lực lượng nghĩa quân cạn dần, và Hai Bà hy sinh.",
+  "tts": "Sang năm bốn mươi ba, lực lượng nghĩa quân cạn dần, và Hai Bà hy sinh.",
+  "words": 14
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Tương truyền, Hai Bà gieo mình xuống sông Hát để giữ trọn khí tiết.",
+  "tts": "Tương truyền, Hai Bà gieo mình xuống sông Hát để giữ trọn khí tiết.",
+  "words": 14
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 6,
+  "para_end": true,
+  "text": "Ở Cửu Chân, nghĩa quân vẫn còn chống cự đến cuối năm 43.",
+  "tts": "Ở Cửu Chân, nghĩa quân vẫn còn chống cự đến cuối năm bốn mươi ba.",
+  "words": 13
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Trong mấy năm ngắn ngủi, người Việt đã tự làm chủ quê hương mình.",
+  "tts": "Trong mấy năm ngắn ngủi, người Việt đã tự làm chủ quê hương mình.",
+  "words": 14
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Rồi nhà Hán lập lại ách đô hộ, và hơn ba trăm thủ lĩnh bị đày sang Linh Lăng.",
+  "tts": "Rồi nhà Hán lập lại ách đô hộ, và hơn ba trăm thủ lĩnh bị đày sang Linh Lăng.",
+  "words": 19
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Dù thất bại, đây là cuộc khởi nghĩa đầu tiên của người Việt chống ách đô hộ phương Bắc.",
+  "tts": "Dù thất bại, đây là cuộc khởi nghĩa đầu tiên của người Việt chống ách đô hộ phương Bắc.",
+  "words": 19
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Cũng là cuộc khởi nghĩa đầu tiên do phụ nữ lãnh đạo.",
+  "tts": "Cũng là cuộc khởi nghĩa đầu tiên do phụ nữ lãnh đạo.",
+  "words": 12
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Hai Bà được nhân dân lập đền thờ, tưởng nhớ qua bao đời.",
+  "tts": "Hai Bà được nhân dân lập đền thờ, tưởng nhớ qua bao đời.",
+  "words": 13
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 5,
+  "para_end": true,
+  "text": "Từ Mê Linh đến Lãng Bạc, Hai Bà Trưng thắp ngọn lửa đầu tiên của khát vọng độc lập.",
+  "tts": "Từ Mê Linh đến Lãng Bạc, Hai Bà Trưng thắp ngọn lửa đầu tiên của khát vọng độc lập.",
+  "words": 19
+ }
+]

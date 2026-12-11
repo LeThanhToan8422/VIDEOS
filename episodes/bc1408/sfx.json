@@ -1,0 +1,97 @@
+{
+ "_doc": "cues in beat ids",
+ "cues": [
+  {
+   "type": "bed",
+   "from": 1,
+   "to": 28,
+   "chord": "dark",
+   "gain": 0.5
+  },
+  {
+   "type": "bed",
+   "from": 21,
+   "to": 28,
+   "chord": "hero",
+   "gain": 0.8,
+   "ramp": 1.5
+  },
+  {
+   "type": "sea",
+   "from": 1,
+   "to": 28,
+   "gain": 0.25
+  },
+  {
+   "type": "sea",
+   "from": 15,
+   "to": 20,
+   "gain": 0.5
+  },
+  {
+   "type": "horn",
+   "beat": 2,
+   "t": 0.0,
+   "dur": 2.4
+  },
+  {
+   "type": "drum",
+   "from": 2,
+   "to": 2,
+   "every": 1.4,
+   "gain": 0.6
+  },
+  {
+   "type": "drum",
+   "from": 10,
+   "to": 11,
+   "every": 1.5,
+   "gain": 0.5
+  },
+  {
+   "type": "drum",
+   "from": 13,
+   "to": 14,
+   "every": 1.2,
+   "gain": 0.55
+  },
+  {
+   "type": "drum",
+   "from": 15,
+   "to": 18,
+   "every": 0.7,
+   "gain": 0.8
+  },
+  {
+   "type": "crash",
+   "beat": 17,
+   "t": 0.3
+  },
+  {
+   "type": "crackle",
+   "from": 16,
+   "to": 18,
+   "gain": 0.4
+  },
+  {
+   "type": "crash",
+   "beat": 18,
+   "t": 0.2
+  },
+  {
+   "type": "boom",
+   "beat": 19,
+   "t": 0.0
+  },
+  {
+   "type": "swell",
+   "beat": 21,
+   "t": 0.0
+  },
+  {
+   "type": "swell",
+   "beat": 28,
+   "t": 0.0
+  }
+ ]
+}

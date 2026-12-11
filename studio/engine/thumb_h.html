@@ -1,0 +1,95 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#t{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Segoe UI Black","Segoe UI",Arial,sans-serif;background:#000}
+#t>*{position:absolute}
+.stroke{-webkit-text-stroke:24px #0a0a0a;paint-order:stroke fill;font-weight:900;line-height:1;white-space:nowrap;letter-spacing:-2px;text-align:center}
+.sticker{filter:drop-shadow(9px 0 0 #fff) drop-shadow(-9px 0 0 #fff) drop-shadow(0 9px 0 #fff) drop-shadow(0 -9px 0 #fff) drop-shadow(6px 6px 0 #fff) drop-shadow(-6px -6px 0 #fff) drop-shadow(6px -6px 0 #fff) drop-shadow(-6px 6px 0 #fff) drop-shadow(0 22px 28px rgba(0,0,0,.75))}
+.tag{white-space:nowrap;font-weight:900;border:6px solid #0a0a0a;border-radius:16px;padding:8px 26px;box-shadow:0 7px 0 #000;color:#0a0a0a;font-size:42px}
+</style></head>
+<body><div id="t"></div>
+<script type="module">
+import { drawCharacter } from '/studio/characters/rig.js';
+import { CAST } from '/studio/characters/cast.js';
+const EP = new URLSearchParams(location.search).get('ep');
+// pal: [nền tối, nền sáng, ánh sáng sau người hùng, màu nhấn chữ năm]; hx/ex: biểu cảm người hùng / kẻ địch; land: nền dưới (spear|ship)
+const T = {
+  bd1288: { year: '1288', lines: ['BẠCH ĐẰNG', 'CÁI BẪY CỌC NGẦM', 'NHẤN CHÌM GIẶC!'], pal: ['#04141f', '#0f4c5c', '#46d7ff', '#ffd400'], ground: 'ship' },
+  bd938: { year: '938', lines: ['BẠCH ĐẰNG', 'NGÔ QUYỀN ĐÁNH', 'TAN NAM HÁN!'], pal: ['#04141f', '#0f4c5c', '#46d7ff', '#ffd400'], ground: 'ship' },
+  nn1077: { year: '1077', lines: ['NHƯ NGUYỆT', 'DÒNG SÔNG CHẶN', 'QUÂN TỐNG!'], pal: ['#0a1630', '#1f3f8a', '#6aa8ff', '#ffd400'], ground: 'spear' },
+  clxg1427: { year: '1427', lines: ['CHI LĂNG', 'CẠM BẪY DIỆT', 'VIỆN BINH MINH!'], pal: ['#0e1a0c', '#2b5a2a', '#9be85a', '#ffd400'], ground: 'spear' },
+  cdht1285: { year: '1285', lines: ['CHƯƠNG DƯƠNG', 'HÀM TỬ', 'GIÀNH LẠI KINH THÀNH!'], pal: ['#04141f', '#0f4c5c', '#46d7ff', '#ffd400'], ground: 'ship' },
+  hbt40: { year: '40', lines: ['HAI BÀ TRƯNG', 'HAI NỮ TƯỚNG', 'CHỐNG QUÂN HÁN!'], pal: ['#2a0610', '#8a1a2a', '#ff6a4a', '#ffd400'], ground: 'spear' },
+  lh981: { year: '981', lines: ['LÊ HOÀN', 'VUA TRẺ ĐẠI PHÁ', 'QUÂN TỐNG!'], pal: ['#071a2c', '#12557a', '#58d6ff', '#ffd400'], ground: 'spear' },
+  bc1408: { year: '1408', lines: ['BÔ CÔ', 'HẬU TRẦN ĐÁNH', 'TAN QUÂN MINH!'], pal: ['#1b0a2e', '#8a2f3a', '#ffa14a', '#ffd400'], ground: 'ship' },
+}[EP];
+const BR = (await import(`/episodes/${EP}/plan.js`)).BRAND;
+const [C0, C1, GL, YC] = T.pal;
+const el = document.getElementById('t');
+const CX = 540, CY = 1330; // điểm va chạm
+// ---- nền: gradient + tia sáng + vầng sáng + hạt lửa + bóng quân
+const rays = Array.from({ length: 24 }, (_, i) => { const a = i * Math.PI / 12, b = (i + .5) * Math.PI / 12; return `<path d="M${CX} ${CY} L${CX + 2800 * Math.cos(a)} ${CY + 2800 * Math.sin(a)} L${CX + 2800 * Math.cos(b)} ${CY + 2800 * Math.sin(b)}Z" fill="rgba(255,255,255,.07)"/>`; }).join('');
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const embers = Array.from({ length: 46 }, () => { const x = rnd() * 1080, y = 900 + rnd() * 1000, r = 2 + rnd() * 6; return `<circle cx="${x}" cy="${y}" r="${r}" fill="${rnd() > .5 ? '#ffd060' : '#ff7a3a'}" opacity="${.35 + rnd() * .55}"/>`; }).join('');
+const spears = (y0, n, scale, fill) => Array.from({ length: n }, (_, i) => { const x = (i + .3 + rnd() * .5) * (1080 / n), h = 280 + rnd() * 220, s = scale; return `<g transform="translate(${x} ${y0})" fill="${fill}"><rect x="-4" y="${-h}" width="8" height="${h + 400}"/><path d="M0 ${-h - 46} L12 ${-h} L-12 ${-h}Z"/>${rnd() > .55 ? `<path d="M4 ${-h + 16} L${70 * s} ${-h + 30} L4 ${-h + 70}Z" fill="${fill}"/>` : ''}</g>`; }).join('');
+const ships = (y0, fill) => [[120, 1.1], [520, 1.4], [900, 1.0]].map(([x, s]) => `<g transform="translate(${x} ${y0}) scale(${s})" fill="${fill}"><path d="M-150 0 L150 0 L110 50 L-110 50Z"/><rect x="-4" y="-260" width="8" height="260"/><path d="M6 -250 L110 -190 L6 -80Z"/><path d="M-6 -230 L-90 -170 L-6 -90Z"/></g>`).join('');
+const ground = T.ground === 'ship'
+  ? `<rect x="0" y="1700" width="1080" height="260" fill="#050810"/>${ships(1700, '#050810')}`
+  : `${spears(1760, 15, 1, '#07060c')}<rect x="0" y="1760" width="1080" height="200" fill="#07060c"/>`;
+el.innerHTML = `<svg viewBox="0 0 1080 1920" width="1080" height="1920" style="left:0;top:0">
+<defs>
+ <radialGradient id="bg" cx="50%" cy="63%" r="85%"><stop offset="0" stop-color="${C1}"/><stop offset=".55" stop-color="${C0}"/><stop offset="1" stop-color="#000"/></radialGradient>
+ <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="${GL}" stop-opacity=".95"/><stop offset=".45" stop-color="${GL}" stop-opacity=".35"/><stop offset="1" stop-color="${GL}" stop-opacity="0"/></radialGradient>
+ <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></radialGradient>
+ <linearGradient id="fire" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff5a1a" stop-opacity=".85"/><stop offset="1" stop-color="#ff5a1a" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>${rays}
+<circle cx="330" cy="1330" r="560" fill="url(#glow)"/>
+<circle cx="800" cy="1330" r="360" fill="#ff2a2a" opacity=".22"/>
+<rect x="0" y="1300" width="1080" height="620" fill="url(#fire)"/>
+${ground}${embers}
+<rect width="1080" height="1920" fill="url(#vig)"/></svg>`;
+// ---- hai gương mặt cận cảnh (view:'head')
+const HV = { w: 260, h: 290 };
+function head(cast, expr, w, left, top, rot, flip, filt) {
+  const d = document.createElement('div'); d.className = 'sticker';
+  const h = w * HV.h / HV.w;
+  d.style.cssText = `left:${left}px;top:${top}px;width:${w}px;height:${h}px;transform:rotate(${rot}deg)${flip ? ' scaleX(-1)' : ''};${filt ? 'filter:' + filt : ''}`;
+  d.innerHTML = `<div style="width:100%;height:100%;clip-path:inset(-40% -40% 9% -40%)">${drawCharacter(CAST[cast], { view: 'head', t: 0.3, expr, pose: 'hips', facing: 0 })}</div>`; el.appendChild(d); return d;
+}
+const enemy = head(BR.hosts.R.cast, T.ex || 'scared', 480, 580, 1170, 7, true,
+  'brightness(.82) saturate(.9) drop-shadow(9px 0 0 #fff) drop-shadow(-9px 0 0 #fff) drop-shadow(0 9px 0 #fff) drop-shadow(0 -9px 0 #fff) drop-shadow(0 22px 28px rgba(0,0,0,.75))');
+head(BR.hosts.L.cast, T.hx || 'angry', 660, -20, 1090, -6, false);
+// ---- tia chớp va chạm + VS
+const spark = document.createElement('div'); spark.style.cssText = `left:${CX - 190}px;top:${CY - 190}px;width:380px;height:380px;z-index:5`;
+const pts = Array.from({ length: 24 }, (_, i) => { const a = i * Math.PI / 12, r = i % 2 ? 80 : 188; return `${190 + r * Math.cos(a)},${190 + r * Math.sin(a)}`; }).join(' ');
+spark.innerHTML = `<svg width="380" height="380" viewBox="0 0 380 380"><polygon points="${pts}" fill="#fff" stroke="#0a0a0a" stroke-width="10" stroke-linejoin="round" opacity=".95"/><polygon points="${pts}" fill="${YC}" transform="translate(190 190) scale(.74) translate(-190 -190)"/><circle cx="190" cy="190" r="74" fill="#c8312b" stroke="#0a0a0a" stroke-width="9"/><text x="190" y="214" text-anchor="middle" font-family="Segoe UI Black,Arial" font-weight="900" font-size="68" fill="#fff" stroke="#0a0a0a" stroke-width="3" paint-order="stroke">VS</text></svg>`;
+spark.style.filter = 'drop-shadow(0 8px 14px rgba(0,0,0,.7))'; el.appendChild(spark);
+// ---- nhãn tên hai bên
+const nm = (h, side, col) => { const n = document.createElement('div'); n.className = 'tag'; n.textContent = h.label.split(' · ')[0]; n.style.cssText += `;top:1810px;background:${col};z-index:6;transform:rotate(${side === 'L' ? -3 : 3}deg)`; el.appendChild(n); if (side === 'L') n.style.left = '46px'; else n.style.left = (1034 - n.offsetWidth) + 'px'; };
+nm(BR.hosts.L, 'L', '#ffd44a'); nm(BR.hosts.R, 'R', '#f0a090');
+// ---- chữ năm khổng lồ (điểm nhấn số 1)
+const yr = document.createElement('div'); yr.className = 'stroke'; yr.textContent = T.year; yr.style.cssText = `top:150px;font-size:360px;letter-spacing:-6px;color:${YC};-webkit-text-stroke:34px #0a0a0a;text-shadow:0 14px 0 #000;z-index:3`;
+el.appendChild(yr); let ys = 360; while (yr.offsetWidth > 1000 && ys > 120) { ys -= 8; yr.style.fontSize = ys + 'px'; } yr.style.left = (1080 - yr.offsetWidth) / 2 + 'px';
+const yrBox = yr.getBoundingClientRect();
+// ---- tiêu đề: tên trận (trắng) + câu móc (hộp đỏ)
+const L = T.lines; let y = 150 + ys + 20; const FS0 = 128, W = 990;
+L.forEach((txt, i) => {
+  const hook = i === L.length - 1, mid = i === 1 && L.length === 3;
+  const s = document.createElement('div'); s.className = 'stroke'; s.textContent = txt; s.style.zIndex = 3;
+  const col = hook ? '#fff' : (i === 0 ? '#fff' : GL);
+  s.style.cssText += `;left:0;top:${y}px;font-size:${FS0}px;color:${col};z-index:3`; el.appendChild(s);
+  let fs = FS0; while (s.offsetWidth > W && fs > 56) { fs -= 4; s.style.fontSize = fs + 'px'; }
+  s.style.left = (1080 - s.offsetWidth) / 2 + 'px';
+  if (hook) { const bx = document.createElement('div'); bx.style.cssText = `left:${(1080 - s.offsetWidth) / 2 - 30}px;top:${y - 12}px;width:${s.offsetWidth + 60}px;height:${fs + 34}px;background:linear-gradient(#e23a32,#a8211c);border:9px solid #0a0a0a;border-radius:16px;transform:skewX(-6deg);box-shadow:0 8px 0 #000;z-index:2`; el.appendChild(bx); s.style.webkitTextStroke = '0'; s.style.textShadow = '0 5px 0 #000'; }
+  y += fs + 34;
+});
+// ---- thương hiệu + số trận
+const pill = document.createElement('div'); pill.style.cssText = 'left:50%;transform:translateX(-50%);top:36px;white-space:nowrap;background:#0a0a0a;border:5px solid #f6c453;border-radius:60px;padding:6px 34px 6px 22px;color:#ffd400;font-size:42px;font-weight:900;display:flex;gap:14px;align-items:center;z-index:7';
+pill.innerHTML = `<svg width="54" height="42" viewBox="0 0 64 50"><path d="M4 2 V48" stroke="#8a6a3a" stroke-width="5"/><path d="M6 4 H56 L46 18 L56 32 H6Z" fill="#c8312b" stroke="#0a0a0a" stroke-width="3"/><circle cx="26" cy="18" r="7" fill="#f6c453"/></svg><span>MỘT PHÚT SỬ VIỆT</span>`;
+el.appendChild(pill);
+const badge = document.createElement('div'); badge.style.cssText = 'left:26px;top:150px;background:#c8312b;color:#fff;border:7px solid #0a0a0a;border-radius:14px;padding:6px 26px;font-size:50px;font-weight:900;box-shadow:0 6px 0 #000;white-space:nowrap;transform:rotate(-8deg);z-index:7';
+badge.textContent = `TRẬN ${BR.epNo}`; el.appendChild(badge);
+await document.fonts.ready; window.READY = true;
+</script></body></html>

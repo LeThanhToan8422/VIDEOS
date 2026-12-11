@@ -94,6 +94,88 @@ const HATS = {
     <path d="M200 20 q-30 18 -26 50 M200 20 q30 18 26 50" fill="none" stroke="#c8312b" stroke-width="7" stroke-linecap="round"/>
     <path d="M100 140 H300 V162 H100Z" fill="#d8b45e" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
     <path d="M102 162 Q90 206 112 226 L124 192Z M298 162 Q310 206 288 226 L276 192Z" fill="${shade(c, -0.1)}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>`,
+  // --- Ung Châu 1075: mũ quan văn nhà Tống (mũ phốc đầu, hai cánh ngang) ---
+  quanmu: c => `
+    <path d="M122 156 Q120 80 200 66 Q280 80 278 156 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M214 68 Q274 82 278 156 L246 156 Q248 104 214 68Z" fill="${shade(c, -0.3)}" opacity=".7"/>
+    <path d="M122 142 H278 V160 H122Z" fill="${shade(c, 0.12)}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M122 146 H20 Q10 146 10 154 Q10 162 20 162 H122Z M278 146 H380 Q390 146 390 154 Q390 162 380 162 H278Z" fill="${c}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="200" cy="108" r="9" fill="#d8b45e" stroke="${OUT}" stroke-width="3.5"/>`,
+  // --- Hai Bà Trưng 40: khăn trán vàng cài hai lông chim (mô-típ Đông Sơn), tóc búi cao ---
+  lacband: c => `
+    <path d="M150 112 Q150 56 200 46 Q250 56 250 112 Q226 90 200 90 Q174 90 150 112Z" fill="#14100e" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="200" cy="38" r="26" fill="#14100e" stroke="${OUT}" stroke-width="6"/>
+    <path d="M104 148 Q106 112 200 104 Q294 112 296 148 L296 166 Q200 138 104 166Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M122 140 Q200 122 278 140" fill="none" stroke="${shade(c, -0.35)}" stroke-width="4"/>
+    <circle cx="200" cy="140" r="11" fill="#c8312b" stroke="${OUT}" stroke-width="4"/>
+    <path d="M200 104 Q168 40 128 -4 Q150 36 176 64 Q158 36 150 6 Q176 34 192 90Z M200 104 Q232 40 272 -4 Q250 36 224 64 Q242 36 250 6 Q224 34 208 90Z" fill="#2f8f7a" stroke="${OUT}" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M100 148 Q94 198 108 232 Q104 190 128 168Z M300 148 Q306 198 292 232 Q296 190 272 168Z" fill="#14100e" stroke="${OUT}" stroke-width="4" stroke-linejoin="round"/>`,
+  // --- Điện Biên Phủ 1954: mũ cối bộ đội (xanh, sao vàng-đỏ) và mũ kê-pi sĩ quan Pháp (be, dây vàng) ---
+  muccoi: c => `
+    <path d="M112 150 Q108 68 200 54 Q292 68 288 150 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M214 56 Q286 72 288 150 L252 150 Q254 100 214 56Z" fill="${shade(c, -0.3)}" opacity=".7"/>
+    <path d="M200 54 V148" stroke="${shade(c, -0.35)}" stroke-width="4.5"/>
+    <path d="M86 150 Q200 128 314 150 Q326 166 310 176 Q200 156 90 176 Q74 166 86 150Z" fill="${shade(c, 0.1)}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M200 84 l7 15 l17 2 l-13 11 l4 17 l-15 -9 l-15 9 l4 -17 l-13 -11 l17 -2Z" fill="#f2c14e" stroke="${OUT}" stroke-width="4" stroke-linejoin="round" transform="translate(0 -8) scale(1 1)"/>
+    <path d="M200 96 l4 9 l10 1 l-7 6 l2 10 l-9 -5 l-9 5 l2 -10 l-7 -6 l10 -1Z" fill="#c8312b" transform="translate(0 -4)"/>`,
+  kepi: c => `
+    <path d="M118 152 Q116 92 140 82 L270 76 Q286 96 282 152 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M132 84 Q200 66 272 78 L276 92 Q200 80 128 98Z" fill="${shade(c, 0.18)}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M116 136 H284 V158 H116Z" fill="#8a1f26" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M118 144 H282 M118 152 H282" stroke="#f2c14e" stroke-width="4"/>
+    <path d="M200 100 l5 10 l11 1 l-8 7 l2 11 l-10 -6 l-10 6 l2 -11 l-8 -7 l11 -1Z" fill="#f2c14e" stroke="${OUT}" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M112 158 Q200 148 288 158 Q300 176 280 182 Q200 168 120 182 Q100 176 112 158Z" fill="#2a2018" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>`,
+  // --- Rạch Gầm – Xoài Mút 1785: khăn đỏ quấn đầu của tướng Tây Sơn (nút buộc và đuôi khăn), mũ nhọn nhiều tầng của tướng Xiêm ---
+  khando: c => `
+    <path d="M108 152 Q104 84 200 66 Q296 84 292 152 Q200 128 108 152Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M122 130 Q200 100 278 130 M118 112 Q200 82 282 112" fill="none" stroke="${shade(c, -0.35)}" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M214 68 Q288 86 292 152 L254 146 Q256 100 214 68Z" fill="${shade(c, -0.3)}" opacity=".6"/>
+    <path d="M104 144 Q200 120 296 144 L296 164 Q200 140 104 164Z" fill="#e8c25a" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="250" cy="110" r="17" fill="${c}" stroke="${OUT}" stroke-width="5"/>
+    <path d="M258 122 Q300 140 318 204 Q290 168 262 148Z M248 124 Q268 172 250 224 Q240 170 240 130Z" fill="${c}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>`,
+  siamhat: c => `
+    <path d="M126 152 Q130 100 200 90 Q270 100 274 152 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M142 112 Q200 92 258 112 L252 124 Q200 106 148 124Z" fill="${shade(c, 0.2)}" stroke="${OUT}" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M156 92 Q200 74 244 92 L236 106 Q200 90 164 106Z" fill="${c}" stroke="${OUT}" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M174 76 Q200 62 226 76 L216 90 Q200 78 184 90Z" fill="${shade(c, 0.2)}" stroke="${OUT}" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M186 66 L200 -8 L214 66Z" fill="${c}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M200 -8 V66" stroke="${shade(c, -0.35)}" stroke-width="3"/>
+    <path d="M214 90 Q270 100 274 152 L246 152 Q244 116 214 90Z" fill="${shade(c, -0.3)}" opacity=".6"/>
+    <path d="M118 144 H282 V164 H118Z" fill="#7a2a3a" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="200" cy="154" r="9" fill="#f2c14e" stroke="${OUT}" stroke-width="4"/>
+    <path d="M118 164 Q108 202 122 222 L134 190Z M282 164 Q292 202 278 222 L266 190Z" fill="#7a2a3a" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>`,
+  // --- Cầu Giấy 1873: kê-pi sĩ quan hải quân Pháp thế kỷ 19 (xanh thẫm, dải vàng, vành trước) ---
+  kepi73: c => `
+    <path d="M112 150 Q108 84 200 70 Q292 84 288 150 Q244 132 200 132 Q156 132 112 150Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M214 72 Q286 88 288 150 L256 140 Q256 100 214 72Z" fill="${shade(c, -0.3)}" opacity=".7"/>
+    <path d="M110 140 Q200 120 290 140 L290 158 Q200 140 110 158Z" fill="${shade(c, -0.15)}" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M112 146 Q200 128 288 146" fill="none" stroke="#e8c25a" stroke-width="5"/>
+    <path d="M104 156 Q150 134 214 154 L214 170 Q150 152 104 172Z" fill="#14172b" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M178 112 q22 -22 44 0 q-22 12 -44 0Z" fill="#e8c25a" stroke="${OUT}" stroke-width="3.5"/><circle cx="200" cy="108" r="6" fill="#fff6d0" stroke="${OUT}" stroke-width="3"/>`,
+  // --- triều Nguyễn: khăn đóng (khăn xếp) của quan, nhiều nếp, có dải thắt ---
+  khanxep: c => `
+    <path d="M124 156 Q112 96 150 60 Q200 36 250 60 Q288 96 276 156 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M214 46 Q276 70 276 156 L246 156 Q250 96 214 46Z" fill="${shade(c, -0.3)}" opacity=".65"/>
+    <path d="M136 120 Q168 90 200 98 Q232 90 264 120 M146 94 Q200 66 254 94" fill="none" stroke="${shade(c, -0.4)}" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M122 140 H278 V162 H122Z" fill="${shade(c, 0.1)}" stroke="${OUT}" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M180 140 V162 M220 140 V162" stroke="${OUT}" stroke-width="3" opacity=".5"/>`,
+  // --- Ngọc Hồi – Đống Đa 1789: mũ hoàng đế Quang Trung (mũ trụ viền vàng, cánh chuồn hai bên, ngọc giữa trán); mũ quan võ nhà Thanh (chỏm tròn, vành hất, tua đỏ) ---
+  tayson: c => `
+    <path d="M110 152 Q106 74 200 56 Q294 74 290 152 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M214 58 Q286 76 290 152 L254 152 Q254 100 214 58Z" fill="${shade(c, -0.3)}" opacity=".65"/>
+    <path d="M126 130 Q130 86 172 70 Q150 102 150 130Z" fill="${shade(c, 0.35)}" opacity=".6"/>
+    <path d="M200 56 V148 M154 70 Q150 108 154 148 M246 70 Q250 108 246 148" stroke="#e8c25a" stroke-width="5" fill="none"/>
+    <circle cx="200" cy="48" r="11" fill="#e8c25a" stroke="${OUT}" stroke-width="4"/>
+    <path d="M98 140 H302 V164 H98Z" fill="#e8c25a" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="200" cy="152" r="12" fill="#fff6d0" stroke="${OUT}" stroke-width="4"/>
+    <path d="M98 146 Q40 140 18 112 Q54 120 106 130Z M302 146 Q360 140 382 112 Q346 120 294 130Z" fill="#e8c25a" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>`,
+  qinghat: c => `
+    <path d="M128 152 Q130 84 200 74 Q270 84 272 152 Z" fill="${c}" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M212 76 Q268 88 272 152 L244 152 Q246 108 212 76Z" fill="${shade(c, -0.3)}" opacity=".65"/>
+    <path d="M86 156 Q100 120 200 114 Q300 120 314 156 Q300 168 200 160 Q100 168 86 156Z" fill="#17171f" stroke="${OUT}" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M200 74 Q196 58 200 46" stroke="${OUT}" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="200" cy="42" r="10" fill="#d8b45e" stroke="${OUT}" stroke-width="4"/>
+    <path d="M200 74 L168 124 M200 74 L232 124 M200 74 L200 128 M200 74 L184 128 M200 74 L216 128" stroke="#c8312b" stroke-width="5" stroke-linecap="round"/>`,
   none: () => '',
 };
 

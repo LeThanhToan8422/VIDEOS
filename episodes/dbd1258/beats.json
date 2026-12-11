@@ -1,0 +1,282 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 1258.",
+  "tts": "Năm một nghìn hai trăm năm mươi tám.",
+  "words": 2
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Mông Cổ từ phương bắc tràn vào Đại Việt, và tiến vào kinh thành Thăng Long.",
+  "tts": "Quân Mông Cổ từ phương bắc tràn vào Đại Việt, và tiến vào kinh thành Thăng Long.",
+  "words": 17
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng vua tôi nhà Trần không chịu khuất phục.",
+  "tts": "Nhưng vua tôi nhà Trần không chịu khuất phục.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Người cầm quân là vua Trần Thái Tông.",
+  "tts": "Người cầm quân là vua Trần Thái Tông.",
+  "words": 8
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": false,
+  "text": "Đây là cuộc kháng chiến đầu tiên của nhà Trần trước quân Mông Cổ.",
+  "tts": "Đây là cuộc kháng chiến đầu tiên của nhà Trần trước quân Mông Cổ.",
+  "words": 14
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Và đây là trận Đông Bộ Đầu năm 1258, trận phản công khép lại cuộc kháng chiến đầu tiên chống quân Mông Cổ.",
+  "tts": "Và đây là trận Đông Bộ Đầu năm một nghìn hai trăm năm mươi tám, trận phản công khép lại cuộc kháng chiến đầu tiên chống quân Mông Cổ.",
+  "words": 23
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Mùa thu năm 1257, tướng Mông Cổ Ngột Lương Hợp Thai cho sứ sang đòi mượn đường để đánh nhà Tống.",
+  "tts": "Mùa thu năm một nghìn hai trăm năm mươi bảy, tướng Mông Cổ Ngột Lương Hợp Thai cho sứ sang đòi mượn đường để đánh nhà Tống.",
+  "words": 21
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Vua Trần Thái Tông không đồng ý, và cho giam các sứ giả.",
+  "tts": "Vua Trần Thái Tông không đồng ý, và cho giam các sứ giả.",
+  "words": 13
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Sau đó, quân Mông Cổ vượt biên giới, tiến vào nước ta.",
+  "tts": "Sau đó, quân Mông Cổ vượt biên giới, tiến vào nước ta.",
+  "words": 12
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Giữa tháng một năm 1258, quân Trần chặn giặc ở Bình Lệ Nguyên, do chính nhà vua chỉ huy.",
+  "tts": "Giữa tháng một năm một nghìn hai trăm năm mươi tám, quân Trần chặn giặc ở Bình Lệ Nguyên, do chính nhà vua chỉ huy.",
+  "words": 19
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng quân giặc mạnh, quân Trần không giữ được tuyến phòng thủ.",
+  "tts": "Nhưng quân giặc mạnh, quân Trần không giữ được tuyến phòng thủ.",
+  "words": 12
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 5,
+  "para_end": true,
+  "text": "Triều đình rút khỏi Thăng Long để bảo toàn lực lượng.",
+  "tts": "Triều đình rút khỏi Thăng Long để bảo toàn lực lượng.",
+  "words": 11
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 6,
+  "para_end": true,
+  "text": "Theo sử cũ, trong lúc nguy nan ấy, Thái sư Trần Thủ Độ tâu với vua rằng, đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
+  "tts": "Theo sử cũ, trong lúc nguy nan ấy, Thái sư Trần Thủ Độ tâu với vua rằng, đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
+  "words": 28
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Kế hoạch phản công",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Mông Cổ vào Thăng Long, chỉ thấy một kinh thành vắng người, không có lương thực.",
+  "tts": "Quân Mông Cổ vào Thăng Long, chỉ thấy một kinh thành vắng người, không có lương thực.",
+  "words": 17
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Kế hoạch phản công",
+  "para": 1,
+  "para_end": true,
+  "text": "Trong ngục, chúng gặp lại các sứ giả của mình, và một người trong số đó đã chết.",
+  "tts": "Trong ngục, chúng gặp lại các sứ giả của mình, và một người trong số đó đã chết.",
+  "words": 18
+ },
+ {
+  "id": 16,
+  "part": 3,
+  "part_title": "Kế hoạch phản công",
+  "para": 2,
+  "para_end": true,
+  "text": "Đó là kế vườn không nhà trống của nhà Trần.",
+  "tts": "Đó là kế vườn không nhà trống của nhà Trần.",
+  "words": 10
+ },
+ {
+  "id": 17,
+  "part": 3,
+  "part_title": "Kế hoạch phản công",
+  "para": 3,
+  "para_end": true,
+  "text": "Giặc ở đất lạ, thiếu lương thực, ngày một mệt mỏi.",
+  "tts": "Giặc ở đất lạ, thiếu lương thực, ngày một mệt mỏi.",
+  "words": 11
+ },
+ {
+  "id": 18,
+  "part": 3,
+  "part_title": "Kế hoạch phản công",
+  "para": 4,
+  "para_end": true,
+  "text": "Vua tôi nhà Trần kiên nhẫn chờ đúng thời cơ để phản công.",
+  "tts": "Vua tôi nhà Trần kiên nhẫn chờ đúng thời cơ để phản công.",
+  "words": 13
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Mông Cổ chỉ giữ được Thăng Long khoảng chín ngày.",
+  "tts": "Quân Mông Cổ chỉ giữ được Thăng Long khoảng chín ngày.",
+  "words": 11
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuối tháng một năm 1258, trong đêm, quân Trần đánh vào nơi giặc đóng quân ở bến Đông Bộ Đầu, bên sông Hồng.",
+  "tts": "Cuối tháng một năm một nghìn hai trăm năm mươi tám, trong đêm, quân Trần đánh vào nơi giặc đóng quân ở bến Đông Bộ Đầu, bên sông Hồng.",
+  "words": 23
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Cuộc tập kích bất ngờ, đánh thẳng vào đại bản doanh của giặc, khi chúng còn đang thiếu ăn và mệt mỏi.",
+  "tts": "Cuộc tập kích bất ngờ, đánh thẳng vào đại bản doanh của giặc, khi chúng còn đang thiếu ăn và mệt mỏi.",
+  "words": 22
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Mông Cổ thua trận, phải mở đường máu để rút chạy khỏi Thăng Long.",
+  "tts": "Quân Mông Cổ thua trận, phải mở đường máu để rút chạy khỏi Thăng Long.",
+  "words": 15
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân Trần tiến vào kinh thành, giành lại Thăng Long.",
+  "tts": "Quân Trần tiến vào kinh thành, giành lại Thăng Long.",
+  "words": 10
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Giặc tháo chạy về phía bắc, qua vùng Bạch Hạc.",
+  "tts": "Giặc tháo chạy về phía bắc, qua vùng Bạch Hạc.",
+  "words": 10
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Thăng Long được giải phóng, cuộc kháng chiến chống Mông Cổ lần thứ nhất kết thúc.",
+  "tts": "Thăng Long được giải phóng, cuộc kháng chiến chống Mông Cổ lần thứ nhất kết thúc.",
+  "words": 16
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhà Trần thắng nhờ biết lui đúng lúc để giữ lực lượng, rồi phản công khi giặc đã suy yếu.",
+  "tts": "Nhà Trần thắng nhờ biết lui đúng lúc để giữ lực lượng, rồi phản công khi giặc đã suy yếu.",
+  "words": 20
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Gần ba mươi năm sau, quân Nguyên Mông còn trở lại hai lần nữa, và nhà Trần lại dùng đúng cách ấy.",
+  "tts": "Gần ba mươi năm sau, quân Nguyên Mông còn trở lại hai lần nữa, và nhà Trần lại dùng đúng cách ấy.",
+  "words": 22
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Đông Bộ Đầu năm 1258, lui để giữ sức, đánh để giành lại kinh thành.",
+  "tts": "Đông Bộ Đầu năm một nghìn hai trăm năm mươi tám, lui để giữ sức, đánh để giành lại kinh thành.",
+  "words": 15
+ }
+]

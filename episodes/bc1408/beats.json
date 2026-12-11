@@ -1,0 +1,282 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối năm 1408.",
+  "tts": "Cuối năm một nghìn bốn trăm linh tám.",
+  "words": 3
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhà Hồ đã sụp đổ, quân Minh đang chiếm đóng nước ta.",
+  "tts": "Nhà Hồ đã sụp đổ, quân Minh đang chiếm đóng nước ta.",
+  "words": 12
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng ở vùng Ninh Bình, một ngọn cờ khôi phục nhà Trần đã dựng lên.",
+  "tts": "Nhưng ở vùng Ninh Bình, một ngọn cờ khôi phục nhà Trần đã dựng lên.",
+  "words": 15
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Giản Định Đế cùng tướng Đặng Tất đánh bại quân Minh ngay trên sông.",
+  "tts": "Giản Định Đế cùng tướng Đặng Tất đánh bại quân Minh ngay trên sông.",
+  "words": 14
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là trận Bô Cô năm 1408.",
+  "tts": "Đây là trận Bô Cô năm một nghìn bốn trăm linh tám.",
+  "words": 7
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Sau khi nhà Hồ sụp đổ, nhà Minh đặt ách cai trị khắp nước ta.",
+  "tts": "Sau khi nhà Hồ sụp đổ, nhà Minh đặt ách cai trị khắp nước ta.",
+  "words": 15
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Giản Định Đế, tức Trần Ngỗi, nhân danh nhà Trần, dấy binh chống Minh.",
+  "tts": "Giản Định Đế, tức Trần Ngỗi, nhân danh nhà Trần, dấy binh chống Minh.",
+  "words": 14
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Tướng Đặng Tất cầm quân ra trận, nhiều nghĩa sĩ nghe tin kéo về theo.",
+  "tts": "Tướng Đặng Tất cầm quân ra trận, nhiều nghĩa sĩ nghe tin kéo về theo.",
+  "words": 15
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Hậu Trần tiến ra phía bắc, hướng về thành Đông Quan, nơi quân Minh đóng giữ.",
+  "tts": "Quân Hậu Trần tiến ra phía bắc, hướng về thành Đông Quan, nơi quân Minh đóng giữ.",
+  "words": 17
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 0,
+  "para_end": true,
+  "text": "Biết tin, nhà Minh vội cử Kiềm quốc công Mộc Thạnh, từ Vân Nam đem quân sang tiếp viện.",
+  "tts": "Biết tin, nhà Minh vội cử Kiềm quốc công Mộc Thạnh, từ Vân Nam đem quân sang tiếp viện.",
+  "words": 19
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 1,
+  "para_end": true,
+  "text": "Mộc Thạnh hợp với tướng Lữ Nghị ở bến Bô Cô, nay thuộc Nam Định.",
+  "tts": "Mộc Thạnh hợp với tướng Lữ Nghị ở bến Bô Cô, nay thuộc Nam Định.",
+  "words": 15
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 2,
+  "para_end": true,
+  "text": "Quân Hậu Trần không né tránh, mà đón đánh ngay tại bến sông này.",
+  "tts": "Quân Hậu Trần không né tránh, mà đón đánh ngay tại bến sông này.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 3,
+  "para_end": true,
+  "text": "Hai bên đều chia quân thủy và quân bộ, giữ thế đối đầu trên sông.",
+  "tts": "Hai bên đều chia quân thủy và quân bộ, giữ thế đối đầu trên sông.",
+  "words": 15
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 4,
+  "para_end": true,
+  "text": "Một trận đánh lớn sắp nổ ra.",
+  "tts": "Một trận đánh lớn sắp nổ ra.",
+  "words": 7
+ },
+ {
+  "id": 15,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Giản Định Đế đích thân cầm dùi, thúc trống cho quân xông lên.",
+  "tts": "Giản Định Đế đích thân cầm dùi, thúc trống cho quân xông lên.",
+  "words": 13
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Đặng Tất chỉ huy quân tiến công, trận đánh kéo dài từ sáng đến chiều.",
+  "tts": "Đặng Tất chỉ huy quân tiến công, trận đánh kéo dài từ sáng đến chiều.",
+  "words": 15
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Tiếng trống nổi lên, quân Hậu Trần dồn dập xông tới.",
+  "tts": "Tiếng trống nổi lên, quân Hậu Trần dồn dập xông tới.",
+  "words": 11
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Quân Minh bị đánh tan, nhiều tướng bị diệt, trong đó có Lữ Nghị.",
+  "tts": "Quân Minh bị đánh tan, nhiều tướng bị diệt, trong đó có Lữ Nghị.",
+  "words": 14
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Mộc Thạnh bỏ chạy vào thành Cổ Lộng.",
+  "tts": "Mộc Thạnh bỏ chạy vào thành Cổ Lộng.",
+  "words": 8
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Viện binh Minh phải kéo đến đón ông ta về Đông Quan.",
+  "tts": "Viện binh Minh phải kéo đến đón ông ta về Đông Quan.",
+  "words": 12
+ },
+ {
+  "id": 21,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Bô Cô là một thắng lợi lớn của nhà Hậu Trần.",
+  "tts": "Bô Cô là một thắng lợi lớn của nhà Hậu Trần.",
+  "words": 11
+ },
+ {
+  "id": 22,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng sau trận, vua muốn đánh ngay Đông Quan, còn Đặng Tất muốn diệt hết tàn quân trước.",
+  "tts": "Nhưng sau trận, vua muốn đánh ngay Đông Quan, còn Đặng Tất muốn diệt hết tàn quân trước.",
+  "words": 18
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Vua tôi bàn mãi không quyết, và cơ hội đã trôi qua.",
+  "tts": "Vua tôi bàn mãi không quyết, và cơ hội đã trôi qua.",
+  "words": 12
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Đầu năm 1409, Giản Định Đế nghe lời gièm pha, giết Đặng Tất và Nguyễn Cảnh Chân.",
+  "tts": "Đầu năm một nghìn bốn trăm linh chín, Giản Định Đế nghe lời gièm pha, giết Đặng Tất và Nguyễn Cảnh Chân.",
+  "words": 17
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Đặng Dung và Nguyễn Cảnh Dị, con của hai ông, bất bình bỏ đi, rồi lập Trần Quý Khoáng làm vua, tức Trùng Quang Đế.",
+  "tts": "Đặng Dung và Nguyễn Cảnh Dị, con của hai ông, bất bình bỏ đi, rồi lập Trần Quý Khoáng làm vua, tức Trùng Quang Đế.",
+  "words": 25
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 5,
+  "para_end": true,
+  "text": "Từ đó, nhà Hậu Trần mất đi hai viên tướng giỏi, và suy yếu dần.",
+  "tts": "Từ đó, nhà Hậu Trần mất đi hai viên tướng giỏi, và suy yếu dần.",
+  "words": 15
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 6,
+  "para_end": true,
+  "text": "Chiến thắng Bô Cô cho thấy sức mạnh của sự đồng lòng, và cái giá của sự chia rẽ.",
+  "tts": "Chiến thắng Bô Cô cho thấy sức mạnh của sự đồng lòng, và cái giá của sự chia rẽ.",
+  "words": 19
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 7,
+  "para_end": true,
+  "text": "Bô Cô, năm 1408, trận thắng lớn của quân Hậu Trần.",
+  "tts": "Bô Cô, năm một nghìn bốn trăm linh tám, trận thắng lớn của quân Hậu Trần.",
+  "words": 11
+ }
+]

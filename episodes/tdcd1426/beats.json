@@ -1,0 +1,272 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối năm 1426.",
+  "tts": "Cuối năm một nghìn bốn trăm hai mươi sáu.",
+  "words": 3
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Hàng vạn quân nhà Minh kéo ra khỏi thành Đông Quan, quyết đè bẹp nghĩa quân Lam Sơn.",
+  "tts": "Hàng vạn quân nhà Minh kéo ra khỏi thành Đông Quan, quyết đè bẹp nghĩa quân Lam Sơn.",
+  "words": 18
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng chúng không biết, một cái bẫy đã giăng sẵn.",
+  "tts": "Nhưng chúng không biết, một cái bẫy đã giăng sẵn.",
+  "words": 10
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Người đứng sau chiến thắng là Bình Định vương Lê Lợi, cùng các tướng Lam Sơn.",
+  "tts": "Người đứng sau chiến thắng là Bình Định vương Lê Lợi, cùng các tướng Lam Sơn.",
+  "words": 16
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là trận Tốt Động, Chúc Động năm 1426.",
+  "tts": "Đây là trận Tốt Động, Chúc Động năm một nghìn bốn trăm hai mươi sáu.",
+  "words": 9
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Từ năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, chống ách đô hộ của nhà Minh.",
+  "tts": "Từ năm một nghìn bốn trăm mười tám, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, chống ách đô hộ của nhà Minh.",
+  "words": 19
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Đến năm 1426, nghĩa quân đã làm chủ Nghệ An và vùng đất phía nam, rồi tiến quân ra phía bắc.",
+  "tts": "Đến năm một nghìn bốn trăm hai mươi sáu, nghĩa quân đã làm chủ Nghệ An và vùng đất phía nam, rồi tiến quân ra phía bắc.",
+  "words": 21
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhà Minh sai Vương Thông làm tổng chỉ huy, đem thêm viện binh về thành Đông Quan, nay là Hà Nội.",
+  "tts": "Nhà Minh sai Vương Thông làm tổng chỉ huy, đem thêm viện binh về thành Đông Quan, nay là Hà Nội.",
+  "words": 21
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Hắn quyết mở một cuộc phản công lớn, đánh vào Cao Bộ, nơi quân chủ lực Lam Sơn đóng giữ.",
+  "tts": "Hắn quyết mở một cuộc phản công lớn, đánh vào Cao Bộ, nơi quân chủ lực Lam Sơn đóng giữ.",
+  "words": 20
+ },
+ {
+  "id": 10,
+  "part": 3,
+  "part_title": "Kế hoạch mai phục",
+  "para": 0,
+  "para_end": true,
+  "text": "Nghĩa quân bắt được trinh sát của giặc, nên biết rõ ý đồ của Vương Thông.",
+  "tts": "Nghĩa quân bắt được trinh sát của giặc, nên biết rõ ý đồ của Vương Thông.",
+  "words": 16
+ },
+ {
+  "id": 11,
+  "part": 3,
+  "part_title": "Kế hoạch mai phục",
+  "para": 1,
+  "para_end": true,
+  "text": "Các tướng Lý Triện, Đinh Lễ, Nguyễn Xí bố trí mai phục ở hai nơi: Tốt Động và Chúc Động.",
+  "tts": "Các tướng Lý Triện, Đinh Lễ, Nguyễn Xí bố trí mai phục ở hai nơi: Tốt Động và Chúc Động.",
+  "words": 20
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Kế hoạch mai phục",
+  "para": 2,
+  "para_end": true,
+  "text": "Tốt Động là cánh đồng lầy, giặc muốn đến Cao Bộ phải đi qua.",
+  "tts": "Tốt Động là cánh đồng lầy, giặc muốn đến Cao Bộ phải đi qua.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Kế hoạch mai phục",
+  "para": 3,
+  "para_end": true,
+  "text": "Chúc Động nằm sát chân núi, nơi chặn đường lui của chúng về Đông Quan.",
+  "tts": "Chúc Động nằm sát chân núi, nơi chặn đường lui của chúng về Đông Quan.",
+  "words": 15
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Kế hoạch mai phục",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân ta im lặng, chờ giặc đi vào.",
+  "tts": "Quân ta im lặng, chờ giặc đi vào.",
+  "words": 8
+ },
+ {
+  "id": 15,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Vương Thông chia quân làm nhiều đạo, kéo ra khỏi Đông Quan, tiến về phía Cao Bộ.",
+  "tts": "Vương Thông chia quân làm nhiều đạo, kéo ra khỏi Đông Quan, tiến về phía Cao Bộ.",
+  "words": 17
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Quân Minh qua Ninh Kiều, rồi dồn vào cánh đồng lầy Tốt Động.",
+  "tts": "Quân Minh qua Ninh Kiều, rồi dồn vào cánh đồng lầy Tốt Động.",
+  "words": 13
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": false,
+  "text": "Một tiếng pháo nổ vang.",
+  "tts": "Một tiếng pháo nổ vang.",
+  "words": 5
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Giặc tưởng là hiệu lệnh của mình, càng thúc quân tiến nhanh.",
+  "tts": "Giặc tưởng là hiệu lệnh của mình, càng thúc quân tiến nhanh.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Khi chúng đã lọt hẳn vào trận, phục binh từ bốn phía đồng loạt xông ra.",
+  "tts": "Khi chúng đã lọt hẳn vào trận, phục binh từ bốn phía đồng loạt xông ra.",
+  "words": 16
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân Minh hoảng loạn, sa lầy, đội hình tan vỡ.",
+  "tts": "Quân Minh hoảng loạn, sa lầy, đội hình tan vỡ.",
+  "words": 10
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Kẻ chạy về phía Chúc Động lại đâm vào ổ phục kích thứ hai, nhiều tên bị giết hoặc chết đuối.",
+  "tts": "Kẻ chạy về phía Chúc Động lại đâm vào ổ phục kích thứ hai, nhiều tên bị giết hoặc chết đuối.",
+  "words": 21
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 6,
+  "para_end": true,
+  "text": "Vương Thông bị thương, tháo chạy về Đông Quan.",
+  "tts": "Vương Thông bị thương, tháo chạy về Đông Quan.",
+  "words": 9
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Minh mất hàng vạn người, cùng rất nhiều ngựa và khí giới.",
+  "tts": "Quân Minh mất hàng vạn người, cùng rất nhiều ngựa và khí giới.",
+  "words": 13
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Cuộc phản công của Vương Thông thất bại hoàn toàn, nghĩa quân thừa thắng vây chặt thành Đông Quan.",
+  "tts": "Cuộc phản công của Vương Thông thất bại hoàn toàn, nghĩa quân thừa thắng vây chặt thành Đông Quan.",
+  "words": 19
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Trong Bình Ngô đại cáo, Nguyễn Trãi ghi lại: Ninh Kiều máu chảy thành sông, Tốt Động thây chất đầy nội.",
+  "tts": "Trong Bình Ngô đại cáo, Nguyễn Trãi ghi lại: Ninh Kiều máu chảy thành sông, Tốt Động thây chất đầy nội.",
+  "words": 21
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Để cứu Vương Thông, nhà Minh phải sai thêm viện binh sang, mở đường cho trận Chi Lăng, Xương Giang.",
+  "tts": "Để cứu Vương Thông, nhà Minh phải sai thêm viện binh sang, mở đường cho trận Chi Lăng, Xương Giang.",
+  "words": 20
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Tốt Động, Chúc Động năm 1426, giăng bẫy giữa đồng lầy, bẻ gãy cuộc phản công của quân Minh.",
+  "tts": "Tốt Động, Chúc Động năm một nghìn bốn trăm hai mươi sáu, giăng bẫy giữa đồng lầy, bẻ gãy cuộc phản công của quân Minh.",
+  "words": 19
+ }
+]

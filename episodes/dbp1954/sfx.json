@@ -1,0 +1,19 @@
+{
+ "_doc": "cues in beat ids",
+ "cues": [
+  {"type": "bed", "from": 1, "to": 25, "chord": "dark", "gain": 0.5},
+  {"type": "bed", "from": 21, "to": 25, "chord": "hero", "gain": 0.8, "ramp": 1.5},
+  {"type": "drum", "from": 11, "to": 14, "every": 1.5, "gain": 0.5},
+  {"type": "drum", "from": 15, "to": 17, "every": 0.7, "gain": 0.8},
+  {"type": "drum", "from": 18, "to": 18, "every": 1.2, "gain": 0.5},
+  {"type": "drum", "from": 19, "to": 20, "every": 0.7, "gain": 0.85},
+  {"type": "crash", "beat": 15, "t": 0.3},
+  {"type": "crash", "beat": 16, "t": 0.2},
+  {"type": "crash", "beat": 17, "t": 0.2},
+  {"type": "crash", "beat": 20, "t": 0.2},
+  {"type": "boom", "beat": 15, "t": 0.0},
+  {"type": "boom", "beat": 20, "t": 2.0},
+  {"type": "swell", "beat": 21, "t": 0.0},
+  {"type": "swell", "beat": 25, "t": 0.0}
+ ]
+}

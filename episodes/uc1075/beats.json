@@ -1,0 +1,312 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối năm 1075.",
+  "tts": "Cuối năm một nghìn không trăm bảy mươi lăm.",
+  "words": 3
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Một đạo quân của nhà Lý bất ngờ vượt biên giới, tiến vào đất Tống.",
+  "tts": "Một đạo quân của nhà Lý bất ngờ vượt biên giới, tiến vào đất Tống.",
+  "words": 15
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ không chờ giặc đến, mà đánh vào nơi giặc đang chuẩn bị xâm lược.",
+  "tts": "Họ không chờ giặc đến, mà đánh vào nơi giặc đang chuẩn bị xâm lược.",
+  "words": 15
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Người cầm quân là Thái úy Lý Thường Kiệt.",
+  "tts": "Người cầm quân là Thái úy Lý Thường Kiệt.",
+  "words": 9
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là cuộc tiến công Ung Châu, năm 1075 đến 1076.",
+  "tts": "Đây là cuộc tiến công Ung Châu, năm một nghìn không trăm bảy mươi lăm đến một nghìn không trăm bảy mươi sáu.",
+  "words": 11
+ },
+ {
+  "id": 6,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Vua Lý Nhân Tông còn nhỏ tuổi, Thái úy Lý Thường Kiệt cùng triều đình gánh vác việc nước.",
+  "tts": "Vua Lý Nhân Tông còn nhỏ tuổi, Thái úy Lý Thường Kiệt cùng triều đình gánh vác việc nước.",
+  "words": 19
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Ở phương Bắc, nhà Tống tập trung quân ở vùng biên giới, chuẩn bị đánh Đại Việt.",
+  "tts": "Ở phương Bắc, nhà Tống tập trung quân ở vùng biên giới, chuẩn bị đánh Đại Việt.",
+  "words": 17
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Lý Thường Kiệt chủ trương tiên phát chế nhân: ra tay trước để chặn thế giặc.",
+  "tts": "Lý Thường Kiệt chủ trương tiên phát chế nhân: ra tay trước để chặn thế giặc.",
+  "words": 16
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": false,
+  "text": "Ông chia quân làm hai đạo.",
+  "tts": "Ông chia quân làm hai đạo.",
+  "words": 6
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": false,
+  "text": "Tông Đản, thủ lĩnh người Nùng, dẫn quân bộ tiến từ biên giới.",
+  "tts": "Tông Đản, thủ lĩnh người Nùng, dẫn quân bộ tiến từ biên giới.",
+  "words": 13
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Còn ông cầm quân thủy, đi đường biển.",
+  "tts": "Còn ông cầm quân thủy, đi đường biển.",
+  "words": 8
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân bộ đánh chiếm các trại biên giới, kéo quân Tống về phía tây.",
+  "tts": "Quân bộ đánh chiếm các trại biên giới, kéo quân Tống về phía tây.",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 1,
+  "para_end": true,
+  "text": "Cùng lúc, thủy quân vượt biển, đổ vào các châu ven biển.",
+  "tts": "Cùng lúc, thủy quân vượt biển, đổ vào các châu ven biển.",
+  "words": 12
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 2,
+  "para_end": true,
+  "text": "Mục tiêu cuối cùng là Ung Châu, nay là thành phố Nam Ninh, nơi nhà Tống tập trung quân.",
+  "tts": "Mục tiêu cuối cùng là Ung Châu, nay là thành phố Nam Ninh, nơi nhà Tống tập trung quân.",
+  "words": 19
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 3,
+  "para_end": true,
+  "text": "Cách đánh rất rõ: vây thành, diệt viện binh.",
+  "tts": "Cách đánh rất rõ: vây thành, diệt viện binh.",
+  "words": 9
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": false,
+  "text": "Cuối năm 1075, quân ta hạ châu Khâm.",
+  "tts": "Cuối năm một nghìn không trăm bảy mươi lăm, quân ta hạ châu Khâm.",
+  "words": 8
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Đầu năm 1076, hạ tiếp châu Liêm.",
+  "tts": "Đầu năm một nghìn không trăm bảy mươi sáu, hạ tiếp châu Liêm.",
+  "words": 7
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Hai đạo quân hội lại, vây thành Ung Châu.",
+  "tts": "Hai đạo quân hội lại, vây thành Ung Châu.",
+  "words": 9
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Tri châu Tô Giám, với chưa đầy ba nghìn quân, quyết giữ thành.",
+  "tts": "Tri châu Tô Giám, với chưa đầy ba nghìn quân, quyết giữ thành.",
+  "words": 13
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": false,
+  "text": "Quân Tống cử Trương Thủ Tiết đem viện binh đến cứu.",
+  "tts": "Quân Tống cử Trương Thủ Tiết đem viện binh đến cứu.",
+  "words": 11
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng ở ải Côn Lôn, viện binh bị đánh tan, Trương Thủ Tiết bị chém.",
+  "tts": "Nhưng ở ải Côn Lôn, viện binh bị đánh tan, Trương Thủ Tiết bị chém.",
+  "words": 15
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": false,
+  "text": "Thành cố thủ hơn bốn mươi ngày.",
+  "tts": "Thành cố thủ hơn bốn mươi ngày.",
+  "words": 7
+ },
+ {
+  "id": 23,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Quân Tống dùng lửa chặn quân ta leo thành.",
+  "tts": "Quân Tống dùng lửa chặn quân ta leo thành.",
+  "words": 9
+ },
+ {
+  "id": 24,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân ta đổ từng bao đất, chất dần thành dốc sát chân tường, rồi tràn lên mặt thành.",
+  "tts": "Quân ta đổ từng bao đất, chất dần thành dốc sát chân tường, rồi tràn lên mặt thành.",
+  "words": 18
+ },
+ {
+  "id": 25,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 6,
+  "para_end": true,
+  "text": "Thành vỡ. Tô Giám không chịu hàng, ông để người thân chết trước, rồi tự thiêu.",
+  "tts": "Thành vỡ. Tô Giám không chịu hàng, ông để người thân chết trước, rồi tự thiêu.",
+  "words": 16
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân ta phá thành lũy, kho tàng, lấp sông chặn đường viện binh, rồi chủ động rút về nước.",
+  "tts": "Quân ta phá thành lũy, kho tàng, lấp sông chặn đường viện binh, rồi chủ động rút về nước.",
+  "words": 19
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": false,
+  "text": "Kế hoạch xâm lược của nhà Tống bị đảo lộn.",
+  "tts": "Kế hoạch xâm lược của nhà Tống bị đảo lộn.",
+  "words": 10
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": false,
+  "text": "Với Lý Thường Kiệt, đây là đòn đánh để tự vệ, không phải để chiếm đất.",
+  "tts": "Với Lý Thường Kiệt, đây là đòn đánh để tự vệ, không phải để chiếm đất.",
+  "words": 16
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng cuộc chiến cũng để lại nhiều mất mát, cả với dân thường.",
+  "tts": "Nhưng cuộc chiến cũng để lại nhiều mất mát, cả với dân thường.",
+  "words": 13
+ },
+ {
+  "id": 30,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Sang năm 1077, đại quân Tống báo thù, và bị chặn lại ở sông Như Nguyệt.",
+  "tts": "Sang năm một nghìn không trăm bảy mươi bảy, đại quân Tống báo thù, và bị chặn lại ở sông Như Nguyệt.",
+  "words": 16
+ },
+ {
+  "id": 31,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Ung Châu năm 1075, đánh trước để chặn giặc.",
+  "tts": "Ung Châu năm một nghìn không trăm bảy mươi lăm, đánh trước để chặn giặc.",
+  "words": 9
+ }
+]

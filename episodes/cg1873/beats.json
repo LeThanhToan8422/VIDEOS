@@ -1,0 +1,292 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 21 tháng 12 năm 1873.",
+  "tts": "Ngày hai mươi mốt tháng mười hai năm một nghìn tám trăm bảy mươi ba.",
+  "words": 6
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngoài cửa ô Cầu Giấy, phía tây thành Hà Nội, một toán lính Pháp đuổi theo địch ra khỏi tường thành.",
+  "tts": "Ngoài cửa ô Cầu Giấy, phía tây thành Hà Nội, một toán lính Pháp đuổi theo địch ra khỏi tường thành.",
+  "words": 21
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ không biết rằng phía trước là ổ phục kích.",
+  "tts": "Họ không biết rằng phía trước là ổ phục kích.",
+  "words": 10
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": false,
+  "text": "Người dẫn đầu toán quân ấy là Francis Garnier.",
+  "tts": "Người dẫn đầu toán quân ấy là Phờ-răng-xít Gác-ni-ê.",
+  "words": 9
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 3,
+  "para_end": true,
+  "text": "Ông sẽ không trở về.",
+  "tts": "Ông sẽ không trở về.",
+  "words": 5
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "Mở đầu",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là trận Cầu Giấy lần thứ nhất.",
+  "tts": "Đây là trận Cầu Giấy lần thứ nhất.",
+  "words": 8
+ },
+ {
+  "id": 7,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 0,
+  "para_end": true,
+  "text": "Năm 1873, nước Đại Nam dưới triều vua Tự Đức.",
+  "tts": "Năm một nghìn tám trăm bảy mươi ba, nước Đại Nam dưới triều vua Tự Đức.",
+  "words": 10
+ },
+ {
+  "id": 8,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 1,
+  "para_end": true,
+  "text": "Francis Garnier, sĩ quan hải quân Pháp, mang quân từ Nam Kỳ ra Bắc, với lý do giải quyết một vụ tranh chấp thương mại.",
+  "tts": "Phờ-răng-xít Gác-ni-ê, sĩ quan hải quân Pháp, mang quân từ Nam Kỳ ra Bắc, với lý do giải quyết một vụ tranh chấp thương mại.",
+  "words": 25
+ },
+ {
+  "id": 9,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": false,
+  "text": "Ngày 20 tháng 11, quân Pháp hạ thành Hà Nội.",
+  "tts": "Ngày hai mươi tháng mười một, quân Pháp hạ thành Hà Nội.",
+  "words": 10
+ },
+ {
+  "id": 10,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 2,
+  "para_end": true,
+  "text": "Danh tướng Nguyễn Tri Phương, người giữ thành, bị thương nặng và bị bắt.",
+  "tts": "Danh tướng Nguyễn Tri Phương, người giữ thành, bị thương nặng và bị bắt.",
+  "words": 14
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "Bối cảnh",
+  "para": 3,
+  "para_end": true,
+  "text": "Sau đó, Garnier chiếm thêm nhiều tỉnh ở đồng bằng sông Hồng.",
+  "tts": "Sau đó, Gác-ni-ê chiếm thêm nhiều tỉnh ở đồng bằng sông Hồng.",
+  "words": 12
+ },
+ {
+  "id": 12,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 0,
+  "para_end": true,
+  "text": "Triều đình cử Hoàng Tá Viêm, còn gọi là Hoàng Kế Viêm, làm Tiết chế quân vụ Bắc Kỳ, lo việc chống giữ.",
+  "tts": "Triều đình cử Hoàng Tá Viêm, còn gọi là Hoàng Kế Viêm, làm Tiết chế quân vụ Bắc Kỳ, lo việc chống giữ.",
+  "words": 23
+ },
+ {
+  "id": 13,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông liên kết với Lưu Vĩnh Phúc, thủ lĩnh quân Cờ Đen, đội quân người Hoa đóng ở vùng Sơn Tây.",
+  "tts": "Ông liên kết với Lưu Vĩnh Phúc, thủ lĩnh quân Cờ Đen, đội quân người Hoa đóng ở vùng Sơn Tây.",
+  "words": 21
+ },
+ {
+  "id": 14,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 2,
+  "para_end": true,
+  "text": "Trong lúc sứ thần của triều đình còn thương thuyết với Garnier, quân ta tiến sát Hà Nội.",
+  "tts": "Trong lúc sứ thần của triều đình còn thương thuyết với Gác-ni-ê, quân ta tiến sát Hà Nội.",
+  "words": 18
+ },
+ {
+  "id": 15,
+  "part": 3,
+  "part_title": "Kế hoạch",
+  "para": 3,
+  "para_end": true,
+  "text": "Cách đánh là nhử địch ra khỏi tường thành, rồi đánh ở nơi đã bố trí mai phục.",
+  "tts": "Cách đánh là nhử địch ra khỏi tường thành, rồi đánh ở nơi đã bố trí mai phục.",
+  "words": 18
+ },
+ {
+  "id": 16,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngày 21 tháng 12, quân của Hoàng Tá Viêm cùng quân Cờ Đen kéo đến sát thành Hà Nội.",
+  "tts": "Ngày hai mươi mốt tháng mười hai, quân của Hoàng Tá Viêm cùng quân Cờ Đen kéo đến sát thành Hà Nội.",
+  "words": 19
+ },
+ {
+  "id": 17,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 1,
+  "para_end": true,
+  "text": "Đại bác trên thành nổ vang, đẩy lui họ.",
+  "tts": "Đại bác trên thành nổ vang, đẩy lui họ.",
+  "words": 9
+ },
+ {
+  "id": 18,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 2,
+  "para_end": true,
+  "text": "Garnier chớp thời cơ, dẫn một nhóm nhỏ lính đuổi theo về phía Cầu Giấy.",
+  "tts": "Gác-ni-ê chớp thời cơ, dẫn một nhóm nhỏ lính đuổi theo về phía Cầu Giấy.",
+  "words": 15
+ },
+ {
+  "id": 19,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": false,
+  "text": "Giữa đồng ruộng và bụi tre ngoài thành, họ rơi vào ổ phục kích.",
+  "tts": "Giữa đồng ruộng và bụi tre ngoài thành, họ rơi vào ổ phục kích.",
+  "words": 14
+ },
+ {
+  "id": 20,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 3,
+  "para_end": true,
+  "text": "Garnier ngã xuống gần chân đê La Thành.",
+  "tts": "Gác-ni-ê ngã xuống gần chân đê La Thành.",
+  "words": 8
+ },
+ {
+  "id": 21,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 4,
+  "para_end": true,
+  "text": "Sĩ quan Balny d'Avricourt đem lính ra tiếp ứng, cũng tử trận gần đền Voi Phục.",
+  "tts": "Sĩ quan Ban-ni Đa-vơ-ri-cua đem lính ra tiếp ứng, cũng tử trận gần đền Voi Phục.",
+  "words": 16
+ },
+ {
+  "id": 22,
+  "part": 4,
+  "part_title": "Diễn biến trận đánh",
+  "para": 5,
+  "para_end": true,
+  "text": "Quân Pháp trong thành mất người chỉ huy.",
+  "tts": "Quân Pháp trong thành mất người chỉ huy.",
+  "words": 8
+ },
+ {
+  "id": 23,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": false,
+  "text": "Tin Garnier chết gây chấn động.",
+  "tts": "Tin Gác-ni-ê chết gây chấn động.",
+  "words": 6
+ },
+ {
+  "id": 24,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 0,
+  "para_end": true,
+  "text": "Quân Pháp ở Hà Nội không tiến công nữa, và hai bên ngồi vào thương nghị.",
+  "tts": "Quân Pháp ở Hà Nội không tiến công nữa, và hai bên ngồi vào thương nghị.",
+  "words": 16
+ },
+ {
+  "id": 25,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": false,
+  "text": "Sang năm 1874, quân Pháp rút khỏi Hà Nội.",
+  "tts": "Sang năm một nghìn tám trăm bảy mươi bốn, quân Pháp rút khỏi Hà Nội.",
+  "words": 9
+ },
+ {
+  "id": 26,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 1,
+  "para_end": true,
+  "text": "Hòa ước Giáp Tuất được ký ngày 15 tháng 3: Pháp trả lại các tỉnh đã chiếm ở Bắc Kỳ.",
+  "tts": "Hòa ước Giáp Tuất được ký ngày mười lăm tháng ba: Pháp trả lại các tỉnh đã chiếm ở Bắc Kỳ.",
+  "words": 20
+ },
+ {
+  "id": 27,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng triều đình phải công nhận Nam Kỳ thuộc Pháp và mở sông Hồng cho thương nhân Pháp.",
+  "tts": "Nhưng triều đình phải công nhận Nam Kỳ thuộc Pháp và mở sông Hồng cho thương nhân Pháp.",
+  "words": 18
+ },
+ {
+  "id": 28,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 3,
+  "para_end": true,
+  "text": "Năm 1883, quân Pháp trở lại, và lại thua một trận ngay tại Cầu Giấy.",
+  "tts": "Năm một nghìn tám trăm tám mươi ba, quân Pháp trở lại, và lại thua một trận ngay tại Cầu Giấy.",
+  "words": 15
+ },
+ {
+  "id": 29,
+  "part": 5,
+  "part_title": "Kết quả và dấu ấn",
+  "para": 4,
+  "para_end": true,
+  "text": "Cầu Giấy năm 1873, trận phục kích buộc Pháp phải rời Hà Nội.",
+  "tts": "Cầu Giấy năm một nghìn tám trăm bảy mươi ba, trận phục kích buộc Pháp phải rời Hà Nội.",
+  "words": 13
+ }
+]
