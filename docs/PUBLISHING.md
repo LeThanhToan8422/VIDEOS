@@ -25,3 +25,34 @@ python -X utf8 studio/tools/publish.py status
 - Video tải lên ở chế độ riêng tư kèm giờ hẹn (`publish_at`); giờ đã qua thì công khai ở mốc 15 phút gần nhất.
 - Tải bị ngắt giữa chừng: chạy lại, công cụ tìm video cùng tiêu đề trên kênh để không tải trùng.
 - Token hết hạn: `publish.py auth` rồi chọn đúng kênh.
+
+
+# Đăng TikTok (qua Buffer) — `studio/tools/publish_tiktok.py`
+
+TikTok không cấp khóa API dễ dàng, nên đi đường **Buffer** (gói free có API). Kênh TikTok `motphutsuvietnam` đã nối sẵn trong Buffer.
+
+## Luồng
+video `output/<ep>/*.mp4` → **GitHub Release** `tiktok-media` của repo (phải **public**, Buffer chỉ nhận link video công khai) → Buffer `createPost` (GraphQL `https://api.buffer.com`) → TikTok tự đăng đúng giờ.
+
+## Khóa (git bỏ qua, không dán vào chat)
+- `.secrets/buffer.json` `{"token": "..."}` — tạo ở Buffer → Settings → API (hiện một lần).
+- `.secrets/github.json` `{"token": "ghp_..."}` — token classic quyền `repo`.
+- Sau đợt đăng nên thu hồi/tạo lại cả hai token.
+
+## Lệnh (chạy từ gốc repo; mặc định CHẠY THỬ, chỉ `--go` khi người dùng bảo đăng)
+```
+python -X utf8 studio/tools/publish_tiktok.py status
+python -X utf8 studio/tools/publish_tiktok.py run --every 15 [--ep epNN_x] [--limit 10]        # thử
+python -X utf8 studio/tools/publish_tiktok.py run --every 15 --go                               # gửi thật
+python -X utf8 studio/tools/publish_tiktok.py fix --every 15 --go                               # đặt lại giờ cho bài đã xếp lịch
+```
+- Caption lấy từ `build/tiktok/<ep>.txt` (dòng đầu = tiêu đề). Tập nào chưa có caption thì bị bỏ qua.
+- Trạng thái ghi ở `publish/tiktok_state.json`.
+
+## Quy tắc đã chốt
+1. **Ngày giờ đăng: luôn là hôm nay và mốc gần nhất.** `--start` mặc định = bây giờ + 10 phút, làm tròn lên mốc 15 phút. `--every N` = các video cách nhau N phút (đã dùng 15). Không hẹn sang ngày khác nếu người dùng không bảo. (`--per-day 2` = 12:00/20:00 chỉ dùng khi được yêu cầu.)
+2. **Ảnh bìa:** TikTok qua API KHÔNG nhận ảnh bìa riêng (Buffer từ chối `thumbnailUrl`), chỉ chọn được khung hình bằng `thumbnailOffset`. Cách làm: tool ghép `output/<ep>/thumbnail_v.jpg` làm 0,2 s đầu video (bản `build/tiktok_video/<ep>.mp4`, video YouTube không đổi) rồi đặt `thumbnailOffset=100` ms. Người xem thấy bìa lóe 0,2 s ở đầu.
+3. Bật nhãn nội dung AI (`isAiGenerated`) cho mọi bài.
+4. Gói Buffer free: tối đa **10 bài chờ** mỗi kênh → `--limit 10`, đợi đăng xong mới xếp lô sau. API: ~100 request/24 h.
+5. **Giữ release `tiktok-media`** đến khi bài cuối đăng xong (Buffer tải video lúc đăng). Video bản TikTok tên `<ep>_tt.mp4`.
+6. Kênh sai là dừng (tool kiểm tên `motphutsuvietnam`). Không đăng khi người dùng chưa xem video/ảnh bìa/caption.

@@ -200,3 +200,5 @@ Repo: https://github.com/LeThanhToan8422/VIDEOS (nhánh `histories`). Không com
 *(Tập tiếp theo: thêm mục mới ở đây — ghi những gì làm được, bài học, và đánh dấu việc đã xong ở danh sách trên.)*
 
 - **Đăng trận 06–15 (11/12/2026):** ảnh bìa đặt ngay lúc tải lên bị YouTube đè bằng khung hình sau khi xử lý xong. Đã sửa `publish.py` (chờ xử lý xong mới đặt, đặt sau cùng cả lô) và ghi vào `docs/PUBLISHING.md`. Chạm giới hạn lượt tải (429) sau ~7 video liên tiếp: đăng rải ra, đừng đẩy 10 tập một lúc.
+
+- **TikTok qua Buffer (11/12/2026):** đã đăng ep03–ep12 (hẹn hôm nay, cách nhau 15 phút). Chi tiết quy trình, khóa, giới hạn và quy tắc "hôm nay + mốc gần nhất" ở `docs/PUBLISHING.md` (mục TikTok). Bài học: TikTok không nhận ảnh bìa tùy chỉnh → ghép ảnh bìa làm 0,2 s đầu video + `thumbnailOffset`; Buffer chỉ nhận link video công khai → dùng GitHub Release của repo public; gói free chứa tối đa 10 bài chờ.

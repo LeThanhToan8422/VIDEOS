@@ -113,8 +113,12 @@ def caption(ep):
     return t, t.splitlines()[0][:90]
 
 
-def slots(start, per_day, n):
+def slots(start, per_day, n, every=0):
     """per_day mốc/ngày: 12:00 và 20:00 (giờ VN) nếu 2, 19:00 nếu 1"""
+    if every:  # cách nhau every phút, bắt đầu từ mốc 15 phút gần nhất kể từ start
+        t = dt.datetime.fromisoformat(start).replace(second=0, microsecond=0)
+        t += dt.timedelta(minutes=(-t.minute) % 15)
+        return [t + dt.timedelta(minutes=every * i) for i in range(n)]
     hours = {1: [19], 2: [12, 20], 3: [8, 13, 20]}.get(per_day, [19])
     t0 = dt.datetime.fromisoformat(start)
     day, i, out = t0.replace(hour=0, minute=0, second=0, microsecond=0), 0, []
@@ -142,7 +146,7 @@ def cmd_run(a):
     st = jload(STATE, {})
     todo = [e for e in episodes() if (not a.ep or e == a.ep) and st.get(e, {}).get('state') != 'queued']
     if a.limit: todo = todo[:a.limit]
-    when = slots(a.start, a.per_day, len(todo))
+    when = slots(a.start, a.per_day, len(todo), a.every)
     org = ch = None
     if a.go: org, ch = channel(); print('Kênh TikTok:', EXPECT)
     for ep, due in zip(todo, when):
@@ -174,7 +178,7 @@ def cmd_fix(a):
     """đặt lại giờ (mốc gần nhất từ bây giờ) + ảnh bìa cho các bài đã xếp lịch, chưa đăng"""
     st = jload(STATE, {})
     eps = [e for e in episodes() if st.get(e, {}).get('state') == 'queued' and (not a.ep or e == a.ep)]
-    when = slots(a.start, a.per_day, len(eps))
+    when = slots(a.start, a.per_day, len(eps), a.every)
     for ep, due in zip(eps, when):
         s = st[ep]; url = upload_media(ep, video_file(ep)); thumb = True
         print(f"{'SỬA' if a.go else 'CHẠY THỬ'} {ep}  {str(s.get('dueAt'))[:16]} -> {due.isoformat(timespec='minutes')}  ảnh bìa: {'có' if thumb else 'KHÔNG'}")
@@ -195,8 +199,8 @@ def main():
     sp.add_parser('status').set_defaults(f=cmd_status)
     r = sp.add_parser('run'); r.add_argument('--ep'); r.add_argument('--limit', type=int, default=10)
     r.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes'))
-    r.add_argument('--per-day', type=int, default=2); r.add_argument('--go', action='store_true'); r.set_defaults(f=cmd_run)
-    x = sp.add_parser('fix'); x.add_argument('--ep'); x.add_argument('--per-day', type=int, default=2); x.add_argument('--go', action='store_true')
+    r.add_argument('--per-day', type=int, default=2); r.add_argument('--every', type=int, default=0, help='đăng liên tiếp cách nhau N phút (bỏ qua --per-day)'); r.add_argument('--go', action='store_true'); r.set_defaults(f=cmd_run)
+    x = sp.add_parser('fix'); x.add_argument('--ep'); x.add_argument('--per-day', type=int, default=2); x.add_argument('--every', type=int, default=0); x.add_argument('--go', action='store_true')
     x.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); x.set_defaults(f=cmd_fix)
     a = p.parse_args(); a.f(a)
 
