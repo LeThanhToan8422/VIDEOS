@@ -506,11 +506,14 @@
     "Vietnam History"
    ],
    "file": "output/ep15_dbp1954/ep15_dien_bien_phu_1954.mp4",
-   "publish_at": "2026-12-11T14:15:00+07:00",
+   "publish_at": "2026-12-11T15:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "Paf_zfRkvO4",
+     "url": "https://youtu.be/Paf_zfRkvO4",
+     "at": "2026-12-11T15:20:32",
+     "thumb": true
     }
    }
   }
