@@ -39,10 +39,17 @@ def secret(name):
 def shorts():
     """danh sách short theo thứ tự hàng đợi; chỉ lấy short có file và caption"""
     q = (jload('publish/queue.json') or sys.exit('chưa có publish/queue.json'))['items']
-    return [i for i in q if i['kind'] == 'short' and os.path.exists(i['file']) and i.get('caption')]
+    out = [i for i in q if i['kind'] == 'short' and os.path.exists(i['file']) and i.get('caption')]
+    for l in q:  # mỗi tập: 9 short rồi video hoàn chỉnh = 10 bài (đủ 1 lô Buffer free), xong tập này mới sang tập khác
+        if l['kind'] == 'long' and os.path.exists(l['file']):
+            n = max([k for k, i in enumerate(out) if i['ep'] == l['ep']] or [-1])
+            if n >= 0: out.insert(n + 1, l)
+    return out
 
 
 def thumb_of(it):
+    if it['kind'] == 'long':
+        p = f"output/{it['ep']}/thumbnail_v.jpg"; return p if os.path.exists(p) else None
     p = f"output/{it['ep']}/shorts_thumbs/short{int(it['id'].rsplit('-s', 1)[1]):02d}.jpg"
     return p if os.path.exists(p) else None
 
@@ -114,6 +121,13 @@ def video_asset(url):
 def caption(it):
     """kiểu caption như bên histories: tiêu đề / 1-2 câu giới thiệu / hashtag + #fyp"""
     import re
+    if it['kind'] == 'long':
+        ep = int(it['ep'][2:]); bullets = [l for l in it['description'].split('\n') if l.startswith('🔹')]
+        title = re.sub(r'([?.!] )(\w)', lambda m: m.group(1) + m.group(2).upper(), it['title'].strip().capitalize()) if it['title'].isupper() else it['title']
+        tags = [w for w in it['description'].split() if w.startswith('#')] + ['#fyp', '#TikTokHocTap']
+        body = (f"{title} (Tập {ep} đầy đủ)\n\nTrong tập này, SAU ĐỒNG TIỀN sẽ cùng bạn đi qua:\n" + '\n'.join(bullets) +
+                "\n\nNội dung giáo dục, không phải lời khuyên đầu tư. Giọng đọc AI.\n\n" + ' '.join(dict.fromkeys(tags)))
+        return body, title[:90]
     c = it['caption'].strip(); head, _, tags = c.partition(' #'); tags = ('#' + tags).split() if tags else []
     d = it.get('description', '').split('\n\n')
     m = re.match(r'\*\*\[(Tập \d+) – Phần (\d+/\d+)\]', d[0]) if d else None
@@ -163,7 +177,9 @@ def cmd_status(a):
 
 def cmd_run(a):
     st = jload(STATE, {})
-    todo = [i for i in shorts() if (not a.ep or i['ep'] == a.ep) and st.get(i['id'], {}).get('state') != 'queued']
+    allp = [i for i in shorts() if st.get(i['id'], {}).get('state') != 'queued']
+    ep0 = a.ep or (allp[0]['ep'] if allp else None)  # chỉ 1 tập mỗi lần
+    todo = [i for i in allp if i['ep'] == ep0]
     if a.limit: todo = todo[:a.limit]
     when = slots(a.start, a.per_day, len(todo), a.every)
     org = ch = None
@@ -177,7 +193,7 @@ def cmd_run(a):
             v = {'channelId': ch, 'text': text, 'assets': video_asset(url), 'mode': 'customScheduled',
                  'dueAt': due.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'), 'schedulingType': 'automatic',
                  'needsApproval': False, 'aiAssisted': False,
-                 'metadata': ({'tiktok': {'title': title, 'isAiGenerated': True}} if SERVICE == 'tiktok' else {'facebook': {'type': 'reel'}})}
+                 'metadata': ({'tiktok': {'title': title, 'isAiGenerated': True}} if SERVICE == 'tiktok' else {'facebook': {'type': 'post' if it['kind'] == 'long' else 'reel'}})}
             r = gql(MUT, {'i': v})['createPost']
             if r['__typename'] != 'PostActionSuccess': raise RuntimeError(r.get('message'))
             st[ep] = {'state': 'queued', 'post': r['post']['id'], 'dueAt': r['post']['dueAt'], 'media': url, 'thumb': thumb}

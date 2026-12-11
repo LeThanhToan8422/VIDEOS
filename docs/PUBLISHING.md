@@ -55,3 +55,10 @@ Thay cho đường TikTok API trực tiếp (hộp nháp). Port từ nhánh `his
 - Lệnh: `channels`, `status`, `run [--ep epNN] [--limit 10] [--every 15] [--go]`, `fix --go`. Mặc định chạy thử.
 - Caption = trường `caption` của short (đã có hashtag). Ảnh bìa: chèn `output/<ep>/shorts_thumbs/shortKK.jpg` làm 0,2 s đầu video (bản `build/tiktok_video/`).
 - Quy tắc như bản histories: mốc gần nhất từ bây giờ, cách nhau 15', nhãn AI bật, tối đa 10 bài chờ/kênh (gói free), giữ release đến khi đăng xong, chỉ `--go` khi người dùng bảo. `publish.py` không còn đẩy TikTok.
+
+## Quy tắc lô Buffer (TikTok + Facebook) — user chốt 2026-12-11
+1. **Mỗi lô = 1 tập, đủ 10 slot: 9 short + 1 video hoàn chỉnh của tập đó.** Đăng hết một tập rồi mới sang tập kế (`run` tự chỉ lấy tập đầu tiên còn bài chưa xếp; short trước, video dài cuối lô).
+2. Đăng cả hai kênh Buffer: TikTok `sau.ng.tin` (`run --go`) và Facebook Page SAU ĐỒNG TIỀN (`run --platform facebook --go`). Facebook: short = Reel, video dài = post video thường.
+3. Giờ: hôm nay, mốc 15' gần nhất từ bây giờ, nối liền cách nhau 15'. Không xếp bài của tập khác vào slot còn thừa (đã từng lỡ xếp ep05-s01, đã xóa bằng `deletePost`).
+4. Caption video dài: tiêu đề + danh sách các phần (🔹) + miễn trừ + hashtag; ảnh bìa `thumbnail_v.jpg` chèn 0,2 s đầu.
+5. **TikTok qua Buffer từ chối video > 10 phút** ("Video must be no longer than 10 minutes"). Video dài ep04 dài 12:00 nên không lên TikTok được; Facebook nhận bình thường. Với TikTok một lô chỉ có 9 short (trừ khi video dài <= 10').

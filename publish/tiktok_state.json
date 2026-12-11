@@ -61,5 +61,9 @@
   "dueAt": "2026-12-11T16:45:00.000Z",
   "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep04-s09_tt.mp4",
   "thumb": true
+ },
+ "ep04-long": {
+  "state": "error",
+  "error": "Invalid post: Video must be no longer than 10 minutes for TikTok."
  }
 }
