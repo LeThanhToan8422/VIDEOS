@@ -198,3 +198,5 @@ Repo: https://github.com/LeThanhToan8422/VIDEOS (nhánh `histories`). Không com
 - Thiết kế lại ảnh bìa theo mục 5.1 (năm khổng lồ + hai mặt cận cảnh + VS + bảng màu riêng). Bản cũ (hai nhân vật toàn thân, đầu tách thân, nền phẳng, chữ nhỏ) kém nổi bật nên bỏ. Bài học: số trận phải lấy từ `plan.js`; chữ ảnh bìa phải khớp đối thủ được vẽ; script ảnh bìa chạy ở master bằng Node 22. Ảnh 06/07/10 đã làm; 08, 09, 11–15 làm sau khi render xong.
 
 *(Tập tiếp theo: thêm mục mới ở đây — ghi những gì làm được, bài học, và đánh dấu việc đã xong ở danh sách trên.)*
+
+- **Đăng trận 06–15 (11/12/2026):** ảnh bìa đặt ngay lúc tải lên bị YouTube đè bằng khung hình sau khi xử lý xong. Đã sửa `publish.py` (chờ xử lý xong mới đặt, đặt sau cùng cả lô) và ghi vào `docs/PUBLISHING.md`. Chạm giới hạn lượt tải (429) sau ~7 video liên tiếp: đăng rải ra, đừng đẩy 10 tập một lúc.

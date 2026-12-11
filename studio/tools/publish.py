@@ -72,7 +72,21 @@ def thumb_path(ep):
     return p if os.path.exists(p) else None
 
 
+def wait_processed(tok, vid, timeout=900):
+    """Chờ YouTube xử lý xong video. Đặt ảnh bìa TRƯỚC lúc này sẽ bị đè bằng khung hình tự động (nhất là video dọc/Shorts)."""
+    import time
+    t0 = time.time()
+    while time.time() - t0 < timeout:
+        r = requests.get(f'https://www.googleapis.com/youtube/v3/videos?part=processingDetails&id={vid}', headers={'Authorization': 'Bearer ' + tok}, timeout=60).json()
+        st = ((r.get('items') or [{}])[0].get('processingDetails') or {}).get('processingStatus')
+        if st in ('succeeded', 'failed', 'terminated'): return st
+        time.sleep(15)
+    return 'timeout'
+
+
 def set_thumb(tok, vid, path):
+    st = wait_processed(tok, vid)
+    if st != 'succeeded': print(f'  (cảnh báo: xử lý video = {st}; ảnh bìa có thể bị đè, chạy lại `thumbs --force` sau)')
     r = requests.post(f'https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}', data=open(path, 'rb').read(),
                       headers={'Authorization': 'Bearer ' + tok, 'Content-Type': 'image/jpeg'}, timeout=120)
     r.raise_for_status()
@@ -152,14 +166,18 @@ def cmd_run(a):
             res = upload(it, tok)
             it['platforms']['youtube'] = {'state': 'uploaded', **res, 'at': dt.datetime.now().isoformat(timespec='seconds')}
             jsave(QUEUE, q)  # ghi ngay, trước cả ảnh bìa
-            th = thumb_path(it['ep'])
-            if th:
-                try: set_thumb(tok, res['id'], th); it['platforms']['youtube']['thumb'] = True
-                except Exception as e: it['platforms']['youtube']['thumb_error'] = str(e)[:200]
-            print('  OK', res['url'])
+            print('  OK', res['url'], '(ảnh bìa sẽ đặt sau khi cả lô tải xong và YouTube xử lý xong)')
         except Exception as e:  # noqa
             it['platforms']['youtube'] = {'state': 'error', 'error': str(e)[:300]}; print('  LỖI:', e)
         jsave(QUEUE, q)
+    if a.go:  # ảnh bìa đặt SAU CÙNG, khi YouTube đã xử lý xong từng video
+        for it in q['items']:
+            st = it['platforms'].get('youtube', {}); th = thumb_path(it['ep'])
+            if st.get('state') != 'uploaded' or st.get('thumb') or not th or (a.ep and it['ep'] != a.ep): continue
+            print('ảnh bìa', it['id'], end=' ')
+            try: set_thumb(tok, st['id'], th); st['thumb'] = True; print('OK')
+            except Exception as e: st['thumb_error'] = str(e)[:200]; print('LỖI:', e)
+            jsave(QUEUE, q)
     if not a.go: print('\n(chạy thử: chưa gửi gì. Thêm --go để gửi thật.)')
 
 

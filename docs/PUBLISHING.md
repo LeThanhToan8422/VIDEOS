@@ -9,6 +9,9 @@ Công cụ: `studio/tools/publish.py` (chỉ YouTube, chỉ kênh Một Phút S�
 - Tiêu đề ≤ 100 ký tự, dạng "TÊN TRẬN NĂM: câu móc | Lịch Sử Việt Nam"; thẻ gồm tên trận, tướng hai bên, "Một Phút Sử Việt", từ khóa lịch sử Việt Nam. Không nhắc kênh trong lời video (đã có intro/outro).
 - Mốc/tên trong mô tả phải khớp `episodes/<ep>/sources.md`.
 - Hạn mức YouTube: 100 lượt tải/ngày cho mỗi dự án Google Cloud.
+- **Ảnh bìa phải đặt SAU KHI YouTube xử lý xong video.** Đặt ngay lúc vừa tải lên (video dọc/Shorts) thì sau khi xử lý xong YouTube đè bằng một khung hình tự động, nên trên kênh thấy khung hình thay vì ảnh bìa (xảy ra ở trận 06–14 ngày 11/12/2026). `publish.py` giờ chờ `processingStatus = succeeded` rồi mới đặt (`wait_processed`), và đặt ảnh bìa sau cùng cho cả lô. Sau khi đăng luôn mở danh sách Shorts trên kênh để xem đúng ảnh bìa; sai thì chạy `thumbs --ep <ep> --force`.
+- Tập đã đăng ngoài hàng đợi (ví dụ trận 01, 02) không đặt được ảnh bìa bằng công cụ; tìm video theo tiêu đề trên kênh rồi gọi `set_thumb`.
+- Lỗi 429 khi tải lên = chạm giới hạn lượt tải của YouTube; đợi rồi chạy lại `run --go` (không tải trùng), đừng gọi dồn dập.
 
 ## Quy trình một trận
 ```bash
