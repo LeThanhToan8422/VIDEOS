@@ -1,0 +1,1542 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 0,
+  "para_end": true,
+  "text": "Chị Mai có một xưởng nhỏ làm đồ gia dụng bằng nhựa, như hộp đựng thực phẩm, rổ, chậu.",
+  "tts": "Chị Mai có một xưởng nhỏ làm đồ gia dụng bằng nhựa, như hộp đựng thực phẩm, rổ, chậu.",
+  "words": 19
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 1,
+  "para_end": true,
+  "text": "Nguyên liệu chính là hạt nhựa, và chị nhập khẩu hạt nhựa từ nước ngoài, thanh toán bằng đô la Mỹ.",
+  "tts": "Nguyên liệu chính là hạt nhựa, và chị nhập khẩu hạt nhựa từ nước ngoài, thanh toán bằng đô la Mỹ.",
+  "words": 21
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 2,
+  "para_end": false,
+  "text": "Hãy cùng giả định.",
+  "tts": "Hãy cùng giả định.",
+  "words": 4
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 2,
+  "para_end": false,
+  "text": "Mỗi lô hàng, chị nhập mười tấn hạt nhựa, giá một nghìn hai trăm đô la một tấn.",
+  "tts": "Mỗi lô hàng, chị nhập mười tấn hạt nhựa, giá một nghìn hai trăm đô la một tấn.",
+  "words": 18
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 2,
+  "para_end": true,
+  "text": "Tổng cộng là mười hai nghìn đô la.",
+  "tts": "Tổng cộng là mười hai nghìn đô la.",
+  "words": 8
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 3,
+  "para_end": true,
+  "text": "Tháng trước, một đô la đổi được hai mươi bốn nghìn đồng, nên lô hàng này có giá hai trăm tám mươi tám triệu đồng.",
+  "tts": "Tháng trước, một đô la đổi được hai mươi bốn nghìn đồng, nên lô hàng này có giá hai trăm tám mươi tám triệu đồng.",
+  "words": 25
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 4,
+  "para_end": false,
+  "text": "Sang tháng này, tỷ giá tăng lên hai mươi lăm nghìn hai trăm đồng.",
+  "tts": "Sang tháng này, tỷ giá tăng lên hai mươi lăm nghìn hai trăm đồng.",
+  "words": 14
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 4,
+  "para_end": true,
+  "text": "Cùng mười hai nghìn đô la, nhưng chị Mai phải bỏ ra ba trăm linh hai phẩy bốn triệu đồng.",
+  "tts": "Cùng mười hai nghìn đô la, nhưng chị Mai phải bỏ ra ba trăm linh hai phẩy bốn triệu đồng.",
+  "words": 20
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 5,
+  "para_end": false,
+  "text": "Chưa ai thay đổi giá hạt nhựa.",
+  "tts": "Chưa ai thay đổi giá hạt nhựa.",
+  "words": 7
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 5,
+  "para_end": false,
+  "text": "Chưa có nhà máy nào ở nước ngoài tăng giá.",
+  "tts": "Chưa có nhà máy nào ở nước ngoài tăng giá.",
+  "words": 10
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 5,
+  "para_end": true,
+  "text": "Vậy mà chị Mai đã phải trả thêm mười bốn phẩy bốn triệu đồng, chỉ vì tỷ giá.",
+  "tts": "Vậy mà chị Mai đã phải trả thêm mười bốn phẩy bốn triệu đồng, chỉ vì tỷ giá.",
+  "words": 18
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 6,
+  "para_end": false,
+  "text": "Chị sẽ làm gì?",
+  "tts": "Chị sẽ làm gì?",
+  "words": 4
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 6,
+  "para_end": true,
+  "text": "Chịu lỗ? Hay tăng giá bán, và cuối cùng người mua hộp nhựa là người trả thêm?",
+  "tts": "Chịu lỗ? Hay tăng giá bán, và cuối cùng người mua hộp nhựa là người trả thêm?",
+  "words": 17
+ },
+ {
+  "id": 14,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 7,
+  "para_end": false,
+  "text": "Trong video này, chúng ta sẽ tìm hiểu vì sao một con số trên bảng tỷ giá lại có thể len lỏi vào giá của nhiều thứ trong cuộc sống,",
+  "tts": "Trong video này, chúng ta sẽ tìm hiểu vì sao một con số trên bảng tỷ giá lại có thể len lỏi vào giá của nhiều thứ trong cuộc sống,",
+  "words": 30
+ },
+ {
+  "id": 15,
+  "part": 1,
+  "part_title": "MỘT CON SỐ NHỎ, MỘT LÔ HÀNG ĐẮT LÊN",
+  "para": 7,
+  "para_end": true,
+  "text": "và vì sao nó không phải lúc nào cũng gây hại.",
+  "tts": "và vì sao nó không phải lúc nào cũng gây hại.",
+  "words": 11
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Trước hết, nhắc lại ngắn gọn những điều đã nói ở video về cách đồng tiền Việt Nam được quản lý.",
+  "tts": "Trước hết, nhắc lại ngắn gọn những điều đã nói ở video về cách đồng tiền Việt Nam được quản lý.",
+  "words": 21
+ },
+ {
+  "id": 17,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Tỷ giá là giá của một đồng tiền tính bằng đồng tiền khác.",
+  "tts": "Tỷ giá là giá của một đồng tiền tính bằng đồng tiền khác.",
+  "words": 13
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 1,
+  "para_end": true,
+  "text": "Tỷ giá đô la Mỹ và đồng Việt Nam cho biết một đô la đổi được bao nhiêu đồng.",
+  "tts": "Tỷ giá đô la Mỹ và đồng Việt Nam cho biết một đô la đổi được bao nhiêu đồng.",
+  "words": 19
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Việt Nam không để tỷ giá hoàn toàn thả nổi, cũng không giữ cố định tuyệt đối.",
+  "tts": "Việt Nam không để tỷ giá hoàn toàn thả nổi, cũng không giữ cố định tuyệt đối.",
+  "words": 17
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Ngân hàng Nhà nước công bố tỷ giá trung tâm mỗi ngày, và các ngân hàng thương mại phải niêm yết giá trong một biên độ quanh mức đó.",
+  "tts": "Ngân hàng Nhà nước công bố tỷ giá trung tâm mỗi ngày, và các ngân hàng thương mại phải niêm yết giá trong một biên độ quanh mức đó.",
+  "words": 29
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Từ tháng mười năm hai nghìn không trăm hai mươi hai, biên độ với đô la Mỹ là cộng trừ năm phần trăm.",
+  "tts": "Từ tháng mười năm hai nghìn không trăm hai mươi hai, biên độ với đô la Mỹ là cộng trừ năm phần trăm.",
+  "words": 23
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Như vậy, tỷ giá có thể dao động, nhưng trong một khung do cơ quan quản lý đặt ra.",
+  "tts": "Như vậy, tỷ giá có thể dao động, nhưng trong một khung do cơ quan quản lý đặt ra.",
+  "words": 19
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Có hai cách nói mà chúng ta sẽ dùng nhiều.",
+  "tts": "Có hai cách nói mà chúng ta sẽ dùng nhiều.",
+  "words": 10
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Khi một đô la đổi được nhiều đồng hơn, người ta nói đồng Việt Nam mất giá so với đô la, hay đô la tăng giá.",
+  "tts": "Khi một đô la đổi được nhiều đồng hơn, người ta nói đồng Việt Nam mất giá so với đô la, hay đô la tăng giá.",
+  "words": 26
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Khi một đô la đổi được ít đồng hơn, đồng Việt Nam lên giá.",
+  "tts": "Khi một đô la đổi được ít đồng hơn, đồng Việt Nam lên giá.",
+  "words": 14
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "NHẮC LẠI NHANH: TỶ GIÁ LÀ GÌ?",
+  "para": 5,
+  "para_end": true,
+  "text": "Vấn đề hôm nay không phải ai quyết định tỷ giá, mà là: khi tỷ giá thay đổi, điều gì xảy ra với giá cả quanh bạn?",
+  "tts": "Vấn đề hôm nay không phải ai quyết định tỷ giá, mà là: khi tỷ giá thay đổi, điều gì xảy ra với giá cả quanh bạn?",
+  "words": 27
+ },
+ {
+  "id": 27,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 0,
+  "para_end": true,
+  "text": "Cách dễ thấy nhất là qua hàng nhập khẩu.",
+  "tts": "Cách dễ thấy nhất là qua hàng nhập khẩu.",
+  "words": 9
+ },
+ {
+  "id": 28,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 1,
+  "para_end": false,
+  "text": "Khi mua hàng từ nước ngoài, nhà nhập khẩu phải đổi đồng sang ngoại tệ, thường là đô la Mỹ.",
+  "tts": "Khi mua hàng từ nước ngoài, nhà nhập khẩu phải đổi đồng sang ngoại tệ, thường là đô la Mỹ.",
+  "words": 20
+ },
+ {
+  "id": 29,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 1,
+  "para_end": true,
+  "text": "Nếu đô la đắt lên, cùng một món hàng sẽ tốn nhiều đồng hơn.",
+  "tts": "Nếu đô la đắt lên, cùng một món hàng sẽ tốn nhiều đồng hơn.",
+  "words": 14
+ },
+ {
+  "id": 30,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 2,
+  "para_end": false,
+  "text": "Ví dụ, một chiếc máy nhập khẩu giá một nghìn đô la.",
+  "tts": "Ví dụ, một chiếc máy nhập khẩu giá một nghìn đô la.",
+  "words": 12
+ },
+ {
+  "id": 31,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 2,
+  "para_end": false,
+  "text": "Ở tỷ giá hai mươi bốn nghìn đồng, giá vốn là hai mươi bốn triệu đồng.",
+  "tts": "Ở tỷ giá hai mươi bốn nghìn đồng, giá vốn là hai mươi bốn triệu đồng.",
+  "words": 16
+ },
+ {
+  "id": 32,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 2,
+  "para_end": true,
+  "text": "Ở tỷ giá hai mươi lăm nghìn hai trăm đồng, giá vốn là hai mươi lăm phẩy hai triệu đồng, tăng một phẩy hai triệu.",
+  "tts": "Ở tỷ giá hai mươi lăm nghìn hai trăm đồng, giá vốn là hai mươi lăm phẩy hai triệu đồng, tăng một phẩy hai triệu.",
+  "words": 25
+ },
+ {
+  "id": 33,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng điều ít người để ý là Việt Nam nhập khẩu rất nhiều thứ không phải để người dân dùng ngay, mà để sản xuất.",
+  "tts": "Nhưng điều ít người để ý là Việt Nam nhập khẩu rất nhiều thứ không phải để người dân dùng ngay, mà để sản xuất.",
+  "words": 25
+ },
+ {
+  "id": 34,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 4,
+  "para_end": false,
+  "text": "Theo Tổng cục Thống kê, năm hai nghìn không trăm hai mươi ba,",
+  "tts": "Theo Tổng cục Thống kê, năm hai nghìn không trăm hai mươi ba,",
+  "words": 13
+ },
+ {
+  "id": 35,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 4,
+  "para_end": false,
+  "text": "nhóm tư liệu sản xuất chiếm khoảng chín mươi bốn phần trăm tổng kim ngạch nhập khẩu hàng hóa.",
+  "tts": "nhóm tư liệu sản xuất chiếm khoảng chín mươi bốn phần trăm tổng kim ngạch nhập khẩu hàng hóa.",
+  "words": 19
+ },
+ {
+  "id": 36,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 4,
+  "para_end": true,
+  "text": "Trong nhóm này, nguyên liệu, nhiên liệu, vật liệu chiếm khoảng một nửa, và máy móc, thiết bị, phụ tùng chiếm phần còn lại gần bằng thế.",
+  "tts": "Trong nhóm này, nguyên liệu, nhiên liệu, vật liệu chiếm khoảng một nửa, và máy móc, thiết bị, phụ tùng chiếm phần còn lại gần bằng thế.",
+  "words": 27
+ },
+ {
+  "id": 37,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 5,
+  "para_end": false,
+  "text": "Nghĩa là phần lớn hàng nhập khẩu là đầu vào cho nhà máy.",
+  "tts": "Nghĩa là phần lớn hàng nhập khẩu là đầu vào cho nhà máy.",
+  "words": 13
+ },
+ {
+  "id": 38,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 5,
+  "para_end": true,
+  "text": "Khi tỷ giá đổi, chi phí đầu vào của nhiều ngành đổi theo.",
+  "tts": "Khi tỷ giá đổi, chi phí đầu vào của nhiều ngành đổi theo.",
+  "words": 13
+ },
+ {
+  "id": 39,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 6,
+  "para_end": false,
+  "text": "Ngoài ra, nền kinh tế Việt Nam rất mở.",
+  "tts": "Ngoài ra, nền kinh tế Việt Nam rất mở.",
+  "words": 9
+ },
+ {
+  "id": 40,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 6,
+  "para_end": false,
+  "text": "Theo Ngân hàng Thế giới, những năm gần đây, tổng giá trị xuất khẩu và nhập khẩu hàng hóa,",
+  "tts": "Theo Ngân hàng Thế giới, những năm gần đây, tổng giá trị xuất khẩu và nhập khẩu hàng hóa,",
+  "words": 19
+ },
+ {
+  "id": 41,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 6,
+  "para_end": false,
+  "text": "dịch vụ lớn hơn một lần rưỡi tổng sản phẩm quốc nội.",
+  "tts": "dịch vụ lớn hơn một lần rưỡi tổng sản phẩm quốc nội.",
+  "words": 12
+ },
+ {
+  "id": 42,
+  "part": 3,
+  "part_title": "KÊNH THỨ NHẤT: HÀNG NHẬP KHẨU VÀ NGUYÊN LIỆU",
+  "para": 6,
+  "para_end": true,
+  "text": "Với một nền kinh tế mở như vậy, tỷ giá có nhiều con đường để đi vào giá cả.",
+  "tts": "Với một nền kinh tế mở như vậy, tỷ giá có nhiều con đường để đi vào giá cả.",
+  "words": 19
+ },
+ {
+  "id": 43,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 0,
+  "para_end": true,
+  "text": "Quay lại xưởng của chị Mai, và tính kỹ hơn một chút.",
+  "tts": "Quay lại xưởng của chị Mai, và tính kỹ hơn một chút.",
+  "words": 12
+ },
+ {
+  "id": 44,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 1,
+  "para_end": false,
+  "text": "Giả sử chi phí một lô hàng gồm hai phần.",
+  "tts": "Giả sử chi phí một lô hàng gồm hai phần.",
+  "words": 10
+ },
+ {
+  "id": 45,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 1,
+  "para_end": false,
+  "text": "Phần nguyên liệu nhập khẩu là hai trăm tám mươi tám triệu đồng.",
+  "tts": "Phần nguyên liệu nhập khẩu là hai trăm tám mươi tám triệu đồng.",
+  "words": 13
+ },
+ {
+  "id": 46,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 1,
+  "para_end": false,
+  "text": "Phần chi phí trong nước, như tiền lương, tiền điện, tiền thuê mặt bằng, là một trăm chín mươi hai triệu đồng.",
+  "tts": "Phần chi phí trong nước, như tiền lương, tiền điện, tiền thuê mặt bằng, là một trăm chín mươi hai triệu đồng.",
+  "words": 22
+ },
+ {
+  "id": 47,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 1,
+  "para_end": true,
+  "text": "Tổng cộng bốn trăm tám mươi triệu đồng.",
+  "tts": "Tổng cộng bốn trăm tám mươi triệu đồng.",
+  "words": 8
+ },
+ {
+  "id": 48,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 2,
+  "para_end": false,
+  "text": "Khi tỷ giá tăng năm phần trăm, từ hai mươi bốn nghìn lên hai mươi lăm nghìn hai trăm đồng,",
+  "tts": "Khi tỷ giá tăng năm phần trăm, từ hai mươi bốn nghìn lên hai mươi lăm nghìn hai trăm đồng,",
+  "words": 20
+ },
+ {
+  "id": 49,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 2,
+  "para_end": false,
+  "text": "phần nguyên liệu tăng thêm mười bốn phẩy bốn triệu đồng.",
+  "tts": "phần nguyên liệu tăng thêm mười bốn phẩy bốn triệu đồng.",
+  "words": 11
+ },
+ {
+  "id": 50,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 2,
+  "para_end": true,
+  "text": "Phần chi phí trong nước, trong giả định này, giữ nguyên.",
+  "tts": "Phần chi phí trong nước, trong giả định này, giữ nguyên.",
+  "words": 11
+ },
+ {
+  "id": 51,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 3,
+  "para_end": false,
+  "text": "Tổng chi phí mới là bốn trăm chín mươi tư phẩy bốn triệu đồng.",
+  "tts": "Tổng chi phí mới là bốn trăm chín mươi tư phẩy bốn triệu đồng.",
+  "words": 14
+ },
+ {
+  "id": 52,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 3,
+  "para_end": true,
+  "text": "Tăng ba phần trăm.",
+  "tts": "Tăng ba phần trăm.",
+  "words": 4
+ },
+ {
+  "id": 53,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 4,
+  "para_end": false,
+  "text": "Đây là điều quan trọng.",
+  "tts": "Đây là điều quan trọng.",
+  "words": 5
+ },
+ {
+  "id": 54,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 4,
+  "para_end": true,
+  "text": "Tỷ giá tăng năm phần trăm, nhưng giá thành chỉ tăng ba phần trăm, vì chỉ một phần chi phí gắn với ngoại tệ.",
+  "tts": "Tỷ giá tăng năm phần trăm, nhưng giá thành chỉ tăng ba phần trăm, vì chỉ một phần chi phí gắn với ngoại tệ.",
+  "words": 24
+ },
+ {
+  "id": 55,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 5,
+  "para_end": false,
+  "text": "Nếu lô hàng làm ra mười nghìn sản phẩm, giá thành mỗi sản phẩm tăng từ bốn mươi tám nghìn lên bốn mươi chín nghìn bốn trăm bốn mươi đồng.",
+  "tts": "Nếu lô hàng làm ra mười nghìn sản phẩm, giá thành mỗi sản phẩm tăng từ bốn mươi tám nghìn lên bốn mươi chín nghìn bốn trăm bốn mươi đồng.",
+  "words": 30
+ },
+ {
+  "id": 56,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 5,
+  "para_end": true,
+  "text": "Tức là tăng một nghìn bốn trăm bốn mươi đồng mỗi cái.",
+  "tts": "Tức là tăng một nghìn bốn trăm bốn mươi đồng mỗi cái.",
+  "words": 12
+ },
+ {
+  "id": 57,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 6,
+  "para_end": false,
+  "text": "Chị Mai có ba lựa chọn.",
+  "tts": "Chị Mai có ba lựa chọn.",
+  "words": 6
+ },
+ {
+  "id": 58,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 6,
+  "para_end": false,
+  "text": "Một là tăng giá bán để bù lại.",
+  "tts": "Một là tăng giá bán để bù lại.",
+  "words": 8
+ },
+ {
+  "id": 59,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 6,
+  "para_end": false,
+  "text": "Hai là giữ giá và chấp nhận lợi nhuận thấp hơn.",
+  "tts": "Hai là giữ giá và chấp nhận lợi nhuận thấp hơn.",
+  "words": 11
+ },
+ {
+  "id": 60,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 6,
+  "para_end": true,
+  "text": "Ba là chia sẻ, tăng giá một phần và tự chịu một phần.",
+  "tts": "Ba là chia sẻ, tăng giá một phần và tự chịu một phần.",
+  "words": 13
+ },
+ {
+  "id": 61,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 7,
+  "para_end": false,
+  "text": "Lựa chọn nào tùy vào cạnh tranh.",
+  "tts": "Lựa chọn nào tùy vào cạnh tranh.",
+  "words": 7
+ },
+ {
+  "id": 62,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 7,
+  "para_end": false,
+  "text": "Nếu khách hàng có thể mua của nhiều nơi với giá thấp hơn, chị khó tăng giá.",
+  "tts": "Nếu khách hàng có thể mua của nhiều nơi với giá thấp hơn, chị khó tăng giá.",
+  "words": 17
+ },
+ {
+  "id": 63,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 7,
+  "para_end": true,
+  "text": "Nếu cả ngành cùng chịu chi phí tăng, giá chung có thể nhích lên.",
+  "tts": "Nếu cả ngành cùng chịu chi phí tăng, giá chung có thể nhích lên.",
+  "words": 14
+ },
+ {
+  "id": 64,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 8,
+  "para_end": false,
+  "text": "Thực tế còn phức tạp hơn.",
+  "tts": "Thực tế còn phức tạp hơn.",
+  "words": 6
+ },
+ {
+  "id": 65,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 8,
+  "para_end": false,
+  "text": "Điện, xăng dầu, vận chuyển cũng có thể gián tiếp bị ảnh hưởng, và nhiều doanh nghiệp còn có hợp đồng giá cố định trong vài tháng.",
+  "tts": "Điện, xăng dầu, vận chuyển cũng có thể gián tiếp bị ảnh hưởng, và nhiều doanh nghiệp còn có hợp đồng giá cố định trong vài tháng.",
+  "words": 27
+ },
+ {
+  "id": 66,
+  "part": 4,
+  "part_title": "KÊNH THỨ HAI: TỪ CHI PHÍ SẢN XUẤT ĐẾN GIÁ BÁN",
+  "para": 8,
+  "para_end": true,
+  "text": "Vì vậy tác động thường đến chậm, không đồng loạt.",
+  "tts": "Vì vậy tác động thường đến chậm, không đồng loạt.",
+  "words": 10
+ },
+ {
+  "id": 67,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 0,
+  "para_end": true,
+  "text": "Có một kênh khác, ít được nói đến hơn, nhưng đôi khi nặng nề hơn: nợ bằng ngoại tệ.",
+  "tts": "Có một kênh khác, ít được nói đến hơn, nhưng đôi khi nặng nề hơn: nợ bằng ngoại tệ.",
+  "words": 19
+ },
+ {
+  "id": 68,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 1,
+  "para_end": false,
+  "text": "Giả sử một doanh nghiệp vay một triệu đô la Mỹ để mua máy móc, hẹn trả sau một năm, chưa tính lãi.",
+  "tts": "Giả sử một doanh nghiệp vay một triệu đô la Mỹ để mua máy móc, hẹn trả sau một năm, chưa tính lãi.",
+  "words": 23
+ },
+ {
+  "id": 69,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 1,
+  "para_end": true,
+  "text": "Khi vay, tỷ giá là hai mươi bốn nghìn đồng, tức là khoản nợ tương đương hai mươi bốn tỷ đồng.",
+  "tts": "Khi vay, tỷ giá là hai mươi bốn nghìn đồng, tức là khoản nợ tương đương hai mươi bốn tỷ đồng.",
+  "words": 21
+ },
+ {
+  "id": 70,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 2,
+  "para_end": false,
+  "text": "Sau một năm, tỷ giá tăng lên hai mươi lăm nghìn hai trăm đồng.",
+  "tts": "Sau một năm, tỷ giá tăng lên hai mươi lăm nghìn hai trăm đồng.",
+  "words": 14
+ },
+ {
+  "id": 71,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 2,
+  "para_end": false,
+  "text": "Khoản nợ vẫn là một triệu đô la, nhưng quy ra tiền Việt là hai mươi lăm phẩy hai tỷ đồng.",
+  "tts": "Khoản nợ vẫn là một triệu đô la, nhưng quy ra tiền Việt là hai mươi lăm phẩy hai tỷ đồng.",
+  "words": 21
+ },
+ {
+  "id": 72,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 2,
+  "para_end": true,
+  "text": "Doanh nghiệp phải trả nhiều hơn một phẩy hai tỷ đồng, dù số đô la đi vay không đổi.",
+  "tts": "Doanh nghiệp phải trả nhiều hơn một phẩy hai tỷ đồng, dù số đô la đi vay không đổi.",
+  "words": 19
+ },
+ {
+  "id": 73,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 3,
+  "para_end": false,
+  "text": "Nếu doanh nghiệp đó có doanh thu chủ yếu bằng đồng Việt Nam,",
+  "tts": "Nếu doanh nghiệp đó có doanh thu chủ yếu bằng đồng Việt Nam,",
+  "words": 13
+ },
+ {
+  "id": 74,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 3,
+  "para_end": true,
+  "text": "khoản chênh lệch này có thể ăn vào lợi nhuận, thậm chí khiến họ gặp khó khăn về tiền mặt.",
+  "tts": "khoản chênh lệch này có thể ăn vào lợi nhuận, thậm chí khiến họ gặp khó khăn về tiền mặt.",
+  "words": 20
+ },
+ {
+  "id": 75,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 4,
+  "para_end": false,
+  "text": "Theo kế toán, khi đánh giá lại các khoản vay ngoại tệ, doanh nghiệp có thể phải ghi nhận lỗ tỷ giá, làm tăng chi phí tài chính.",
+  "tts": "Theo kế toán, khi đánh giá lại các khoản vay ngoại tệ, doanh nghiệp có thể phải ghi nhận lỗ tỷ giá, làm tăng chi phí tài chính.",
+  "words": 28
+ },
+ {
+  "id": 76,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 4,
+  "para_end": true,
+  "text": "Nếu tỷ giá giảm, họ có thể ghi nhận lãi tỷ giá.",
+  "tts": "Nếu tỷ giá giảm, họ có thể ghi nhận lãi tỷ giá.",
+  "words": 12
+ },
+ {
+  "id": 77,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 5,
+  "para_end": false,
+  "text": "Vì sao doanh nghiệp vẫn vay ngoại tệ?",
+  "tts": "Vì sao doanh nghiệp vẫn vay ngoại tệ?",
+  "words": 8
+ },
+ {
+  "id": 78,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 5,
+  "para_end": false,
+  "text": "Vì lãi suất vay bằng ngoại tệ đôi khi thấp hơn lãi suất vay bằng đồng, và vì có thể họ cần mua thiết bị từ nước ngoài.",
+  "tts": "Vì lãi suất vay bằng ngoại tệ đôi khi thấp hơn lãi suất vay bằng đồng, và vì có thể họ cần mua thiết bị từ nước ngoài.",
+  "words": 28
+ },
+ {
+  "id": 79,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng đổi lại, họ gánh thêm rủi ro tỷ giá.",
+  "tts": "Nhưng đổi lại, họ gánh thêm rủi ro tỷ giá.",
+  "words": 10
+ },
+ {
+  "id": 80,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 6,
+  "para_end": false,
+  "text": "Với người tiêu dùng, kênh này tác động gián tiếp.",
+  "tts": "Với người tiêu dùng, kênh này tác động gián tiếp.",
+  "words": 10
+ },
+ {
+  "id": 81,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 6,
+  "para_end": false,
+  "text": "Doanh nghiệp bị thiệt hại về tài chính có thể phải tăng giá, cắt chi phí, hoặc hoãn đầu tư.",
+  "tts": "Doanh nghiệp bị thiệt hại về tài chính có thể phải tăng giá, cắt chi phí, hoặc hoãn đầu tư.",
+  "words": 20
+ },
+ {
+  "id": 82,
+  "part": 5,
+  "part_title": "KÊNH THỨ BA: NỢ BẰNG NGOẠI TỆ",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhiều doanh nghiệp lớn vì thế dùng công cụ phòng ngừa rủi ro tỷ giá, hoặc cố gắng cân đối nguồn thu và khoản nợ cùng một loại tiền.",
+  "tts": "Nhiều doanh nghiệp lớn vì thế dùng công cụ phòng ngừa rủi ro tỷ giá, hoặc cố gắng cân đối nguồn thu và khoản nợ cùng một loại tiền.",
+  "words": 29
+ },
+ {
+  "id": 83,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 0,
+  "para_end": false,
+  "text": "Khi nhiều doanh nghiệp cùng tăng giá, câu chuyện không còn là của một xưởng, mà là của cả nền kinh tế.",
+  "tts": "Khi nhiều doanh nghiệp cùng tăng giá, câu chuyện không còn là của một xưởng, mà là của cả nền kinh tế.",
+  "words": 22
+ },
+ {
+  "id": 84,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 0,
+  "para_end": true,
+  "text": "Đó là lạm phát.",
+  "tts": "Đó là lạm phát.",
+  "words": 4
+ },
+ {
+  "id": 85,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiện tượng giá cả trong nước tăng lên vì giá hàng nhập khẩu và chi phí đầu vào tăng do tỷ giá thường được gọi là lạm phát nhập khẩu.",
+  "tts": "Hiện tượng giá cả trong nước tăng lên vì giá hàng nhập khẩu và chi phí đầu vào tăng do tỷ giá thường được gọi là lạm phát nhập khẩu.",
+  "words": 30
+ },
+ {
+  "id": 86,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 2,
+  "para_end": false,
+  "text": "Hãy thử một phép tính giả định.",
+  "tts": "Hãy thử một phép tính giả định.",
+  "words": 7
+ },
+ {
+  "id": 87,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 2,
+  "para_end": false,
+  "text": "Nếu trong rổ chi tiêu của một gia đình, mười phần trăm là những món chịu tác động đầy đủ của tỷ giá,",
+  "tts": "Nếu trong rổ chi tiêu của một gia đình, mười phần trăm là những món chịu tác động đầy đủ của tỷ giá,",
+  "words": 23
+ },
+ {
+  "id": 88,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 2,
+  "para_end": false,
+  "text": "và tỷ giá tăng năm phần trăm, thì mặt bằng giá chung tăng khoảng nửa phần trăm.",
+  "tts": "và tỷ giá tăng năm phần trăm, thì mặt bằng giá chung tăng khoảng nửa phần trăm.",
+  "words": 17
+ },
+ {
+  "id": 89,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 2,
+  "para_end": true,
+  "text": "Mười phần trăm nhân năm phần trăm bằng không phẩy năm phần trăm.",
+  "tts": "Mười phần trăm nhân năm phần trăm bằng không phẩy năm phần trăm.",
+  "words": 13
+ },
+ {
+  "id": 90,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 3,
+  "para_end": false,
+  "text": "Đó chỉ là ví dụ để hiểu cơ chế.",
+  "tts": "Đó chỉ là ví dụ để hiểu cơ chế.",
+  "words": 9
+ },
+ {
+  "id": 91,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 3,
+  "para_end": true,
+  "text": "Trong thực tế, mức tác động khác nhau rất nhiều.",
+  "tts": "Trong thực tế, mức tác động khác nhau rất nhiều.",
+  "words": 10
+ },
+ {
+  "id": 92,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 4,
+  "para_end": false,
+  "text": "Các nghiên cứu về Việt Nam đưa ra kết quả không giống nhau.",
+  "tts": "Các nghiên cứu về Việt Nam đưa ra kết quả không giống nhau.",
+  "words": 13
+ },
+ {
+  "id": 93,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 4,
+  "para_end": false,
+  "text": "Một nghiên cứu dùng số liệu từ năm hai nghìn không trăm lẻ tám đến hai nghìn không trăm mười tám cho thấy tỷ giá có ảnh hưởng đáng kể đến lạm phát,",
+  "tts": "Một nghiên cứu dùng số liệu từ năm hai nghìn không trăm lẻ tám đến hai nghìn không trăm mười tám cho thấy tỷ giá có ảnh hưởng đáng kể đến lạm phát,",
+  "words": 33
+ },
+ {
+  "id": 94,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 4,
+  "para_end": false,
+  "text": "nhưng sự lan truyền không trọn vẹn.",
+  "tts": "nhưng sự lan truyền không trọn vẹn.",
+  "words": 7
+ },
+ {
+  "id": 95,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 4,
+  "para_end": true,
+  "text": "Những nghiên cứu khác, với giai đoạn và phương pháp khác, cho mức ảnh hưởng thấp hơn hoặc cao hơn.",
+  "tts": "Những nghiên cứu khác, với giai đoạn và phương pháp khác, cho mức ảnh hưởng thấp hơn hoặc cao hơn.",
+  "words": 20
+ },
+ {
+  "id": 96,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 5,
+  "para_end": false,
+  "text": "Vì sao có sự khác biệt?",
+  "tts": "Vì sao có sự khác biệt?",
+  "words": 6
+ },
+ {
+  "id": 97,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 5,
+  "para_end": false,
+  "text": "Có nhiều lý do.",
+  "tts": "Có nhiều lý do.",
+  "words": 4
+ },
+ {
+  "id": 98,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 5,
+  "para_end": false,
+  "text": "Doanh nghiệp có thể tự gánh bớt chi phí.",
+  "tts": "Doanh nghiệp có thể tự gánh bớt chi phí.",
+  "words": 9
+ },
+ {
+  "id": 99,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 5,
+  "para_end": false,
+  "text": "Có hàng hóa chịu quản lý giá.",
+  "tts": "Có hàng hóa chịu quản lý giá.",
+  "words": 7
+ },
+ {
+  "id": 100,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 5,
+  "para_end": false,
+  "text": "Có lúc cả thế giới cùng tăng giá, nên khó tách riêng phần do tỷ giá.",
+  "tts": "Có lúc cả thế giới cùng tăng giá, nên khó tách riêng phần do tỷ giá.",
+  "words": 16
+ },
+ {
+  "id": 101,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 5,
+  "para_end": true,
+  "text": "Và biên độ điều hành của Ngân hàng Nhà nước cũng làm tỷ giá dao động chậm hơn.",
+  "tts": "Và biên độ điều hành của Ngân hàng Nhà nước cũng làm tỷ giá dao động chậm hơn.",
+  "words": 18
+ },
+ {
+  "id": 102,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 6,
+  "para_end": false,
+  "text": "Vì vậy, thay vì nhớ một con số cố định, hãy nhớ nguyên tắc:",
+  "tts": "Vì vậy, thay vì nhớ một con số cố định, hãy nhớ nguyên tắc:",
+  "words": 14
+ },
+ {
+  "id": 103,
+  "part": 6,
+  "part_title": "TỪ GIÁ THÀNH ĐẾN LẠM PHÁT",
+  "para": 6,
+  "para_end": true,
+  "text": "tỷ giá tăng thường tạo áp lực lên giá, nhưng mức độ và thời điểm phụ thuộc vào rất nhiều yếu tố.",
+  "tts": "tỷ giá tăng thường tạo áp lực lên giá, nhưng mức độ và thời điểm phụ thuộc vào rất nhiều yếu tố.",
+  "words": 22
+ },
+ {
+  "id": 104,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu chỉ có tác hại thì đã dễ.",
+  "tts": "Nếu chỉ có tác hại thì đã dễ.",
+  "words": 8
+ },
+ {
+  "id": 105,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 0,
+  "para_end": true,
+  "text": "Nhưng tỷ giá có hai mặt.",
+  "tts": "Nhưng tỷ giá có hai mặt.",
+  "words": 6
+ },
+ {
+  "id": 106,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 1,
+  "para_end": false,
+  "text": "Hãy nhìn từ phía một doanh nghiệp xuất khẩu.",
+  "tts": "Hãy nhìn từ phía một doanh nghiệp xuất khẩu.",
+  "words": 9
+ },
+ {
+  "id": 107,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 1,
+  "para_end": false,
+  "text": "Giả sử họ bán hàng thu được một trăm nghìn đô la.",
+  "tts": "Giả sử họ bán hàng thu được một trăm nghìn đô la.",
+  "words": 12
+ },
+ {
+  "id": 108,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 1,
+  "para_end": false,
+  "text": "Ở tỷ giá hai mươi bốn nghìn, doanh thu quy ra là hai tỷ bốn trăm triệu đồng.",
+  "tts": "Ở tỷ giá hai mươi bốn nghìn, doanh thu quy ra là hai tỷ bốn trăm triệu đồng.",
+  "words": 18
+ },
+ {
+  "id": 109,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 1,
+  "para_end": false,
+  "text": "Khi tỷ giá lên hai mươi lăm nghìn hai trăm, doanh thu là hai tỷ năm trăm hai mươi triệu đồng,",
+  "tts": "Khi tỷ giá lên hai mươi lăm nghìn hai trăm, doanh thu là hai tỷ năm trăm hai mươi triệu đồng,",
+  "words": 21
+ },
+ {
+  "id": 110,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 1,
+  "para_end": true,
+  "text": "tăng một trăm hai mươi triệu đồng, mà khách hàng nước ngoài vẫn trả đúng bấy nhiêu đô la.",
+  "tts": "tăng một trăm hai mươi triệu đồng, mà khách hàng nước ngoài vẫn trả đúng bấy nhiêu đô la.",
+  "words": 19
+ },
+ {
+  "id": 111,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngoài ra, nếu giữ nguyên giá bằng tiền Việt, hàng Việt có thể rẻ hơn tính bằng đô la, nên dễ cạnh tranh hơn ở nước ngoài.",
+  "tts": "Ngoài ra, nếu giữ nguyên giá bằng tiền Việt, hàng Việt có thể rẻ hơn tính bằng đô la, nên dễ cạnh tranh hơn ở nước ngoài.",
+  "words": 27
+ },
+ {
+  "id": 112,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 3,
+  "para_end": false,
+  "text": "Tuy vậy, câu chuyện chưa dừng ở đây.",
+  "tts": "Tuy vậy, câu chuyện chưa dừng ở đây.",
+  "words": 8
+ },
+ {
+  "id": 113,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhiều doanh nghiệp xuất khẩu của Việt Nam lại nhập khẩu nguyên liệu để sản xuất.",
+  "tts": "Nhiều doanh nghiệp xuất khẩu của Việt Nam lại nhập khẩu nguyên liệu để sản xuất.",
+  "words": 16
+ },
+ {
+  "id": 114,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 3,
+  "para_end": false,
+  "text": "Giả sử trong một trăm nghìn đô la doanh thu, sáu mươi nghìn đô la là nguyên liệu nhập khẩu.",
+  "tts": "Giả sử trong một trăm nghìn đô la doanh thu, sáu mươi nghìn đô la là nguyên liệu nhập khẩu.",
+  "words": 20
+ },
+ {
+  "id": 115,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 3,
+  "para_end": true,
+  "text": "Chi phí này tăng từ một tỷ bốn trăm bốn mươi triệu lên một tỷ năm trăm mười hai triệu đồng, tức là tăng bảy mươi hai triệu đồng.",
+  "tts": "Chi phí này tăng từ một tỷ bốn trăm bốn mươi triệu lên một tỷ năm trăm mười hai triệu đồng, tức là tăng bảy mươi hai triệu đồng.",
+  "words": 29
+ },
+ {
+  "id": 116,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 4,
+  "para_end": false,
+  "text": "Như vậy, phần lợi thực sự chỉ là một trăm hai mươi trừ bảy mươi hai, bằng bốn mươi tám triệu đồng.",
+  "tts": "Như vậy, phần lợi thực sự chỉ là một trăm hai mươi trừ bảy mươi hai, bằng bốn mươi tám triệu đồng.",
+  "words": 22
+ },
+ {
+  "id": 117,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 4,
+  "para_end": true,
+  "text": "Ít hơn nhiều so với con số đầu tiên.",
+  "tts": "Ít hơn nhiều so với con số đầu tiên.",
+  "words": 9
+ },
+ {
+  "id": 118,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 5,
+  "para_end": false,
+  "text": "Điều này cho thấy một đặc điểm của Việt Nam:",
+  "tts": "Điều này cho thấy một đặc điểm của Việt Nam:",
+  "words": 10
+ },
+ {
+  "id": 119,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 5,
+  "para_end": false,
+  "text": "lợi ích từ tỷ giá cho xuất khẩu bị giảm bớt khi sản phẩm xuất khẩu dùng nhiều nguyên liệu nhập khẩu.",
+  "tts": "lợi ích từ tỷ giá cho xuất khẩu bị giảm bớt khi sản phẩm xuất khẩu dùng nhiều nguyên liệu nhập khẩu.",
+  "words": 22
+ },
+ {
+  "id": 120,
+  "part": 7,
+  "part_title": "KHI ĐỒNG TIỀN YẾU LẠI LÀ CƠ HỘI: XUẤT KHẨU",
+  "para": 5,
+  "para_end": true,
+  "text": "Những doanh nghiệp có doanh thu bằng đô la và chi phí chủ yếu bằng đồng thường hưởng lợi nhiều hơn.",
+  "tts": "Những doanh nghiệp có doanh thu bằng đô la và chi phí chủ yếu bằng đồng thường hưởng lợi nhiều hơn.",
+  "words": 21
+ },
+ {
+  "id": 121,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tổng hợp lại bằng một cái nhìn cân bằng.",
+  "tts": "Hãy tổng hợp lại bằng một cái nhìn cân bằng.",
+  "words": 10
+ },
+ {
+  "id": 122,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 1,
+  "para_end": false,
+  "text": "Những người có thể chịu áp lực khi tỷ giá tăng gồm: doanh nghiệp nhập khẩu nguyên liệu và hàng hóa,",
+  "tts": "Những người có thể chịu áp lực khi tỷ giá tăng gồm: doanh nghiệp nhập khẩu nguyên liệu và hàng hóa,",
+  "words": 21
+ },
+ {
+  "id": 123,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 1,
+  "para_end": true,
+  "text": "doanh nghiệp có nợ ngoại tệ nhưng doanh thu bằng đồng, và người tiêu dùng khi giá hàng nhập khẩu hay hàng dùng nguyên liệu nhập khẩu tăng theo.",
+  "tts": "doanh nghiệp có nợ ngoại tệ nhưng doanh thu bằng đồng, và người tiêu dùng khi giá hàng nhập khẩu hay hàng dùng nguyên liệu nhập khẩu tăng theo.",
+  "words": 29
+ },
+ {
+  "id": 124,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 2,
+  "para_end": false,
+  "text": "Những người có thể hưởng lợi gồm: doanh nghiệp xuất khẩu có chi phí chủ yếu trong nước,",
+  "tts": "Những người có thể hưởng lợi gồm: doanh nghiệp xuất khẩu có chi phí chủ yếu trong nước,",
+  "words": 18
+ },
+ {
+  "id": 125,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 2,
+  "para_end": true,
+  "text": "những gia đình có người thân gửi tiền từ nước ngoài về, và những người giữ tài sản bằng ngoại tệ.",
+  "tts": "những gia đình có người thân gửi tiền từ nước ngoài về, và những người giữ tài sản bằng ngoại tệ.",
+  "words": 21
+ },
+ {
+  "id": 126,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 3,
+  "para_end": false,
+  "text": "Ngược lại, khi đồng Việt Nam lên giá, tình huống đảo chiều.",
+  "tts": "Ngược lại, khi đồng Việt Nam lên giá, tình huống đảo chiều.",
+  "words": 12
+ },
+ {
+  "id": 127,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 3,
+  "para_end": true,
+  "text": "Hàng nhập khẩu và nguyên liệu rẻ hơn, nợ ngoại tệ nhẹ gánh hơn, nhưng xuất khẩu kém lợi thế hơn.",
+  "tts": "Hàng nhập khẩu và nguyên liệu rẻ hơn, nợ ngoại tệ nhẹ gánh hơn, nhưng xuất khẩu kém lợi thế hơn.",
+  "words": 21
+ },
+ {
+  "id": 128,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 4,
+  "para_end": false,
+  "text": "Vì vậy, không có mức tỷ giá nào tốt cho tất cả.",
+  "tts": "Vì vậy, không có mức tỷ giá nào tốt cho tất cả.",
+  "words": 12
+ },
+ {
+  "id": 129,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 4,
+  "para_end": true,
+  "text": "Chỉ có sự đánh đổi giữa các nhóm.",
+  "tts": "Chỉ có sự đánh đổi giữa các nhóm.",
+  "words": 8
+ },
+ {
+  "id": 130,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 5,
+  "para_end": false,
+  "text": "Đây cũng là lý do Ngân hàng Nhà nước luôn phải cân nhắc.",
+  "tts": "Đây cũng là lý do Ngân hàng Nhà nước luôn phải cân nhắc.",
+  "words": 13
+ },
+ {
+  "id": 131,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 5,
+  "para_end": false,
+  "text": "Theo luật, mục tiêu của chính sách tiền tệ là ổn định giá trị đồng tiền.",
+  "tts": "Theo luật, mục tiêu của chính sách tiền tệ là ổn định giá trị đồng tiền.",
+  "words": 16
+ },
+ {
+  "id": 132,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 5,
+  "para_end": true,
+  "text": "Họ phải tính đến lạm phát, xuất khẩu, dự trữ ngoại hối và cả sự ổn định của hệ thống ngân hàng.",
+  "tts": "Họ phải tính đến lạm phát, xuất khẩu, dự trữ ngoại hối và cả sự ổn định của hệ thống ngân hàng.",
+  "words": 22
+ },
+ {
+  "id": 133,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 6,
+  "para_end": false,
+  "text": "Một điều đáng nhấn mạnh là, thường điều gây khó khăn nhất cho doanh nghiệp không hẳn là tỷ giá cao hay thấp,",
+  "tts": "Một điều đáng nhấn mạnh là, thường điều gây khó khăn nhất cho doanh nghiệp không hẳn là tỷ giá cao hay thấp,",
+  "words": 23
+ },
+ {
+  "id": 134,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT?",
+  "para": 6,
+  "para_end": true,
+  "text": "mà là tỷ giá biến động nhanh và khó đoán, vì khi đó rất khó lập kế hoạch giá bán và chi phí.",
+  "tts": "mà là tỷ giá biến động nhanh và khó đoán, vì khi đó rất khó lập kế hoạch giá bán và chi phí.",
+  "words": 23
+ },
+ {
+  "id": 135,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tóm tắt những gì chúng ta đã đi qua.",
+  "tts": "Hãy tóm tắt những gì chúng ta đã đi qua.",
+  "words": 10
+ },
+ {
+  "id": 136,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": false,
+  "text": "Tỷ giá ảnh hưởng đến giá cả trong nước qua ba kênh chính.",
+  "tts": "Tỷ giá ảnh hưởng đến giá cả trong nước qua ba kênh chính.",
+  "words": 13
+ },
+ {
+  "id": 137,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": false,
+  "text": "Kênh thứ nhất là hàng nhập khẩu và nguyên liệu, mà phần lớn hàng nhập khẩu của Việt Nam lại là đầu vào cho sản xuất.",
+  "tts": "Kênh thứ nhất là hàng nhập khẩu và nguyên liệu, mà phần lớn hàng nhập khẩu của Việt Nam lại là đầu vào cho sản xuất.",
+  "words": 26
+ },
+ {
+  "id": 138,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": false,
+  "text": "Kênh thứ hai là chi phí sản xuất, nơi tỷ giá tăng năm phần trăm có thể chỉ làm giá thành tăng ba phần trăm,",
+  "tts": "Kênh thứ hai là chi phí sản xuất, nơi tỷ giá tăng năm phần trăm có thể chỉ làm giá thành tăng ba phần trăm,",
+  "words": 25
+ },
+ {
+  "id": 139,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": false,
+  "text": "vì chỉ một phần chi phí gắn với ngoại tệ.",
+  "tts": "vì chỉ một phần chi phí gắn với ngoại tệ.",
+  "words": 10
+ },
+ {
+  "id": 140,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": true,
+  "text": "Kênh thứ ba là nợ bằng ngoại tệ, làm khoản phải trả đổi theo tỷ giá.",
+  "tts": "Kênh thứ ba là nợ bằng ngoại tệ, làm khoản phải trả đổi theo tỷ giá.",
+  "words": 16
+ },
+ {
+  "id": 141,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 2,
+  "para_end": true,
+  "text": "Khi nhiều doanh nghiệp cùng tăng giá, tác động có thể thành lạm phát, dù mức độ khác nhau theo từng giai đoạn.",
+  "tts": "Khi nhiều doanh nghiệp cùng tăng giá, tác động có thể thành lạm phát, dù mức độ khác nhau theo từng giai đoạn.",
+  "words": 23
+ },
+ {
+  "id": 142,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": false,
+  "text": "Đồng thời, tỷ giá không chỉ có mặt hại.",
+  "tts": "Đồng thời, tỷ giá không chỉ có mặt hại.",
+  "words": 9
+ },
+ {
+  "id": 143,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": true,
+  "text": "Xuất khẩu có thể được lợi, nhưng lợi ít hơn nếu dùng nhiều nguyên liệu nhập khẩu.",
+  "tts": "Xuất khẩu có thể được lợi, nhưng lợi ít hơn nếu dùng nhiều nguyên liệu nhập khẩu.",
+  "words": 17
+ },
+ {
+  "id": 144,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Và với chúng ta, người tiêu dùng, hiểu điều này giúp ta không ngạc nhiên khi giá một số mặt hàng nhích lên sau những biến động tỷ giá,",
+  "tts": "Và với chúng ta, người tiêu dùng, hiểu điều này giúp ta không ngạc nhiên khi giá một số mặt hàng nhích lên sau những biến động tỷ giá,",
+  "words": 29
+ },
+ {
+  "id": 145,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": true,
+  "text": "và cũng không vội kết luận rằng mọi sự tăng giá đều do tỷ giá.",
+  "tts": "và cũng không vội kết luận rằng mọi sự tăng giá đều do tỷ giá.",
+  "words": 15
+ },
+ {
+  "id": 146,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhưng nói đến tiền tệ, người ta còn hay nhắc tới một ước mơ lớn hơn.",
+  "tts": "Nhưng nói đến tiền tệ, người ta còn hay nhắc tới một ước mơ lớn hơn.",
+  "words": 16
+ },
+ {
+  "id": 147,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhiều quốc gia xây dựng những trung tâm tài chính, nơi vốn, ngân hàng và các tập đoàn tài chính từ khắp thế giới tụ về.",
+  "tts": "Nhiều quốc gia xây dựng những trung tâm tài chính, nơi vốn, ngân hàng và các tập đoàn tài chính từ khắp thế giới tụ về.",
+  "words": 26
+ },
+ {
+  "id": 148,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Vậy Việt Nam có thể trở thành một trung tâm tài chính quốc tế không?",
+  "tts": "Vậy Việt Nam có thể trở thành một trung tâm tài chính quốc tế không?",
+  "words": 15
+ },
+ {
+  "id": 149,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Cần những điều kiện gì về hạ tầng, nhân lực và thể chế?",
+  "tts": "Cần những điều kiện gì về hạ tầng, nhân lực và thể chế?",
+  "words": 13
+ },
+ {
+  "id": 150,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": true,
+  "text": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo: Việt Nam Có Thể Trở Thành Trung Tâm Tài Chính Quốc Tế Không?",
+  "tts": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo: Việt Nam Có Thể Trở Thành Trung Tâm Tài Chính Quốc Tế Không?",
+  "words": 23
+ },
+ {
+  "id": 151,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 152,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 153,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 154,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

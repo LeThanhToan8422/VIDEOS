@@ -22,7 +22,7 @@ if (mode === 'still') {
     const br = await launch(); const page = await open(br);
     while (true) {
       const f = next++; if (f >= f1) break;
-      const fn = `${outDir}/frames/f${String(f).padStart(6, '0')}.jpg`; if (fs.existsSync(fn)) { done++; continue; }
+      const fn = `${outDir}/frames/f${String(f).padStart(6, '0')}.jpg`; if (fs.existsSync(fn) && fs.statSync(fn).size > 3000) { done++; continue; }
       await page.evaluate(t => window.renderAt(t), f / FPS);
       fs.writeFileSync(fn, await page.screenshot({ type: 'jpeg', quality: 92 }));
       if (++done % 300 === 0) console.log(`frame ${done}/${f1 - f0}  ${(done / ((Date.now() - t0) / 1000)).toFixed(1)} fps`);

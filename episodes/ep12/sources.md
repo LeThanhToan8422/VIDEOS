@@ -1,0 +1,12 @@
+# Nguồn đã kiểm — Tập 12 (video 22) "Việt Nam kiếm tiền từ đâu?"  (số liệu năm 2024, ước tính công bố 6/1/2025 của Tổng cục Thống kê)
+- GDP 2024 tăng 7,09%; quy mô 11.511,9 nghìn tỷ đồng ≈ 476,3 tỷ USD; bình quân đầu người ≈ 114 triệu đồng ≈ 4.700 USD. Nguồn: nhandan.vn/gdp-nam-2024-uoc-tinh-tang-709-so-voi-nam-truoc-post854711.html ; thoibaotaichinhvietnam.vn/tang-truong-kinh-te-nam-2024-dat-709-168022.html ; vietnamnet.vn/gdp-nam-2024-tang-7-09-vuot-muc-tieu-de-ra-2360526.html ; tuoitre.vn (476 tỉ USD). Trích: "GDP năm 2024 ước tính tăng 7,09% so với năm trước".
+- Cơ cấu GDP 2024: nông-lâm-thủy sản 11,86%; công nghiệp và xây dựng 37,64%; dịch vụ 42,36%; thuế sản phẩm trừ trợ cấp 8,14% (tổng 100,00%). Nguồn: nhandan.vn, thoibaotaichinhvietnam.vn (cùng trích dẫn TCTK). Lưu ý: một bản tin có số khác (37,58%/42,30%) nên lời thoại làm tròn 11,9/37,6/42,4/8,1.
+- Nông nghiệp tăng 3,27%; công nghiệp tăng >8% (8,24% theo vietnamnet, 8,32% cho riêng công nghiệp theo bản khác) -> lời thoại chỉ nói "trên 8%". 
+- Sử dụng GDP 2024 (cả năm): tiêu dùng cuối cùng +6,57%; tích lũy tài sản +7,20%; xuất khẩu hàng hóa và dịch vụ +15,45%; nhập khẩu +16,10%. Nguồn: nhandan.vn, thoibaotaichinhvietnam.vn. Cảnh báo: số quý IV (7,54/7,98/11,35/13,49) khác, không dùng. Lời thoại nói "xuất khẩu tăng nhanh nhất" (15,45 > 7,20 > 6,57).
+- Thương mại hàng hóa 2024: xuất khẩu 405,53 tỷ USD (+14,3%), nhập khẩu 380,76 tỷ USD, xuất siêu 24,77 tỷ USD, tổng 786,29 tỷ. Nguồn: en.vietnamplus.vn (GSO 6/1/2025); thanhnien.vn ("xuất siêu gần 25 tỉ USD"); vietnam-briefing.com. Tính: 405,53-380,76 = 24,77; 405,5/476,3 = 85,1% -> "hơn 80% GDP".
+- Xuất khẩu hàng hóa và dịch vụ năm 2023 ≈ 86% GDP: World Bank/WITS 86,47%; theglobaleconomy.com 86,74% (nguồn WB). data.worldbank.org NE.EXP.GNFS.ZS.
+- FDI: khu vực FDI ≈ 71,7% kim ngạch xuất khẩu 2024 (MPI/USASEAN) vs 71,3% (ccifv.org) -> nói "khoảng 70%". Vốn FDI thực hiện ≈ 25,35 tỷ USD (MPI, mpi.gov.vn/en, vietnam-briefing.com) -> nói "khoảng 25 tỷ".
+- Ví dụ gia đình anh Nam/chị Mai (12 + 8 = 20 triệu; chi 15, dành 5; 15 x 12 = 180 triệu/năm) là giả định.
+- Giải thích GDP, xuất khẩu tính theo tổng giá trị vs giá trị gia tăng: khái niệm kinh tế chuẩn (nêu chung, không số liệu).
+## Bỏ/hedge: tỷ trọng tiêu dùng và đầu tư trong GDP (không tìm được 2 nguồn khớp); số liệu 2025 (8,02%, xuất khẩu ~475 tỷ USD: nguồn thứ cấp, chỉ là ước tính, tránh); thị trường Mỹ 119,6 tỷ USD (chỉ 1 nguồn); mọi dự báo.
+## Còn yếu: số tăng trưởng công nghiệp (8,24 vs 8,32) -> chỉ nói "trên 8%"; số liệu TCTK đọc qua báo, chưa mở trực tiếp gso.gov.vn.

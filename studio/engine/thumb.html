@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#t{position:relative;width:1280px;height:720px;overflow:hidden;font-family:"Segoe UI Black","Segoe UI",Arial,sans-serif;background:radial-gradient(ellipse at 28% 55%,#2a5fb8 0%,#17335f 38%,#09132a 80%)}
+#t>*{position:absolute}
+.stroke{-webkit-text-stroke:16px #0a0a0a;paint-order:stroke fill;font-weight:900;line-height:1;white-space:nowrap;letter-spacing:-1px}
+</style></head>
+<body><div id="t"></div>
+<script type="module">
+import { C, ic } from '/studio/engine/lib.js';
+import { drawCharacter } from '/studio/characters/rig.js';
+import { CAST } from '/studio/characters/cast.js';
+const EP = new URLSearchParams(location.search).get('ep');
+const TH = await (await fetch(`/episodes/${EP}/thumb.json`)).json();
+const BR = (await import(`/episodes/${EP}/plan.js`)).BRAND;
+const el = document.getElementById('t'); const num = +EP.replace('ep', '');
+const rays = Array.from({ length: 14 }, (_, i) => `<path d="M330 420 L${330 + 1600 * Math.cos(i * Math.PI / 7)} ${420 + 1600 * Math.sin(i * Math.PI / 7)} L${330 + 1600 * Math.cos((i + .5) * Math.PI / 7)} ${420 + 1600 * Math.sin((i + .5) * Math.PI / 7)}Z" fill="rgba(255,255,255,.045)"/>`).join('');
+const coins = [[120,90,.5],[520,640,.6],[1180,120,.55],[60,560,.45]].map(([x,y,s]) => ic('coin', x, y, s, C.gold, undefined, .35, -15)).join('');
+el.innerHTML = `<svg viewBox="0 0 1280 720" width="1280" height="720" style="left:0;top:0">${rays}${coins}</svg>`;
+// character (host L), upper body, bottom cropped
+const host = BR.hosts.L; const d = document.createElement('div');
+d.style.cssText = 'left:-60px;top:70px;width:560px;height:1120px;filter:drop-shadow(0 14px 18px rgba(0,0,0,.55))';
+d.innerHTML = drawCharacter(CAST[host.cast], { t: 0.3, expr: TH.expr || 'shock', pose: TH.pose || 'shock', facing: 0 });
+el.appendChild(d);
+// big icon
+const ico = document.createElement('div'); ico.style.cssText = 'left:0;top:0;width:1280px;height:720px;pointer-events:none';
+ico.innerHTML = `<svg viewBox="0 0 1280 720" width="1280" height="720">${ic(TH.icon || "coin", 1135, 612, 1.7, undefined, undefined, 1, 8)}<g font-family="Segoe UI Black" font-weight="900" font-size="150" fill="#ffd400" stroke="#0a0a0a" stroke-width="12" paint-order="stroke"><text x="395" y="215" transform="rotate(-12 395 215)">?</text></g></svg>`;
+el.appendChild(ico);
+// headline: fit each line to 700px
+const L = TH.lines, X = 520, W = 720; let y = 150;
+L.forEach((txt, i) => {
+  const last = i === L.length - 1; const s = document.createElement('div'); s.className = 'stroke'; s.textContent = txt;
+  s.style.cssText = `left:${X}px;top:${y}px;font-size:110px;color:${last ? '#fff' : '#ffd400'}`;
+  el.appendChild(s); let fs = 110; while (s.offsetWidth > W && fs > 50) { fs -= 4; s.style.fontSize = fs + 'px'; }
+  if (last) { const bx = document.createElement('div'); bx.style.cssText = `left:${X - 18}px;top:${y - 6}px;width:${s.offsetWidth + 40}px;height:${fs + 18}px;background:#e11d2e;border:6px solid #0a0a0a;border-radius:10px;transform:skewX(-6deg);z-index:0`; el.insertBefore(bx, s); s.style.zIndex = 1; s.style.webkitTextStroke = '0'; s.style.textShadow = '0 3px 0 #000'; }
+  y += fs + 24;
+});
+// brand pill + badge
+const pill = document.createElement('div'); pill.style.cssText = 'left:28px;top:22px;background:#0a0a0a;border:4px solid #f6c453;border-radius:40px;padding:8px 26px 8px 18px;color:#ffd400;font-size:34px;font-weight:900;display:flex;gap:12px;align-items:center';
+pill.innerHTML = `<svg width="42" height="42" viewBox="-50 -50 100 100">${ic('coin', 0, 0, 1)}</svg><span>SAU ĐỒNG TIỀN</span>`;
+el.appendChild(pill);
+const badge = document.createElement('div'); badge.style.cssText = 'right:26px;top:22px;background:#e11d2e;color:#fff;border:5px solid #0a0a0a;border-radius:12px;padding:6px 22px;font-size:40px;font-weight:900;transform:rotate(3deg);box-shadow:0 4px 0 #000';
+badge.textContent = `TẬP ${num} · ${TH.badge || 'TRỌN BỘ'}`; el.appendChild(badge);
+await document.fonts.ready; window.READY = true;
+</script></body></html>

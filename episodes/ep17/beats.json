@@ -1,0 +1,1512 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "MỘT TỜ PHIẾU LƯƠNG VÀ MỘT HÓA ĐƠN",
+  "para": 0,
+  "para_end": false,
+  "text": "Chị Mai làm nhân viên văn phòng.",
+  "tts": "Chị Mai làm nhân viên văn phòng.",
+  "words": 7
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "MỘT TỜ PHIẾU LƯƠNG VÀ MỘT HÓA ĐƠN",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối tháng, chị nhìn vào phiếu lương và thấy một dòng nhỏ: thuế thu nhập cá nhân.",
+  "tts": "Cuối tháng, chị nhìn vào phiếu lương và thấy một dòng nhỏ: thuế thu nhập cá nhân.",
+  "words": 17
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "MỘT TỜ PHIẾU LƯƠNG VÀ MỘT HÓA ĐƠN",
+  "para": 1,
+  "para_end": false,
+  "text": "Rồi chị đi siêu thị, mua một món đồ giá một trăm nghìn đồng, nhưng ra quầy thanh toán thì phải trả một trăm mười nghìn.",
+  "tts": "Rồi chị đi siêu thị, mua một món đồ giá một trăm nghìn đồng, nhưng ra quầy thanh toán thì phải trả một trăm mười nghìn.",
+  "words": 26
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "MỘT TỜ PHIẾU LƯƠNG VÀ MỘT HÓA ĐƠN",
+  "para": 1,
+  "para_end": true,
+  "text": "Mười nghìn đồng chênh lệch ấy là thuế giá trị gia tăng, thường gọi là thuế vát.",
+  "tts": "Mười nghìn đồng chênh lệch ấy là thuế giá trị gia tăng, thường gọi là thuế vát.",
+  "words": 17
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "MỘT TỜ PHIẾU LƯƠNG VÀ MỘT HÓA ĐƠN",
+  "para": 2,
+  "para_end": true,
+  "text": "Như vậy, chỉ trong một ngày, chị Mai đã đóng thuế hai lần, mà có khi chẳng để ý.",
+  "tts": "Như vậy, chỉ trong một ngày, chị Mai đã đóng thuế hai lần, mà có khi chẳng để ý.",
+  "words": 19
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "MỘT TỜ PHIẾU LƯƠNG VÀ MỘT HÓA ĐƠN",
+  "para": 3,
+  "para_end": false,
+  "text": "Vậy tiền thuế đó đi đâu?",
+  "tts": "Vậy tiền thuế đó đi đâu?",
+  "words": 6
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "MỘT TỜ PHIẾU LƯƠNG VÀ MỘT HÓA ĐƠN",
+  "para": 3,
+  "para_end": false,
+  "text": "Ai quyết định tiêu nó?",
+  "tts": "Ai quyết định tiêu nó?",
+  "words": 5
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "MỘT TỜ PHIẾU LƯƠNG VÀ MỘT HÓA ĐƠN",
+  "para": 3,
+  "para_end": true,
+  "text": "Và vì sao người ta cứ nói thuế là nguồn sống của đất nước?",
+  "tts": "Và vì sao người ta cứ nói thuế là nguồn sống của đất nước?",
+  "words": 14
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "MỘT TỜ PHIẾU LƯƠNG VÀ MỘT HÓA ĐƠN",
+  "para": 4,
+  "para_end": false,
+  "text": "Trong video này, chúng ta sẽ đi theo đường đi của đồng thuế: từ ví của chị Mai,",
+  "tts": "Trong video này, chúng ta sẽ đi theo đường đi của đồng thuế: từ ví của chị Mai,",
+  "words": 18
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "MỘT TỜ PHIẾU LƯƠNG VÀ MỘT HÓA ĐƠN",
+  "para": 4,
+  "para_end": true,
+  "text": "qua doanh nghiệp, đến ngân sách nhà nước, rồi quay trở lại với cuộc sống của chúng ta.",
+  "tts": "qua doanh nghiệp, đến ngân sách nhà nước, rồi quay trở lại với cuộc sống của chúng ta.",
+  "words": 18
+ },
+ {
+  "id": 11,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy bắt đầu từ định nghĩa đơn giản nhất.",
+  "tts": "Hãy bắt đầu từ định nghĩa đơn giản nhất.",
+  "words": 9
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Thuế là khoản tiền mà Nhà nước thu bắt buộc từ cá nhân và tổ chức,",
+  "tts": "Thuế là khoản tiền mà Nhà nước thu bắt buộc từ cá nhân và tổ chức,",
+  "words": 16
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 1,
+  "para_end": true,
+  "text": "theo quy định của luật, để chi cho những nhu cầu chung của xã hội.",
+  "tts": "theo quy định của luật, để chi cho những nhu cầu chung của xã hội.",
+  "words": 15
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Những nhu cầu chung đó là gì?",
+  "tts": "Những nhu cầu chung đó là gì?",
+  "words": 7
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Là con đường mà ai cũng đi, là trường học, bệnh viện công, lực lượng an ninh, lương của công chức, và nhiều dịch vụ công khác.",
+  "tts": "Là con đường mà ai cũng đi, là trường học, bệnh viện công, lực lượng an ninh, lương của công chức, và nhiều dịch vụ công khác.",
+  "words": 27
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Những thứ này có một đặc điểm: rất khó để từng người tự mua cho riêng mình.",
+  "tts": "Những thứ này có một đặc điểm: rất khó để từng người tự mua cho riêng mình.",
+  "words": 17
+ },
+ {
+  "id": 17,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Bạn không thể tự xây một con đường quốc lộ.",
+  "tts": "Bạn không thể tự xây một con đường quốc lộ.",
+  "words": 10
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Vì thế, xã hội cùng góp tiền, và thuế chính là cách góp tiền theo luật.",
+  "tts": "Vì thế, xã hội cùng góp tiền, và thuế chính là cách góp tiền theo luật.",
+  "words": 16
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Có một điểm thú vị.",
+  "tts": "Có một điểm thú vị.",
+  "words": 5
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Theo Luật Ngân sách nhà nước, các khoản thu từ thuế, phí và lệ phí được tổng hợp vào chung một quỹ,",
+  "tts": "Theo Luật Ngân sách nhà nước, các khoản thu từ thuế, phí và lệ phí được tổng hợp vào chung một quỹ,",
+  "words": 22
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 4,
+  "para_end": false,
+  "text": "theo nguyên tắc không gắn với một khoản chi cụ thể nào, trừ trường hợp luật có quy định riêng.",
+  "tts": "theo nguyên tắc không gắn với một khoản chi cụ thể nào, trừ trường hợp luật có quy định riêng.",
+  "words": 20
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Nói đơn giản: tiền thuế xăng không nhất thiết chỉ dùng để sửa đường.",
+  "tts": "Nói đơn giản: tiền thuế xăng không nhất thiết chỉ dùng để sửa đường.",
+  "words": 14
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Mọi khoản thu được gom lại, rồi phân bổ theo dự toán do Quốc hội quyết định.",
+  "tts": "Mọi khoản thu được gom lại, rồi phân bổ theo dự toán do Quốc hội quyết định.",
+  "words": 17
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Vì thế, câu chuyện thuế luôn có hai nửa: thu như thế nào, và chi như thế nào.",
+  "tts": "Vì thế, câu chuyện thuế luôn có hai nửa: thu như thế nào, và chi như thế nào.",
+  "words": 18
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "THUẾ LÀ GÌ VÀ VÌ SAO PHẢI CÓ THUẾ?",
+  "para": 5,
+  "para_end": true,
+  "text": "Hôm nay chúng ta đi qua cả hai.",
+  "tts": "Hôm nay chúng ta đi qua cả hai.",
+  "words": 8
+ },
+ {
+  "id": 26,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 0,
+  "para_end": true,
+  "text": "Các loại thuế thường được chia thành hai nhóm lớn.",
+  "tts": "Các loại thuế thường được chia thành hai nhóm lớn.",
+  "words": 10
+ },
+ {
+  "id": 27,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhóm thứ nhất là thuế trực thu.",
+  "tts": "Nhóm thứ nhất là thuế trực thu.",
+  "words": 7
+ },
+ {
+  "id": 28,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 1,
+  "para_end": false,
+  "text": "Người chịu thuế chính là người nộp thuế.",
+  "tts": "Người chịu thuế chính là người nộp thuế.",
+  "words": 8
+ },
+ {
+  "id": 29,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 1,
+  "para_end": true,
+  "text": "Ví dụ điển hình là thuế thu nhập cá nhân, đánh trên thu nhập của bạn, và thuế thu nhập doanh nghiệp, đánh trên lợi nhuận của doanh nghiệp.",
+  "tts": "Ví dụ điển hình là thuế thu nhập cá nhân, đánh trên thu nhập của bạn, và thuế thu nhập doanh nghiệp, đánh trên lợi nhuận của doanh nghiệp.",
+  "words": 29
+ },
+ {
+  "id": 30,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhóm thứ hai là thuế gián thu.",
+  "tts": "Nhóm thứ hai là thuế gián thu.",
+  "words": 7
+ },
+ {
+  "id": 31,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 2,
+  "para_end": false,
+  "text": "Người nộp thuế cho cơ quan thuế là doanh nghiệp, nhưng gánh nặng cuối cùng được tính vào giá hàng hóa, nên người tiêu dùng là người thực sự trả.",
+  "tts": "Người nộp thuế cho cơ quan thuế là doanh nghiệp, nhưng gánh nặng cuối cùng được tính vào giá hàng hóa, nên người tiêu dùng là người thực sự trả.",
+  "words": 30
+ },
+ {
+  "id": 32,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 2,
+  "para_end": true,
+  "text": "Thuế giá trị gia tăng là ví dụ quen thuộc nhất.",
+  "tts": "Thuế giá trị gia tăng là ví dụ quen thuộc nhất.",
+  "words": 11
+ },
+ {
+  "id": 33,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 3,
+  "para_end": false,
+  "text": "Sự khác biệt này rất quan trọng.",
+  "tts": "Sự khác biệt này rất quan trọng.",
+  "words": 7
+ },
+ {
+  "id": 34,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 3,
+  "para_end": false,
+  "text": "Với thuế trực thu, bạn nhìn thấy số tiền bị trừ.",
+  "tts": "Với thuế trực thu, bạn nhìn thấy số tiền bị trừ.",
+  "words": 11
+ },
+ {
+  "id": 35,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 3,
+  "para_end": true,
+  "text": "Với thuế gián thu, bạn trả mà gần như không cảm nhận được, vì nó đã nằm sẵn trong giá.",
+  "tts": "Với thuế gián thu, bạn trả mà gần như không cảm nhận được, vì nó đã nằm sẵn trong giá.",
+  "words": 20
+ },
+ {
+  "id": 36,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 4,
+  "para_end": false,
+  "text": "Vì vậy, một người không đóng thuế thu nhập cá nhân, ví dụ vì thu nhập thấp, vẫn đóng thuế mỗi khi mua sắm.",
+  "tts": "Vì vậy, một người không đóng thuế thu nhập cá nhân, ví dụ vì thu nhập thấp, vẫn đóng thuế mỗi khi mua sắm.",
+  "words": 24
+ },
+ {
+  "id": 37,
+  "part": 3,
+  "part_title": "THUẾ TRỰC THU VÀ THUẾ GIÁN THU",
+  "para": 4,
+  "para_end": true,
+  "text": "Gần như ai cũng là người đóng thuế, theo cách này hay cách khác.",
+  "tts": "Gần như ai cũng là người đóng thuế, theo cách này hay cách khác.",
+  "words": 14
+ },
+ {
+  "id": 38,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 0,
+  "para_end": true,
+  "text": "Bây giờ, hãy quay lại phiếu lương của chị Mai.",
+  "tts": "Bây giờ, hãy quay lại phiếu lương của chị Mai.",
+  "words": 10
+ },
+ {
+  "id": 39,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 1,
+  "para_end": false,
+  "text": "Thuế thu nhập cá nhân đối với tiền lương ở Việt Nam được tính theo biểu thuế lũy tiến từng phần.",
+  "tts": "Thuế thu nhập cá nhân đối với tiền lương ở Việt Nam được tính theo biểu thuế lũy tiến từng phần.",
+  "words": 21
+ },
+ {
+  "id": 40,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 1,
+  "para_end": false,
+  "text": "Nghe phức tạp, nhưng ý tưởng khá đơn giản: thu nhập chia thành nhiều bậc,",
+  "tts": "Nghe phức tạp, nhưng ý tưởng khá đơn giản: thu nhập chia thành nhiều bậc,",
+  "words": 15
+ },
+ {
+  "id": 41,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 1,
+  "para_end": true,
+  "text": "bậc đầu thấp thì thuế suất thấp, phần thu nhập vượt lên các bậc cao hơn thì chịu thuế suất cao hơn.",
+  "tts": "bậc đầu thấp thì thuế suất thấp, phần thu nhập vượt lên các bậc cao hơn thì chịu thuế suất cao hơn.",
+  "words": 22
+ },
+ {
+  "id": 42,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 2,
+  "para_end": false,
+  "text": "Theo Luật Thuế thu nhập cá nhân số một trăm linh chín năm hai nghìn không trăm hai mươi lăm,",
+  "tts": "Theo Luật Thuế thu nhập cá nhân số một trăm linh chín năm hai nghìn không trăm hai mươi lăm,",
+  "words": 20
+ },
+ {
+  "id": 43,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 2,
+  "para_end": false,
+  "text": "có hiệu lực từ ngày một tháng bảy năm hai nghìn không trăm hai mươi sáu,",
+  "tts": "có hiệu lực từ ngày một tháng bảy năm hai nghìn không trăm hai mươi sáu,",
+  "words": 16
+ },
+ {
+  "id": 44,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 2,
+  "para_end": false,
+  "text": "riêng phần tiền lương và kinh doanh của người cư trú áp dụng từ kỳ tính thuế năm hai nghìn không trăm hai mươi sáu, biểu thuế có năm bậc.",
+  "tts": "riêng phần tiền lương và kinh doanh của người cư trú áp dụng từ kỳ tính thuế năm hai nghìn không trăm hai mươi sáu, biểu thuế có năm bậc.",
+  "words": 30
+ },
+ {
+  "id": 45,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 2,
+  "para_end": false,
+  "text": "Phần thu nhập tính thuế đến mười triệu đồng mỗi tháng chịu năm phần trăm.",
+  "tts": "Phần thu nhập tính thuế đến mười triệu đồng mỗi tháng chịu năm phần trăm.",
+  "words": 15
+ },
+ {
+  "id": 46,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 2,
+  "para_end": false,
+  "text": "Phần từ mười đến ba mươi triệu chịu mười phần trăm.",
+  "tts": "Phần từ mười đến ba mươi triệu chịu mười phần trăm.",
+  "words": 11
+ },
+ {
+  "id": 47,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 2,
+  "para_end": false,
+  "text": "Từ ba mươi đến sáu mươi triệu, hai mươi phần trăm.",
+  "tts": "Từ ba mươi đến sáu mươi triệu, hai mươi phần trăm.",
+  "words": 11
+ },
+ {
+  "id": 48,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 2,
+  "para_end": false,
+  "text": "Từ sáu mươi đến một trăm triệu, ba mươi phần trăm.",
+  "tts": "Từ sáu mươi đến một trăm triệu, ba mươi phần trăm.",
+  "words": 11
+ },
+ {
+  "id": 49,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 2,
+  "para_end": true,
+  "text": "Và phần vượt một trăm triệu, ba mươi lăm phần trăm.",
+  "tts": "Và phần vượt một trăm triệu, ba mươi lăm phần trăm.",
+  "words": 11
+ },
+ {
+  "id": 50,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhưng trước khi áp dụng biểu thuế, người nộp thuế được giảm trừ.",
+  "tts": "Nhưng trước khi áp dụng biểu thuế, người nộp thuế được giảm trừ.",
+  "words": 13
+ },
+ {
+  "id": 51,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 3,
+  "para_end": false,
+  "text": "Cũng theo luật này, mức giảm trừ cho bản thân là mười lăm phẩy năm triệu đồng mỗi tháng,",
+  "tts": "Cũng theo luật này, mức giảm trừ cho bản thân là mười lăm phẩy năm triệu đồng mỗi tháng,",
+  "words": 19
+ },
+ {
+  "id": 52,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 3,
+  "para_end": true,
+  "text": "và mỗi người phụ thuộc là sáu phẩy hai triệu đồng mỗi tháng.",
+  "tts": "và mỗi người phụ thuộc là sáu phẩy hai triệu đồng mỗi tháng.",
+  "words": 13
+ },
+ {
+  "id": 53,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 4,
+  "para_end": true,
+  "text": "Chỉ phần thu nhập còn lại sau các khoản giảm trừ mới bị tính thuế.",
+  "tts": "Chỉ phần thu nhập còn lại sau các khoản giảm trừ mới bị tính thuế.",
+  "words": 15
+ },
+ {
+  "id": 54,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 5,
+  "para_end": false,
+  "text": "Hãy làm một phép tính giả định cho dễ hiểu.",
+  "tts": "Hãy làm một phép tính giả định cho dễ hiểu.",
+  "words": 10
+ },
+ {
+  "id": 55,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 5,
+  "para_end": false,
+  "text": "Giả sử chị Mai có thu nhập ba mươi triệu đồng mỗi tháng.",
+  "tts": "Giả sử chị Mai có thu nhập ba mươi triệu đồng mỗi tháng.",
+  "words": 13
+ },
+ {
+  "id": 56,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 5,
+  "para_end": true,
+  "text": "Để đơn giản, ta bỏ qua các khoản bảo hiểm bắt buộc.",
+  "tts": "Để đơn giản, ta bỏ qua các khoản bảo hiểm bắt buộc.",
+  "words": 12
+ },
+ {
+  "id": 57,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 6,
+  "para_end": true,
+  "text": "Bước một: trừ mức giảm trừ bản thân mười lăm phẩy năm triệu, còn lại mười bốn phẩy năm triệu đồng thu nhập tính thuế.",
+  "tts": "Bước một: trừ mức giảm trừ bản thân mười lăm phẩy năm triệu, còn lại mười bốn phẩy năm triệu đồng thu nhập tính thuế.",
+  "words": 25
+ },
+ {
+  "id": 58,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 7,
+  "para_end": false,
+  "text": "Bước hai: chia theo bậc.",
+  "tts": "Bước hai: chia theo bậc.",
+  "words": 5
+ },
+ {
+  "id": 59,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 7,
+  "para_end": false,
+  "text": "Mười triệu đầu tiên chịu năm phần trăm, là năm trăm nghìn đồng.",
+  "tts": "Mười triệu đầu tiên chịu năm phần trăm, là năm trăm nghìn đồng.",
+  "words": 13
+ },
+ {
+  "id": 60,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 7,
+  "para_end": true,
+  "text": "Bốn phẩy năm triệu còn lại chịu mười phần trăm, là bốn trăm năm mươi nghìn đồng.",
+  "tts": "Bốn phẩy năm triệu còn lại chịu mười phần trăm, là bốn trăm năm mươi nghìn đồng.",
+  "words": 17
+ },
+ {
+  "id": 61,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 8,
+  "para_end": false,
+  "text": "Tổng cộng, chị Mai nộp chín trăm năm mươi nghìn đồng mỗi tháng.",
+  "tts": "Tổng cộng, chị Mai nộp chín trăm năm mươi nghìn đồng mỗi tháng.",
+  "words": 13
+ },
+ {
+  "id": 62,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 8,
+  "para_end": true,
+  "text": "So với ba mươi triệu thu nhập, đó là khoảng ba phần trăm.",
+  "tts": "So với ba mươi triệu thu nhập, đó là khoảng ba phần trăm.",
+  "words": 13
+ },
+ {
+  "id": 63,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 9,
+  "para_end": false,
+  "text": "Nếu chị Mai có một con nhỏ là người phụ thuộc, thu nhập tính thuế giảm thêm sáu phẩy hai triệu, còn tám phẩy ba triệu đồng.",
+  "tts": "Nếu chị Mai có một con nhỏ là người phụ thuộc, thu nhập tính thuế giảm thêm sáu phẩy hai triệu, còn tám phẩy ba triệu đồng.",
+  "words": 27
+ },
+ {
+  "id": 64,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 9,
+  "para_end": true,
+  "text": "Khi đó thuế chỉ còn khoảng bốn trăm mười lăm nghìn đồng mỗi tháng.",
+  "tts": "Khi đó thuế chỉ còn khoảng bốn trăm mười lăm nghìn đồng mỗi tháng.",
+  "words": 14
+ },
+ {
+  "id": 65,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 10,
+  "para_end": false,
+  "text": "Có một hiểu lầm rất phổ biến:",
+  "tts": "Có một hiểu lầm rất phổ biến:",
+  "words": 7
+ },
+ {
+  "id": 66,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 10,
+  "para_end": false,
+  "text": "nhiều người sợ rằng lương tăng lên bậc cao hơn thì cả tháng lương bị đánh thuế cao hơn, nên lĩnh về còn ít hơn trước.",
+  "tts": "nhiều người sợ rằng lương tăng lên bậc cao hơn thì cả tháng lương bị đánh thuế cao hơn, nên lĩnh về còn ít hơn trước.",
+  "words": 26
+ },
+ {
+  "id": 67,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 10,
+  "para_end": false,
+  "text": "Điều này không đúng.",
+  "tts": "Điều này không đúng.",
+  "words": 4
+ },
+ {
+  "id": 68,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 10,
+  "para_end": false,
+  "text": "Chỉ phần tăng thêm mới chịu thuế suất của bậc cao.",
+  "tts": "Chỉ phần tăng thêm mới chịu thuế suất của bậc cao.",
+  "words": 11
+ },
+ {
+  "id": 69,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 10,
+  "para_end": true,
+  "text": "Nếu chị Mai được tăng thêm một triệu đồng, phần đó chịu mười phần trăm, tức một trăm nghìn đồng, và chị vẫn giữ lại chín trăm nghìn đồng.",
+  "tts": "Nếu chị Mai được tăng thêm một triệu đồng, phần đó chịu mười phần trăm, tức một trăm nghìn đồng, và chị vẫn giữ lại chín trăm nghìn đồng.",
+  "words": 29
+ },
+ {
+  "id": 70,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 11,
+  "para_end": false,
+  "text": "Vậy biểu thuế lũy tiến để làm gì?",
+  "tts": "Vậy biểu thuế lũy tiến để làm gì?",
+  "words": 8
+ },
+ {
+  "id": 71,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 11,
+  "para_end": false,
+  "text": "Để người có thu nhập cao đóng góp tỷ lệ lớn hơn,",
+  "tts": "Để người có thu nhập cao đóng góp tỷ lệ lớn hơn,",
+  "words": 12
+ },
+ {
+  "id": 72,
+  "part": 4,
+  "part_title": "THUẾ THU NHẬP CÁ NHÂN: CÀNG KIẾM NHIỀU, TỶ LỆ CÀNG CAO, VÀ TÍNH THỬ",
+  "para": 11,
+  "para_end": true,
+  "text": "còn người thu nhập thấp được bảo vệ phần đầu thu nhập, qua mức giảm trừ và bậc thuế thấp.",
+  "tts": "còn người thu nhập thấp được bảo vệ phần đầu thu nhập, qua mức giảm trừ và bậc thuế thấp.",
+  "words": 20
+ },
+ {
+  "id": 73,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Giờ hãy đến với thuế giá trị gia tăng, hay thuế vát.",
+  "tts": "Giờ hãy đến với thuế giá trị gia tăng, hay thuế vát.",
+  "words": 12
+ },
+ {
+  "id": 74,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Ý tưởng của thuế này là đánh vào phần giá trị được thêm vào ở mỗi khâu của chuỗi sản xuất và bán hàng.",
+  "tts": "Ý tưởng của thuế này là đánh vào phần giá trị được thêm vào ở mỗi khâu của chuỗi sản xuất và bán hàng.",
+  "words": 24
+ },
+ {
+  "id": 75,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 1,
+  "para_end": true,
+  "text": "Hãy xem một ví dụ giả định với thuế suất mười phần trăm.",
+  "tts": "Hãy xem một ví dụ giả định với thuế suất mười phần trăm.",
+  "words": 13
+ },
+ {
+  "id": 76,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Một nông dân bán nguyên liệu cho nhà máy với giá một trăm đồng chưa thuế, và thu thêm mười đồng thuế.",
+  "tts": "Một nông dân bán nguyên liệu cho nhà máy với giá một trăm đồng chưa thuế, và thu thêm mười đồng thuế.",
+  "words": 22
+ },
+ {
+  "id": 77,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhà máy chế biến, bán cho cửa hàng với giá một trăm năm mươi đồng, thu thêm mười lăm đồng thuế.",
+  "tts": "Nhà máy chế biến, bán cho cửa hàng với giá một trăm năm mươi đồng, thu thêm mười lăm đồng thuế.",
+  "words": 21
+ },
+ {
+  "id": 78,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng nhà máy đã trả mười đồng thuế khi mua nguyên liệu, nên chỉ phải nộp cho Nhà nước phần chênh lệch là năm đồng.",
+  "tts": "Nhưng nhà máy đã trả mười đồng thuế khi mua nguyên liệu, nên chỉ phải nộp cho Nhà nước phần chênh lệch là năm đồng.",
+  "words": 25
+ },
+ {
+  "id": 79,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Cửa hàng bán cho khách với giá hai trăm đồng, thu thêm hai mươi đồng thuế, trừ đi mười lăm đồng đã trả ở khâu trước, nộp năm đồng.",
+  "tts": "Cửa hàng bán cho khách với giá hai trăm đồng, thu thêm hai mươi đồng thuế, trừ đi mười lăm đồng đã trả ở khâu trước, nộp năm đồng.",
+  "words": 29
+ },
+ {
+  "id": 80,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Cộng lại, Nhà nước thu mười, năm và năm, tổng cộng hai mươi đồng.",
+  "tts": "Cộng lại, Nhà nước thu mười, năm và năm, tổng cộng hai mươi đồng.",
+  "words": 14
+ },
+ {
+  "id": 81,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Đúng bằng mười phần trăm giá bán cuối cùng là hai trăm đồng.",
+  "tts": "Đúng bằng mười phần trăm giá bán cuối cùng là hai trăm đồng.",
+  "words": 13
+ },
+ {
+  "id": 82,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Ai thực sự gánh số thuế này?",
+  "tts": "Ai thực sự gánh số thuế này?",
+  "words": 7
+ },
+ {
+  "id": 83,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Người mua cuối cùng, tức người tiêu dùng, vì mức giá trả ở quầy đã bao gồm toàn bộ thuế.",
+  "tts": "Người mua cuối cùng, tức người tiêu dùng, vì mức giá trả ở quầy đã bao gồm toàn bộ thuế.",
+  "words": 20
+ },
+ {
+  "id": 84,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Doanh nghiệp ở các khâu chỉ đóng vai trò thu hộ.",
+  "tts": "Doanh nghiệp ở các khâu chỉ đóng vai trò thu hộ.",
+  "words": 11
+ },
+ {
+  "id": 85,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Về mức thuế, theo Luật Thuế giá trị gia tăng, mức phổ thông là mười phần trăm.",
+  "tts": "Về mức thuế, theo Luật Thuế giá trị gia tăng, mức phổ thông là mười phần trăm.",
+  "words": 17
+ },
+ {
+  "id": 86,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Tuy nhiên, theo Nghị quyết số hai trăm linh bốn của Quốc hội năm hai nghìn không trăm hai mươi lăm,",
+  "tts": "Tuy nhiên, theo Nghị quyết số hai trăm linh bốn của Quốc hội năm hai nghìn không trăm hai mươi lăm,",
+  "words": 21
+ },
+ {
+  "id": 87,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 5,
+  "para_end": false,
+  "text": "nhiều nhóm hàng hóa và dịch vụ được giảm hai điểm phần trăm,",
+  "tts": "nhiều nhóm hàng hóa và dịch vụ được giảm hai điểm phần trăm,",
+  "words": 13
+ },
+ {
+  "id": 88,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 5,
+  "para_end": false,
+  "text": "còn tám phần trăm,",
+  "tts": "còn tám phần trăm,",
+  "words": 4
+ },
+ {
+  "id": 89,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 5,
+  "para_end": false,
+  "text": "từ ngày một tháng bảy năm hai nghìn không trăm hai mươi lăm đến hết ngày ba mươi mốt tháng mười hai năm hai nghìn không trăm hai mươi sáu.",
+  "tts": "từ ngày một tháng bảy năm hai nghìn không trăm hai mươi lăm đến hết ngày ba mươi mốt tháng mười hai năm hai nghìn không trăm hai mươi sáu.",
+  "words": 30
+ },
+ {
+  "id": 90,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Một số nhóm như viễn thông, tài chính, ngân hàng, chứng khoán, bảo hiểm và kinh doanh bất động sản không thuộc diện giảm.",
+  "tts": "Một số nhóm như viễn thông, tài chính, ngân hàng, chứng khoán, bảo hiểm và kinh doanh bất động sản không thuộc diện giảm.",
+  "words": 24
+ },
+ {
+  "id": 91,
+  "part": 5,
+  "part_title": "THUẾ VAT: AI THỰC SỰ TRẢ?",
+  "para": 5,
+  "para_end": true,
+  "text": "Chính sách này có thể thay đổi sau thời điểm đó, nên bạn nên theo dõi thông tin chính thức.",
+  "tts": "Chính sách này có thể thay đổi sau thời điểm đó, nên bạn nên theo dõi thông tin chính thức.",
+  "words": 20
+ },
+ {
+  "id": 92,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 0,
+  "para_end": true,
+  "text": "Loại thuế thứ ba là thuế thu nhập doanh nghiệp.",
+  "tts": "Loại thuế thứ ba là thuế thu nhập doanh nghiệp.",
+  "words": 10
+ },
+ {
+  "id": 93,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 1,
+  "para_end": false,
+  "text": "Điều quan trọng cần nhớ: loại thuế này đánh vào thu nhập chịu thuế,",
+  "tts": "Điều quan trọng cần nhớ: loại thuế này đánh vào thu nhập chịu thuế,",
+  "words": 14
+ },
+ {
+  "id": 94,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 1,
+  "para_end": true,
+  "text": "tức phần còn lại của doanh thu sau khi trừ các chi phí hợp lý, chứ không đánh vào toàn bộ doanh thu.",
+  "tts": "tức phần còn lại của doanh thu sau khi trừ các chi phí hợp lý, chứ không đánh vào toàn bộ doanh thu.",
+  "words": 23
+ },
+ {
+  "id": 95,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 2,
+  "para_end": false,
+  "text": "Theo Luật Thuế thu nhập doanh nghiệp số sáu mươi bảy năm hai nghìn không trăm hai mươi lăm,",
+  "tts": "Theo Luật Thuế thu nhập doanh nghiệp số sáu mươi bảy năm hai nghìn không trăm hai mươi lăm,",
+  "words": 19
+ },
+ {
+  "id": 96,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 2,
+  "para_end": false,
+  "text": "có hiệu lực từ ngày một tháng mười năm hai nghìn không trăm hai mươi lăm, thuế suất phổ thông là hai mươi phần trăm.",
+  "tts": "có hiệu lực từ ngày một tháng mười năm hai nghìn không trăm hai mươi lăm, thuế suất phổ thông là hai mươi phần trăm.",
+  "words": 25
+ },
+ {
+  "id": 97,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 2,
+  "para_end": true,
+  "text": "Luật cũng có những mức khác cho một số trường hợp đặc biệt, ví dụ doanh nghiệp nhỏ, hoặc một số lĩnh vực khai thác tài nguyên.",
+  "tts": "Luật cũng có những mức khác cho một số trường hợp đặc biệt, ví dụ doanh nghiệp nhỏ, hoặc một số lĩnh vực khai thác tài nguyên.",
+  "words": 27
+ },
+ {
+  "id": 98,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 3,
+  "para_end": false,
+  "text": "Hãy lấy một ví dụ giả định, áp dụng mức phổ thông.",
+  "tts": "Hãy lấy một ví dụ giả định, áp dụng mức phổ thông.",
+  "words": 12
+ },
+ {
+  "id": 99,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 3,
+  "para_end": false,
+  "text": "Một xưởng may có doanh thu một tỷ đồng trong năm, chi phí hợp lý tám trăm triệu đồng.",
+  "tts": "Một xưởng may có doanh thu một tỷ đồng trong năm, chi phí hợp lý tám trăm triệu đồng.",
+  "words": 19
+ },
+ {
+  "id": 100,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 3,
+  "para_end": false,
+  "text": "Lợi nhuận là hai trăm triệu đồng.",
+  "tts": "Lợi nhuận là hai trăm triệu đồng.",
+  "words": 7
+ },
+ {
+  "id": 101,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 3,
+  "para_end": false,
+  "text": "Thuế hai mươi phần trăm là bốn mươi triệu đồng.",
+  "tts": "Thuế hai mươi phần trăm là bốn mươi triệu đồng.",
+  "words": 10
+ },
+ {
+  "id": 102,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 3,
+  "para_end": true,
+  "text": "Doanh nghiệp giữ lại một trăm sáu mươi triệu.",
+  "tts": "Doanh nghiệp giữ lại một trăm sáu mươi triệu.",
+  "words": 9
+ },
+ {
+  "id": 103,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 4,
+  "para_end": false,
+  "text": "Vì sao điều này liên quan đến bạn?",
+  "tts": "Vì sao điều này liên quan đến bạn?",
+  "words": 8
+ },
+ {
+  "id": 104,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 4,
+  "para_end": false,
+  "text": "Vì doanh nghiệp là nơi tạo việc làm.",
+  "tts": "Vì doanh nghiệp là nơi tạo việc làm.",
+  "words": 8
+ },
+ {
+  "id": 105,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 4,
+  "para_end": false,
+  "text": "Nếu thuế quá nặng, doanh nghiệp có thể ngại đầu tư và tuyển dụng.",
+  "tts": "Nếu thuế quá nặng, doanh nghiệp có thể ngại đầu tư và tuyển dụng.",
+  "words": 14
+ },
+ {
+  "id": 106,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 4,
+  "para_end": false,
+  "text": "Nếu thuế quá nhẹ, Nhà nước thiếu nguồn để chi cho hạ tầng, giáo dục và y tế, những thứ cũng giúp doanh nghiệp hoạt động tốt hơn.",
+  "tts": "Nếu thuế quá nhẹ, Nhà nước thiếu nguồn để chi cho hạ tầng, giáo dục và y tế, những thứ cũng giúp doanh nghiệp hoạt động tốt hơn.",
+  "words": 28
+ },
+ {
+  "id": 107,
+  "part": 6,
+  "part_title": "THUẾ DOANH NGHIỆP: ĐÁNH VÀO LỢI NHUẬN",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là một sự cân bằng không dễ.",
+  "tts": "Đây là một sự cân bằng không dễ.",
+  "words": 8
+ },
+ {
+  "id": 108,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 0,
+  "para_end": true,
+  "text": "Mọi khoản thuế, cùng với phí, lệ phí và các khoản thu khác, được gom vào ngân sách nhà nước.",
+  "tts": "Mọi khoản thuế, cùng với phí, lệ phí và các khoản thu khác, được gom vào ngân sách nhà nước.",
+  "words": 20
+ },
+ {
+  "id": 109,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 1,
+  "para_end": false,
+  "text": "Theo thông tin từ Bộ Tài chính được các báo kinh tế đưa tin,",
+  "tts": "Theo thông tin từ Bộ Tài chính được các báo kinh tế đưa tin,",
+  "words": 14
+ },
+ {
+  "id": 110,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 1,
+  "para_end": false,
+  "text": "tổng thu ngân sách nhà nước năm hai nghìn không trăm hai mươi bốn ước đạt hơn hai triệu tỷ đồng.",
+  "tts": "tổng thu ngân sách nhà nước năm hai nghìn không trăm hai mươi bốn ước đạt hơn hai triệu tỷ đồng.",
+  "words": 21
+ },
+ {
+  "id": 111,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 1,
+  "para_end": true,
+  "text": "Con số này có thể khác nhau chút ít giữa các báo cáo ước tính và số quyết toán.",
+  "tts": "Con số này có thể khác nhau chút ít giữa các báo cáo ước tính và số quyết toán.",
+  "words": 19
+ },
+ {
+  "id": 112,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Theo Luật Ngân sách nhà nước, chi ngân sách gồm nhiều nhóm chính.",
+  "tts": "Theo Luật Ngân sách nhà nước, chi ngân sách gồm nhiều nhóm chính.",
+  "words": 13
+ },
+ {
+  "id": 113,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Có chi đầu tư phát triển, như đường sá, cầu cống, công trình hạ tầng.",
+  "tts": "Có chi đầu tư phát triển, như đường sá, cầu cống, công trình hạ tầng.",
+  "words": 15
+ },
+ {
+  "id": 114,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Có chi thường xuyên, như lương, hoạt động của các cơ quan, giáo dục, y tế, an sinh xã hội.",
+  "tts": "Có chi thường xuyên, như lương, hoạt động của các cơ quan, giáo dục, y tế, an sinh xã hội.",
+  "words": 20
+ },
+ {
+  "id": 115,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 2,
+  "para_end": true,
+  "text": "Có chi trả nợ lãi, chi dự trữ quốc gia, chi viện trợ và các khoản chi khác.",
+  "tts": "Có chi trả nợ lãi, chi dự trữ quốc gia, chi viện trợ và các khoản chi khác.",
+  "words": 18
+ },
+ {
+  "id": 116,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Quy trình quyết định cũng đáng chú ý.",
+  "tts": "Quy trình quyết định cũng đáng chú ý.",
+  "words": 8
+ },
+ {
+  "id": 117,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Dự toán thu chi hằng năm do Chính phủ lập và trình Quốc hội xem xét, quyết định.",
+  "tts": "Dự toán thu chi hằng năm do Chính phủ lập và trình Quốc hội xem xét, quyết định.",
+  "words": 18
+ },
+ {
+  "id": 118,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 3,
+  "para_end": true,
+  "text": "Tức là việc thu và chi thuế không phải việc riêng của một cơ quan, mà đi qua cơ quan đại diện cho dân.",
+  "tts": "Tức là việc thu và chi thuế không phải việc riêng của một cơ quan, mà đi qua cơ quan đại diện cho dân.",
+  "words": 24
+ },
+ {
+  "id": 119,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Một điểm nữa là bội chi.",
+  "tts": "Một điểm nữa là bội chi.",
+  "words": 6
+ },
+ {
+  "id": 120,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Khi tổng chi lớn hơn tổng thu, phần thiếu phải đi vay.",
+  "tts": "Khi tổng chi lớn hơn tổng thu, phần thiếu phải đi vay.",
+  "words": 12
+ },
+ {
+  "id": 121,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Theo luật, khoản vay để bù đắp bội chi chỉ dùng cho đầu tư phát triển, không dùng cho chi thường xuyên.",
+  "tts": "Theo luật, khoản vay để bù đắp bội chi chỉ dùng cho đầu tư phát triển, không dùng cho chi thường xuyên.",
+  "words": 22
+ },
+ {
+  "id": 122,
+  "part": 7,
+  "part_title": "TIỀN THUẾ ĐI ĐÂU?",
+  "para": 4,
+  "para_end": true,
+  "text": "Đó là lý do vì sao khoản vay ấy liên quan đến nợ công, một chủ đề đã được nói đến trong series này.",
+  "tts": "Đó là lý do vì sao khoản vay ấy liên quan đến nợ công, một chủ đề đã được nói đến trong series này.",
+  "words": 24
+ },
+ {
+  "id": 123,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 0,
+  "para_end": false,
+  "text": "Không có hệ thống thuế nào hoàn hảo.",
+  "tts": "Không có hệ thống thuế nào hoàn hảo.",
+  "words": 8
+ },
+ {
+  "id": 124,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy nhìn các mặt của vấn đề.",
+  "tts": "Hãy nhìn các mặt của vấn đề.",
+  "words": 7
+ },
+ {
+  "id": 125,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 1,
+  "para_end": false,
+  "text": "Thuế thu nhập lũy tiến có ưu điểm là công bằng theo khả năng đóng góp: người nhiều thu nhập đóng tỷ lệ cao hơn.",
+  "tts": "Thuế thu nhập lũy tiến có ưu điểm là công bằng theo khả năng đóng góp: người nhiều thu nhập đóng tỷ lệ cao hơn.",
+  "words": 25
+ },
+ {
+  "id": 126,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhưng nếu thuế suất bậc cao quá nặng, một số người có thể giảm động lực làm thêm hoặc đầu tư,",
+  "tts": "Nhưng nếu thuế suất bậc cao quá nặng, một số người có thể giảm động lực làm thêm hoặc đầu tư,",
+  "words": 21
+ },
+ {
+  "id": 127,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 1,
+  "para_end": true,
+  "text": "và bài toán cạnh tranh thu hút nhân tài cũng được đặt ra.",
+  "tts": "và bài toán cạnh tranh thu hút nhân tài cũng được đặt ra.",
+  "words": 13
+ },
+ {
+  "id": 128,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 2,
+  "para_end": false,
+  "text": "Thuế giá trị gia tăng có ưu điểm là nguồn thu rộng và ổn định, vì ai cũng tiêu dùng.",
+  "tts": "Thuế giá trị gia tăng có ưu điểm là nguồn thu rộng và ổn định, vì ai cũng tiêu dùng.",
+  "words": 20
+ },
+ {
+  "id": 129,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng nhược điểm thường được nhắc tới là người thu nhập thấp dùng phần lớn thu nhập để chi tiêu,",
+  "tts": "Nhưng nhược điểm thường được nhắc tới là người thu nhập thấp dùng phần lớn thu nhập để chi tiêu,",
+  "words": 20
+ },
+ {
+  "id": 130,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 2,
+  "para_end": true,
+  "text": "nên thuế tiêu dùng chiếm tỷ lệ lớn hơn trong ngân sách gia đình họ so với người giàu.",
+  "tts": "nên thuế tiêu dùng chiếm tỷ lệ lớn hơn trong ngân sách gia đình họ so với người giàu.",
+  "words": 19
+ },
+ {
+  "id": 131,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 3,
+  "para_end": false,
+  "text": "Giảm thuế giúp người dân và doanh nghiệp có thêm tiền để chi tiêu, và có thể kích thích nhu cầu khi kinh tế khó khăn.",
+  "tts": "Giảm thuế giúp người dân và doanh nghiệp có thêm tiền để chi tiêu, và có thể kích thích nhu cầu khi kinh tế khó khăn.",
+  "words": 26
+ },
+ {
+  "id": 132,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhưng đổi lại, ngân sách thu ít đi, trong khi nhu cầu chi cho hạ tầng, y tế, giáo dục vẫn còn đó.",
+  "tts": "Nhưng đổi lại, ngân sách thu ít đi, trong khi nhu cầu chi cho hạ tầng, y tế, giáo dục vẫn còn đó.",
+  "words": 23
+ },
+ {
+  "id": 133,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 3,
+  "para_end": true,
+  "text": "Phần thiếu có thể phải vay.",
+  "tts": "Phần thiếu có thể phải vay.",
+  "words": 6
+ },
+ {
+  "id": 134,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 4,
+  "para_end": true,
+  "text": "Ngược lại, tăng thuế giúp có thêm nguồn lực, nhưng làm giảm thu nhập khả dụng của người dân và có thể làm chi phí kinh doanh tăng.",
+  "tts": "Ngược lại, tăng thuế giúp có thêm nguồn lực, nhưng làm giảm thu nhập khả dụng của người dân và có thể làm chi phí kinh doanh tăng.",
+  "words": 28
+ },
+ {
+  "id": 135,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 5,
+  "para_end": false,
+  "text": "Cuối cùng, câu hỏi không chỉ là thu bao nhiêu, mà còn là chi có hiệu quả hay không.",
+  "tts": "Cuối cùng, câu hỏi không chỉ là thu bao nhiêu, mà còn là chi có hiệu quả hay không.",
+  "words": 19
+ },
+ {
+  "id": 136,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 5,
+  "para_end": false,
+  "text": "Một đồng thuế được chi đúng chỗ tạo ra nhiều giá trị hơn một đồng thuế bị lãng phí.",
+  "tts": "Một đồng thuế được chi đúng chỗ tạo ra nhiều giá trị hơn một đồng thuế bị lãng phí.",
+  "words": 19
+ },
+ {
+  "id": 137,
+  "part": 8,
+  "part_title": "ƯU VÀ NHƯỢC: MỖI CÁCH ĐÁNH THUẾ ĐỀU CÓ CÁI GIÁ",
+  "para": 5,
+  "para_end": true,
+  "text": "Vì vậy, minh bạch ngân sách và giám sát chi tiêu luôn là chủ đề được quan tâm.",
+  "tts": "Vì vậy, minh bạch ngân sách và giám sát chi tiêu luôn là chủ đề được quan tâm.",
+  "words": 18
+ },
+ {
+  "id": 138,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tóm tắt lại hành trình của đồng thuế.",
+  "tts": "Hãy tóm tắt lại hành trình của đồng thuế.",
+  "words": 9
+ },
+ {
+  "id": 139,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": false,
+  "text": "Thuế là khoản đóng góp bắt buộc theo luật để Nhà nước chi cho nhu cầu chung.",
+  "tts": "Thuế là khoản đóng góp bắt buộc theo luật để Nhà nước chi cho nhu cầu chung.",
+  "words": 17
+ },
+ {
+  "id": 140,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": false,
+  "text": "Thuế thu nhập cá nhân và thuế thu nhập doanh nghiệp là thuế trực thu, đánh vào thu nhập và lợi nhuận.",
+  "tts": "Thuế thu nhập cá nhân và thuế thu nhập doanh nghiệp là thuế trực thu, đánh vào thu nhập và lợi nhuận.",
+  "words": 22
+ },
+ {
+  "id": 141,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": true,
+  "text": "Thuế giá trị gia tăng là thuế gián thu, người tiêu dùng là người trả cuối cùng.",
+  "tts": "Thuế giá trị gia tăng là thuế gián thu, người tiêu dùng là người trả cuối cùng.",
+  "words": 17
+ },
+ {
+  "id": 142,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 2,
+  "para_end": true,
+  "text": "Mọi khoản thu đi vào ngân sách nhà nước, được Quốc hội quyết định phân bổ cho đầu tư, chi thường xuyên, trả nợ và nhiều mục đích khác.",
+  "tts": "Mọi khoản thu đi vào ngân sách nhà nước, được Quốc hội quyết định phân bổ cho đầu tư, chi thường xuyên, trả nợ và nhiều mục đích khác.",
+  "words": 29
+ },
+ {
+  "id": 143,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": false,
+  "text": "Với mỗi người, hiểu thuế nghĩa là hiểu dòng nhỏ trên phiếu lương và con số nhỏ trên hóa đơn đang đi về đâu,",
+  "tts": "Với mỗi người, hiểu thuế nghĩa là hiểu dòng nhỏ trên phiếu lương và con số nhỏ trên hóa đơn đang đi về đâu,",
+  "words": 24
+ },
+ {
+  "id": 144,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": true,
+  "text": "và vì sao chính sách thuế thay đổi có thể chạm đến ví tiền của mình.",
+  "tts": "và vì sao chính sách thuế thay đổi có thể chạm đến ví tiền của mình.",
+  "words": 16
+ },
+ {
+  "id": 145,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng còn một yếu tố khác cũng âm thầm tác động đến giá cả mà chúng ta trả mỗi ngày.",
+  "tts": "Nhưng còn một yếu tố khác cũng âm thầm tác động đến giá cả mà chúng ta trả mỗi ngày.",
+  "words": 20
+ },
+ {
+  "id": 146,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Khi đồng đô la Mỹ lên giá so với đồng Việt Nam, vì sao giá xăng, giá nguyên liệu và nhiều món hàng trong nước có thể bị kéo theo?",
+  "tts": "Khi đồng đô la Mỹ lên giá so với đồng Việt Nam, vì sao giá xăng, giá nguyên liệu và nhiều món hàng trong nước có thể bị kéo theo?",
+  "words": 30
+ },
+ {
+  "id": 147,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": true,
+  "text": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo: Vì Sao Tỷ Giá USD/VND Ảnh Hưởng Đến Giá Hàng Hóa Trong Nước?",
+  "tts": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo: Vì Sao Tỷ Giá đô la Mỹ trên đồng Việt Nam Ảnh Hưởng Đến Giá Hàng Hóa Trong Nước?",
+  "words": 23
+ },
+ {
+  "id": 148,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 149,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 150,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 151,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

@@ -1,0 +1,245 @@
+# Caption TikTok (dán khi đăng từ hộp nháp; giờ gợi ý theo lịch)
+
+- `ep04-s01` 2026-12-10T23:45:00+07:00: Ai đã in ra tờ tiền 500.000 đồng trong ví bạn? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep04-s02` 2026-12-10T23:45:00+07:00: Chỉ một cơ quan được phát hành tiền mặt #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep04-s03` 2026-12-10T23:45:00+07:00: In thật nhiều tiền, mọi người có giàu lên không? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep04-s04` 2026-12-10T23:45:00+07:00: Vì sao một mảnh nhựa đáng 500.000 đồng? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep04-s05` 2026-12-10T23:45:00+07:00: Phần lớn tiền của bạn không phải tiền mặt #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep04-s06` 2026-12-10T23:45:00+07:00: Điều gì ngăn ngân hàng tạo tiền vô hạn? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep04-s07` 2026-12-10T23:45:00+07:00: Hiểu lầm phổ biến về dự trữ ngân hàng #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep04-s08` 2026-12-10T23:45:00+07:00: Khi việc tạo ra tiền đi quá xa #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep04-s09` 2026-12-10T23:45:00+07:00: Kết luận: ai thực sự tạo ra tiền? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep05-s01` 2026-12-11T00:00:00+07:00: Một phần trăm lãi suất có thể là bao nhiêu tiền? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep05-s02` 2026-12-11T00:00:00+07:00: Lãi suất thực chất là gì? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep05-s03` 2026-12-11T00:00:00+07:00: Lãi suất ở Việt Nam có hai tầng #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep05-s04` 2026-12-11T00:00:00+07:00: Lãi suất cho vay được tạo thành từ những gì? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep05-s05` 2026-12-11T00:00:00+07:00: Vì sao ngân hàng trung ương đổi lãi suất? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep05-s06` 2026-12-11T00:00:00+07:00: Lãi suất ảnh hưởng đến cuộc sống bạn ra sao? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep05-s07` 2026-12-11T00:00:00+07:00: Lãi cố định hay lãi thả nổi? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep05-s08` 2026-12-11T00:00:00+07:00: Không có mức lãi suất nào hoàn hảo #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep05-s09` 2026-12-11T00:00:00+07:00: Kết luận: lãi suất là cái giá của tiền #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep06-s01` 2026-12-11T00:00:00+07:00: Một tô phở và khoản tiết kiệm của bạn #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep06-s02` 2026-12-11T00:00:00+07:00: Lãi suất danh nghĩa: con số ghi trên giấy #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep06-s03` 2026-12-11T00:00:00+07:00: Lạm phát ăn mòn sức mua như thế nào? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep06-s04` 2026-12-11T00:00:00+07:00: Lãi suất thực: con số quan trọng hơn #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep06-s05` 2026-12-11T00:00:00+07:00: 10 năm sau: số dư tăng, sức mua thì sao? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep06-s06` 2026-12-11T00:00:00+07:00: Khi lãi suất thực âm #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep06-s07` 2026-12-11T00:00:00+07:00: Vậy có nên gửi tiết kiệm không? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep06-s08` 2026-12-11T00:00:00+07:00: Những nguyên tắc tự bảo vệ sức mua #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep06-s09` 2026-12-11T00:00:00+07:00: Kết luận: đừng chỉ nhìn số dư #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep07-s01` 2026-12-11T00:00:00+07:00: Người không ai bầu nhưng quyết định lãi suất của bạn #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep07-s02` 2026-12-11T00:00:00+07:00: Vì sao không để chính phủ tự quyết định lãi suất? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep07-s03` 2026-12-11T00:00:00+07:00: Ngân hàng trung ương độc lập nghĩa là gì? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep07-s04` 2026-12-11T00:00:00+07:00: Ai giám sát người giám sát? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep07-s05` 2026-12-11T00:00:00+07:00: Năm 2008: ngân hàng trung ương ra tay #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep07-s06` 2026-12-11T00:15:00+07:00: Cái giá của việc cứu trợ #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep07-s07` 2026-12-11T00:15:00+07:00: Không chỉ lãi suất: giữ hệ thống không vỡ #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep07-s08` 2026-12-11T00:15:00+07:00: Ngân hàng Nhà nước Việt Nam đứng ở đâu? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep07-s09` 2026-12-11T00:15:00+07:00: Kết luận: quyền lực đi cùng trách nhiệm #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep08-s01` 2026-12-11T00:15:00+07:00: Ngân hàng cho bạn dùng tiền trước, họ lấy gì? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep08-s02` 2026-12-11T00:15:00+07:00: Một cú quẹt thẻ đi qua những ai? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep08-s03` 2026-12-11T00:15:00+07:00: Phí giao dịch: khoản tiền bạn không thấy #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep08-s04` 2026-12-11T00:15:00+07:00: Thời gian miễn lãi hoạt động ra sao? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep08-s05` 2026-12-11T00:15:00+07:00: Ngân hàng kiếm tiền từ thẻ ở đâu? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep08-s06` 2026-12-11T00:15:00+07:00: Bẫy thanh toán tối thiểu #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep08-s07` 2026-12-11T00:15:00+07:00: Thẻ ghi nợ khác thẻ tín dụng ở đâu? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep08-s08` 2026-12-11T00:15:00+07:00: Dùng thẻ an toàn: các nguyên tắc cơ bản #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep08-s09` 2026-12-11T00:15:00+07:00: Kết luận: thẻ tín dụng là công cụ hay cái bẫy? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep09-s01` 2026-12-11T00:15:00+07:00: Tiền đi vòng quanh thế giới mất bao lâu? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep09-s02` 2026-12-11T00:15:00+07:00: SWIFT là mạng nhắn tin, không phải két sắt #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep09-s03` 2026-12-11T00:15:00+07:00: Tiền thật sự di chuyển như thế nào? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep09-s04` 2026-12-11T00:15:00+07:00: Một khoản tiền đi qua những ai? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep09-s05` 2026-12-11T00:15:00+07:00: Vì sao chuyển tiền quốc tế chậm và tốn phí? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep09-s06` 2026-12-11T00:15:00+07:00: Mã BIC và IBAN: địa chỉ của tiền #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep09-s07` 2026-12-11T00:15:00+07:00: Khi một ngân hàng bị cắt khỏi SWIFT #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep09-s08` 2026-12-11T00:15:00+07:00: Những hướng đi thay thế SWIFT #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep09-s09` 2026-12-11T00:15:00+07:00: Kết luận: SWIFT là bưu điện, không phải két sắt #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep10-s01` 2026-12-11T00:30:00+07:00: Một sáng thứ Hai, ngân hàng biến mất #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep10-s02` 2026-12-11T00:30:00+07:00: Ngân hàng thực sự làm những việc gì? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep10-s03` 2026-12-11T00:30:00+07:00: Không ngân hàng: tiền mặt, hàng đổi hàng và vàng #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep10-s04` 2026-12-11T00:30:00+07:00: Người cho vay và hụi họ thay thế được gì? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep10-s05` 2026-12-11T00:30:00+07:00: Ngân hàng ra đời từ chỗ nào? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep10-s06` 2026-12-11T00:30:00+07:00: Khi ngân hàng trục trặc: bài học từ Lebanon #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep10-s07` 2026-12-11T00:30:00+07:00: Fintech, P2P, tiền điện tử thay thế được bao nhiêu? #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep10-s08` 2026-12-11T00:30:00+07:00: Những thứ mọi hệ thống tài chính đều cần #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep10-s09` 2026-12-11T00:30:00+07:00: Kết luận: ngân hàng là hệ thống của lòng tin #SauĐồngTiền #NganHang #TienTe #TaiChinh
+- `ep11-s01` 2026-12-11T00:30:00+07:00: Căn hộ ba tỷ và chiếc túi tiết kiệm #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep11-s02` 2026-12-11T00:30:00+07:00: Một căn nhà được tạo thành từ những gì? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep11-s03` 2026-12-11T00:30:00+07:00: Vì sao nhu cầu nhà ở thành phố luôn cao? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep11-s04` 2026-12-11T00:30:00+07:00: Vì sao nguồn cung nhà khó tăng nhanh? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep11-s05` 2026-12-11T00:30:00+07:00: Tín dụng: tiền vay đi đâu về đâu? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep11-s06` 2026-12-11T00:30:00+07:00: Giá nhà và thu nhập: khoảng cách lớn đến đâu? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep11-s07` 2026-12-11T00:30:00+07:00: Kỳ vọng, đầu cơ và nhà ở xã hội #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep11-s08` 2026-12-11T00:30:00+07:00: Giá nhà cao: ai được, ai mất? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep11-s09` 2026-12-11T00:30:00+07:00: Kết luận: giá nhà đắt vì nhiều lực cùng kéo #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep12-s01` 2026-12-11T00:30:00+07:00: Một tháng của gia đình anh Nam #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep12-s02` 2026-12-11T00:30:00+07:00: GDP: chiếc bánh của cả nền kinh tế #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep12-s03` 2026-12-11T00:30:00+07:00: Động lực thứ nhất: tiêu dùng #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep12-s04` 2026-12-11T00:30:00+07:00: Động lực thứ hai: đầu tư #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep12-s05` 2026-12-11T00:30:00+07:00: Động lực thứ ba: xuất khẩu #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep12-s06` 2026-12-11T00:45:00+07:00: Nông nghiệp, công nghiệp, dịch vụ #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep12-s07` 2026-12-11T00:45:00+07:00: FDI và hai mặt của một đồng xu #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep12-s08` 2026-12-11T00:45:00+07:00: Những điều này ảnh hưởng đến ví bạn ra sao? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep12-s09` 2026-12-11T10:45:00+07:00: Kết luận: nhiều động cơ cùng chạy #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep13-s01` 2027-01-01T16:00:00+07:00: Chị Mai và nhà máy mới cuối con đường #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep13-s02` 2027-01-01T19:00:00+07:00: FDI là gì và quy mô của nó #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep13-s03` 2027-01-01T21:30:00+07:00: Lý do một: chuỗi cung ứng dịch chuyển #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep13-s04` 2027-01-02T12:00:00+07:00: Lý do hai: lao động #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep13-s05` 2027-01-02T16:00:00+07:00: Lý do ba: vị trí địa lý và hạ tầng #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep13-s06` 2027-01-02T19:00:00+07:00: Lý do bốn: các hiệp định thương mại #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep13-s07` 2027-01-02T21:30:00+07:00: Mặt trái: phụ thuộc, liên kết còn mỏng #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep13-s08` 2027-01-03T12:00:00+07:00: Mặt trái: kỹ năng, hạ tầng và môi trường #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep13-s09` 2027-01-03T16:00:00+07:00: Kết luận: hút đầu tư là chưa đủ #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep14-s01` 2027-01-03T19:00:00+07:00: Cùng một khoản học phí, hai con số khác nhau #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep14-s02` 2027-01-03T21:30:00+07:00: Quản lý đồng tiền nghĩa là gì? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep14-s03` 2027-01-04T12:00:00+07:00: Tỷ giá là gì và vì sao quan trọng? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep14-s04` 2027-01-04T16:00:00+07:00: Tỷ giá trung tâm và biên độ #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep14-s05` 2027-01-04T19:00:00+07:00: Khi đồng tiền chịu áp lực #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep14-s06` 2027-01-04T21:30:00+07:00: Dự trữ ngoại hối là gì? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep14-s07` 2027-01-05T12:00:00+07:00: Dự trữ có phải vô hạn? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep14-s08` 2027-01-05T16:00:00+07:00: Ưu điểm và cái giá của cách điều hành này #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep14-s09` 2027-01-05T19:00:00+07:00: Tổng kết: giữ ổn định cũng có đánh đổi #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep15-s01` 2027-01-05T21:30:00+07:00: Khi một gia đình vay tiền #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep15-s02` 2027-01-06T12:00:00+07:00: Nợ công là gì theo luật? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep15-s03` 2027-01-06T16:00:00+07:00: Nhà nước vay để làm gì? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep15-s04` 2027-01-06T19:00:00+07:00: Vay trong nước và vay nước ngoài #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep15-s05` 2027-01-06T21:30:00+07:00: Ai sẽ phải trả khoản nợ đó? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep15-s06` 2027-01-07T12:00:00+07:00: Trần nợ công là gì? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep15-s07` 2027-01-07T16:00:00+07:00: Các con số năm 2024 #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep15-s08` 2027-01-07T19:00:00+07:00: Vay nợ: lợi ích và rủi ro #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep15-s09` 2027-01-07T21:30:00+07:00: Kết luận: nợ công là nghĩa vụ chung #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep16-s01` 2027-01-08T12:00:00+07:00: Lương tăng, nhưng tiền dư lại giảm #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep16-s02` 2027-01-08T16:00:00+07:00: Lương danh nghĩa và lương thực tế #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep16-s03` 2027-01-08T19:00:00+07:00: Bức tranh chung và bức tranh của bạn #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep16-s04` 2027-01-08T21:30:00+07:00: Lạm phát của bạn khác lạm phát trên báo #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep16-s05` 2027-01-09T12:00:00+07:00: Tính lại cho gia đình chị Mai #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep16-s06` 2027-01-09T16:00:00+07:00: Giá nhà, y tế và giáo dục #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep16-s07` 2027-01-09T19:00:00+07:00: Cảm giác nghèo hơn và chuyện so sánh #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep16-s08` 2027-01-09T21:30:00+07:00: Hai mặt của bức tranh #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep16-s09` 2027-01-10T12:00:00+07:00: Tổng kết: nhìn con số của chính mình #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep17-s01` 2027-01-10T16:00:00+07:00: Một tờ phiếu lương và một hóa đơn #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep17-s02` 2027-01-10T19:00:00+07:00: Thuế là gì và vì sao phải có thuế? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep17-s03` 2027-01-10T21:30:00+07:00: Thuế trực thu và thuế gián thu #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep17-s04` 2027-01-11T12:00:00+07:00: Thuế thu nhập cá nhân: càng kiếm nhiều, tỷ lệ càng cao #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep17-s05` 2027-01-11T16:00:00+07:00: Thuế VAT: ai thực sự trả? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep17-s06` 2027-01-11T19:00:00+07:00: Thuế doanh nghiệp: đánh vào lợi nhuận #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep17-s07` 2027-01-11T21:30:00+07:00: Tiền thuế đi đâu? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep17-s08` 2027-01-12T12:00:00+07:00: Ưu và nhược: mỗi cách đánh thuế đều có cái giá #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep17-s09` 2027-01-12T16:00:00+07:00: Kết luận: thuế là cái giá của dịch vụ công #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep18-s01` 2027-01-12T19:00:00+07:00: Một con số nhỏ, một lô hàng đắt lên #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep18-s02` 2027-01-12T21:30:00+07:00: Nhắc lại nhanh: tỷ giá là gì? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep18-s03` 2027-01-13T12:00:00+07:00: Kênh một: hàng nhập khẩu và nguyên liệu #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep18-s04` 2027-01-13T16:00:00+07:00: Kênh hai: từ chi phí sản xuất đến giá bán #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep18-s05` 2027-01-13T19:00:00+07:00: Kênh ba: nợ bằng ngoại tệ #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep18-s06` 2027-01-13T21:30:00+07:00: Từ giá thành đến lạm phát #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep18-s07` 2027-01-14T12:00:00+07:00: Khi đồng tiền yếu lại là cơ hội: xuất khẩu #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep18-s08` 2027-01-14T16:00:00+07:00: Ai được, ai mất? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep18-s09` 2027-01-14T19:00:00+07:00: Kết luận: tỷ giá chạm vào giá cả #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep19-s01` 2027-01-14T21:30:00+07:00: Một khoản chuyển tiền, ba cửa ải #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep19-s02` 2027-01-15T12:00:00+07:00: Trung tâm tài chính quốc tế là gì? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep19-s03` 2027-01-15T16:00:00+07:00: Vì sao trung tâm tài chính quan trọng? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep19-s04` 2027-01-15T19:00:00+07:00: Những điều kiện nền tảng #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep19-s05` 2027-01-15T21:30:00+07:00: Câu chuyện đồng tiền và dòng vốn #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep19-s06` 2027-01-16T12:00:00+07:00: Việt Nam đã công bố kế hoạch gì? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep19-s07` 2027-01-16T16:00:00+07:00: Hai thành phố, hai định hướng #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep19-s08` 2027-01-16T19:00:00+07:00: Những lợi thế và những thách thức #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep19-s09` 2027-01-16T21:30:00+07:00: Trung tâm tài chính ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep20-s01` 2027-01-17T12:00:00+07:00: Hai con đường của chị Mai #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep20-s02` 2027-01-17T16:00:00+07:00: Nhìn lại những gì chúng ta đã đi qua #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep20-s03` 2027-01-17T19:00:00+07:00: Kịch bản không phải là dự báo #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep20-s04` 2027-01-17T21:30:00+07:00: Con số sáu phần trăm và đích đến năm 2045 #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep20-s05` 2027-01-18T12:00:00+07:00: Kịch bản công nghiệp #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep20-s06` 2027-01-18T16:00:00+07:00: Kịch bản công nghệ #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep20-s07` 2027-01-18T19:00:00+07:00: Kịch bản dân số già hóa #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep20-s08` 2027-01-18T21:30:00+07:00: Kịch bản tiêu dùng và năng suất #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep20-s09` 2027-01-19T12:00:00+07:00: Đánh đổi và những điều rút ra #SauĐồngTiền #KinhTeVietNam #KinhTe #TaiChinh
+- `ep21-s01` 2027-01-19T16:00:00+07:00: Câu hỏi của anh Minh #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep21-s02` 2027-01-19T19:00:00+07:00: In tiền thực ra là gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep21-s03` 2027-01-19T21:30:00+07:00: Fed tạo ra tiền như thế nào? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep21-s04` 2027-01-20T12:00:00+07:00: Vì sao đồng đô la đặc biệt? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep21-s05` 2027-01-20T16:00:00+07:00: Năm 2020: Mỹ tạo ra rất nhiều tiền #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep21-s06` 2027-01-20T19:00:00+07:00: Lạm phát quay trở lại #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep21-s07` 2027-01-20T21:30:00+07:00: Khi việc in tiền vượt khỏi tầm kiểm soát #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep21-s08` 2027-01-21T12:00:00+07:00: Giới hạn thật sự của việc tạo tiền #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep21-s09` 2027-01-21T16:00:00+07:00: Điều này liên quan gì đến chúng ta? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep22-s01` 2027-01-21T19:00:00+07:00: Một cuộc họp ở Washington, một hóa đơn ở Bình Dương #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep22-s02` 2027-01-21T21:30:00+07:00: FED là gì và ai ra quyết định? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep22-s03` 2027-01-22T12:00:00+07:00: Lãi suất của FED hoạt động ra sao? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep22-s04` 2027-01-22T16:00:00+07:00: Vì sao quyết định của FED vượt ra ngoài nước Mỹ? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep22-s05` 2027-01-22T19:00:00+07:00: Dòng vốn đổi chiều #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep22-s06` 2027-01-22T21:30:00+07:00: Chu kỳ tăng lãi suất gần đây #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep22-s07` 2027-01-23T12:00:00+07:00: Việt Nam năm 2022: áp lực tỷ giá #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep22-s08` 2027-01-23T16:00:00+07:00: Hai mặt của đồng đô la mạnh #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep22-s09` 2027-01-23T19:00:00+07:00: Những điều rút ra cho người Việt #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s01` 2027-01-23T21:30:00+07:00: Khoản vay 1000 đô la của bác Hùng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s02` 2027-01-24T12:00:00+07:00: Nợ của Mỹ lớn đến mức nào? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s03` 2027-01-24T16:00:00+07:00: Trái phiếu chính phủ hoạt động ra sao? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s04` 2027-01-24T19:00:00+07:00: Ai cho Mỹ vay nhiều nhất? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s05` 2027-01-24T21:30:00+07:00: Nhật Bản, Anh và Trung Quốc #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s06` 2027-01-25T12:00:00+07:00: Fed: người cho vay đặc biệt #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s07` 2027-01-25T16:00:00+07:00: Cái giá của khoản nợ: tiền lãi #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s08` 2027-01-25T19:00:00+07:00: Mỹ có nguy cơ không trả được nợ? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s09` 2027-01-25T21:30:00+07:00: Nợ của Mỹ ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s01` 2027-01-26T12:00:00+07:00: Căn hộ của anh Lý #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s02` 2027-01-26T16:00:00+07:00: Vì sao bất động sản là vấn đề lớn #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s03` 2027-01-26T19:00:00+07:00: Khi nhà đất kéo theo cả nền kinh tế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s04` 2027-01-26T21:30:00+07:00: Người dân chi tiêu chưa đủ nhiều #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s05` 2027-01-27T12:00:00+07:00: Khi giá cả không tăng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s06` 2027-01-27T16:00:00+07:00: Dân số: ít trẻ em, nhiều người già #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s07` 2027-01-27T19:00:00+07:00: Nợ của chính quyền địa phương #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s08` 2027-01-27T21:30:00+07:00: Chuyển đổi mô hình tăng trưởng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s09` 2027-01-28T12:00:00+07:00: Những điều rút ra #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s01` 2027-01-28T16:00:00+07:00: Căn hộ của anh Kenji #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s02` 2027-01-28T19:00:00+07:00: Nhật Bản ở đỉnh cao #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s03` 2027-01-28T21:30:00+07:00: Bong bóng tài sản hình thành #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s04` 2027-01-29T12:00:00+07:00: Bong bóng vỡ #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s05` 2027-01-29T16:00:00+07:00: Nợ xấu và ngân hàng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s06` 2027-01-29T19:00:00+07:00: Giảm phát: giá không tăng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s07` 2027-01-29T21:30:00+07:00: Dân số già hóa #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s08` 2027-01-30T12:00:00+07:00: Những lần thử chính sách #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s09` 2027-01-30T16:00:00+07:00: Bài học từ Nhật Bản #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s01` 2027-01-30T19:00:00+07:00: Một hợp đồng bằng đô la #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s02` 2027-01-30T21:30:00+07:00: Đồng tiền quyền lực là gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s03` 2027-01-31T12:00:00+07:00: Thế giới trước khi có đô la #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s04` 2027-01-31T16:00:00+07:00: Hệ thống Bretton Woods #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s05` 2027-01-31T19:00:00+07:00: Năm 1971: đô la rời vàng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s06` 2027-01-31T21:30:00+07:00: Thương mại và hiệu ứng mạng lưới #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s07` 2027-02-01T12:00:00+07:00: Thị trường tài chính và niềm tin #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s08` 2027-02-01T16:00:00+07:00: Đặc quyền và cái giá phải trả #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s09` 2027-02-01T19:00:00+07:00: Đô la có bị thay thế không? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s01` 2027-02-01T21:30:00+07:00: Hai lần đổi tiền của chị Lan #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s02` 2027-02-02T12:00:00+07:00: BRICS là gì và ai ở trong đó #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s03` 2027-02-02T16:00:00+07:00: BRICS lớn đến đâu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s04` 2027-02-02T19:00:00+07:00: Vì sao đồng đô la đang đứng đầu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s05` 2027-02-02T21:30:00+07:00: Vì sao một số nước muốn bớt phụ thuộc #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s06` 2027-02-03T12:00:00+07:00: BRICS đang xây những công cụ nào #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s07` 2027-02-03T16:00:00+07:00: Những rào cản và phản ứng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s08` 2027-02-03T19:00:00+07:00: Việt Nam và người dân ở đâu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s09` 2027-02-03T21:30:00+07:00: Những điều rút ra #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s01` 2027-02-04T12:00:00+07:00: Chiếc xe tải của anh Hùng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s02` 2027-02-04T16:00:00+07:00: Dầu mỏ là máu của nền kinh tế? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s03` 2027-02-04T19:00:00+07:00: Giá dầu vì sao dao động dữ dội? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s04` 2027-02-04T21:30:00+07:00: OPEC và OPEC+: ai chỉnh vòi dầu? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s05` 2027-02-05T12:00:00+07:00: Địa chính trị: khi dầu thành vũ khí #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s06` 2027-02-05T16:00:00+07:00: Vận tải: cả chuỗi cung ứng đi vòng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s07` 2027-02-05T19:00:00+07:00: Từ giá dầu đến lạm phát #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s08` 2027-02-05T21:30:00+07:00: Có cách nào giảm cú sốc dầu? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s09` 2027-02-06T12:00:00+07:00: Giá dầu ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s01` 2027-02-06T16:00:00+07:00: Một xưởng van ở nam nước Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s02` 2027-02-06T19:00:00+07:00: Những con số về nền công nghiệp Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s03` 2027-02-06T21:30:00+07:00: Vì sao chế tạo lại kiếm được nhiều tiền? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s04` 2027-02-07T12:00:00+07:00: Mittelstand: trái tim của nền kinh tế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s05` 2027-02-07T16:00:00+07:00: Những nhà vô địch thầm lặng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s06` 2027-02-07T19:00:00+07:00: Người thợ, trường nghề và nghiên cứu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s07` 2027-02-07T21:30:00+07:00: Năng suất: làm ít giờ hơn, làm giỏi hơn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s08` 2027-02-08T12:00:00+07:00: Những sức ép đang đè lên mô hình Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s09` 2027-02-08T16:00:00+07:00: Đức cho chúng ta biết điều gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s01` 2027-02-08T19:00:00+07:00: Một buổi sáng của anh Nam #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s02` 2027-02-08T21:30:00+07:00: Chính phủ: quyền lực trong biên giới #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s03` 2027-02-09T12:00:00+07:00: Ngân hàng trung ương: người giữ nhịp #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s04` 2027-02-09T16:00:00+07:00: Tổ chức quốc tế: luật chơi và cái ghế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s05` 2027-02-09T19:00:00+07:00: Tập đoàn: người đặt vốn và chuỗi cung ứng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s06` 2027-02-09T21:30:00+07:00: Dòng vốn và thị trường #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s07` 2027-02-10T12:00:00+07:00: Nhìn lại những mảnh ghép của series #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s08` 2027-02-10T16:00:00+07:00: Vậy ai thực sự kiểm soát? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s09` 2027-02-10T19:00:00+07:00: Điều này chạm đến ví của bạn #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh

@@ -1,0 +1,5 @@
+{
+  "youtube":  { "client_id": "XXXX.apps.googleusercontent.com", "client_secret": "XXXX", "refresh_token": "(tự điền sau khi chạy: publish.py auth youtube)" },
+  "facebook": { "page_id": "ID_TRANG", "page_token": "PAGE_ACCESS_TOKEN_DAI_HAN" },
+  "tiktok":   { "access_token": "ACCESS_TOKEN_VOI_SCOPE_video.upload" }
+}

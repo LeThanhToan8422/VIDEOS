@@ -1,0 +1,26 @@
+# Nguồn đã kiểm — Video 38 (thư mục ep28) "Vì sao giá dầu có thể làm cả thế giới khủng hoảng?"
+(Ví dụ anh Hùng, nhiên liệu 30% chi phí, dầu +20% -> chi phí +6% (0,3 x 20 = 6): GIẢ ĐỊNH, đã nói rõ trong lời.)
+- Cầu dầu thế giới ~104 triệu thùng/ngày năm 2025: IEA Oil Market Report 07-08/2025 (dự báo tổng cầu 2025 ≈ 104,4 mb/d); IEA 01/2026 chỉnh tăng trưởng cầu 2025 = 850 kb/d (tổng cầu không đọc lại). Nguồn 2 yếu: chỉ qua tóm tắt tìm kiếm; EIA STEO có số tương tự nhưng chưa đối chiếu. Dùng "khoảng 104 triệu".
+- 1 thùng ≈ 159 lít: kiến thức đo lường chuẩn, chưa trích nguồn riêng.
+- Nhiên liệu ≈ 25% chi phí hàng không năm 2025: IATA (6/2025: 25,8% dự báo, bill 236 tỷ USD; outlook 2026: thực tế 2025 = 25,4%, 252 tỷ USD); IATA Knowledge Hub "25-30%". Lời nói "khoảng 25%". Chú ý: IATA 2026 dự báo 31,4% do cú sốc nhiên liệu — không đưa vào.
+- Brent đỉnh ~147 USD 7/2008, rơi dưới 40 USD trước cuối năm: ICE "Anatomy of Price Cycle", Bank of England Quarterly Bulletin 2009, Wikipedia (147,02 / 147,27 / 147,50 tùy nguồn -> nói "khoảng 147"; đáy 12/2008 ~32 USD -> chỉ nói "dưới 40").
+- WTI tháng 5 đóng cửa âm ngày 20/04/2020: CRS IN11354 (-37,62 USD), Fortune/Bloomberg (-37,63) -> nói "âm hơn 37 USD"; EIA giải thích do kho Cushing gần đầy và hợp đồng sắp đáo hạn; hợp đồng tháng 6 ~20 USD (nói rõ chỉ là hợp đồng sắp đáo hạn).
+- Brent trung bình 2022 ≈ 100 USD, cao nhất từ 2013: EIA (~100), Shell Annual Report 2022 ($101, "highest since 2013"), Statista 100,93. Nói "khoảng 100".
+- OPEC+ chiếm ~40-46% sản lượng dầu thô: EIA Today in Energy (OPEC+ ~46% năm 2025; ~42% nếu không tính UAE; OPEC riêng 35%); WEF (OPEC ~40%, số cũ). Số LỆCH -> nói "theo các ước tính khác nhau, 40 đến 46%". Có kết quả tìm kiếm nhắc việc UAE rời OPEC+ (2026) — CHƯA kiểm, không đưa vào; cần kiểm lại trước khi đăng vì ảnh hưởng thành phần nhóm.
+- OPEC ~79% trữ lượng dầu đã xác minh (1.567 nghìn tỷ thùng, 2024): S&P Global 07/2025 trích OPEC Annual Statistical Bulletin; nguồn 2 chưa đọc trực tiếp. Là trữ lượng của OPEC chứ không phải OPEC+ (đã nói "thành viên OPEC").
+- Cắt giảm OPEC+ 9,7 triệu thùng/ngày (tháng 5-6/2020), kỷ lục: thông cáo OPEC 12/04/2020, NPR, Al Jazeera, S&P Global (gấp hơn hai lần mức cắt 4,2 triệu 2008). Goldman "too little too late" -> "nhiều nhà phân tích đánh giá chưa đủ".
+- OPEC thành lập 1960; "OPEC+" từ 2016 (Declaration of Cooperation, 12/2016): kiến thức phổ thông, CHƯA trích nguồn riêng -> yếu.
+- Cấm vận 1973: giá ~3 -> ~12 USD/thùng. Cục Dự trữ Liên bang Mỹ (2,90 -> 11,65 USD, 01/1974), History.com ($3 -> $12), Wikipedia (gần 300%); Office of the Historian: "gấp đôi rồi gấp bốn". Nói "khoảng 3 lên gần 12". Chi tiết "ủng hộ Ít-xra-en", xếp hàng ở trạm xăng: kiến thức phổ thông + History.com; "góp phần suy thoái, lạm phát": Federal Reserve History.
+- Hormuz ~20 triệu thùng/ngày năm 2024 ≈ 1/5 tiêu thụ chất lỏng dầu mỏ toàn cầu; 84% dầu thô và condensate đi châu Á; đường ống Ả Rập Xê Út/UAE tránh eo biển ~2,6 triệu thùng/ngày: EIA Today in Energy (id 65504, 61002, 6/2025). Nguồn 2: Statista dẫn EIA (20,9 triệu 2023); chỉ có EIA là gốc -> số "khoảng". Mô tả "giữa Iran và bán đảo Ả Rập": địa lý phổ thông.
+- Biển Đỏ: tàu qua Xuy-ê giảm ~42% (hai tháng tính đến 01/2024), UNCTAD qua UN News/Anadolu; kênh xử lý ~12-15% thương mại toàn cầu (2023): UNCTAD/nguồn báo chí; BIMCO 01/2026 vẫn thấp hơn ~60% so với 2023 (không đưa vào). Số 12-15% lệch giữa các nguồn -> nói "khoảng 12 đến 15%". Lời "cuối năm 2023 tấn công Hu-thi" khớp UN News. Chưa đọc nguyên văn UNCTAD.
+- Quy tắc IMF: năng lượng +10% kéo dài ~1 năm -> lạm phát toàn cầu +0,4 điểm %, sản lượng -0,1 đến 0,2%: Reuters/Bloomberg 03/2026 (lời phát ngôn IMF; người nói khác nhau giữa các báo - nói chung "IMF"); IMF Working Paper WP/17/196 (72 nền kinh tế, 1970-2015: +10% dầu -> +0,4 điểm % lạm phát nội địa, hiệu ứng yếu dần nhờ chính sách tiền tệ tốt hơn). Phần sản lượng 0,1-0,2% là quy tắc ước lượng thô.
+- Nghị định 80/2023/NĐ-CP (17/11/2023): rút kỳ điều hành giá xăng dầu từ 10 ngày xuống 7 ngày, điều hành thứ Năm: Bộ Công Thương (moit.gov.vn), Nhân Dân, Vietnamnet, baodautu. Có một nguồn không chính thức nói Nghị quyết 36/NQ-CP (06/03/2026) cho điều chỉnh ngay khi giá cơ sở tăng >=7% -> CHƯA kiểm, không đưa vào; lời chỉ nói định kỳ 7 ngày (nên kiểm lại nếu đăng muộn vì quy định có thể đã đổi).
+- Dầu đá phiến Mỹ, bơm vượt hạn mức, đa dạng hóa/dự trữ chiến lược, "sau cú sốc 1970 các nước chế tạo động cơ tiết kiệm hơn và tìm mỏ mới": kiến thức phổ thông/định tính (Federal Reserve History có nhắc hậu quả), KHÔNG số liệu, chưa trích nguồn riêng.
+## Điểm yếu cần kiểm lại trước khi đăng
+1. OPEC+ 40-46% (số lệch; UAE có thể đã rời OPEC+ năm 2026 — chưa kiểm).
+2. Cầu dầu 104 triệu thùng/ngày: số dự báo IEA, chỉ một nguồn đọc qua tóm tắt.
+3. 79% trữ lượng OPEC: một nguồn thứ cấp (S&P dẫn OPEC).
+4. UNCTAD 42% Xuy-ê và 12-15% thương mại: chưa đọc nguyên văn.
+5. OPEC lập 1960, OPEC+ từ 2016, cấm vận 1973 (chi tiết ủng hộ Ít-xra-en), dầu đá phiến: kiến thức phổ thông.
+6. Quy tắc IMF 0,4 điểm % (nguồn: phát ngôn báo chí 03/2026 + paper 2017, hai nguồn khác loại).
+## Bỏ / né: giá dầu hiện tại và mọi diễn biến Trung Đông/Hormuz 2026 (kết quả tìm kiếm có nhắc nhưng chưa kiểm, nhạy cảm theo thời gian), dự báo giá, mức tác động lên lạm phát Việt Nam (không có nguồn), tỷ trọng nhiên liệu của xe tải (giả định).

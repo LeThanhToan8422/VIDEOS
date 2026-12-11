@@ -38,4 +38,10 @@ export const CAST = {
     outfit: { type: 'suspenders', coat: '#3f9d86', accent: '#7a3b2a' },
     body: { width: 1.04, belly: 6 }, leg: '#33405a',
   },
+  // --- Tập 04 (tiền đến từ đâu): đại diện ngân hàng trung ương, lớn tuổi, vest than, kính tròn ---
+  governor: {
+    name: 'Ngân hàng trung ương', hat: { type: 'none' }, hair: '#d8d8d8', glasses: 'round', mustache: null,
+    outfit: { type: 'vest', coat: '#3a3f4c', accent: '#d8b45e' },
+    body: { width: 1.08, belly: 6 }, leg: '#1a1d26',
+  },
 };

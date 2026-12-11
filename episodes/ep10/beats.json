@@ -1,0 +1,1982 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy thử một thí nghiệm trong đầu.",
+  "tts": "Hãy thử một thí nghiệm trong đầu.",
+  "words": 7
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 1,
+  "para_end": false,
+  "text": "Sáng thứ Hai, bạn thức dậy, và mọi ngân hàng trên đất nước đã biến mất.",
+  "tts": "Sáng thứ Hai, bạn thức dậy, và mọi ngân hàng trên đất nước đã biến mất.",
+  "words": 16
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 1,
+  "para_end": false,
+  "text": "Không còn chi nhánh.",
+  "tts": "Không còn chi nhánh.",
+  "words": 4
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 1,
+  "para_end": true,
+  "text": "Không còn thẻ. Không còn ứng dụng chuyển khoản.",
+  "tts": "Không còn thẻ. Không còn ứng dụng chuyển khoản.",
+  "words": 9
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 2,
+  "para_end": false,
+  "text": "Bạn cần trả tiền thuê nhà.",
+  "tts": "Bạn cần trả tiền thuê nhà.",
+  "words": 6
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 2,
+  "para_end": false,
+  "text": "Chủ nhà không nhận chuyển khoản nữa, vì không có gì để chuyển.",
+  "tts": "Chủ nhà không nhận chuyển khoản nữa, vì không có gì để chuyển.",
+  "words": 13
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ chỉ nhận tiền mặt, hoặc một thứ gì đó họ tin là có giá trị.",
+  "tts": "Họ chỉ nhận tiền mặt, hoặc một thứ gì đó họ tin là có giá trị.",
+  "words": 16
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 3,
+  "para_end": false,
+  "text": "Công ty bạn làm việc cũng gặp rắc rối.",
+  "tts": "Công ty bạn làm việc cũng gặp rắc rối.",
+  "words": 9
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 3,
+  "para_end": false,
+  "text": "Họ không thể trả lương cho hàng trăm người qua tài khoản.",
+  "tts": "Họ không thể trả lương cho hàng trăm người qua tài khoản.",
+  "words": 12
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 3,
+  "para_end": true,
+  "text": "Họ phải đếm từng tờ tiền, và tự lo cất giữ ở đâu đó.",
+  "tts": "Họ phải đếm từng tờ tiền, và tự lo cất giữ ở đâu đó.",
+  "words": 14
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 4,
+  "para_end": false,
+  "text": "Còn nếu bạn muốn mua nhà thì sao?",
+  "tts": "Còn nếu bạn muốn mua nhà thì sao?",
+  "words": 8
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 4,
+  "para_end": false,
+  "text": "Không còn khoản vay nào hai mươi năm.",
+  "tts": "Không còn khoản vay nào hai mươi năm.",
+  "words": 8
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 4,
+  "para_end": true,
+  "text": "Muốn có nhà, bạn phải tự tích góp đủ tiền, có khi mất cả đời.",
+  "tts": "Muốn có nhà, bạn phải tự tích góp đủ tiền, có khi mất cả đời.",
+  "words": 15
+ },
+ {
+  "id": 14,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 5,
+  "para_end": false,
+  "text": "Thí nghiệm này tưởng như xa vời.",
+  "tts": "Thí nghiệm này tưởng như xa vời.",
+  "words": 7
+ },
+ {
+  "id": 15,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng nó giúp ta nhìn thấy một điều: ngân hàng làm rất nhiều việc mà ta quen đến mức không còn để ý.",
+  "tts": "Nhưng nó giúp ta nhìn thấy một điều: ngân hàng làm rất nhiều việc mà ta quen đến mức không còn để ý.",
+  "words": 23
+ },
+ {
+  "id": 16,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 6,
+  "para_end": false,
+  "text": "Đây là video cuối cùng của series Ngân hàng và hệ thống tiền tệ.",
+  "tts": "Đây là video cuối cùng của series Ngân hàng và hệ thống tiền tệ.",
+  "words": 14
+ },
+ {
+  "id": 17,
+  "part": 1,
+  "part_title": "MỘT SÁNG THỨ HAI, NGÂN HÀNG BIẾN MẤT",
+  "para": 6,
+  "para_end": true,
+  "text": "Hôm nay, chúng ta sẽ đặt câu hỏi cuối cùng: nếu không có ngân hàng, nền kinh tế sẽ ra sao?",
+  "tts": "Hôm nay, chúng ta sẽ đặt câu hỏi cuối cùng: nếu không có ngân hàng, nền kinh tế sẽ ra sao?",
+  "words": 21
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Trước khi tưởng tượng thế giới không có ngân hàng, hãy nhìn lại xem ngân hàng làm gì.",
+  "tts": "Trước khi tưởng tượng thế giới không có ngân hàng, hãy nhìn lại xem ngân hàng làm gì.",
+  "words": 18
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 1,
+  "para_end": true,
+  "text": "Có ba việc chính.",
+  "tts": "Có ba việc chính.",
+  "words": 4
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Việc thứ nhất là thanh toán.",
+  "tts": "Việc thứ nhất là thanh toán.",
+  "words": 6
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Khi bạn chuyển tiền cho người lạ, thật ra không có tờ tiền nào đi đâu cả.",
+  "tts": "Khi bạn chuyển tiền cho người lạ, thật ra không có tờ tiền nào đi đâu cả.",
+  "words": 17
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Ngân hàng chỉ ghi giảm số dư của bạn, và ghi tăng số dư của người nhận.",
+  "tts": "Ngân hàng chỉ ghi giảm số dư của bạn, và ghi tăng số dư của người nhận.",
+  "words": 17
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhờ vậy, tiền đi nhanh và an toàn mà không cần ai khuân tiền mặt.",
+  "tts": "Nhờ vậy, tiền đi nhanh và an toàn mà không cần ai khuân tiền mặt.",
+  "words": 15
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Việc thứ hai là nối người có tiền nhàn rỗi với người đang cần tiền.",
+  "tts": "Việc thứ hai là nối người có tiền nhàn rỗi với người đang cần tiền.",
+  "words": 15
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Bạn gửi tiết kiệm, ngân hàng cho doanh nghiệp hoặc một gia đình vay.",
+  "tts": "Bạn gửi tiết kiệm, ngân hàng cho doanh nghiệp hoặc một gia đình vay.",
+  "words": 14
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Người gửi có lãi, người vay có vốn, và ngân hàng giữ phần chênh lệch.",
+  "tts": "Người gửi có lãi, người vay có vốn, và ngân hàng giữ phần chênh lệch.",
+  "words": 15
+ },
+ {
+  "id": 27,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Việc thứ ba là cái khó nhất, và cũng ít người nhắc tới.",
+  "tts": "Việc thứ ba là cái khó nhất, và cũng ít người nhắc tới.",
+  "words": 13
+ },
+ {
+  "id": 28,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Đó là biến đổi kỳ hạn và quản lý rủi ro.",
+  "tts": "Đó là biến đổi kỳ hạn và quản lý rủi ro.",
+  "words": 11
+ },
+ {
+  "id": 29,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Hãy nghĩ thế này.",
+  "tts": "Hãy nghĩ thế này.",
+  "words": 4
+ },
+ {
+  "id": 30,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Người gửi tiền muốn có thể rút bất cứ lúc nào.",
+  "tts": "Người gửi tiền muốn có thể rút bất cứ lúc nào.",
+  "words": 11
+ },
+ {
+  "id": 31,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhưng người vay mua nhà lại cần tiền trong nhiều năm.",
+  "tts": "Nhưng người vay mua nhà lại cần tiền trong nhiều năm.",
+  "words": 11
+ },
+ {
+  "id": 32,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 5,
+  "para_end": true,
+  "text": "Hai nhu cầu này vốn mâu thuẫn nhau.",
+  "tts": "Hai nhu cầu này vốn mâu thuẫn nhau.",
+  "words": 8
+ },
+ {
+  "id": 33,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 6,
+  "para_end": false,
+  "text": "Ngân hàng đứng ở giữa để dung hòa.",
+  "tts": "Ngân hàng đứng ở giữa để dung hòa.",
+  "words": 8
+ },
+ {
+  "id": 34,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 6,
+  "para_end": true,
+  "text": "Họ gom tiền của rất nhiều người, cho vay dài hạn, và dự đoán rằng không phải ai cũng rút tiền cùng một ngày.",
+  "tts": "Họ gom tiền của rất nhiều người, cho vay dài hạn, và dự đoán rằng không phải ai cũng rút tiền cùng một ngày.",
+  "words": 24
+ },
+ {
+  "id": 35,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 7,
+  "para_end": true,
+  "text": "Ngoài ra, ngân hàng còn thẩm định người vay thay cho người gửi tiền.",
+  "tts": "Ngoài ra, ngân hàng còn thẩm định người vay thay cho người gửi tiền.",
+  "words": 14
+ },
+ {
+  "id": 36,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 8,
+  "para_end": false,
+  "text": "Chính những điều này đã được Hội đồng Nobel ghi nhận.",
+  "tts": "Chính những điều này đã được Hội đồng Nobel ghi nhận.",
+  "words": 11
+ },
+ {
+  "id": 37,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 8,
+  "para_end": false,
+  "text": "Năm hai nghìn không trăm hai mươi hai, giải Nobel Kinh tế được trao cho Ben Bernanke,",
+  "tts": "Năm hai nghìn không trăm hai mươi hai, giải Nobel Kinh tế được trao cho Ben Béc-nan-ki,",
+  "words": 17
+ },
+ {
+  "id": 38,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 8,
+  "para_end": true,
+  "text": "Douglas Diamond và Philip Dybvig vì nghiên cứu về ngân hàng và khủng hoảng tài chính.",
+  "tts": "Đa-gờ-lớt Đai-mừn và Phi-líp Đíp-vích vì nghiên cứu về ngân hàng và khủng hoảng tài chính.",
+  "words": 16
+ },
+ {
+  "id": 39,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 9,
+  "para_end": false,
+  "text": "Mô hình của Diamond và Dybvig, công bố năm một nghìn chín trăm tám mươi ba,",
+  "tts": "Mô hình của Đai-mừn và Đíp-vích, công bố năm một nghìn chín trăm tám mươi ba,",
+  "words": 16
+ },
+ {
+  "id": 40,
+  "part": 2,
+  "part_title": "NGÂN HÀNG THỰC SỰ LÀM NHỮNG VIỆC GÌ?",
+  "para": 9,
+  "para_end": true,
+  "text": "giải thích vì sao ngân hàng tồn tại, và vì sao chính sự dung hòa ấy làm ngân hàng dễ tổn thương trước tin đồn.",
+  "tts": "giải thích vì sao ngân hàng tồn tại, và vì sao chính sự dung hòa ấy làm ngân hàng dễ tổn thương trước tin đồn.",
+  "words": 25
+ },
+ {
+  "id": 41,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 0,
+  "para_end": true,
+  "text": "Vậy khi ngân hàng biến mất, điều đầu tiên xảy ra là gì?",
+  "tts": "Vậy khi ngân hàng biến mất, điều đầu tiên xảy ra là gì?",
+  "words": 13
+ },
+ {
+  "id": 42,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Có lẽ mọi người sẽ quay lại với tiền mặt.",
+  "tts": "Có lẽ mọi người sẽ quay lại với tiền mặt.",
+  "words": 10
+ },
+ {
+  "id": 43,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng tiền mặt có những giới hạn rất rõ.",
+  "tts": "Nhưng tiền mặt có những giới hạn rất rõ.",
+  "words": 9
+ },
+ {
+  "id": 44,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Thứ nhất, giữ nhiều tiền mặt là rủi ro.",
+  "tts": "Thứ nhất, giữ nhiều tiền mặt là rủi ro.",
+  "words": 9
+ },
+ {
+  "id": 45,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Nó có thể bị mất cắp, cháy, hoặc thất lạc.",
+  "tts": "Nó có thể bị mất cắp, cháy, hoặc thất lạc.",
+  "words": 10
+ },
+ {
+  "id": 46,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 2,
+  "para_end": true,
+  "text": "Một doanh nghiệp lớn không thể cứ cất cả quỹ lương trong két sắt.",
+  "tts": "Một doanh nghiệp lớn không thể cứ cất cả quỹ lương trong két sắt.",
+  "words": 14
+ },
+ {
+  "id": 47,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Thứ hai, trả tiền từ xa rất khó.",
+  "tts": "Thứ hai, trả tiền từ xa rất khó.",
+  "words": 8
+ },
+ {
+  "id": 48,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 3,
+  "para_end": true,
+  "text": "Bạn phải tự mang tiền đi, chi phí và rủi ro đều tăng lên.",
+  "tts": "Bạn phải tự mang tiền đi, chi phí và rủi ro đều tăng lên.",
+  "words": 14
+ },
+ {
+  "id": 49,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 4,
+  "para_end": true,
+  "text": "Còn nếu cả tiền mặt cũng mất niềm tin, mọi người có thể quay về đổi hàng lấy hàng.",
+  "tts": "Còn nếu cả tiền mặt cũng mất niềm tin, mọi người có thể quay về đổi hàng lấy hàng.",
+  "words": 19
+ },
+ {
+  "id": 50,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhưng hàng đổi hàng có một vấn đề kinh điển.",
+  "tts": "Nhưng hàng đổi hàng có một vấn đề kinh điển.",
+  "words": 10
+ },
+ {
+  "id": 51,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhà kinh tế học người Anh William Stanley Jevons gọi nó là sự trùng hợp kép của nhu cầu.",
+  "tts": "Nhà kinh tế học người Anh William Stanley Jevons gọi nó là sự trùng hợp kép của nhu cầu.",
+  "words": 19
+ },
+ {
+  "id": 52,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 5,
+  "para_end": false,
+  "text": "Bạn có gạo và cần giày.",
+  "tts": "Bạn có gạo và cần giày.",
+  "words": 6
+ },
+ {
+  "id": 53,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhưng người có giày lại không cần gạo.",
+  "tts": "Nhưng người có giày lại không cần gạo.",
+  "words": 8
+ },
+ {
+  "id": 54,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 5,
+  "para_end": true,
+  "text": "Bạn phải tìm đúng người vừa có thứ bạn cần, vừa cần thứ bạn có.",
+  "tts": "Bạn phải tìm đúng người vừa có thứ bạn cần, vừa cần thứ bạn có.",
+  "words": 15
+ },
+ {
+  "id": 55,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 6,
+  "para_end": false,
+  "text": "Vàng có thể giúp, vì bền, hiếm và được nhiều người chấp nhận.",
+  "tts": "Vàng có thể giúp, vì bền, hiếm và được nhiều người chấp nhận.",
+  "words": 13
+ },
+ {
+  "id": 56,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhưng vàng nặng, khó chia nhỏ, và cũng cần nơi cất giữ an toàn.",
+  "tts": "Nhưng vàng nặng, khó chia nhỏ, và cũng cần nơi cất giữ an toàn.",
+  "words": 14
+ },
+ {
+  "id": 57,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 7,
+  "para_end": false,
+  "text": "Tóm lại, nếu không có ngân hàng, nền kinh tế vẫn vận hành.",
+  "tts": "Tóm lại, nếu không có ngân hàng, nền kinh tế vẫn vận hành.",
+  "words": 13
+ },
+ {
+  "id": 58,
+  "part": 3,
+  "part_title": "KHÔNG NGÂN HÀNG: TIỀN MẶT, HÀNG ĐỔI HÀNG VÀ VÀNG",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhưng nó vận hành chậm hơn, nhỏ hơn, và kém an toàn hơn.",
+  "tts": "Nhưng nó vận hành chậm hơn, nhỏ hơn, và kém an toàn hơn.",
+  "words": 13
+ },
+ {
+  "id": 59,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 0,
+  "para_end": false,
+  "text": "Thực tế, con người đã sống mà không có ngân hàng suốt hàng nghìn năm.",
+  "tts": "Thực tế, con người đã sống mà không có ngân hàng suốt hàng nghìn năm.",
+  "words": 15
+ },
+ {
+  "id": 60,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 0,
+  "para_end": true,
+  "text": "Và họ tự tìm ra những cách để thay thế.",
+  "tts": "Và họ tự tìm ra những cách để thay thế.",
+  "words": 10
+ },
+ {
+  "id": 61,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 1,
+  "para_end": false,
+  "text": "Cách thứ nhất là vay từ người quen, từ người buôn bán, hoặc từ người cho vay chuyên nghiệp.",
+  "tts": "Cách thứ nhất là vay từ người quen, từ người buôn bán, hoặc từ người cho vay chuyên nghiệp.",
+  "words": 19
+ },
+ {
+  "id": 62,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 1,
+  "para_end": false,
+  "text": "Lòng tin ở đây dựa vào quan hệ và danh tiếng cá nhân.",
+  "tts": "Lòng tin ở đây dựa vào quan hệ và danh tiếng cá nhân.",
+  "words": 13
+ },
+ {
+  "id": 63,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 1,
+  "para_end": false,
+  "text": "Ưu điểm là nhanh và linh hoạt.",
+  "tts": "Ưu điểm là nhanh và linh hoạt.",
+  "words": 7
+ },
+ {
+  "id": 64,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhược điểm là phạm vi nhỏ.",
+  "tts": "Nhược điểm là phạm vi nhỏ.",
+  "words": 6
+ },
+ {
+  "id": 65,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 2,
+  "para_end": true,
+  "text": "Cách thứ hai, quen thuộc với nhiều gia đình Việt Nam, là chơi hụi, hay còn gọi là họ, hội, phường.",
+  "tts": "Cách thứ hai, quen thuộc với nhiều gia đình Việt Nam, là chơi hụi, hay còn gọi là họ, hội, phường.",
+  "words": 21
+ },
+ {
+  "id": 66,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 3,
+  "para_end": false,
+  "text": "Nguyên tắc rất đơn giản.",
+  "tts": "Nguyên tắc rất đơn giản.",
+  "words": 5
+ },
+ {
+  "id": 67,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 3,
+  "para_end": false,
+  "text": "Một nhóm người cùng góp một khoản tiền theo định kỳ.",
+  "tts": "Một nhóm người cùng góp một khoản tiền theo định kỳ.",
+  "words": 11
+ },
+ {
+  "id": 68,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 3,
+  "para_end": false,
+  "text": "Mỗi kỳ, một thành viên được nhận toàn bộ số tiền góp.",
+  "tts": "Mỗi kỳ, một thành viên được nhận toàn bộ số tiền góp.",
+  "words": 12
+ },
+ {
+  "id": 69,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 3,
+  "para_end": true,
+  "text": "Cứ thế luân phiên cho đến khi ai cũng nhận được một lần.",
+  "tts": "Cứ thế luân phiên cho đến khi ai cũng nhận được một lần.",
+  "words": 13
+ },
+ {
+  "id": 70,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 4,
+  "para_end": false,
+  "text": "Đây là một dạng đã tồn tại ở nhiều nước, được các nhà nghiên cứu gọi chung là hội tiết kiệm và tín dụng luân phiên.",
+  "tts": "Đây là một dạng đã tồn tại ở nhiều nước, được các nhà nghiên cứu gọi chung là hội tiết kiệm và tín dụng luân phiên.",
+  "words": 26
+ },
+ {
+  "id": 71,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 4,
+  "para_end": true,
+  "text": "Ở nhiều vùng nông thôn của các nước đang phát triển, đó từng là một trong số ít cách để tiết kiệm và vay vốn.",
+  "tts": "Ở nhiều vùng nông thôn của các nước đang phát triển, đó từng là một trong số ít cách để tiết kiệm và vay vốn.",
+  "words": 25
+ },
+ {
+  "id": 72,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 5,
+  "para_end": true,
+  "text": "Hụi họ làm được một điều ngân hàng làm: biến những khoản tiền nhỏ thành một khoản đủ lớn để dùng vào việc quan trọng.",
+  "tts": "Hụi họ làm được một điều ngân hàng làm: biến những khoản tiền nhỏ thành một khoản đủ lớn để dùng vào việc quan trọng.",
+  "words": 25
+ },
+ {
+  "id": 73,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 6,
+  "para_end": false,
+  "text": "Ở Việt Nam, Bộ luật Dân sự năm hai nghìn không trăm mười lăm có quy định riêng về họ, hụi,",
+  "tts": "Ở Việt Nam, Bộ luật Dân sự năm hai nghìn không trăm mười lăm có quy định riêng về họ, hụi,",
+  "words": 21
+ },
+ {
+  "id": 74,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 6,
+  "para_end": false,
+  "text": "biêu, phường, coi đó là một giao dịch theo tập quán dựa trên thỏa thuận của một nhóm người.",
+  "tts": "biêu, phường, coi đó là một giao dịch theo tập quán dựa trên thỏa thuận của một nhóm người.",
+  "words": 19
+ },
+ {
+  "id": 75,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 6,
+  "para_end": true,
+  "text": "Nghị định mười chín năm hai nghìn không trăm mười chín hướng dẫn chi tiết hơn, trong đó có yêu cầu phải lập thành văn bản.",
+  "tts": "Nghị định mười chín năm hai nghìn không trăm mười chín hướng dẫn chi tiết hơn, trong đó có yêu cầu phải lập thành văn bản.",
+  "words": 26
+ },
+ {
+  "id": 76,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 7,
+  "para_end": false,
+  "text": "Nhưng hụi họ cũng cho thấy giới hạn của lòng tin kiểu quen biết.",
+  "tts": "Nhưng hụi họ cũng cho thấy giới hạn của lòng tin kiểu quen biết.",
+  "words": 14
+ },
+ {
+  "id": 77,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 7,
+  "para_end": false,
+  "text": "Mọi thứ phụ thuộc vào uy tín của người tổ chức và sự đều đặn của từng thành viên.",
+  "tts": "Mọi thứ phụ thuộc vào uy tín của người tổ chức và sự đều đặn của từng thành viên.",
+  "words": 19
+ },
+ {
+  "id": 78,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 7,
+  "para_end": false,
+  "text": "Chỉ cần một người ngừng góp, cả nhóm bị ảnh hưởng.",
+  "tts": "Chỉ cần một người ngừng góp, cả nhóm bị ảnh hưởng.",
+  "words": 11
+ },
+ {
+  "id": 79,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 7,
+  "para_end": true,
+  "text": "Và không có ai kiểm soát khả năng trả nợ, hay bảo vệ người tham gia như một hệ thống tiền gửi chính thức.",
+  "tts": "Và không có ai kiểm soát khả năng trả nợ, hay bảo vệ người tham gia như một hệ thống tiền gửi chính thức.",
+  "words": 24
+ },
+ {
+  "id": 80,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 8,
+  "para_end": false,
+  "text": "Vì vậy, các giải pháp này hoạt động tốt trong cộng đồng nhỏ.",
+  "tts": "Vì vậy, các giải pháp này hoạt động tốt trong cộng đồng nhỏ.",
+  "words": 13
+ },
+ {
+  "id": 81,
+  "part": 4,
+  "part_title": "NHỮNG THỨ THAY THẾ TỪ ĐỜI THƯỜNG: NGƯỜI CHO VAY VÀ HỤI HỌ",
+  "para": 8,
+  "para_end": true,
+  "text": "Nhưng khó mở rộng cho cả một nền kinh tế.",
+  "tts": "Nhưng khó mở rộng cho cả một nền kinh tế.",
+  "words": 10
+ },
+ {
+  "id": 82,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 0,
+  "para_end": true,
+  "text": "Nếu ngân hàng không phải điều hiển nhiên, vậy chúng ra đời như thế nào?",
+  "tts": "Nếu ngân hàng không phải điều hiển nhiên, vậy chúng ra đời như thế nào?",
+  "words": 15
+ },
+ {
+  "id": 83,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 1,
+  "para_end": true,
+  "text": "Câu trả lời của lịch sử là: từ chính những khó khăn mà ta vừa nói.",
+  "tts": "Câu trả lời của lịch sử là: từ chính những khó khăn mà ta vừa nói.",
+  "words": 16
+ },
+ {
+  "id": 84,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 2,
+  "para_end": false,
+  "text": "Hãy đến nước Ý thời Trung cổ.",
+  "tts": "Hãy đến nước Ý thời Trung cổ.",
+  "words": 7
+ },
+ {
+  "id": 85,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 2,
+  "para_end": false,
+  "text": "Thương nhân buôn bán khắp châu Âu, nhưng mang theo cả túi tiền xu thì nguy hiểm và bất tiện.",
+  "tts": "Thương nhân buôn bán khắp châu Âu, nhưng mang theo cả túi tiền xu thì nguy hiểm và bất tiện.",
+  "words": 20
+ },
+ {
+  "id": 86,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 2,
+  "para_end": false,
+  "text": "Họ dùng một công cụ gọi là hối phiếu.",
+  "tts": "Họ dùng một công cụ gọi là hối phiếu.",
+  "words": 9
+ },
+ {
+  "id": 87,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 2,
+  "para_end": false,
+  "text": "Bạn trả tiền cho một chủ ngân hàng ở thành phố này, và nhận một giấy tờ để lấy lại tiền ở thành phố khác.",
+  "tts": "Bạn trả tiền cho một chủ ngân hàng ở thành phố này, và nhận một giấy tờ để lấy lại tiền ở thành phố khác.",
+  "words": 25
+ },
+ {
+  "id": 88,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 2,
+  "para_end": true,
+  "text": "Không cần chở tiền đi xa.",
+  "tts": "Không cần chở tiền đi xa.",
+  "words": 6
+ },
+ {
+  "id": 89,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 3,
+  "para_end": false,
+  "text": "Nổi tiếng nhất trong số đó là ngân hàng Medici ở Florence.",
+  "tts": "Nổi tiếng nhất trong số đó là ngân hàng Mê-đi-chi ở Flo-rence.",
+  "words": 12
+ },
+ {
+  "id": 90,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 3,
+  "para_end": false,
+  "text": "Ngân hàng này thường được tính từ năm một nghìn ba trăm chín mươi bảy,",
+  "tts": "Ngân hàng này thường được tính từ năm một nghìn ba trăm chín mươi bảy,",
+  "words": 15
+ },
+ {
+  "id": 91,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 3,
+  "para_end": true,
+  "text": "khi Giovanni di Bicci lập ngân hàng riêng ở Florence, dù một số nguồn có mốc thời gian hơi khác nhau.",
+  "tts": "khi Gi-o-van-ni đi Bít-chi lập ngân hàng riêng ở Flo-rence, dù một số nguồn có mốc thời gian hơi khác nhau.",
+  "words": 21
+ },
+ {
+  "id": 92,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 4,
+  "para_end": false,
+  "text": "Hối phiếu đã giúp Medici chuyển tiền giữa các nước, kể cả các khoản nộp cho Giáo hội.",
+  "tts": "Hối phiếu đã giúp Mê-đi-chi chuyển tiền giữa các nước, kể cả các khoản nộp cho Giáo hội.",
+  "words": 18
+ },
+ {
+  "id": 93,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 4,
+  "para_end": false,
+  "text": "Và vì thời đó việc cho vay lấy lãi bị coi là vấn đề đạo đức,",
+  "tts": "Và vì thời đó việc cho vay lấy lãi bị coi là vấn đề đạo đức,",
+  "words": 16
+ },
+ {
+  "id": 94,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 4,
+  "para_end": true,
+  "text": "lãi thường được lồng vào các giao dịch đổi tiền, nên rất khó nhìn thấy.",
+  "tts": "lãi thường được lồng vào các giao dịch đổi tiền, nên rất khó nhìn thấy.",
+  "words": 15
+ },
+ {
+  "id": 95,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Một câu chuyện khác diễn ra ở nước Anh thế kỷ mười bảy.",
+  "tts": "Một câu chuyện khác diễn ra ở nước Anh thế kỷ mười bảy.",
+  "words": 13
+ },
+ {
+  "id": 96,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhiều thương nhân gửi vàng bạc cho thợ kim hoàn, vì họ có két sắt an toàn.",
+  "tts": "Nhiều thương nhân gửi vàng bạc cho thợ kim hoàn, vì họ có két sắt an toàn.",
+  "words": 17
+ },
+ {
+  "id": 97,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 5,
+  "para_end": true,
+  "text": "Thợ kim hoàn đưa lại một tờ biên nhận.",
+  "tts": "Thợ kim hoàn đưa lại một tờ biên nhận.",
+  "words": 9
+ },
+ {
+  "id": 98,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 6,
+  "para_end": false,
+  "text": "Dần dần, người ta nhận ra rằng tờ biên nhận có thể được chuyển tay thay cho vàng, miễn là mọi người tin vào uy tín của người phát hành.",
+  "tts": "Dần dần, người ta nhận ra rằng tờ biên nhận có thể được chuyển tay thay cho vàng, miễn là mọi người tin vào uy tín của người phát hành.",
+  "words": 30
+ },
+ {
+  "id": 99,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 6,
+  "para_end": true,
+  "text": "Các sử gia cho rằng đó là bước đi quan trọng dẫn đến tiền giấy của ngân hàng.",
+  "tts": "Các sử gia cho rằng đó là bước đi quan trọng dẫn đến tiền giấy của ngân hàng.",
+  "words": 18
+ },
+ {
+  "id": 100,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 7,
+  "para_end": false,
+  "text": "Chuyện thợ kim hoàn lén cho vay vàng của khách để mở đường cho ngân hàng hiện đại thường được kể,",
+  "tts": "Chuyện thợ kim hoàn lén cho vay vàng của khách để mở đường cho ngân hàng hiện đại thường được kể,",
+  "words": 21
+ },
+ {
+  "id": 101,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 7,
+  "para_end": false,
+  "text": "nhưng cũng có nghiên cứu cho rằng cách kể này bị phóng đại.",
+  "tts": "nhưng cũng có nghiên cứu cho rằng cách kể này bị phóng đại.",
+  "words": 13
+ },
+ {
+  "id": 102,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 7,
+  "para_end": true,
+  "text": "Vì thế, ta chỉ nên coi đó là một giả thuyết phổ biến, chứ không phải chuyện chắc chắn.",
+  "tts": "Vì thế, ta chỉ nên coi đó là một giả thuyết phổ biến, chứ không phải chuyện chắc chắn.",
+  "words": 19
+ },
+ {
+  "id": 103,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 8,
+  "para_end": false,
+  "text": "Cũng ở nước Anh, năm một nghìn sáu trăm chín mươi tư, Ngân hàng Anh được thành lập.",
+  "tts": "Cũng ở nước Anh, năm một nghìn sáu trăm chín mươi tư, Ngân hàng Anh được thành lập.",
+  "words": 18
+ },
+ {
+  "id": 104,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 8,
+  "para_end": true,
+  "text": "Về sau, nó trở thành một ngân hàng trung ương.",
+  "tts": "Về sau, nó trở thành một ngân hàng trung ương.",
+  "words": 10
+ },
+ {
+  "id": 105,
+  "part": 5,
+  "part_title": "LỊCH SỬ: NGÂN HÀNG RA ĐỜI TỪ CHỖ NÀO?",
+  "para": 9,
+  "para_end": true,
+  "text": "Ngân hàng ra đời vì xã hội cần một nơi đáng tin để giữ tiền, chuyển tiền và cho vay.",
+  "tts": "Ngân hàng ra đời vì xã hội cần một nơi đáng tin để giữ tiền, chuyển tiền và cho vay.",
+  "words": 20
+ },
+ {
+  "id": 106,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 0,
+  "para_end": false,
+  "text": "Vậy thế giới không có ngân hàng, hoặc ngân hàng không còn hoạt động, thực sự trông như thế nào?",
+  "tts": "Vậy thế giới không có ngân hàng, hoặc ngân hàng không còn hoạt động, thực sự trông như thế nào?",
+  "words": 20
+ },
+ {
+  "id": 107,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 0,
+  "para_end": true,
+  "text": "Có một ví dụ gần nhất, dù không hoàn toàn giống.",
+  "tts": "Có một ví dụ gần nhất, dù không hoàn toàn giống.",
+  "words": 11
+ },
+ {
+  "id": 108,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 1,
+  "para_end": false,
+  "text": "Tháng mười năm hai nghìn không trăm mười chín, Lebanon rơi vào khủng hoảng ngân hàng.",
+  "tts": "Tháng mười năm hai nghìn không trăm mười chín, Lê-ba-non rơi vào khủng hoảng ngân hàng.",
+  "words": 16
+ },
+ {
+  "id": 109,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 1,
+  "para_end": false,
+  "text": "Các ngân hàng đóng cửa khoảng hai tuần.",
+  "tts": "Các ngân hàng đóng cửa khoảng hai tuần.",
+  "words": 8
+ },
+ {
+  "id": 110,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 1,
+  "para_end": true,
+  "text": "Khi mở lại, họ áp đặt những giới hạn không chính thức đối với việc rút tiền, nhất là tiền gửi bằng ngoại tệ.",
+  "tts": "Khi mở lại, họ áp đặt những giới hạn không chính thức đối với việc rút tiền, nhất là tiền gửi bằng ngoại tệ.",
+  "words": 24
+ },
+ {
+  "id": 111,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhiều người dân thấy tiền của mình vẫn nằm trong sổ sách, nhưng không thể lấy ra dùng được.",
+  "tts": "Nhiều người dân thấy tiền của mình vẫn nằm trong sổ sách, nhưng không thể lấy ra dùng được.",
+  "words": 19
+ },
+ {
+  "id": 112,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 2,
+  "para_end": false,
+  "text": "Đồng nội tệ mất giá rất mạnh.",
+  "tts": "Đồng nội tệ mất giá rất mạnh.",
+  "words": 7
+ },
+ {
+  "id": 113,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngân hàng Thế giới đánh giá đây là một trong những cuộc khủng hoảng nghiêm trọng nhất thế giới kể từ giữa thế kỷ mười chín.",
+  "tts": "Ngân hàng Thế giới đánh giá đây là một trong những cuộc khủng hoảng nghiêm trọng nhất thế giới kể từ giữa thế kỷ mười chín.",
+  "words": 26
+ },
+ {
+  "id": 114,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 3,
+  "para_end": false,
+  "text": "Đây chưa phải nền kinh tế hoàn toàn không có ngân hàng.",
+  "tts": "Đây chưa phải nền kinh tế hoàn toàn không có ngân hàng.",
+  "words": 12
+ },
+ {
+  "id": 115,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng khi lòng tin vào hệ thống đổ vỡ, giao dịch bị cản trở, doanh nghiệp thiếu vốn, và người dân phải xoay xở bằng tiền mặt.",
+  "tts": "Nhưng khi lòng tin vào hệ thống đổ vỡ, giao dịch bị cản trở, doanh nghiệp thiếu vốn, và người dân phải xoay xở bằng tiền mặt.",
+  "words": 27
+ },
+ {
+  "id": 116,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 4,
+  "para_end": false,
+  "text": "Nghiên cứu của Bernanke về cuộc Đại suy thoái cũng cho thấy: khi ngân hàng ngừng cho vay và thanh toán, thiệt hại không chỉ rơi vào ngân hàng.",
+  "tts": "Nghiên cứu của Béc-nan-ki về cuộc Đại suy thoái cũng cho thấy: khi ngân hàng ngừng cho vay và thanh toán, thiệt hại không chỉ rơi vào ngân hàng.",
+  "words": 29
+ },
+ {
+  "id": 117,
+  "part": 6,
+  "part_title": "KHI NGÂN HÀNG TRỤC TRẶC: BÀI HỌC TỪ LEBANON",
+  "para": 4,
+  "para_end": true,
+  "text": "Nó lan ra toàn bộ nền kinh tế.",
+  "tts": "Nó lan ra toàn bộ nền kinh tế.",
+  "words": 8
+ },
+ {
+  "id": 118,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 0,
+  "para_end": false,
+  "text": "Còn thời đại ngày nay thì sao?",
+  "tts": "Còn thời đại ngày nay thì sao?",
+  "words": 7
+ },
+ {
+  "id": 119,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 0,
+  "para_end": true,
+  "text": "Công nghệ có thể thay thế ngân hàng không?",
+  "tts": "Công nghệ có thể thay thế ngân hàng không?",
+  "words": 9
+ },
+ {
+  "id": 120,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 1,
+  "para_end": false,
+  "text": "Hướng thứ nhất là các dịch vụ thanh toán và ví điện tử.",
+  "tts": "Hướng thứ nhất là các dịch vụ thanh toán và ví điện tử.",
+  "words": 13
+ },
+ {
+  "id": 121,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 1,
+  "para_end": false,
+  "text": "Chúng làm việc chuyển tiền nhanh và tiện hơn rất nhiều.",
+  "tts": "Chúng làm việc chuyển tiền nhanh và tiện hơn rất nhiều.",
+  "words": 11
+ },
+ {
+  "id": 122,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 1,
+  "para_end": false,
+  "text": "Ví dụ nổi tiếng là M-Pesa ở Kenya, ra mắt năm hai nghìn không trăm lẻ bảy,",
+  "tts": "Ví dụ nổi tiếng là Em Pê-sa ở Ken-ni-a, ra mắt năm hai nghìn không trăm lẻ bảy,",
+  "words": 17
+ },
+ {
+  "id": 123,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 1,
+  "para_end": true,
+  "text": "cho phép người dân gửi tiền qua điện thoại, kể cả khi họ không có tài khoản ngân hàng.",
+  "tts": "cho phép người dân gửi tiền qua điện thoại, kể cả khi họ không có tài khoản ngân hàng.",
+  "words": 19
+ },
+ {
+  "id": 124,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng nếu nhìn kỹ, M-Pesa không đứng ngoài hệ thống.",
+  "tts": "Nhưng nếu nhìn kỹ, Em Pê-sa không đứng ngoài hệ thống.",
+  "words": 10
+ },
+ {
+  "id": 125,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Theo các nghiên cứu về mô hình này, Safaricom gửi toàn bộ số dư của khách vào các tài khoản gộp ở những ngân hàng được cấp phép.",
+  "tts": "Theo các nghiên cứu về mô hình này, Sa-fa-ri-com gửi toàn bộ số dư của khách vào các tài khoản gộp ở những ngân hàng được cấp phép.",
+  "words": 28
+ },
+ {
+  "id": 126,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 2,
+  "para_end": true,
+  "text": "Nói cách khác, công nghệ đổi giao diện, nhưng phía sau vẫn có ngân hàng giữ tiền.",
+  "tts": "Nói cách khác, công nghệ đổi giao diện, nhưng phía sau vẫn có ngân hàng giữ tiền.",
+  "words": 17
+ },
+ {
+  "id": 127,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Điều này cũng mang lại lợi ích thật.",
+  "tts": "Điều này cũng mang lại lợi ích thật.",
+  "words": 8
+ },
+ {
+  "id": 128,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Theo khảo sát Global Findex của Ngân hàng Thế giới năm hai nghìn không trăm hai mươi mốt,",
+  "tts": "Theo khảo sát Global Findex của Ngân hàng Thế giới năm hai nghìn không trăm hai mươi mốt,",
+  "words": 18
+ },
+ {
+  "id": 129,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 3,
+  "para_end": false,
+  "text": "bảy mươi sáu phần trăm người trưởng thành trên thế giới có tài khoản ở ngân hàng, tổ chức được quản lý, hoặc dịch vụ tiền di động.",
+  "tts": "bảy mươi sáu phần trăm người trưởng thành trên thế giới có tài khoản ở ngân hàng, tổ chức được quản lý, hoặc dịch vụ tiền di động.",
+  "words": 28
+ },
+ {
+  "id": 130,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Năm hai nghìn không trăm mười một, con số này chỉ là năm mươi mốt phần trăm.",
+  "tts": "Năm hai nghìn không trăm mười một, con số này chỉ là năm mươi mốt phần trăm.",
+  "words": 17
+ },
+ {
+  "id": 131,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 3,
+  "para_end": true,
+  "text": "Tuy vậy, vẫn còn khoảng một phẩy bốn tỷ người trưởng thành chưa có tài khoản.",
+  "tts": "Tuy vậy, vẫn còn khoảng một phẩy bốn tỷ người trưởng thành chưa có tài khoản.",
+  "words": 16
+ },
+ {
+  "id": 132,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Hướng thứ hai là cho vay ngang hàng, tức người vay và người cho vay gặp nhau trên một nền tảng, không qua ngân hàng truyền thống.",
+  "tts": "Hướng thứ hai là cho vay ngang hàng, tức người vay và người cho vay gặp nhau trên một nền tảng, không qua ngân hàng truyền thống.",
+  "words": 27
+ },
+ {
+  "id": 133,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Ý tưởng này nghe rất hấp dẫn.",
+  "tts": "Ý tưởng này nghe rất hấp dẫn.",
+  "words": 7
+ },
+ {
+  "id": 134,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng có một ví dụ đáng chú ý.",
+  "tts": "Nhưng có một ví dụ đáng chú ý.",
+  "words": 8
+ },
+ {
+  "id": 135,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 4,
+  "para_end": false,
+  "text": "LendingClub, một nền tảng nổi tiếng ở Mỹ, đã mua lại ngân hàng Radius năm hai nghìn không trăm hai mươi và trở thành công ty sở hữu ngân hàng.",
+  "tts": "Len-đing Clớp, một nền tảng nổi tiếng ở Mỹ, đã mua lại ngân hàng Radius năm hai nghìn không trăm hai mươi và trở thành công ty sở hữu ngân hàng.",
+  "words": 30
+ },
+ {
+  "id": 136,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Công ty cho biết điều này giúp giảm chi phí vốn,",
+  "tts": "Công ty cho biết điều này giúp giảm chi phí vốn,",
+  "words": 11
+ },
+ {
+  "id": 137,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 4,
+  "para_end": true,
+  "text": "và họ đã ngừng cho nhà đầu tư cá nhân cho vay ngang hàng vào cuối năm hai nghìn không trăm hai mươi.",
+  "tts": "và họ đã ngừng cho nhà đầu tư cá nhân cho vay ngang hàng vào cuối năm hai nghìn không trăm hai mươi.",
+  "words": 23
+ },
+ {
+  "id": 138,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 5,
+  "para_end": false,
+  "text": "Hướng thứ ba là tiền mã hóa và tài chính phi tập trung.",
+  "tts": "Hướng thứ ba là tiền mã hóa và tài chính phi tập trung.",
+  "words": 13
+ },
+ {
+  "id": 139,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 5,
+  "para_end": false,
+  "text": "Bản thiết kế Bitcoin năm hai nghìn không trăm lẻ tám đặt ra một mục tiêu rõ ràng:",
+  "tts": "Bản thiết kế Bít-coin năm hai nghìn không trăm lẻ tám đặt ra một mục tiêu rõ ràng:",
+  "words": 18
+ },
+ {
+  "id": 140,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 5,
+  "para_end": true,
+  "text": "cho phép hai bên giao dịch trực tiếp, không cần một bên thứ ba đáng tin.",
+  "tts": "cho phép hai bên giao dịch trực tiếp, không cần một bên thứ ba đáng tin.",
+  "words": 16
+ },
+ {
+  "id": 141,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Điều đó đúng về mặt kỹ thuật với việc chuyển giá trị.",
+  "tts": "Điều đó đúng về mặt kỹ thuật với việc chuyển giá trị.",
+  "words": 12
+ },
+ {
+  "id": 142,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Nhưng khi nói đến cho vay, một vấn đề lại xuất hiện.",
+  "tts": "Nhưng khi nói đến cho vay, một vấn đề lại xuất hiện.",
+  "words": 12
+ },
+ {
+  "id": 143,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Theo Ngân hàng Thanh toán Quốc tế, vì người vay ẩn danh,",
+  "tts": "Theo Ngân hàng Thanh toán Quốc tế, vì người vay ẩn danh,",
+  "words": 12
+ },
+ {
+  "id": 144,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 6,
+  "para_end": false,
+  "text": "các khoản vay trong tài chính phi tập trung thường phải thế chấp nhiều hơn giá trị khoản vay,",
+  "tts": "các khoản vay trong tài chính phi tập trung thường phải thế chấp nhiều hơn giá trị khoản vay,",
+  "words": 19
+ },
+ {
+  "id": 145,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 6,
+  "para_end": true,
+  "text": "thường từ một trăm hai mươi đến một trăm năm mươi phần trăm.",
+  "tts": "thường từ một trăm hai mươi đến một trăm năm mươi phần trăm.",
+  "words": 13
+ },
+ {
+  "id": 146,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 7,
+  "para_end": false,
+  "text": "Hiểu đơn giản, nếu bạn muốn vay một trăm, bạn phải đưa tài sản trị giá hơn một trăm.",
+  "tts": "Hiểu đơn giản, nếu bạn muốn vay một trăm, bạn phải đưa tài sản trị giá hơn một trăm.",
+  "words": 19
+ },
+ {
+  "id": 147,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 7,
+  "para_end": true,
+  "text": "Cách này an toàn cho bên cho vay, nhưng nó có nghĩa là người đã có sẵn tài sản mới vay được dễ dàng.",
+  "tts": "Cách này an toàn cho bên cho vay, nhưng nó có nghĩa là người đã có sẵn tài sản mới vay được dễ dàng.",
+  "words": 24
+ },
+ {
+  "id": 148,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 8,
+  "para_end": false,
+  "text": "Ngân hàng truyền thống làm khác.",
+  "tts": "Ngân hàng truyền thống làm khác.",
+  "words": 6
+ },
+ {
+  "id": 149,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 8,
+  "para_end": false,
+  "text": "Họ thẩm định người vay, có thể cho vay dựa trên thu nhập và uy tín.",
+  "tts": "Họ thẩm định người vay, có thể cho vay dựa trên thu nhập và uy tín.",
+  "words": 16
+ },
+ {
+  "id": 150,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 8,
+  "para_end": true,
+  "text": "Điều đó giúp mở rộng tín dụng cho nhiều người hơn, dù cũng có rủi ro riêng.",
+  "tts": "Điều đó giúp mở rộng tín dụng cho nhiều người hơn, dù cũng có rủi ro riêng.",
+  "words": 17
+ },
+ {
+  "id": 151,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 9,
+  "para_end": false,
+  "text": "Cần nói rõ: video này không khuyên bạn đầu tư vào bất cứ thứ gì, và cũng không nói công nghệ mới vô giá trị.",
+  "tts": "Cần nói rõ: video này không khuyên bạn đầu tư vào bất cứ thứ gì, và cũng không nói công nghệ mới vô giá trị.",
+  "words": 25
+ },
+ {
+  "id": 152,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 9,
+  "para_end": false,
+  "text": "Điều chúng ta rút ra là những công nghệ này giải quyết một phần các việc của ngân hàng, tốt nhất là việc thanh toán.",
+  "tts": "Điều chúng ta rút ra là những công nghệ này giải quyết một phần các việc của ngân hàng, tốt nhất là việc thanh toán.",
+  "words": 25
+ },
+ {
+  "id": 153,
+  "part": 7,
+  "part_title": "CÔNG NGHỆ TÀI CHÍNH, P2P VÀ TIỀN ĐIỆN TỬ: THAY THẾ ĐƯỢC BAO NHIÊU?",
+  "para": 9,
+  "para_end": true,
+  "text": "Nhưng những phần khó hơn vẫn còn đó: thẩm định người vay, xử lý rủi ro, giải quyết tranh chấp, và giữ cho hệ thống không đổ vỡ.",
+  "tts": "Nhưng những phần khó hơn vẫn còn đó: thẩm định người vay, xử lý rủi ro, giải quyết tranh chấp, và giữ cho hệ thống không đổ vỡ.",
+  "words": 28
+ },
+ {
+  "id": 154,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu nhìn lại tất cả, từ hụi họ, thợ kim hoàn, Medici cho đến ứng dụng điện thoại và các nền tảng blockchain,",
+  "tts": "Nếu nhìn lại tất cả, từ hụi họ, thợ kim hoàn, Mê-đi-chi cho đến ứng dụng điện thoại và các nền tảng blockchain,",
+  "words": 23
+ },
+ {
+  "id": 155,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 0,
+  "para_end": true,
+  "text": "ta sẽ thấy chúng đều phải trả lời cùng một nhóm câu hỏi.",
+  "tts": "ta sẽ thấy chúng đều phải trả lời cùng một nhóm câu hỏi.",
+  "words": 13
+ },
+ {
+  "id": 156,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 1,
+  "para_end": false,
+  "text": "Câu hỏi thứ nhất: ai giữ tiền, và tôi có tin họ không?",
+  "tts": "Câu hỏi thứ nhất: ai giữ tiền, và tôi có tin họ không?",
+  "words": 13
+ },
+ {
+  "id": 157,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 1,
+  "para_end": true,
+  "text": "Đó là chuyện giữ tài sản và lòng tin.",
+  "tts": "Đó là chuyện giữ tài sản và lòng tin.",
+  "words": 9
+ },
+ {
+  "id": 158,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 2,
+  "para_end": false,
+  "text": "Câu hỏi thứ hai: ai ghi sổ, và sổ đó có chính xác không?",
+  "tts": "Câu hỏi thứ hai: ai ghi sổ, và sổ đó có chính xác không?",
+  "words": 14
+ },
+ {
+  "id": 159,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 2,
+  "para_end": true,
+  "text": "Đó là chuyện thanh toán và ghi chép.",
+  "tts": "Đó là chuyện thanh toán và ghi chép.",
+  "words": 8
+ },
+ {
+  "id": 160,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 3,
+  "para_end": false,
+  "text": "Câu hỏi thứ ba: ai đánh giá người vay, và nếu họ không trả thì sao?",
+  "tts": "Câu hỏi thứ ba: ai đánh giá người vay, và nếu họ không trả thì sao?",
+  "words": 16
+ },
+ {
+  "id": 161,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 3,
+  "para_end": true,
+  "text": "Đó là chuyện tín dụng và rủi ro.",
+  "tts": "Đó là chuyện tín dụng và rủi ro.",
+  "words": 8
+ },
+ {
+  "id": 162,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 4,
+  "para_end": false,
+  "text": "Câu hỏi thứ tư: nếu có chuyện bất ngờ, ai đứng ra giữ cho hệ thống không sụp đổ?",
+  "tts": "Câu hỏi thứ tư: nếu có chuyện bất ngờ, ai đứng ra giữ cho hệ thống không sụp đổ?",
+  "words": 19
+ },
+ {
+  "id": 163,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 4,
+  "para_end": true,
+  "text": "Đó là chuyện thanh khoản và niềm tin chung.",
+  "tts": "Đó là chuyện thanh khoản và niềm tin chung.",
+  "words": 9
+ },
+ {
+  "id": 164,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 5,
+  "para_end": false,
+  "text": "Đây cũng chính là những điều chúng ta đã đi qua trong cả series này: ngân hàng nhận tiền gửi,",
+  "tts": "Đây cũng chính là những điều chúng ta đã đi qua trong cả series này: ngân hàng nhận tiền gửi,",
+  "words": 20
+ },
+ {
+  "id": 165,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 5,
+  "para_end": false,
+  "text": "cho vay và tạo ra tiền; làn sóng rút tiền cho thấy lòng tin mong manh;",
+  "tts": "cho vay và tạo ra tiền; làn sóng rút tiền cho thấy lòng tin mong manh;",
+  "words": 16
+ },
+ {
+  "id": 166,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 5,
+  "para_end": false,
+  "text": "ngân hàng trung ương và lãi suất giữ cho hệ thống đứng vững;",
+  "tts": "ngân hàng trung ương và lãi suất giữ cho hệ thống đứng vững;",
+  "words": 13
+ },
+ {
+  "id": 167,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 5,
+  "para_end": true,
+  "text": "thẻ tín dụng và mạng lưới như SWIFT cho thấy tiền đi qua thẻ và biên giới bằng thông điệp giữa các ngân hàng.",
+  "tts": "thẻ tín dụng và mạng lưới như Sơ-vift cho thấy tiền đi qua thẻ và biên giới bằng thông điệp giữa các ngân hàng.",
+  "words": 24
+ },
+ {
+  "id": 168,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 6,
+  "para_end": false,
+  "text": "Tất cả những mảnh ghép đó khớp lại thành một bức tranh: ngân hàng không chỉ là nơi giữ tiền.",
+  "tts": "Tất cả những mảnh ghép đó khớp lại thành một bức tranh: ngân hàng không chỉ là nơi giữ tiền.",
+  "words": 20
+ },
+ {
+  "id": 169,
+  "part": 8,
+  "part_title": "NHỮNG THỨ MÀ MỌI HỆ THỐNG ĐỀU CẦN",
+  "para": 6,
+  "para_end": true,
+  "text": "Nó là một hệ thống ghi chép, thanh toán, cho vay và quản lý rủi ro, được nhà nước giám sát.",
+  "tts": "Nó là một hệ thống ghi chép, thanh toán, cho vay và quản lý rủi ro, được nhà nước giám sát.",
+  "words": 21
+ },
+ {
+  "id": 170,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 0,
+  "para_end": true,
+  "text": "Vậy nếu không có ngân hàng, nền kinh tế sẽ ra sao?",
+  "tts": "Vậy nếu không có ngân hàng, nền kinh tế sẽ ra sao?",
+  "words": 12
+ },
+ {
+  "id": 171,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 1,
+  "para_end": false,
+  "text": "Nó vẫn tồn tại.",
+  "tts": "Nó vẫn tồn tại.",
+  "words": 4
+ },
+ {
+  "id": 172,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 1,
+  "para_end": false,
+  "text": "Con người vẫn buôn bán, vay mượn và giúp đỡ nhau.",
+  "tts": "Con người vẫn buôn bán, vay mượn và giúp đỡ nhau.",
+  "words": 11
+ },
+ {
+  "id": 173,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhưng quy mô sẽ nhỏ hơn, vì lòng tin phải dựa nhiều vào quan hệ cá nhân.",
+  "tts": "Nhưng quy mô sẽ nhỏ hơn, vì lòng tin phải dựa nhiều vào quan hệ cá nhân.",
+  "words": 17
+ },
+ {
+  "id": 174,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 1,
+  "para_end": false,
+  "text": "Thanh toán sẽ chậm và đắt hơn.",
+  "tts": "Thanh toán sẽ chậm và đắt hơn.",
+  "words": 7
+ },
+ {
+  "id": 175,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 1,
+  "para_end": true,
+  "text": "Vốn khó đến đúng nơi cần hơn.",
+  "tts": "Vốn khó đến đúng nơi cần hơn.",
+  "words": 7
+ },
+ {
+  "id": 176,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng chúng ta cũng cần công bằng.",
+  "tts": "Nhưng chúng ta cũng cần công bằng.",
+  "words": 7
+ },
+ {
+  "id": 177,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 2,
+  "para_end": true,
+  "text": "Có ngân hàng không có nghĩa là mọi thứ đều tốt.",
+  "tts": "Có ngân hàng không có nghĩa là mọi thứ đều tốt.",
+  "words": 11
+ },
+ {
+  "id": 178,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 3,
+  "para_end": false,
+  "text": "Ngân hàng có thể cho vay sai, tính phí cao, và có lúc gây ra khủng hoảng.",
+  "tts": "Ngân hàng có thể cho vay sai, tính phí cao, và có lúc gây ra khủng hoảng.",
+  "words": 17
+ },
+ {
+  "id": 179,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 3,
+  "para_end": false,
+  "text": "Chính những cơ chế tạo ra sự tiện lợi cũng tạo ra điểm yếu.",
+  "tts": "Chính những cơ chế tạo ra sự tiện lợi cũng tạo ra điểm yếu.",
+  "words": 14
+ },
+ {
+  "id": 180,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 3,
+  "para_end": true,
+  "text": "Vì thế mới cần bảo hiểm tiền gửi, ngân hàng trung ương và các quy định giám sát.",
+  "tts": "Vì thế mới cần bảo hiểm tiền gửi, ngân hàng trung ương và các quy định giám sát.",
+  "words": 18
+ },
+ {
+  "id": 181,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 4,
+  "para_end": false,
+  "text": "Vì vậy, thay vì hỏi ngân hàng tốt hay xấu, câu hỏi hữu ích hơn là:",
+  "tts": "Vì vậy, thay vì hỏi ngân hàng tốt hay xấu, câu hỏi hữu ích hơn là:",
+  "words": 16
+ },
+ {
+  "id": 182,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 4,
+  "para_end": true,
+  "text": "chúng ta muốn ai làm công việc này, với những quy tắc nào, và ai chịu trách nhiệm khi có sự cố?",
+  "tts": "chúng ta muốn ai làm công việc này, với những quy tắc nào, và ai chịu trách nhiệm khi có sự cố?",
+  "words": 22
+ },
+ {
+  "id": 183,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 5,
+  "para_end": false,
+  "text": "Ngân hàng là một cách tổ chức lòng tin và sự phối hợp trong xã hội.",
+  "tts": "Ngân hàng là một cách tổ chức lòng tin và sự phối hợp trong xã hội.",
+  "words": 16
+ },
+ {
+  "id": 184,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 5,
+  "para_end": false,
+  "text": "Nó có lợi ích rõ ràng và cũng có đánh đổi.",
+  "tts": "Nó có lợi ích rõ ràng và cũng có đánh đổi.",
+  "words": 11
+ },
+ {
+  "id": 185,
+  "part": 9,
+  "part_title": "KẾT LUẬN: NGÂN HÀNG LÀ HỆ THỐNG CỦA LÒNG TIN, VÀ NÓ CÓ CÁI GIÁ",
+  "para": 5,
+  "para_end": true,
+  "text": "Hiểu được điều đó, bạn sẽ nhìn một tài khoản ngân hàng, một khoản vay hay một ứng dụng thanh toán bằng con mắt khác.",
+  "tts": "Hiểu được điều đó, bạn sẽ nhìn một tài khoản ngân hàng, một khoản vay hay một ứng dụng thanh toán bằng con mắt khác.",
+  "words": 25
+ },
+ {
+  "id": 186,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "Chúng ta đã đi hết một chặng đường dài.",
+  "tts": "Chúng ta đã đi hết một chặng đường dài.",
+  "words": 9
+ },
+ {
+  "id": 187,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "Từ việc ngân hàng kiếm tiền như thế nào, tiền được tạo ra ra sao,",
+  "tts": "Từ việc ngân hàng kiếm tiền như thế nào, tiền được tạo ra ra sao,",
+  "words": 15
+ },
+ {
+  "id": 188,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "vì sao có những làn sóng rút tiền, vì sao ngân hàng trung ương có quyền lực lớn,",
+  "tts": "vì sao có những làn sóng rút tiền, vì sao ngân hàng trung ương có quyền lực lớn,",
+  "words": 18
+ },
+ {
+  "id": 189,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "lãi suất được hình thành thế nào, tiền mặt đến từ đâu, vì sao gửi tiết kiệm chưa chắc giúp bạn giàu lên,",
+  "tts": "lãi suất được hình thành thế nào, tiền mặt đến từ đâu, vì sao gửi tiết kiệm chưa chắc giúp bạn giàu lên,",
+  "words": 23
+ },
+ {
+  "id": 190,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "thẻ tín dụng hoạt động ra sao, cho đến việc tiền đi qua biên giới.",
+  "tts": "thẻ tín dụng hoạt động ra sao, cho đến việc tiền đi qua biên giới.",
+  "words": 15
+ },
+ {
+  "id": 191,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 2,
+  "para_end": true,
+  "text": "Và hôm nay, chúng ta nhìn lại tất cả để hiểu vì sao hệ thống này tồn tại.",
+  "tts": "Và hôm nay, chúng ta nhìn lại tất cả để hiểu vì sao hệ thống này tồn tại.",
+  "words": 18
+ },
+ {
+  "id": 192,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 3,
+  "para_end": false,
+  "text": "Từ video tiếp theo, chúng ta sẽ bước sang một series mới: Kinh tế Việt Nam.",
+  "tts": "Từ video tiếp theo, chúng ta sẽ bước sang một series mới: Kinh tế Việt Nam.",
+  "words": 16
+ },
+ {
+  "id": 193,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 3,
+  "para_end": false,
+  "text": "Chúng ta sẽ đưa những kiến thức này về gần nhà hơn, và hỏi: vì sao giá nhà ở Việt Nam ngày càng đắt đỏ,",
+  "tts": "Chúng ta sẽ đưa những kiến thức này về gần nhà hơn, và hỏi: vì sao giá nhà ở Việt Nam ngày càng đắt đỏ,",
+  "words": 25
+ },
+ {
+  "id": 194,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 3,
+  "para_end": true,
+  "text": "và điều đó liên quan thế nào đến tín dụng, lãi suất và thu nhập của chúng ta?",
+  "tts": "và điều đó liên quan thế nào đến tín dụng, lãi suất và thu nhập của chúng ta?",
+  "words": 18
+ },
+ {
+  "id": 195,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 4,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 196,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 4,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 197,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 5,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 198,
+  "part": 10,
+  "part_title": "TỔNG KẾT SERIES VÀ CTA",
+  "para": 5,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

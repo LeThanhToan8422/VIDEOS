@@ -1,0 +1,1382 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tưởng tượng anh Khoa điều hành một xưởng cơ khí nhỏ ở Bình Dương.",
+  "tts": "Hãy tưởng tượng anh Khoa điều hành một xưởng cơ khí nhỏ ở Bình Dương.",
+  "words": 15
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 1,
+  "para_end": false,
+  "text": "Anh đặt mua một chiếc máy từ một nhà cung cấp ở Đức.",
+  "tts": "Anh đặt mua một chiếc máy từ một nhà cung cấp ở Đức.",
+  "words": 13
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhà cung cấp này không đòi tiền Việt Nam, cũng không phải đồng euro, mà yêu cầu thanh toán bằng đô la Mỹ.",
+  "tts": "Nhà cung cấp này không đòi tiền Việt Nam, cũng không phải đồng euro, mà yêu cầu thanh toán bằng đô la Mỹ.",
+  "words": 23
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 1,
+  "para_end": true,
+  "text": "Đây chỉ là một tình huống giả định, nhưng nó không hề hiếm trong thương mại thật.",
+  "tts": "Đây chỉ là một tình huống giả định, nhưng nó không hề hiếm trong thương mại thật.",
+  "words": 17
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 2,
+  "para_end": false,
+  "text": "Giả sử hợp đồng trị giá 100.000 đô la Mỹ.",
+  "tts": "Giả sử hợp đồng trị giá một trăm nghìn đô la Mỹ.",
+  "words": 10
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 2,
+  "para_end": false,
+  "text": "Nếu đến ngày thanh toán, đô la mạnh lên 3% so với đồng Việt Nam,",
+  "tts": "Nếu đến ngày thanh toán, đô la mạnh lên ba phần trăm so với đồng Việt Nam,",
+  "words": 15
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 2,
+  "para_end": true,
+  "text": "anh Khoa phải bỏ thêm số tiền tương đương 3.000 đô la, dù chiếc máy vẫn y nguyên.",
+  "tts": "anh Khoa phải bỏ thêm số tiền tương đương ba nghìn đô la, dù chiếc máy vẫn y nguyên.",
+  "words": 18
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 3,
+  "para_end": false,
+  "text": "Anh Khoa thắc mắc.",
+  "tts": "Anh Khoa thắc mắc.",
+  "words": 4
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 3,
+  "para_end": false,
+  "text": "Mỹ không có mặt trong giao dịch này.",
+  "tts": "Mỹ không có mặt trong giao dịch này.",
+  "words": 8
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 3,
+  "para_end": false,
+  "text": "Máy không làm ở Mỹ, xưởng cũng không ở Mỹ.",
+  "tts": "Máy không làm ở Mỹ, xưởng cũng không ở Mỹ.",
+  "words": 10
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 3,
+  "para_end": true,
+  "text": "Vậy vì sao đồng tiền của một nước thứ ba lại chen vào giữa?",
+  "tts": "Vậy vì sao đồng tiền của một nước thứ ba lại chen vào giữa?",
+  "words": 14
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 4,
+  "para_end": false,
+  "text": "Câu trả lời nằm ở một câu chuyện kéo dài hơn tám mươi năm, từ một hội nghị trong khách sạn ở Mỹ năm 1944,",
+  "tts": "Câu trả lời nằm ở một câu chuyện kéo dài hơn tám mươi năm, từ một hội nghị trong khách sạn ở Mỹ năm một nghìn chín trăm bốn mươi bốn,",
+  "words": 25
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 4,
+  "para_end": true,
+  "text": "đến một bài phát biểu trên truyền hình năm 1971, và đến cách các ngân hàng, doanh nghiệp, chính phủ ngày nay vẫn làm việc với nhau.",
+  "tts": "đến một bài phát biểu trên truyền hình năm một nghìn chín trăm bảy mươi mốt, và đến cách các ngân hàng, doanh nghiệp, chính phủ ngày nay vẫn làm việc với nhau.",
+  "words": 27
+ },
+ {
+  "id": 14,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 5,
+  "para_end": false,
+  "text": "Trong video này, chúng ta sẽ đi qua hệ thống Bretton Woods, vai trò của thương mại quốc tế,",
+  "tts": "Trong video này, chúng ta sẽ đi qua hệ thống Brét-tơn Út, vai trò của thương mại quốc tế,",
+  "words": 19
+ },
+ {
+  "id": 15,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 5,
+  "para_end": false,
+  "text": "sức mạnh của thị trường tài chính Mỹ, và điều quan trọng nhất là niềm tin.",
+  "tts": "sức mạnh của thị trường tài chính Mỹ, và điều quan trọng nhất là niềm tin.",
+  "words": 16
+ },
+ {
+  "id": 16,
+  "part": 1,
+  "part_title": "MỘT HỢP ĐỒNG BẰNG ĐÔ LA",
+  "para": 5,
+  "para_end": true,
+  "text": "Hãy cùng tìm hiểu.",
+  "tts": "Hãy cùng tìm hiểu.",
+  "words": 4
+ },
+ {
+  "id": 17,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 0,
+  "para_end": false,
+  "text": "Trước hết, cần làm rõ một điều.",
+  "tts": "Trước hết, cần làm rõ một điều.",
+  "words": 7
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Đồng tiền quyền lực nhất không có nghĩa là đồng tiền có giá trị đổi ra nhiều nhất, hay đồng tiền của nước giàu nhất.",
+  "tts": "Đồng tiền quyền lực nhất không có nghĩa là đồng tiền có giá trị đổi ra nhiều nhất, hay đồng tiền của nước giàu nhất.",
+  "words": 25
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Quyền lực ở đây là mức độ được sử dụng.",
+  "tts": "Quyền lực ở đây là mức độ được sử dụng.",
+  "words": 10
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 1,
+  "para_end": true,
+  "text": "Một đồng tiền quốc tế thường làm ba việc cùng lúc.",
+  "tts": "Một đồng tiền quốc tế thường làm ba việc cùng lúc.",
+  "words": 11
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Thứ nhất, nó là đơn vị để định giá và ghi hợp đồng, ví dụ giá dầu, giá đồng, giá nhiều loại hàng hóa.",
+  "tts": "Thứ nhất, nó là đơn vị để định giá và ghi hợp đồng, ví dụ giá dầu, giá đồng, giá nhiều loại hàng hóa.",
+  "words": 24
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Thứ hai, nó là phương tiện thanh toán, tức là công cụ để chuyển tiền giữa hai bên ở hai quốc gia khác nhau.",
+  "tts": "Thứ hai, nó là phương tiện thanh toán, tức là công cụ để chuyển tiền giữa hai bên ở hai quốc gia khác nhau.",
+  "words": 24
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Thứ ba, nó là nơi cất giữ giá trị, ví dụ như khoản dự trữ ngoại hối mà các ngân hàng trung ương giữ để phòng thủ trước biến động.",
+  "tts": "Thứ ba, nó là nơi cất giữ giá trị, ví dụ như khoản dự trữ ngoại hối mà các ngân hàng trung ương giữ để phòng thủ trước biến động.",
+  "words": 30
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Ở cả ba việc này, đô la Mỹ đều đứng đầu.",
+  "tts": "Ở cả ba việc này, đô la Mỹ đều đứng đầu.",
+  "words": 11
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Theo khảo sát của Ngân hàng Thanh toán Quốc tế năm 2022, đô la xuất hiện ở một bên của khoảng 88% giao dịch ngoại hối trên toàn cầu.",
+  "tts": "Theo khảo sát của Ngân hàng Thanh toán Quốc tế năm hai nghìn không trăm hai mươi hai, đô la xuất hiện ở một bên của khoảng tám mươi tám phần trăm giao dịch ngoại hối trên toàn cầu.",
+  "words": 29
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 5,
+  "para_end": true,
+  "text": "Cần nhớ là mỗi giao dịch ngoại hối có hai đồng tiền, nên các phần trăm của mọi đồng tiền cộng lại được tới 200%.",
+  "tts": "Cần nhớ là mỗi giao dịch ngoại hối có hai đồng tiền, nên các phần trăm của mọi đồng tiền cộng lại được tới hai trăm phần trăm.",
+  "words": 25
+ },
+ {
+  "id": 27,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 6,
+  "para_end": false,
+  "text": "Theo dữ liệu của Quỹ Tiền tệ Quốc tế, đô la chiếm khoảng 57% dự trữ ngoại hối các nước báo cáo trong năm 2025.",
+  "tts": "Theo dữ liệu của Quỹ Tiền tệ Quốc tế, đô la chiếm khoảng năm mươi bảy phần trăm dự trữ ngoại hối các nước báo cáo trong năm hai nghìn không trăm hai mươi lăm.",
+  "words": 25
+ },
+ {
+  "id": 28,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 6,
+  "para_end": true,
+  "text": "Còn trong hóa đơn xuất khẩu, theo một số ước tính từ IMF và Ngân hàng Trung ương châu Âu, đô la chiếm khoảng 40%.",
+  "tts": "Còn trong hóa đơn xuất khẩu, theo một số ước tính từ ai em ép và Ngân hàng Trung ương châu Âu, đô la chiếm khoảng bốn mươi phần trăm.",
+  "words": 25
+ },
+ {
+  "id": 29,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 7,
+  "para_end": false,
+  "text": "Hãy so sánh với quy mô kinh tế.",
+  "tts": "Hãy so sánh với quy mô kinh tế.",
+  "words": 8
+ },
+ {
+  "id": 30,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 7,
+  "para_end": false,
+  "text": "Năm 2024, Mỹ chiếm khoảng 26% sản lượng toàn thế giới tính theo đô la hiện hành.",
+  "tts": "Năm hai nghìn không trăm hai mươi bốn, Mỹ chiếm khoảng hai mươi sáu phần trăm sản lượng toàn thế giới tính theo đô la hiện hành.",
+  "words": 17
+ },
+ {
+  "id": 31,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 7,
+  "para_end": false,
+  "text": "Nghĩa là phần của đồng đô la trong thế giới lớn hơn nhiều so với phần của nền kinh tế Mỹ.",
+  "tts": "Nghĩa là phần của đồng đô la trong thế giới lớn hơn nhiều so với phần của nền kinh tế Mỹ.",
+  "words": 21
+ },
+ {
+  "id": 32,
+  "part": 2,
+  "part_title": "ĐỒNG TIỀN QUYỀN LỰC LÀ GÌ?",
+  "para": 7,
+  "para_end": true,
+  "text": "Câu hỏi đặt ra là vì sao.",
+  "tts": "Câu hỏi đặt ra là vì sao.",
+  "words": 7
+ },
+ {
+  "id": 33,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 0,
+  "para_end": true,
+  "text": "Để hiểu điều đó, phải quay lại với thế giới hỗn loạn trước năm 1944.",
+  "tts": "Để hiểu điều đó, phải quay lại với thế giới hỗn loạn trước năm một nghìn chín trăm bốn mươi bốn.",
+  "words": 15
+ },
+ {
+  "id": 34,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 1,
+  "para_end": false,
+  "text": "Trong nhiều thập kỷ, nhiều nước gắn đồng tiền của mình với vàng.",
+  "tts": "Trong nhiều thập kỷ, nhiều nước gắn đồng tiền của mình với vàng.",
+  "words": 13
+ },
+ {
+  "id": 35,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 1,
+  "para_end": true,
+  "text": "Hệ thống đó từng giúp thương mại phát triển, vì ai cũng biết một đồng tiền đổi được bao nhiêu vàng.",
+  "tts": "Hệ thống đó từng giúp thương mại phát triển, vì ai cũng biết một đồng tiền đổi được bao nhiêu vàng.",
+  "words": 21
+ },
+ {
+  "id": 36,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng hệ thống này gãy đổ qua hai cuộc chiến tranh thế giới và cuộc Đại suy thoái những năm 1930.",
+  "tts": "Nhưng hệ thống này gãy đổ qua hai cuộc chiến tranh thế giới và cuộc Đại suy thoái những năm một nghìn chín trăm ba mươi.",
+  "words": 21
+ },
+ {
+  "id": 37,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 2,
+  "para_end": false,
+  "text": "Khi khủng hoảng ập tới, nhiều nước rời bỏ vàng, hạ giá tiền của mình để bán được nhiều hàng hơn, và dựng hàng rào thuế quan.",
+  "tts": "Khi khủng hoảng ập tới, nhiều nước rời bỏ vàng, hạ giá tiền của mình để bán được nhiều hàng hơn, và dựng hàng rào thuế quan.",
+  "words": 27
+ },
+ {
+  "id": 38,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 2,
+  "para_end": true,
+  "text": "Các nhà sử học thường nhận xét rằng chính sự hỗn loạn tiền tệ đó đã làm thương mại thế giới co lại và làm khủng hoảng thêm nặng.",
+  "tts": "Các nhà sử học thường nhận xét rằng chính sự hỗn loạn tiền tệ đó đã làm thương mại thế giới co lại và làm khủng hoảng thêm nặng.",
+  "words": 29
+ },
+ {
+  "id": 39,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 3,
+  "para_end": false,
+  "text": "Vì vậy, khi Thế chiến thứ hai sắp kết thúc, các nước đồng minh muốn tránh lặp lại.",
+  "tts": "Vì vậy, khi Thế chiến thứ hai sắp kết thúc, các nước đồng minh muốn tránh lặp lại.",
+  "words": 18
+ },
+ {
+  "id": 40,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 3,
+  "para_end": true,
+  "text": "Họ muốn một luật chơi chung để tiền tệ ổn định hơn và thương mại có thể hồi phục.",
+  "tts": "Họ muốn một luật chơi chung để tiền tệ ổn định hơn và thương mại có thể hồi phục.",
+  "words": 19
+ },
+ {
+  "id": 41,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 4,
+  "para_end": false,
+  "text": "Lúc đó, nền kinh tế Mỹ đứng ở vị trí rất khác.",
+  "tts": "Lúc đó, nền kinh tế Mỹ đứng ở vị trí rất khác.",
+  "words": 12
+ },
+ {
+  "id": 42,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 4,
+  "para_end": false,
+  "text": "Chiến tranh tàn phá châu Âu và châu Á, nhưng các nhà máy của Mỹ không bị bom đạn phá hủy.",
+  "tts": "Chiến tranh tàn phá châu Âu và châu Á, nhưng các nhà máy của Mỹ không bị bom đạn phá hủy.",
+  "words": 21
+ },
+ {
+  "id": 43,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo nhiều tài liệu lịch sử, Mỹ lúc đó nắm giữ phần lớn lượng vàng tiền tệ của thế giới và là chủ nợ lớn của các nước đồng minh.",
+  "tts": "Theo nhiều tài liệu lịch sử, Mỹ lúc đó nắm giữ phần lớn lượng vàng tiền tệ của thế giới và là chủ nợ lớn của các nước đồng minh.",
+  "words": 30
+ },
+ {
+  "id": 44,
+  "part": 3,
+  "part_title": "THẾ GIỚI TRƯỚC KHI CÓ ĐÔ LA THỐNG TRỊ",
+  "para": 5,
+  "para_end": true,
+  "text": "Chính hoàn cảnh này đã đặt đồng đô la vào vị trí đặc biệt trước khi cuộc họp lịch sử mở ra.",
+  "tts": "Chính hoàn cảnh này đã đặt đồng đô la vào vị trí đặc biệt trước khi cuộc họp lịch sử mở ra.",
+  "words": 22
+ },
+ {
+  "id": 45,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 0,
+  "para_end": true,
+  "text": "Tháng bảy năm 1944, đại biểu của 44 quốc gia họp tại Bretton Woods, một khu nghỉ dưỡng trong vùng núi ở bang Niu Hem-sơ của Mỹ.",
+  "tts": "Tháng bảy năm một nghìn chín trăm bốn mươi bốn, đại biểu của bốn mươi bốn quốc gia họp tại Brét-tơn Út, một khu nghỉ dưỡng trong vùng núi ở bang Niu Hem-sơ của Mỹ.",
+  "words": 27
+ },
+ {
+  "id": 46,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 1,
+  "para_end": false,
+  "text": "Kết quả là một hệ thống khá đơn giản.",
+  "tts": "Kết quả là một hệ thống khá đơn giản.",
+  "words": 9
+ },
+ {
+  "id": 47,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 1,
+  "para_end": false,
+  "text": "Đô la Mỹ được gắn với vàng ở mức 35 đô la cho mỗi ounce.",
+  "tts": "Đô la Mỹ được gắn với vàng ở mức ba mươi lăm đô la cho mỗi ao-xơ.",
+  "words": 15
+ },
+ {
+  "id": 48,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 1,
+  "para_end": true,
+  "text": "Các nước khác gắn đồng tiền của mình với đô la, theo một tỷ giá cố định nhưng có thể điều chỉnh, thường trong biên độ một phần trăm.",
+  "tts": "Các nước khác gắn đồng tiền của mình với đô la, theo một tỷ giá cố định nhưng có thể điều chỉnh, thường trong biên độ một phần trăm.",
+  "words": 29
+ },
+ {
+  "id": 49,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 2,
+  "para_end": true,
+  "text": "Nói cách khác, vàng ở trung tâm, đô la ở giữa, và các đồng tiền khác xoay quanh đô la.",
+  "tts": "Nói cách khác, vàng ở trung tâm, đô la ở giữa, và các đồng tiền khác xoay quanh đô la.",
+  "words": 20
+ },
+ {
+  "id": 50,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 3,
+  "para_end": false,
+  "text": "Hội nghị cũng lập ra hai tổ chức mà chúng ta còn nghe đến ngày nay.",
+  "tts": "Hội nghị cũng lập ra hai tổ chức mà chúng ta còn nghe đến ngày nay.",
+  "words": 16
+ },
+ {
+  "id": 51,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 3,
+  "para_end": true,
+  "text": "Đó là Quỹ Tiền tệ Quốc tế, để hỗ trợ các nước khi thiếu ngoại tệ, và Ngân hàng Thế giới, ban đầu để giúp tái thiết sau chiến tranh.",
+  "tts": "Đó là Quỹ Tiền tệ Quốc tế, để hỗ trợ các nước khi thiếu ngoại tệ, và Ngân hàng Thế giới, ban đầu để giúp tái thiết sau chiến tranh.",
+  "words": 30
+ },
+ {
+  "id": 52,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 4,
+  "para_end": false,
+  "text": "Ý nghĩa của hệ thống rất lớn.",
+  "tts": "Ý nghĩa của hệ thống rất lớn.",
+  "words": 7
+ },
+ {
+  "id": 53,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 4,
+  "para_end": false,
+  "text": "Muốn buôn bán với bất kỳ nước nào, các quốc gia cần có đô la trong tay.",
+  "tts": "Muốn buôn bán với bất kỳ nước nào, các quốc gia cần có đô la trong tay.",
+  "words": 17
+ },
+ {
+  "id": 54,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 4,
+  "para_end": true,
+  "text": "Họ kiếm đô la bằng xuất khẩu, rồi giữ đô la làm dự trữ, vì đô la có thể đổi ra vàng.",
+  "tts": "Họ kiếm đô la bằng xuất khẩu, rồi giữ đô la làm dự trữ, vì đô la có thể đổi ra vàng.",
+  "words": 22
+ },
+ {
+  "id": 55,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là lúc đồng đô la không chỉ là tiền của riêng nước Mỹ, mà trở thành thứ mà cả hệ thống tiền tệ dựa vào.",
+  "tts": "Đây là lúc đồng đô la không chỉ là tiền của riêng nước Mỹ, mà trở thành thứ mà cả hệ thống tiền tệ dựa vào.",
+  "words": 26
+ },
+ {
+  "id": 56,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 6,
+  "para_end": false,
+  "text": "Tất nhiên, sự sắp xếp này cũng đặt lên vai nước Mỹ một cam kết khó khăn.",
+  "tts": "Tất nhiên, sự sắp xếp này cũng đặt lên vai nước Mỹ một cam kết khó khăn.",
+  "words": 17
+ },
+ {
+  "id": 57,
+  "part": 4,
+  "part_title": "HỆ THỐNG BRETTON WOODS",
+  "para": 6,
+  "para_end": true,
+  "text": "Chúng ta sẽ thấy cam kết đó dẫn tới điều gì ở phần sau.",
+  "tts": "Chúng ta sẽ thấy cam kết đó dẫn tới điều gì ở phần sau.",
+  "words": 14
+ },
+ {
+  "id": 58,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 0,
+  "para_end": false,
+  "text": "Có một mâu thuẫn nằm sẵn trong hệ thống.",
+  "tts": "Có một mâu thuẫn nằm sẵn trong hệ thống.",
+  "words": 9
+ },
+ {
+  "id": 59,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 0,
+  "para_end": false,
+  "text": "Thế giới cần ngày càng nhiều đô la để buôn bán.",
+  "tts": "Thế giới cần ngày càng nhiều đô la để buôn bán.",
+  "words": 11
+ },
+ {
+  "id": 60,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 0,
+  "para_end": true,
+  "text": "Muốn có nhiều đô la, Mỹ phải đưa đô la ra nước ngoài, thông qua nhập khẩu, chi tiêu và đầu tư.",
+  "tts": "Muốn có nhiều đô la, Mỹ phải đưa đô la ra nước ngoài, thông qua nhập khẩu, chi tiêu và đầu tư.",
+  "words": 22
+ },
+ {
+  "id": 61,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhưng lượng vàng của Mỹ không tăng theo kịp.",
+  "tts": "Nhưng lượng vàng của Mỹ không tăng theo kịp.",
+  "words": 9
+ },
+ {
+  "id": 62,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhà kinh tế Robert Triffin chỉ ra vấn đề này từ cuối những năm 1950.",
+  "tts": "Nhà kinh tế Rô-bớt Tri-phin chỉ ra vấn đề này từ cuối những năm một nghìn chín trăm năm mươi.",
+  "words": 15
+ },
+ {
+  "id": 63,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngày nay người ta gọi đó là nghịch lý Tri-phin.",
+  "tts": "Ngày nay người ta gọi đó là nghịch lý Tri-phin.",
+  "words": 10
+ },
+ {
+  "id": 64,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Đến cuối thập niên 1960, lượng đô la ở nước ngoài ngày càng lớn so với số vàng Mỹ nắm giữ.",
+  "tts": "Đến cuối thập niên một nghìn chín trăm sáu mươi, lượng đô la ở nước ngoài ngày càng lớn so với số vàng Mỹ nắm giữ.",
+  "words": 21
+ },
+ {
+  "id": 65,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhiều nước bắt đầu đòi đổi đô la lấy vàng.",
+  "tts": "Nhiều nước bắt đầu đòi đổi đô la lấy vàng.",
+  "words": 10
+ },
+ {
+  "id": 66,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Ngày 15 tháng 8 năm 1971, Tổng thống Richard Nixon tuyên bố ngừng việc đổi đô la ra vàng cho các ngân hàng trung ương nước ngoài.",
+  "tts": "Ngày mười lăm tháng tám năm một nghìn chín trăm bảy mươi mốt, Tổng thống Ri-chớt Níc-xơn tuyên bố ngừng việc đổi đô la ra vàng cho các ngân hàng trung ương nước ngoài.",
+  "words": 27
+ },
+ {
+  "id": 67,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Theo Văn phòng Sử gia của Bộ Ngoại giao Mỹ, ông còn áp thêm 10% thuế phụ thu lên hàng nhập khẩu.",
+  "tts": "Theo Văn phòng Sử gia của Bộ Ngoại giao Mỹ, ông còn áp thêm mười phần trăm thuế phụ thu lên hàng nhập khẩu.",
+  "words": 22
+ },
+ {
+  "id": 68,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 3,
+  "para_end": true,
+  "text": "Quyết định được gọi là tạm thời, nhưng thực tế không có đường quay lại.",
+  "tts": "Quyết định được gọi là tạm thời, nhưng thực tế không có đường quay lại.",
+  "words": 15
+ },
+ {
+  "id": 69,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 4,
+  "para_end": true,
+  "text": "Hệ thống Bretton Woods sụp đổ, và các đồng tiền chính dần chuyển sang tỷ giá thả nổi.",
+  "tts": "Hệ thống Brét-tơn Út sụp đổ, và các đồng tiền chính dần chuyển sang tỷ giá thả nổi.",
+  "words": 18
+ },
+ {
+  "id": 70,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhiều người từng tin rằng khi đô la không còn gắn với vàng, nó sẽ mất vị thế.",
+  "tts": "Nhiều người từng tin rằng khi đô la không còn gắn với vàng, nó sẽ mất vị thế.",
+  "words": 18
+ },
+ {
+  "id": 71,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 5,
+  "para_end": false,
+  "text": "Điều đó đã không xảy ra.",
+  "tts": "Điều đó đã không xảy ra.",
+  "words": 6
+ },
+ {
+  "id": 72,
+  "part": 5,
+  "part_title": "NĂM 1971 VÀ SỰ SỤP ĐỔ CỦA VÀNG",
+  "para": 5,
+  "para_end": true,
+  "text": "Đồng đô la vẫn đứng vững, và vì sao thì chúng ta sẽ thấy ngay sau đây.",
+  "tts": "Đồng đô la vẫn đứng vững, và vì sao thì chúng ta sẽ thấy ngay sau đây.",
+  "words": 17
+ },
+ {
+  "id": 73,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 0,
+  "para_end": true,
+  "text": "Lý do thứ nhất là thói quen, hay đúng hơn, hiệu ứng mạng lưới.",
+  "tts": "Lý do thứ nhất là thói quen, hay đúng hơn, hiệu ứng mạng lưới.",
+  "words": 14
+ },
+ {
+  "id": 74,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 1,
+  "para_end": false,
+  "text": "Một đồng tiền hữu ích khi nhiều người khác cũng dùng nó.",
+  "tts": "Một đồng tiền hữu ích khi nhiều người khác cũng dùng nó.",
+  "words": 12
+ },
+ {
+  "id": 75,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 1,
+  "para_end": false,
+  "text": "Nếu mọi nhà cung cấp, ngân hàng, nhà buôn hàng hóa trên thế giới đã quen với đô la,",
+  "tts": "Nếu mọi nhà cung cấp, ngân hàng, nhà buôn hàng hóa trên thế giới đã quen với đô la,",
+  "words": 19
+ },
+ {
+  "id": 76,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 1,
+  "para_end": true,
+  "text": "thì một doanh nghiệp mới thường chọn đô la, vì đơn giản nhất và rẻ nhất.",
+  "tts": "thì một doanh nghiệp mới thường chọn đô la, vì đơn giản nhất và rẻ nhất.",
+  "words": 16
+ },
+ {
+  "id": 77,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 2,
+  "para_end": false,
+  "text": "Quay lại với anh Khoa.",
+  "tts": "Quay lại với anh Khoa.",
+  "words": 5
+ },
+ {
+  "id": 78,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhà cung cấp ở Đức mua nguyên liệu, linh kiện từ nhiều nơi, và nhiều giao dịch đó cũng tính bằng đô la.",
+  "tts": "Nhà cung cấp ở Đức mua nguyên liệu, linh kiện từ nhiều nơi, và nhiều giao dịch đó cũng tính bằng đô la.",
+  "words": 23
+ },
+ {
+  "id": 79,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 2,
+  "para_end": true,
+  "text": "Nếu họ tính hợp đồng của anh Khoa bằng đô la, họ cũng đỡ bị lệch giá giữa các khoản thu và chi của chính mình.",
+  "tts": "Nếu họ tính hợp đồng của anh Khoa bằng đô la, họ cũng đỡ bị lệch giá giữa các khoản thu và chi của chính mình.",
+  "words": 26
+ },
+ {
+  "id": 80,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhà kinh tế Gita Gopinath và các cộng sự gọi đây là mô hình đồng tiền thống trị.",
+  "tts": "Nhà kinh tế Gi-ta Gô-pi-nát và các cộng sự gọi đây là mô hình đồng tiền thống trị.",
+  "words": 18
+ },
+ {
+  "id": 81,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 3,
+  "para_end": true,
+  "text": "Họ phát hiện rằng phần của đô la trong hóa đơn thương mại lớn hơn nhiều so với phần của Mỹ trong thương mại thế giới.",
+  "tts": "Họ phát hiện rằng phần của đô la trong hóa đơn thương mại lớn hơn nhiều so với phần của Mỹ trong thương mại thế giới.",
+  "words": 26
+ },
+ {
+  "id": 82,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 4,
+  "para_end": false,
+  "text": "Nghiên cứu của IMF năm 2025 cho thấy cơ cấu này khá ổn định, dù căng thẳng địa chính trị tăng lên.",
+  "tts": "Nghiên cứu của ai em ép năm hai nghìn không trăm hai mươi lăm cho thấy cơ cấu này khá ổn định, dù căng thẳng địa chính trị tăng lên.",
+  "words": 22
+ },
+ {
+  "id": 83,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 4,
+  "para_end": true,
+  "text": "Theo Ngân hàng Trung ương châu Âu, đô la và euro cộng lại chiếm trên 80% hóa đơn thương mại toàn cầu, còn nhân dân tệ dưới 2%.",
+  "tts": "Theo Ngân hàng Trung ương châu Âu, đô la và euro cộng lại chiếm trên tám mươi phần trăm hóa đơn thương mại toàn cầu, còn nhân dân tệ dưới hai phần trăm.",
+  "words": 28
+ },
+ {
+  "id": 84,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 5,
+  "para_end": false,
+  "text": "Dầu mỏ và nhiều hàng hóa quan trọng khác cũng được định giá chủ yếu bằng đô la.",
+  "tts": "Dầu mỏ và nhiều hàng hóa quan trọng khác cũng được định giá chủ yếu bằng đô la.",
+  "words": 18
+ },
+ {
+  "id": 85,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 5,
+  "para_end": true,
+  "text": "Vì vậy, nhiều nước nhập khẩu năng lượng hay lương thực cần đô la, bất kể họ có buôn bán trực tiếp với Mỹ hay không.",
+  "tts": "Vì vậy, nhiều nước nhập khẩu năng lượng hay lương thực cần đô la, bất kể họ có buôn bán trực tiếp với Mỹ hay không.",
+  "words": 26
+ },
+ {
+  "id": 86,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 6,
+  "para_end": false,
+  "text": "Đó là lý do một đồng tiền, một khi đã thành chuẩn mực, rất khó bị thay thế.",
+  "tts": "Đó là lý do một đồng tiền, một khi đã thành chuẩn mực, rất khó bị thay thế.",
+  "words": 18
+ },
+ {
+  "id": 87,
+  "part": 6,
+  "part_title": "THƯƠNG MẠI QUỐC TẾ VÀ HIỆU ỨNG MẠNG LƯỚI",
+  "para": 6,
+  "para_end": true,
+  "text": "Mỗi người dùng thêm lại làm cho nó hữu ích hơn với người tiếp theo.",
+  "tts": "Mỗi người dùng thêm lại làm cho nó hữu ích hơn với người tiếp theo.",
+  "words": 15
+ },
+ {
+  "id": 88,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 0,
+  "para_end": true,
+  "text": "Lý do thứ hai là chiều sâu của thị trường tài chính Mỹ.",
+  "tts": "Lý do thứ hai là chiều sâu của thị trường tài chính Mỹ.",
+  "words": 13
+ },
+ {
+  "id": 89,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 1,
+  "para_end": false,
+  "text": "Một ngân hàng trung ương cần nơi cất giữ dự trữ lớn, an toàn và rút ra được ngay khi cần.",
+  "tts": "Một ngân hàng trung ương cần nơi cất giữ dự trữ lớn, an toàn và rút ra được ngay khi cần.",
+  "words": 21
+ },
+ {
+  "id": 90,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 1,
+  "para_end": true,
+  "text": "Trái phiếu chính phủ Mỹ thường được xem là nơi đáp ứng điều đó, vì thị trường này rất lớn và giao dịch sôi động.",
+  "tts": "Trái phiếu chính phủ Mỹ thường được xem là nơi đáp ứng điều đó, vì thị trường này rất lớn và giao dịch sôi động.",
+  "words": 25
+ },
+ {
+  "id": 91,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 2,
+  "para_end": false,
+  "text": "Đi kèm là luật pháp, tòa án và các quy tắc tương đối ổn định, được nhà đầu tư nước ngoài tin tưởng.",
+  "tts": "Đi kèm là luật pháp, tòa án và các quy tắc tương đối ổn định, được nhà đầu tư nước ngoài tin tưởng.",
+  "words": 23
+ },
+ {
+  "id": 92,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 2,
+  "para_end": true,
+  "text": "Họ biết rằng nếu có tranh chấp, sẽ có một hệ thống pháp lý để giải quyết.",
+  "tts": "Họ biết rằng nếu có tranh chấp, sẽ có một hệ thống pháp lý để giải quyết.",
+  "words": 17
+ },
+ {
+  "id": 93,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 3,
+  "para_end": false,
+  "text": "Và còn một yếu tố nữa, đó là vai trò người cứu hộ.",
+  "tts": "Và còn một yếu tố nữa, đó là vai trò người cứu hộ.",
+  "words": 13
+ },
+ {
+  "id": 94,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 3,
+  "para_end": false,
+  "text": "Trong khủng hoảng năm 2008, Cục Dự trữ Liên bang Mỹ, gọi tắt là Fed, mở các đường hoán đổi tiền tệ với ngân hàng trung ương nhiều nước.",
+  "tts": "Trong khủng hoảng năm hai nghìn không trăm linh tám, Cục Dự trữ Liên bang Mỹ, gọi tắt là Phét, mở các đường hoán đổi tiền tệ với ngân hàng trung ương nhiều nước.",
+  "words": 29
+ },
+ {
+  "id": 95,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhờ đó, họ có đô la để cho ngân hàng của mình vay.",
+  "tts": "Nhờ đó, họ có đô la để cho ngân hàng của mình vay.",
+  "words": 13
+ },
+ {
+  "id": 96,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 4,
+  "para_end": false,
+  "text": "Theo dữ liệu của Fed, lượng đô la được rút qua các đường này đạt đỉnh hơn 580 tỷ đô la vào tháng 12 năm 2008.",
+  "tts": "Theo dữ liệu của Phét, lượng đô la được rút qua các đường này đạt đỉnh hơn năm trăm tám mươi tỷ đô la vào tháng mười hai năm hai nghìn không trăm linh tám.",
+  "words": 26
+ },
+ {
+  "id": 97,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 4,
+  "para_end": true,
+  "text": "Đến năm 2020, trong đại dịch Cô-vít, mức sử dụng đỉnh khoảng 449 tỷ đô la.",
+  "tts": "Đến năm hai nghìn không trăm hai mươi, trong đại dịch Cô-vít, mức sử dụng đỉnh khoảng bốn trăm bốn mươi chín tỷ đô la.",
+  "words": 16
+ },
+ {
+  "id": 98,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 5,
+  "para_end": false,
+  "text": "Vì thế, nhiều nhà kinh tế gọi Fed là người cho vay cuối cùng của hệ thống tài chính toàn cầu.",
+  "tts": "Vì thế, nhiều nhà kinh tế gọi Phét là người cho vay cuối cùng của hệ thống tài chính toàn cầu.",
+  "words": 21
+ },
+ {
+  "id": 99,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 5,
+  "para_end": true,
+  "text": "Khi thế giới hoảng loạn, nhiều nơi vẫn chạy tìm đô la, và nước Mỹ đóng vai trò cung cấp.",
+  "tts": "Khi thế giới hoảng loạn, nhiều nơi vẫn chạy tìm đô la, và nước Mỹ đóng vai trò cung cấp.",
+  "words": 20
+ },
+ {
+  "id": 100,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 6,
+  "para_end": false,
+  "text": "Tất cả những điều này gộp lại thành một thứ rất khó đo, đó là niềm tin.",
+  "tts": "Tất cả những điều này gộp lại thành một thứ rất khó đo, đó là niềm tin.",
+  "words": 17
+ },
+ {
+  "id": 101,
+  "part": 7,
+  "part_title": "THỊ TRƯỜNG TÀI CHÍNH VÀ NIỀM TIN",
+  "para": 6,
+  "para_end": true,
+  "text": "Niềm tin rằng đô la đổi được, giữ được và dùng được ở mọi nơi.",
+  "tts": "Niềm tin rằng đô la đổi được, giữ được và dùng được ở mọi nơi.",
+  "words": 15
+ },
+ {
+  "id": 102,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 0,
+  "para_end": false,
+  "text": "Nhưng nếu chỉ kể lợi ích thì chưa đủ.",
+  "tts": "Nhưng nếu chỉ kể lợi ích thì chưa đủ.",
+  "words": 9
+ },
+ {
+  "id": 103,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 0,
+  "para_end": true,
+  "text": "Vị thế này đem lại đặc quyền, và cũng gây ra những tranh cãi.",
+  "tts": "Vị thế này đem lại đặc quyền, và cũng gây ra những tranh cãi.",
+  "words": 14
+ },
+ {
+  "id": 104,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 1,
+  "para_end": false,
+  "text": "Năm 1965, Bộ trưởng Tài chính Pháp lúc đó là Valéry Giscard d'Estaing gọi lợi thế của đô la là một đặc quyền quá mức.",
+  "tts": "Năm một nghìn chín trăm sáu mươi lăm, Bộ trưởng Tài chính Pháp lúc đó là Va-lê-ri Di-xca đét-tanh gọi lợi thế của đô la là một đặc quyền quá mức.",
+  "words": 25
+ },
+ {
+  "id": 105,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 1,
+  "para_end": true,
+  "text": "Ý ông là vì cả thế giới cần đô la, nước Mỹ có thể vay nợ dễ dàng hơn và thường với chi phí thấp hơn nhiều nước khác.",
+  "tts": "Ý ông là vì cả thế giới cần đô la, nước Mỹ có thể vay nợ dễ dàng hơn và thường với chi phí thấp hơn nhiều nước khác.",
+  "words": 29
+ },
+ {
+  "id": 106,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 2,
+  "para_end": false,
+  "text": "Với các nước còn lại, cái giá cũng không nhỏ.",
+  "tts": "Với các nước còn lại, cái giá cũng không nhỏ.",
+  "words": 10
+ },
+ {
+  "id": 107,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhiều nước phải giữ một lượng dự trữ đô la lớn, thay vì dùng tiền đó vào việc khác.",
+  "tts": "Nhiều nước phải giữ một lượng dự trữ đô la lớn, thay vì dùng tiền đó vào việc khác.",
+  "words": 19
+ },
+ {
+  "id": 108,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 2,
+  "para_end": false,
+  "text": "Và khi chính sách của Fed thay đổi, các nền kinh tế mới nổi thường chịu tác động mạnh,",
+  "tts": "Và khi chính sách của Phét thay đổi, các nền kinh tế mới nổi thường chịu tác động mạnh,",
+  "words": 19
+ },
+ {
+  "id": 109,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 2,
+  "para_end": true,
+  "text": "vì vay nợ bằng đô la và dòng vốn rất nhạy cảm.",
+  "tts": "vì vay nợ bằng đô la và dòng vốn rất nhạy cảm.",
+  "words": 12
+ },
+ {
+  "id": 110,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 3,
+  "para_end": false,
+  "text": "Ngay cả nước Mỹ cũng có góc nhìn riêng.",
+  "tts": "Ngay cả nước Mỹ cũng có góc nhìn riêng.",
+  "words": 9
+ },
+ {
+  "id": 111,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 3,
+  "para_end": false,
+  "text": "Một số nhà kinh tế cho rằng vị thế này kèm theo nghĩa vụ, ví dụ phải đứng ra hỗ trợ khi thế giới thiếu đô la,",
+  "tts": "Một số nhà kinh tế cho rằng vị thế này kèm theo nghĩa vụ, ví dụ phải đứng ra hỗ trợ khi thế giới thiếu đô la,",
+  "words": 27
+ },
+ {
+  "id": 112,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 3,
+  "para_end": true,
+  "text": "và đồng đô la mạnh có thể làm hàng xuất khẩu của Mỹ khó cạnh tranh hơn.",
+  "tts": "và đồng đô la mạnh có thể làm hàng xuất khẩu của Mỹ khó cạnh tranh hơn.",
+  "words": 17
+ },
+ {
+  "id": 113,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 4,
+  "para_end": false,
+  "text": "Cũng có một mối lo khác.",
+  "tts": "Cũng có một mối lo khác.",
+  "words": 6
+ },
+ {
+  "id": 114,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 4,
+  "para_end": true,
+  "text": "Việc dùng hệ thống đô la để áp đặt các lệnh trừng phạt khiến một số nước tìm cách đa dạng hóa, để bớt phụ thuộc vào một đồng tiền.",
+  "tts": "Việc dùng hệ thống đô la để áp đặt các lệnh trừng phạt khiến một số nước tìm cách đa dạng hóa, để bớt phụ thuộc vào một đồng tiền.",
+  "words": 30
+ },
+ {
+  "id": 115,
+  "part": 8,
+  "part_title": "ĐẶC QUYỀN VÀ CÁI GIÁ PHẢI TRẢ",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là những cuộc tranh luận có thật, và các nhà kinh tế vẫn chưa thống nhất xem lợi ích hay chi phí lớn hơn.",
+  "tts": "Đây là những cuộc tranh luận có thật, và các nhà kinh tế vẫn chưa thống nhất xem lợi ích hay chi phí lớn hơn.",
+  "words": 25
+ },
+ {
+  "id": 116,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Vậy đô la có sắp bị thay thế không?",
+  "tts": "Vậy đô la có sắp bị thay thế không?",
+  "words": 9
+ },
+ {
+  "id": 117,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Dữ liệu cho thấy một bức tranh chậm chạp hơn nhiều người tưởng.",
+  "tts": "Dữ liệu cho thấy một bức tranh chậm chạp hơn nhiều người tưởng.",
+  "words": 13
+ },
+ {
+  "id": 118,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Theo IMF, tỷ trọng đô la trong dự trữ toàn cầu đã giảm từ khoảng 71% năm 1999 xuống còn khoảng 57% đến 59% những năm gần đây.",
+  "tts": "Theo ai em ép, tỷ trọng đô la trong dự trữ toàn cầu đã giảm từ khoảng bảy mươi mốt phần trăm năm một nghìn chín trăm chín mươi chín xuống còn khoảng năm mươi bảy phần trăm đến năm mươi chín phần trăm những năm gần đây.",
+  "words": 28
+ },
+ {
+  "id": 119,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Đó là mức giảm chậm, trung bình chưa tới một điểm phần trăm mỗi năm.",
+  "tts": "Đó là mức giảm chậm, trung bình chưa tới một điểm phần trăm mỗi năm.",
+  "words": 15
+ },
+ {
+  "id": 120,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 1,
+  "para_end": true,
+  "text": "Và phần lớn số tiền rời khỏi đô la không chảy sang một đối thủ duy nhất, mà phân tán sang nhiều đồng tiền nhỏ hơn.",
+  "tts": "Và phần lớn số tiền rời khỏi đô la không chảy sang một đối thủ duy nhất, mà phân tán sang nhiều đồng tiền nhỏ hơn.",
+  "words": 26
+ },
+ {
+  "id": 121,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Euro và nhân dân tệ đều có những hạn chế riêng.",
+  "tts": "Euro và nhân dân tệ đều có những hạn chế riêng.",
+  "words": 11
+ },
+ {
+  "id": 122,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhân dân tệ chưa được tự do chuyển đổi hoàn toàn, còn khu vực đồng euro thì chưa có một thị trường trái phiếu chung thống nhất như Mỹ.",
+  "tts": "Nhân dân tệ chưa được tự do chuyển đổi hoàn toàn, còn khu vực đồng euro thì chưa có một thị trường trái phiếu chung thống nhất như Mỹ.",
+  "words": 29
+ },
+ {
+  "id": 123,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Điều đó không có nghĩa vị thế của đô la là vĩnh viễn.",
+  "tts": "Điều đó không có nghĩa vị thế của đô la là vĩnh viễn.",
+  "words": 13
+ },
+ {
+  "id": 124,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Lịch sử cho thấy đồng bảng Anh từng giữ vị thế tương tự, rồi mất dần trong nhiều thập kỷ.",
+  "tts": "Lịch sử cho thấy đồng bảng Anh từng giữ vị thế tương tự, rồi mất dần trong nhiều thập kỷ.",
+  "words": 20
+ },
+ {
+  "id": 125,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng các thay đổi lớn trong tiền tệ thường diễn ra rất chậm.",
+  "tts": "Nhưng các thay đổi lớn trong tiền tệ thường diễn ra rất chậm.",
+  "words": 13
+ },
+ {
+  "id": 126,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Quay lại với anh Khoa.",
+  "tts": "Quay lại với anh Khoa.",
+  "words": 5
+ },
+ {
+  "id": 127,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Anh không cần dự đoán tương lai của đô la.",
+  "tts": "Anh không cần dự đoán tương lai của đô la.",
+  "words": 10
+ },
+ {
+  "id": 128,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Điều anh cần hiểu là vì sao hợp đồng của mình tính bằng đô la, và rủi ro tỷ giá nằm ở đâu.",
+  "tts": "Điều anh cần hiểu là vì sao hợp đồng của mình tính bằng đô la, và rủi ro tỷ giá nằm ở đâu.",
+  "words": 23
+ },
+ {
+  "id": 129,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Đó là bài học thực tế từ câu chuyện này.",
+  "tts": "Đó là bài học thực tế từ câu chuyện này.",
+  "words": 10
+ },
+ {
+  "id": 130,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Tóm lại, đồng đô la có quyền lực không phải vì Mỹ ra lệnh, mà vì hàng triệu người cùng chọn dùng nó,",
+  "tts": "Tóm lại, đồng đô la có quyền lực không phải vì Mỹ ra lệnh, mà vì hàng triệu người cùng chọn dùng nó,",
+  "words": 23
+ },
+ {
+  "id": 131,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 5,
+  "para_end": false,
+  "text": "dựa trên lịch sử, thương mại, thị trường tài chính và niềm tin.",
+  "tts": "dựa trên lịch sử, thương mại, thị trường tài chính và niềm tin.",
+  "words": 13
+ },
+ {
+  "id": 132,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 5,
+  "para_end": true,
+  "text": "Video này không phải lời khuyên đầu tư.",
+  "tts": "Video này không phải lời khuyên đầu tư.",
+  "words": 8
+ },
+ {
+  "id": 133,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 6,
+  "para_end": false,
+  "text": "Nếu bạn muốn biết các nước đang tìm cách thay đổi trật tự kinh tế đó như thế nào, hãy xem video tiếp theo của chúng tôi,",
+  "tts": "Nếu bạn muốn biết các nước đang tìm cách thay đổi trật tự kinh tế đó như thế nào, hãy xem video tiếp theo của chúng tôi,",
+  "words": 27
+ },
+ {
+  "id": 134,
+  "part": 9,
+  "part_title": "LIỆU ĐÔ LA CÓ BỊ THAY THẾ?",
+  "para": 6,
+  "para_end": true,
+  "text": "\"BRICS Muốn Thay Đổi Trật Tự Kinh Tế Thế Giới Như Thế Nào?\", nơi chúng ta sẽ cùng xem nhóm này muốn gì, làm được gì và còn vướng gì.",
+  "tts": "Bríc Muốn Thay Đổi Trật Tự Kinh Tế Thế Giới Như Thế Nào?, nơi chúng ta sẽ cùng xem nhóm này muốn gì, làm được gì và còn vướng gì.",
+  "words": 30
+ },
+ {
+  "id": 135,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 136,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 137,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 138,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

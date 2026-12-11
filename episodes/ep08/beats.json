@@ -1,0 +1,1962 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 0,
+  "para_end": false,
+  "text": "Chị Mai quẹt thẻ mua một chiếc điện thoại hai mươi triệu đồng.",
+  "tts": "Chị Mai quẹt thẻ mua một chiếc điện thoại hai mươi triệu đồng.",
+  "words": 13
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Cuối tháng, chị trả đúng hai mươi triệu, không thiếu một đồng.",
+  "tts": "Cuối tháng, chị trả đúng hai mươi triệu, không thiếu một đồng.",
+  "words": 12
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Chị không mất thêm một đồng lãi nào.",
+  "tts": "Chị không mất thêm một đồng lãi nào.",
+  "words": 8
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 1,
+  "para_end": true,
+  "text": "Thậm chí, nếu thẻ có hoàn tiền, chị còn được tặng lại một chút.",
+  "tts": "Thậm chí, nếu thẻ có hoàn tiền, chị còn được tặng lại một chút.",
+  "words": 14
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Nghe như ngân hàng đang làm từ thiện.",
+  "tts": "Nghe như ngân hàng đang làm từ thiện.",
+  "words": 8
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng không phải vậy.",
+  "tts": "Nhưng không phải vậy.",
+  "words": 4
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Phát hành thẻ tín dụng là một mảng kinh doanh lớn của nhiều ngân hàng trên thế giới.",
+  "tts": "Phát hành thẻ tín dụng là một mảng kinh doanh lớn của nhiều ngân hàng trên thế giới.",
+  "words": 18
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Vậy tiền đó đến từ đâu?",
+  "tts": "Vậy tiền đó đến từ đâu?",
+  "words": 6
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Một phần đến từ những người trả đúng hạn như chị Mai, nhưng theo cách họ không nhìn thấy.",
+  "tts": "Một phần đến từ những người trả đúng hạn như chị Mai, nhưng theo cách họ không nhìn thấy.",
+  "words": 19
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Phần còn lại đến từ những người không trả hết.",
+  "tts": "Phần còn lại đến từ những người không trả hết.",
+  "words": 10
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "NGÂN HÀNG CHO BẠN DÙNG TIỀN TRƯỚC, VẬY HỌ LẤY GÌ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Trong video này, chúng ta sẽ đi theo một cú quẹt thẻ, xem tiền chạy qua những ai, và hiểu ngân hàng kiếm tiền từ bạn bằng cách nào.",
+  "tts": "Trong video này, chúng ta sẽ đi theo một cú quẹt thẻ, xem tiền chạy qua những ai, và hiểu ngân hàng kiếm tiền từ bạn bằng cách nào.",
+  "words": 29
+ },
+ {
+  "id": 12,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy bắt đầu bằng định nghĩa.",
+  "tts": "Hãy bắt đầu bằng định nghĩa.",
+  "words": 6
+ },
+ {
+  "id": 13,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 1,
+  "para_end": false,
+  "text": "Theo quy định của Ngân hàng Nhà nước về hoạt động thẻ ngân hàng,",
+  "tts": "Theo quy định của Ngân hàng Nhà nước về hoạt động thẻ ngân hàng,",
+  "words": 14
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 1,
+  "para_end": false,
+  "text": "thẻ tín dụng là loại thẻ cho phép chủ thẻ thực hiện giao dịch trong phạm vi hạn mức tín dụng đã được cấp,",
+  "tts": "thẻ tín dụng là loại thẻ cho phép chủ thẻ thực hiện giao dịch trong phạm vi hạn mức tín dụng đã được cấp,",
+  "words": 24
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 1,
+  "para_end": true,
+  "text": "theo thỏa thuận với tổ chức phát hành thẻ.",
+  "tts": "theo thỏa thuận với tổ chức phát hành thẻ.",
+  "words": 9
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 2,
+  "para_end": false,
+  "text": "Nói đơn giản, thẻ tín dụng là một khoản vay có sẵn, nằm trong ví của bạn.",
+  "tts": "Nói đơn giản, thẻ tín dụng là một khoản vay có sẵn, nằm trong ví của bạn.",
+  "words": 17
+ },
+ {
+  "id": 17,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 2,
+  "para_end": false,
+  "text": "Bạn không tiêu tiền của mình.",
+  "tts": "Bạn không tiêu tiền của mình.",
+  "words": 6
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 2,
+  "para_end": true,
+  "text": "Bạn tiêu tiền của ngân hàng, trong một hạn mức đã được duyệt trước.",
+  "tts": "Bạn tiêu tiền của ngân hàng, trong một hạn mức đã được duyệt trước.",
+  "words": 14
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 3,
+  "para_end": false,
+  "text": "Ý tưởng này không mới.",
+  "tts": "Ý tưởng này không mới.",
+  "words": 5
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 3,
+  "para_end": false,
+  "text": "Năm một nghìn chín trăm năm mươi, công ty Diners Club ở Mỹ thường được nhắc đến như nơi phát hành thẻ thanh toán đa dụng đầu tiên,",
+  "tts": "Năm một nghìn chín trăm năm mươi, công ty Đai-nơ Clớp ở Mỹ thường được nhắc đến như nơi phát hành thẻ thanh toán đa dụng đầu tiên,",
+  "words": 28
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 3,
+  "para_end": true,
+  "text": "nhưng người dùng phải trả đủ vào cuối tháng.",
+  "tts": "nhưng người dùng phải trả đủ vào cuối tháng.",
+  "words": 9
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 4,
+  "para_end": false,
+  "text": "Đến năm một nghìn chín trăm năm mươi tám, Bank of America gửi sáu mươi nghìn thẻ BankAmericard đã kích hoạt sẵn cho khách hàng ở Fresno, bang California.",
+  "tts": "Đến năm một nghìn chín trăm năm mươi tám, Banh óp A-me-ri-ca gửi sáu mươi nghìn thẻ Banh A-me-ri-các đã kích hoạt sẵn cho khách hàng ở Phờ-rét-nô, bang Ca-li-phoóc-ni-a.",
+  "words": 29
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhiều nguồn coi đó là khởi đầu của thẻ tín dụng ngân hàng hiện đại, vì khách được trả dần và chịu lãi trên phần còn nợ.",
+  "tts": "Nhiều nguồn coi đó là khởi đầu của thẻ tín dụng ngân hàng hiện đại, vì khách được trả dần và chịu lãi trên phần còn nợ.",
+  "words": 27
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 4,
+  "para_end": true,
+  "text": "Mốc và cách gọi có thể khác nhau giữa các tài liệu.",
+  "tts": "Mốc và cách gọi có thể khác nhau giữa các tài liệu.",
+  "words": 12
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 5,
+  "para_end": true,
+  "text": "Để hiểu thẻ kiếm tiền thế nào, hãy nhìn vào bên trong một cú quẹt thẻ.",
+  "tts": "Để hiểu thẻ kiếm tiền thế nào, hãy nhìn vào bên trong một cú quẹt thẻ.",
+  "words": 16
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 6,
+  "para_end": true,
+  "text": "Một giao dịch thẻ chỉ mất vài giây, nhưng có năm bên tham gia.",
+  "tts": "Một giao dịch thẻ chỉ mất vài giây, nhưng có năm bên tham gia.",
+  "words": 14
+ },
+ {
+  "id": 27,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 7,
+  "para_end": true,
+  "text": "Bên thứ nhất là chủ thẻ, tức là bạn.",
+  "tts": "Bên thứ nhất là chủ thẻ, tức là bạn.",
+  "words": 9
+ },
+ {
+  "id": 28,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 8,
+  "para_end": true,
+  "text": "Bên thứ hai là cửa hàng, hay còn gọi là đơn vị chấp nhận thẻ.",
+  "tts": "Bên thứ hai là cửa hàng, hay còn gọi là đơn vị chấp nhận thẻ.",
+  "words": 15
+ },
+ {
+  "id": 29,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 9,
+  "para_end": false,
+  "text": "Bên thứ ba là ngân hàng của cửa hàng.",
+  "tts": "Bên thứ ba là ngân hàng của cửa hàng.",
+  "words": 9
+ },
+ {
+  "id": 30,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 9,
+  "para_end": false,
+  "text": "Trong ngành gọi là ngân hàng thanh toán, hay acquirer.",
+  "tts": "Trong ngành gọi là ngân hàng thanh toán, hay a-quai-rơ.",
+  "words": 10
+ },
+ {
+  "id": 31,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 9,
+  "para_end": true,
+  "text": "Nó lo việc nhận tiền về cho cửa hàng.",
+  "tts": "Nó lo việc nhận tiền về cho cửa hàng.",
+  "words": 9
+ },
+ {
+  "id": 32,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 10,
+  "para_end": false,
+  "text": "Bên thứ tư là ngân hàng của bạn, tức là ngân hàng phát hành thẻ, hay issuer.",
+  "tts": "Bên thứ tư là ngân hàng của bạn, tức là ngân hàng phát hành thẻ, hay í-xiu-ơ.",
+  "words": 17
+ },
+ {
+  "id": 33,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 10,
+  "para_end": true,
+  "text": "Chính họ cho bạn vay tiền và chịu rủi ro nếu bạn không trả.",
+  "tts": "Chính họ cho bạn vay tiền và chịu rủi ro nếu bạn không trả.",
+  "words": 14
+ },
+ {
+  "id": 34,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 11,
+  "para_end": false,
+  "text": "Và bên thứ năm nằm ở giữa, là mạng lưới thẻ, ví dụ như Visa hay Mastercard.",
+  "tts": "Và bên thứ năm nằm ở giữa, là mạng lưới thẻ, ví dụ như Vi-da hay Mát-tơ-các.",
+  "words": 17
+ },
+ {
+  "id": 35,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 11,
+  "para_end": false,
+  "text": "Họ không cho bạn vay, cũng không giữ tiền của bạn.",
+  "tts": "Họ không cho bạn vay, cũng không giữ tiền của bạn.",
+  "words": 11
+ },
+ {
+  "id": 36,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 11,
+  "para_end": true,
+  "text": "Họ chỉ làm đường ray để thông tin và tiền chạy qua lại giữa các ngân hàng.",
+  "tts": "Họ chỉ làm đường ray để thông tin và tiền chạy qua lại giữa các ngân hàng.",
+  "words": 17
+ },
+ {
+  "id": 37,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 12,
+  "para_end": false,
+  "text": "Quy định của Ngân hàng Nhà nước cũng phân vai tương tự: tổ chức phát hành thẻ,",
+  "tts": "Quy định của Ngân hàng Nhà nước cũng phân vai tương tự: tổ chức phát hành thẻ,",
+  "words": 17
+ },
+ {
+  "id": 38,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 12,
+  "para_end": true,
+  "text": "tổ chức thanh toán thẻ và tổ chức chuyển mạch thẻ là ba vai trò được định nghĩa riêng.",
+  "tts": "tổ chức thanh toán thẻ và tổ chức chuyển mạch thẻ là ba vai trò được định nghĩa riêng.",
+  "words": 19
+ },
+ {
+  "id": 39,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 13,
+  "para_end": true,
+  "text": "Bây giờ, ta đi theo dòng chảy.",
+  "tts": "Bây giờ, ta đi theo dòng chảy.",
+  "words": 7
+ },
+ {
+  "id": 40,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 14,
+  "para_end": false,
+  "text": "Bạn quẹt thẻ ở cửa hàng.",
+  "tts": "Bạn quẹt thẻ ở cửa hàng.",
+  "words": 6
+ },
+ {
+  "id": 41,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 14,
+  "para_end": true,
+  "text": "Máy quẹt gửi yêu cầu đến ngân hàng thanh toán, ngân hàng thanh toán chuyển qua mạng lưới thẻ, mạng lưới thẻ chuyển đến ngân hàng phát hành.",
+  "tts": "Máy quẹt gửi yêu cầu đến ngân hàng thanh toán, ngân hàng thanh toán chuyển qua mạng lưới thẻ, mạng lưới thẻ chuyển đến ngân hàng phát hành.",
+  "words": 28
+ },
+ {
+  "id": 42,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 15,
+  "para_end": false,
+  "text": "Ngân hàng phát hành kiểm tra nhanh: thẻ có hợp lệ không, còn hạn mức không, giao dịch có đáng ngờ không.",
+  "tts": "Ngân hàng phát hành kiểm tra nhanh: thẻ có hợp lệ không, còn hạn mức không, giao dịch có đáng ngờ không.",
+  "words": 22
+ },
+ {
+  "id": 43,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 15,
+  "para_end": false,
+  "text": "Nếu ổn, họ chấp thuận.",
+  "tts": "Nếu ổn, họ chấp thuận.",
+  "words": 5
+ },
+ {
+  "id": 44,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 15,
+  "para_end": true,
+  "text": "Tất cả diễn ra trong vài giây.",
+  "tts": "Tất cả diễn ra trong vài giây.",
+  "words": 7
+ },
+ {
+  "id": 45,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 16,
+  "para_end": false,
+  "text": "Tiền thật chưa chạy ngay lúc đó.",
+  "tts": "Tiền thật chưa chạy ngay lúc đó.",
+  "words": 7
+ },
+ {
+  "id": 46,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 16,
+  "para_end": false,
+  "text": "Việc bù trừ và quyết toán giữa các ngân hàng diễn ra sau.",
+  "tts": "Việc bù trừ và quyết toán giữa các ngân hàng diễn ra sau.",
+  "words": 13
+ },
+ {
+  "id": 47,
+  "part": 2,
+  "part_title": "THẺ TÍN DỤNG LÀ GÌ, VÀ MỘT CÚ QUẸT ĐI QUA NHỮNG AI?",
+  "para": 16,
+  "para_end": true,
+  "text": "Và có một điều: cửa hàng không nhận đủ số tiền bạn đã tiêu.",
+  "tts": "Và có một điều: cửa hàng không nhận đủ số tiền bạn đã tiêu.",
+  "words": 14
+ },
+ {
+  "id": 48,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 0,
+  "para_end": false,
+  "text": "Giả sử bạn mua món hàng một triệu đồng.",
+  "tts": "Giả sử bạn mua món hàng một triệu đồng.",
+  "words": 9
+ },
+ {
+  "id": 49,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 0,
+  "para_end": false,
+  "text": "Cửa hàng sẽ không nhận đủ một triệu.",
+  "tts": "Cửa hàng sẽ không nhận đủ một triệu.",
+  "words": 8
+ },
+ {
+  "id": 50,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 0,
+  "para_end": true,
+  "text": "Họ phải trả phí chiết khấu thương mại, gồm ba phần.",
+  "tts": "Họ phải trả phí chiết khấu thương mại, gồm ba phần.",
+  "words": 11
+ },
+ {
+  "id": 51,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 1,
+  "para_end": false,
+  "text": "Phần lớn nhất là phí liên ngân hàng, tiếng Anh gọi là interchange.",
+  "tts": "Phần lớn nhất là phí liên ngân hàng, tiếng Anh gọi là in-tơ-chênh.",
+  "words": 13
+ },
+ {
+  "id": 52,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 1,
+  "para_end": false,
+  "text": "Đó là khoản ngân hàng thanh toán trả cho ngân hàng phát hành.",
+  "tts": "Đó là khoản ngân hàng thanh toán trả cho ngân hàng phát hành.",
+  "words": 13
+ },
+ {
+  "id": 53,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 1,
+  "para_end": true,
+  "text": "Mức phí này do mạng lưới thẻ thiết lập, và cửa hàng là bên chịu.",
+  "tts": "Mức phí này do mạng lưới thẻ thiết lập, và cửa hàng là bên chịu.",
+  "words": 15
+ },
+ {
+  "id": 54,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 2,
+  "para_end": false,
+  "text": "Phần thứ hai là phí của ngân hàng thanh toán.",
+  "tts": "Phần thứ hai là phí của ngân hàng thanh toán.",
+  "words": 10
+ },
+ {
+  "id": 55,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 2,
+  "para_end": true,
+  "text": "Phần thứ ba là phí của mạng lưới thẻ.",
+  "tts": "Phần thứ ba là phí của mạng lưới thẻ.",
+  "words": 9
+ },
+ {
+  "id": 56,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 3,
+  "para_end": true,
+  "text": "Các nghiên cứu của hệ thống Dự trữ Liên bang Mỹ cho biết phí liên ngân hàng thường chiếm khoảng bảy mươi đến chín mươi phần trăm tổng phí chiết khấu.",
+  "tts": "Các nghiên cứu của hệ thống Dự trữ Liên bang Mỹ cho biết phí liên ngân hàng thường chiếm khoảng bảy mươi đến chín mươi phần trăm tổng phí chiết khấu.",
+  "words": 31
+ },
+ {
+  "id": 57,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 4,
+  "para_end": false,
+  "text": "Một ví dụ minh họa của Cục Dự trữ Liên bang Mỹ cho giao dịch một trăm đô la: ngân hàng phát hành giữ một đô la bảy mươi xu,",
+  "tts": "Một ví dụ minh họa của Cục Dự trữ Liên bang Mỹ cho giao dịch một trăm đô la: ngân hàng phát hành giữ một đô la bảy mươi xu,",
+  "words": 30
+ },
+ {
+  "id": 58,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 4,
+  "para_end": true,
+  "text": "ngân hàng thanh toán giữ bốn mươi xu, mạng lưới thẻ lấy mười xu, và cửa hàng nhận chín mươi bảy đô la tám mươi xu.",
+  "tts": "ngân hàng thanh toán giữ bốn mươi xu, mạng lưới thẻ lấy mười xu, và cửa hàng nhận chín mươi bảy đô la tám mươi xu.",
+  "words": 26
+ },
+ {
+  "id": 59,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 5,
+  "para_end": false,
+  "text": "Áp tỉ lệ đó vào món hàng một triệu đồng, chỉ để dễ hình dung: ngân hàng phát hành nhận mười bảy nghìn đồng,",
+  "tts": "Áp tỉ lệ đó vào món hàng một triệu đồng, chỉ để dễ hình dung: ngân hàng phát hành nhận mười bảy nghìn đồng,",
+  "words": 24
+ },
+ {
+  "id": 60,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 5,
+  "para_end": false,
+  "text": "ngân hàng thanh toán bốn nghìn, mạng lưới một nghìn, và cửa hàng nhận chín trăm bảy mươi tám nghìn.",
+  "tts": "ngân hàng thanh toán bốn nghìn, mạng lưới một nghìn, và cửa hàng nhận chín trăm bảy mươi tám nghìn.",
+  "words": 20
+ },
+ {
+  "id": 61,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 5,
+  "para_end": true,
+  "text": "Mức phí thực tế thay đổi theo quốc gia, loại thẻ và quy định từng nơi.",
+  "tts": "Mức phí thực tế thay đổi theo quốc gia, loại thẻ và quy định từng nơi.",
+  "words": 16
+ },
+ {
+  "id": 62,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 6,
+  "para_end": false,
+  "text": "Điều quan trọng là, ngay cả khi chị Mai trả đúng hạn, không mất một đồng lãi, ngân hàng phát hành vẫn thu được tiền từ giao dịch của chị.",
+  "tts": "Điều quan trọng là, ngay cả khi chị Mai trả đúng hạn, không mất một đồng lãi, ngân hàng phát hành vẫn thu được tiền từ giao dịch của chị.",
+  "words": 30
+ },
+ {
+  "id": 63,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 6,
+  "para_end": true,
+  "text": "Chỉ là người trả là cửa hàng.",
+  "tts": "Chỉ là người trả là cửa hàng.",
+  "words": 7
+ },
+ {
+  "id": 64,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 7,
+  "para_end": false,
+  "text": "Cửa hàng chấp nhận thẻ để bán được nhiều hơn, và nhiều khi cộng chi phí này vào giá bán.",
+  "tts": "Cửa hàng chấp nhận thẻ để bán được nhiều hơn, và nhiều khi cộng chi phí này vào giá bán.",
+  "words": 20
+ },
+ {
+  "id": 65,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 7,
+  "para_end": true,
+  "text": "Cục Bảo vệ Tài chính Người tiêu dùng Mỹ cho biết các ngân hàng thường dùng doanh thu phí liên ngân hàng để bù chi phí hoàn tiền và điểm thưởng.",
+  "tts": "Cục Bảo vệ Tài chính Người tiêu dùng Mỹ cho biết các ngân hàng thường dùng doanh thu phí liên ngân hàng để bù chi phí hoàn tiền và điểm thưởng.",
+  "words": 31
+ },
+ {
+  "id": 66,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 8,
+  "para_end": false,
+  "text": "Nói cách khác, hoàn tiền bạn nhận được phần lớn không phải quà.",
+  "tts": "Nói cách khác, hoàn tiền bạn nhận được phần lớn không phải quà.",
+  "words": 13
+ },
+ {
+  "id": 67,
+  "part": 3,
+  "part_title": "PHÍ GIAO DỊCH: KHOẢN TIỀN BẠN KHÔNG THẤY",
+  "para": 8,
+  "para_end": true,
+  "text": "Đó là một phần phí cửa hàng đã trả, chia lại cho bạn.",
+  "tts": "Đó là một phần phí cửa hàng đã trả, chia lại cho bạn.",
+  "words": 13
+ },
+ {
+  "id": 68,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 0,
+  "para_end": true,
+  "text": "Bây giờ nói về điều hấp dẫn nhất: thời gian miễn lãi.",
+  "tts": "Bây giờ nói về điều hấp dẫn nhất: thời gian miễn lãi.",
+  "words": 12
+ },
+ {
+  "id": 69,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 1,
+  "para_end": false,
+  "text": "Cục Bảo vệ Tài chính Người tiêu dùng Mỹ định nghĩa kỳ ân hạn là khoảng thời gian từ khi kết thúc kỳ sao kê đến ngày đến hạn thanh toán.",
+  "tts": "Cục Bảo vệ Tài chính Người tiêu dùng Mỹ định nghĩa kỳ ân hạn là khoảng thời gian từ khi kết thúc kỳ sao kê đến ngày đến hạn thanh toán.",
+  "words": 31
+ },
+ {
+  "id": 70,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 1,
+  "para_end": true,
+  "text": "Nếu bạn trả hết toàn bộ dư nợ trước ngày đến hạn, bạn thường không phải trả lãi cho các khoản mua sắm trong kỳ.",
+  "tts": "Nếu bạn trả hết toàn bộ dư nợ trước ngày đến hạn, bạn thường không phải trả lãi cho các khoản mua sắm trong kỳ.",
+  "words": 25
+ },
+ {
+  "id": 71,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 2,
+  "para_end": false,
+  "text": "Ở Mỹ, luật yêu cầu bản sao kê đến tay khách ít nhất hai mươi mốt ngày trước hạn thanh toán.",
+  "tts": "Ở Mỹ, luật yêu cầu bản sao kê đến tay khách ít nhất hai mươi mốt ngày trước hạn thanh toán.",
+  "words": 21
+ },
+ {
+  "id": 72,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 2,
+  "para_end": true,
+  "text": "Còn ở Việt Nam, thời gian miễn lãi cụ thể do từng ngân hàng quy định trong hợp đồng, nên bạn cần đọc điều khoản của chính thẻ mình.",
+  "tts": "Còn ở Việt Nam, thời gian miễn lãi cụ thể do từng ngân hàng quy định trong hợp đồng, nên bạn cần đọc điều khoản của chính thẻ mình.",
+  "words": 29
+ },
+ {
+  "id": 73,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhưng có một điều kiện nhiều người bỏ qua.",
+  "tts": "Nhưng có một điều kiện nhiều người bỏ qua.",
+  "words": 9
+ },
+ {
+  "id": 74,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 3,
+  "para_end": false,
+  "text": "Miễn lãi chỉ có khi bạn trả hết toàn bộ số dư.",
+  "tts": "Miễn lãi chỉ có khi bạn trả hết toàn bộ số dư.",
+  "words": 12
+ },
+ {
+  "id": 75,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 3,
+  "para_end": true,
+  "text": "Trả thiếu, bạn có thể mất quyền miễn lãi.",
+  "tts": "Trả thiếu, bạn có thể mất quyền miễn lãi.",
+  "words": 9
+ },
+ {
+  "id": 76,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 4,
+  "para_end": false,
+  "text": "Theo cơ quan này, khi đó lãi có thể tính trên các khoản mua kể từ ngày mua, chứ không phải từ ngày đến hạn.",
+  "tts": "Theo cơ quan này, khi đó lãi có thể tính trên các khoản mua kể từ ngày mua, chứ không phải từ ngày đến hạn.",
+  "words": 25
+ },
+ {
+  "id": 77,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 4,
+  "para_end": true,
+  "text": "Bạn có thể mất ân hạn của tháng đó, và cả tháng sau.",
+  "tts": "Bạn có thể mất ân hạn của tháng đó, và cả tháng sau.",
+  "words": 13
+ },
+ {
+  "id": 78,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Hãy lấy một ví dụ giả định.",
+  "tts": "Hãy lấy một ví dụ giả định.",
+  "words": 7
+ },
+ {
+  "id": 79,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Chị Mai mua hàng năm triệu đồng, thẻ tính lãi hai mươi bốn phần trăm một năm.",
+  "tts": "Chị Mai mua hàng năm triệu đồng, thẻ tính lãi hai mươi bốn phần trăm một năm.",
+  "words": 17
+ },
+ {
+  "id": 80,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Nếu mất miễn lãi, lãi tính theo ngày cho ba mươi ngày là năm triệu nhân hai mươi bốn phần trăm nhân ba mươi, chia ba trăm sáu mươi lăm.",
+  "tts": "Nếu mất miễn lãi, lãi tính theo ngày cho ba mươi ngày là năm triệu nhân hai mươi bốn phần trăm nhân ba mươi, chia ba trăm sáu mươi lăm.",
+  "words": 30
+ },
+ {
+  "id": 81,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 5,
+  "para_end": true,
+  "text": "Kết quả khoảng chín mươi tám nghìn sáu trăm đồng, chỉ cho một tháng, một khoản mua nhỏ.",
+  "tts": "Kết quả khoảng chín mươi tám nghìn sáu trăm đồng, chỉ cho một tháng, một khoản mua nhỏ.",
+  "words": 18
+ },
+ {
+  "id": 82,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 6,
+  "para_end": false,
+  "text": "Một cái bẫy khác là rút tiền mặt bằng thẻ tín dụng.",
+  "tts": "Một cái bẫy khác là rút tiền mặt bằng thẻ tín dụng.",
+  "words": 12
+ },
+ {
+  "id": 83,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 6,
+  "para_end": false,
+  "text": "Miễn lãi thường chỉ áp dụng cho mua sắm.",
+  "tts": "Miễn lãi thường chỉ áp dụng cho mua sắm.",
+  "words": 9
+ },
+ {
+  "id": 84,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 6,
+  "para_end": false,
+  "text": "Với rút tiền mặt, lãi thường tính ngay từ ngày rút, và thường kèm phí.",
+  "tts": "Với rút tiền mặt, lãi thường tính ngay từ ngày rút, và thường kèm phí.",
+  "words": 15
+ },
+ {
+  "id": 85,
+  "part": 4,
+  "part_title": "THỜI GIAN MIỄN LÃI HOẠT ĐỘNG RA SAO?",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngân hàng Nhà nước cũng đặt giới hạn riêng cho việc rút tiền mặt bằng thẻ tín dụng, nên hãy kiểm tra quy định hiện hành.",
+  "tts": "Ngân hàng Nhà nước cũng đặt giới hạn riêng cho việc rút tiền mặt bằng thẻ tín dụng, nên hãy kiểm tra quy định hiện hành.",
+  "words": 26
+ },
+ {
+  "id": 86,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 0,
+  "para_end": true,
+  "text": "Tổng hợp lại, ngân hàng phát hành thẻ kiếm tiền từ ba nguồn chính.",
+  "tts": "Tổng hợp lại, ngân hàng phát hành thẻ kiếm tiền từ ba nguồn chính.",
+  "words": 14
+ },
+ {
+  "id": 87,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 1,
+  "para_end": true,
+  "text": "Nguồn thứ nhất là phí liên ngân hàng, từ cửa hàng, mỗi lần bạn quẹt thẻ.",
+  "tts": "Nguồn thứ nhất là phí liên ngân hàng, từ cửa hàng, mỗi lần bạn quẹt thẻ.",
+  "words": 16
+ },
+ {
+  "id": 88,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Nguồn thứ hai là lãi trên dư nợ.",
+  "tts": "Nguồn thứ hai là lãi trên dư nợ.",
+  "words": 8
+ },
+ {
+  "id": 89,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Khi bạn để số dư chuyển sang tháng sau, ngân hàng tính lãi.",
+  "tts": "Khi bạn để số dư chuyển sang tháng sau, ngân hàng tính lãi.",
+  "words": 13
+ },
+ {
+  "id": 90,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Lãi suất thẻ thường cao hơn nhiều so với các khoản vay có tài sản đảm bảo,",
+  "tts": "Lãi suất thẻ thường cao hơn nhiều so với các khoản vay có tài sản đảm bảo,",
+  "words": 17
+ },
+ {
+  "id": 91,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 2,
+  "para_end": true,
+  "text": "vì đây là khoản vay không thế chấp và rủi ro nợ xấu cao hơn.",
+  "tts": "vì đây là khoản vay không thế chấp và rủi ro nợ xấu cao hơn.",
+  "words": 15
+ },
+ {
+  "id": 92,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 3,
+  "para_end": true,
+  "text": "Nguồn thứ ba là các loại phí: phí thường niên, phí chậm thanh toán, phí rút tiền mặt, phí đổi ngoại tệ, tùy từng thẻ.",
+  "tts": "Nguồn thứ ba là các loại phí: phí thường niên, phí chậm thanh toán, phí rút tiền mặt, phí đổi ngoại tệ, tùy từng thẻ.",
+  "words": 25
+ },
+ {
+  "id": 93,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Con số cho thấy quy mô.",
+  "tts": "Con số cho thấy quy mô.",
+  "words": 6
+ },
+ {
+  "id": 94,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Cục Bảo vệ Tài chính Người tiêu dùng Mỹ báo cáo rằng năm hai nghìn không trăm hai mươi hai,",
+  "tts": "Cục Bảo vệ Tài chính Người tiêu dùng Mỹ báo cáo rằng năm hai nghìn không trăm hai mươi hai,",
+  "words": 20
+ },
+ {
+  "id": 95,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "các công ty thẻ tại Mỹ thu hơn một trăm lẻ năm tỷ đô la tiền lãi và hơn hai mươi lăm tỷ đô la tiền phí,",
+  "tts": "các công ty thẻ tại Mỹ thu hơn một trăm lẻ năm tỷ đô la tiền lãi và hơn hai mươi lăm tỷ đô la tiền phí,",
+  "words": 27
+ },
+ {
+  "id": 96,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "tổng cộng khoảng một trăm ba mươi tỷ đô la.",
+  "tts": "tổng cộng khoảng một trăm ba mươi tỷ đô la.",
+  "words": 10
+ },
+ {
+  "id": 97,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 4,
+  "para_end": true,
+  "text": "Riêng phí chậm thanh toán khoảng mười bốn phẩy năm tỷ đô la.",
+  "tts": "Riêng phí chậm thanh toán khoảng mười bốn phẩy năm tỷ đô la.",
+  "words": 13
+ },
+ {
+  "id": 98,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 5,
+  "para_end": false,
+  "text": "Báo cáo mới hơn, công bố cuối năm hai nghìn không trăm hai mươi lăm,",
+  "tts": "Báo cáo mới hơn, công bố cuối năm hai nghìn không trăm hai mươi lăm,",
+  "words": 15
+ },
+ {
+  "id": 99,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 5,
+  "para_end": false,
+  "text": "cho biết tiền lãi đã tăng lên khoảng một trăm sáu mươi tỷ đô la trong năm hai nghìn không trăm hai mươi bốn,",
+  "tts": "cho biết tiền lãi đã tăng lên khoảng một trăm sáu mươi tỷ đô la trong năm hai nghìn không trăm hai mươi bốn,",
+  "words": 24
+ },
+ {
+  "id": 100,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 5,
+  "para_end": false,
+  "text": "do nhiều chủ thẻ hơn, lãi suất cao hơn và số dư lớn hơn.",
+  "tts": "do nhiều chủ thẻ hơn, lãi suất cao hơn và số dư lớn hơn.",
+  "words": 14
+ },
+ {
+  "id": 101,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là số liệu của Mỹ, không phải của Việt Nam, nhưng nó cho thấy bản chất của mô hình.",
+  "tts": "Đây là số liệu của Mỹ, không phải của Việt Nam, nhưng nó cho thấy bản chất của mô hình.",
+  "words": 20
+ },
+ {
+  "id": 102,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Cũng theo cơ quan này, những người thường xuyên không trả hết dư nợ chiếm phần rất lớn trong tiền lãi và phí,",
+  "tts": "Cũng theo cơ quan này, những người thường xuyên không trả hết dư nợ chiếm phần rất lớn trong tiền lãi và phí,",
+  "words": 23
+ },
+ {
+  "id": 103,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 6,
+  "para_end": true,
+  "text": "trong khi người trả hết mỗi tháng lại hưởng phần lớn điểm thưởng.",
+  "tts": "trong khi người trả hết mỗi tháng lại hưởng phần lớn điểm thưởng.",
+  "words": 13
+ },
+ {
+  "id": 104,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 7,
+  "para_end": false,
+  "text": "Điều đó không có nghĩa ngân hàng muốn bạn mắc nợ.",
+  "tts": "Điều đó không có nghĩa ngân hàng muốn bạn mắc nợ.",
+  "words": 11
+ },
+ {
+  "id": 105,
+  "part": 5,
+  "part_title": "NGÂN HÀNG KIẾM TIỀN TỪ ĐÂU?",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhưng mô hình kinh doanh phụ thuộc rất nhiều vào những người không trả hết.",
+  "tts": "Nhưng mô hình kinh doanh phụ thuộc rất nhiều vào những người không trả hết.",
+  "words": 15
+ },
+ {
+  "id": 106,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 0,
+  "para_end": false,
+  "text": "Và đây là phần nguy hiểm nhất.",
+  "tts": "Và đây là phần nguy hiểm nhất.",
+  "words": 7
+ },
+ {
+  "id": 107,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 0,
+  "para_end": true,
+  "text": "Bẫy thanh toán tối thiểu.",
+  "tts": "Bẫy thanh toán tối thiểu.",
+  "words": 5
+ },
+ {
+  "id": 108,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 1,
+  "para_end": false,
+  "text": "Mỗi tháng, sao kê có một con số nhỏ: số tiền thanh toán tối thiểu.",
+  "tts": "Mỗi tháng, sao kê có một con số nhỏ: số tiền thanh toán tối thiểu.",
+  "words": 15
+ },
+ {
+  "id": 109,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 1,
+  "para_end": false,
+  "text": "Trả đủ số này, bạn không bị phí chậm trả.",
+  "tts": "Trả đủ số này, bạn không bị phí chậm trả.",
+  "words": 10
+ },
+ {
+  "id": 110,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhưng thanh toán tối thiểu không có nghĩa là hết nợ.",
+  "tts": "Nhưng thanh toán tối thiểu không có nghĩa là hết nợ.",
+  "words": 11
+ },
+ {
+  "id": 111,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 1,
+  "para_end": true,
+  "text": "Nó chỉ hoãn phần lớn khoản nợ sang tháng sau, kèm lãi.",
+  "tts": "Nó chỉ hoãn phần lớn khoản nợ sang tháng sau, kèm lãi.",
+  "words": 12
+ },
+ {
+  "id": 112,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 2,
+  "para_end": false,
+  "text": "Ta thử tính cụ thể.",
+  "tts": "Ta thử tính cụ thể.",
+  "words": 5
+ },
+ {
+  "id": 113,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 2,
+  "para_end": true,
+  "text": "Đây là ví dụ giả định, để bạn thấy cơ chế.",
+  "tts": "Đây là ví dụ giả định, để bạn thấy cơ chế.",
+  "words": 11
+ },
+ {
+  "id": 114,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 3,
+  "para_end": false,
+  "text": "Giả sử chị Mai nợ hai mươi triệu đồng trên thẻ.",
+  "tts": "Giả sử chị Mai nợ hai mươi triệu đồng trên thẻ.",
+  "words": 11
+ },
+ {
+  "id": 115,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 3,
+  "para_end": false,
+  "text": "Lãi suất hai mươi bốn phần trăm một năm, tức là hai phần trăm mỗi tháng.",
+  "tts": "Lãi suất hai mươi bốn phần trăm một năm, tức là hai phần trăm mỗi tháng.",
+  "words": 16
+ },
+ {
+  "id": 116,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 3,
+  "para_end": false,
+  "text": "Ngân hàng yêu cầu thanh toán tối thiểu là năm phần trăm dư nợ, nhưng không thấp hơn một trăm nghìn đồng.",
+  "tts": "Ngân hàng yêu cầu thanh toán tối thiểu là năm phần trăm dư nợ, nhưng không thấp hơn một trăm nghìn đồng.",
+  "words": 22
+ },
+ {
+  "id": 117,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 3,
+  "para_end": true,
+  "text": "Giả sử chị không tiêu thêm đồng nào trên thẻ, và không bị thêm phí.",
+  "tts": "Giả sử chị không tiêu thêm đồng nào trên thẻ, và không bị thêm phí.",
+  "words": 15
+ },
+ {
+  "id": 118,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 4,
+  "para_end": false,
+  "text": "Tháng thứ nhất. Lãi là hai phần trăm của hai mươi triệu, tức bốn trăm nghìn đồng.",
+  "tts": "Tháng thứ nhất. Lãi là hai phần trăm của hai mươi triệu, tức bốn trăm nghìn đồng.",
+  "words": 17
+ },
+ {
+  "id": 119,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 4,
+  "para_end": true,
+  "text": "Thanh toán tối thiểu là năm phần trăm của hai mươi triệu, tức một triệu đồng.",
+  "tts": "Thanh toán tối thiểu là năm phần trăm của hai mươi triệu, tức một triệu đồng.",
+  "words": 16
+ },
+ {
+  "id": 120,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 5,
+  "para_end": false,
+  "text": "Trong một triệu đó, bốn trăm nghìn là trả lãi.",
+  "tts": "Trong một triệu đó, bốn trăm nghìn là trả lãi.",
+  "words": 10
+ },
+ {
+  "id": 121,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 5,
+  "para_end": false,
+  "text": "Chỉ sáu trăm nghìn thực sự giảm nợ.",
+  "tts": "Chỉ sáu trăm nghìn thực sự giảm nợ.",
+  "words": 8
+ },
+ {
+  "id": 122,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 5,
+  "para_end": true,
+  "text": "Dư nợ còn mười chín triệu bốn trăm nghìn đồng.",
+  "tts": "Dư nợ còn mười chín triệu bốn trăm nghìn đồng.",
+  "words": 10
+ },
+ {
+  "id": 123,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 6,
+  "para_end": false,
+  "text": "Tháng thứ hai. Lãi là ba trăm tám mươi tám nghìn đồng.",
+  "tts": "Tháng thứ hai. Lãi là ba trăm tám mươi tám nghìn đồng.",
+  "words": 12
+ },
+ {
+  "id": 124,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 6,
+  "para_end": false,
+  "text": "Thanh toán tối thiểu giảm xuống chín trăm bảy mươi nghìn đồng, vì nó tính theo dư nợ mới.",
+  "tts": "Thanh toán tối thiểu giảm xuống chín trăm bảy mươi nghìn đồng, vì nó tính theo dư nợ mới.",
+  "words": 19
+ },
+ {
+  "id": 125,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 6,
+  "para_end": true,
+  "text": "Chỉ năm trăm tám mươi hai nghìn đồng giảm được nợ gốc.",
+  "tts": "Chỉ năm trăm tám mươi hai nghìn đồng giảm được nợ gốc.",
+  "words": 12
+ },
+ {
+  "id": 126,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 7,
+  "para_end": true,
+  "text": "Số phải trả giảm dần theo dư nợ, nên tốc độ trả nợ gốc cũng chậm dần.",
+  "tts": "Số phải trả giảm dần theo dư nợ, nên tốc độ trả nợ gốc cũng chậm dần.",
+  "words": 17
+ },
+ {
+  "id": 127,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 8,
+  "para_end": false,
+  "text": "Nếu chị Mai cứ trả đúng mức tối thiểu như vậy, cần khoảng một trăm lẻ hai tháng để hết nợ.",
+  "tts": "Nếu chị Mai cứ trả đúng mức tối thiểu như vậy, cần khoảng một trăm lẻ hai tháng để hết nợ.",
+  "words": 21
+ },
+ {
+  "id": 128,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 8,
+  "para_end": true,
+  "text": "Tức là khoảng tám năm rưỡi, cho một khoản nợ hai mươi triệu đồng.",
+  "tts": "Tức là khoảng tám năm rưỡi, cho một khoản nợ hai mươi triệu đồng.",
+  "words": 14
+ },
+ {
+  "id": 129,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 9,
+  "para_end": false,
+  "text": "Tổng tiền lãi chị phải trả khoảng mười hai triệu sáu trăm nghìn đồng.",
+  "tts": "Tổng tiền lãi chị phải trả khoảng mười hai triệu sáu trăm nghìn đồng.",
+  "words": 14
+ },
+ {
+  "id": 130,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 9,
+  "para_end": false,
+  "text": "Tổng cộng chị trả khoảng ba mươi hai triệu sáu trăm nghìn đồng, cho món đồ ban đầu chỉ có giá hai mươi triệu.",
+  "tts": "Tổng cộng chị trả khoảng ba mươi hai triệu sáu trăm nghìn đồng, cho món đồ ban đầu chỉ có giá hai mươi triệu.",
+  "words": 24
+ },
+ {
+  "id": 131,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 9,
+  "para_end": true,
+  "text": "Tức là đắt hơn khoảng sáu mươi ba phần trăm.",
+  "tts": "Tức là đắt hơn khoảng sáu mươi ba phần trăm.",
+  "words": 10
+ },
+ {
+  "id": 132,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 10,
+  "para_end": false,
+  "text": "Bây giờ so sánh.",
+  "tts": "Bây giờ so sánh.",
+  "words": 4
+ },
+ {
+  "id": 133,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 10,
+  "para_end": false,
+  "text": "Nếu thay vì tối thiểu, chị trả cố định hai triệu đồng mỗi tháng, chị sẽ hết nợ sau khoảng mười hai tháng.",
+  "tts": "Nếu thay vì tối thiểu, chị trả cố định hai triệu đồng mỗi tháng, chị sẽ hết nợ sau khoảng mười hai tháng.",
+  "words": 23
+ },
+ {
+  "id": 134,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 10,
+  "para_end": true,
+  "text": "Tổng tiền lãi chỉ khoảng hai triệu rưỡi đồng.",
+  "tts": "Tổng tiền lãi chỉ khoảng hai triệu rưỡi đồng.",
+  "words": 9
+ },
+ {
+  "id": 135,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 11,
+  "para_end": false,
+  "text": "Cùng một khoản nợ, cùng một lãi suất.",
+  "tts": "Cùng một khoản nợ, cùng một lãi suất.",
+  "words": 8
+ },
+ {
+  "id": 136,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 11,
+  "para_end": true,
+  "text": "Chỉ khác cách trả, tiền lãi chênh nhau khoảng mười triệu đồng.",
+  "tts": "Chỉ khác cách trả, tiền lãi chênh nhau khoảng mười triệu đồng.",
+  "words": 12
+ },
+ {
+  "id": 137,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 12,
+  "para_end": false,
+  "text": "Cách tính thanh toán tối thiểu khác nhau tùy ngân hàng, nên đây chỉ là mô hình đơn giản.",
+  "tts": "Cách tính thanh toán tối thiểu khác nhau tùy ngân hàng, nên đây chỉ là mô hình đơn giản.",
+  "words": 19
+ },
+ {
+  "id": 138,
+  "part": 6,
+  "part_title": "BẪY THANH TOÁN TỐI THIỂU",
+  "para": 12,
+  "para_end": true,
+  "text": "Nhưng bản chất thì như nhau: trả mức tối thiểu là con đường dài và đắt nhất để trả hết nợ.",
+  "tts": "Nhưng bản chất thì như nhau: trả mức tối thiểu là con đường dài và đắt nhất để trả hết nợ.",
+  "words": 21
+ },
+ {
+  "id": 139,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 0,
+  "para_end": true,
+  "text": "Nhiều người nhầm vì hai loại thẻ trông giống hệt nhau.",
+  "tts": "Nhiều người nhầm vì hai loại thẻ trông giống hệt nhau.",
+  "words": 11
+ },
+ {
+  "id": 140,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 1,
+  "para_end": false,
+  "text": "Theo quy định của Ngân hàng Nhà nước,",
+  "tts": "Theo quy định của Ngân hàng Nhà nước,",
+  "words": 8
+ },
+ {
+  "id": 141,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 1,
+  "para_end": false,
+  "text": "thẻ ghi nợ cho phép bạn giao dịch trong phạm vi số tiền có trong tài khoản thanh toán, cộng hạn mức thấu chi nếu có.",
+  "tts": "thẻ ghi nợ cho phép bạn giao dịch trong phạm vi số tiền có trong tài khoản thanh toán, cộng hạn mức thấu chi nếu có.",
+  "words": 26
+ },
+ {
+  "id": 142,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 1,
+  "para_end": true,
+  "text": "Còn thẻ tín dụng cho phép giao dịch trong hạn mức tín dụng ngân hàng cấp.",
+  "tts": "Còn thẻ tín dụng cho phép giao dịch trong hạn mức tín dụng ngân hàng cấp.",
+  "words": 16
+ },
+ {
+  "id": 143,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 2,
+  "para_end": true,
+  "text": "Khác biệt cốt lõi là tiền của ai.",
+  "tts": "Khác biệt cốt lõi là tiền của ai.",
+  "words": 8
+ },
+ {
+  "id": 144,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Với thẻ ghi nợ, bạn tiêu tiền của chính mình.",
+  "tts": "Với thẻ ghi nợ, bạn tiêu tiền của chính mình.",
+  "words": 10
+ },
+ {
+  "id": 145,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Tiền trong tài khoản bị trừ ngay.",
+  "tts": "Tiền trong tài khoản bị trừ ngay.",
+  "words": 7
+ },
+ {
+  "id": 146,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 3,
+  "para_end": true,
+  "text": "Hết tiền là hết, và không có lãi.",
+  "tts": "Hết tiền là hết, và không có lãi.",
+  "words": 8
+ },
+ {
+  "id": 147,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Với thẻ tín dụng, bạn tiêu tiền của ngân hàng và trả sau.",
+  "tts": "Với thẻ tín dụng, bạn tiêu tiền của ngân hàng và trả sau.",
+  "words": 13
+ },
+ {
+  "id": 148,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Trả đủ đúng hạn thì thường không mất lãi.",
+  "tts": "Trả đủ đúng hạn thì thường không mất lãi.",
+  "words": 9
+ },
+ {
+  "id": 149,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 4,
+  "para_end": true,
+  "text": "Trả thiếu thì mất lãi.",
+  "tts": "Trả thiếu thì mất lãi.",
+  "words": 5
+ },
+ {
+  "id": 150,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 5,
+  "para_end": false,
+  "text": "Thẻ tín dụng có thể giúp bạn xây dựng lịch sử tín dụng, và có thể có hoàn tiền.",
+  "tts": "Thẻ tín dụng có thể giúp bạn xây dựng lịch sử tín dụng, và có thể có hoàn tiền.",
+  "words": 19
+ },
+ {
+  "id": 151,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhưng nó cũng dễ khiến bạn tiêu quá khả năng, vì quẹt thẻ không cho cảm giác như đưa tiền ra khỏi ví.",
+  "tts": "Nhưng nó cũng dễ khiến bạn tiêu quá khả năng, vì quẹt thẻ không cho cảm giác như đưa tiền ra khỏi ví.",
+  "words": 23
+ },
+ {
+  "id": 152,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 5,
+  "para_end": true,
+  "text": "Thẻ ghi nợ hạn chế rủi ro nợ nần, vì bạn chỉ tiêu được số tiền mình có.",
+  "tts": "Thẻ ghi nợ hạn chế rủi ro nợ nần, vì bạn chỉ tiêu được số tiền mình có.",
+  "words": 18
+ },
+ {
+  "id": 153,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Không có loại nào tốt hơn tuyệt đối.",
+  "tts": "Không có loại nào tốt hơn tuyệt đối.",
+  "words": 8
+ },
+ {
+  "id": 154,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 6,
+  "para_end": true,
+  "text": "Quan trọng là bạn dùng thẻ như công cụ thanh toán, hay như một khoản vay.",
+  "tts": "Quan trọng là bạn dùng thẻ như công cụ thanh toán, hay như một khoản vay.",
+  "words": 16
+ },
+ {
+  "id": 155,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 7,
+  "para_end": false,
+  "text": "Còn một khác biệt về bảo vệ khi bị gian lận.",
+  "tts": "Còn một khác biệt về bảo vệ khi bị gian lận.",
+  "words": 11
+ },
+ {
+  "id": 156,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 7,
+  "para_end": false,
+  "text": "Ở Mỹ, trách nhiệm của chủ thẻ tín dụng với giao dịch trái phép bị giới hạn tối đa năm mươi đô la.",
+  "tts": "Ở Mỹ, trách nhiệm của chủ thẻ tín dụng với giao dịch trái phép bị giới hạn tối đa năm mươi đô la.",
+  "words": 23
+ },
+ {
+  "id": 157,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 7,
+  "para_end": false,
+  "text": "Với thẻ ghi nợ, mức bảo vệ phụ thuộc vào việc bạn báo nhanh hay chậm, và thiệt hại có thể lớn hơn.",
+  "tts": "Với thẻ ghi nợ, mức bảo vệ phụ thuộc vào việc bạn báo nhanh hay chậm, và thiệt hại có thể lớn hơn.",
+  "words": 23
+ },
+ {
+  "id": 158,
+  "part": 7,
+  "part_title": "THẺ GHI NỢ VÀ THẺ TÍN DỤNG KHÁC NHAU Ở ĐÂU?",
+  "para": 7,
+  "para_end": true,
+  "text": "Ở Việt Nam, bạn cần xem điều khoản của ngân hàng và quy định hiện hành về tra soát, khiếu nại giao dịch thẻ.",
+  "tts": "Ở Việt Nam, bạn cần xem điều khoản của ngân hàng và quy định hiện hành về tra soát, khiếu nại giao dịch thẻ.",
+  "words": 24
+ },
+ {
+  "id": 159,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 0,
+  "para_end": true,
+  "text": "Vậy làm thế nào để dùng thẻ tín dụng mà không trở thành nguồn lãi của ngân hàng?",
+  "tts": "Vậy làm thế nào để dùng thẻ tín dụng mà không trở thành nguồn lãi của ngân hàng?",
+  "words": 18
+ },
+ {
+  "id": 160,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 1,
+  "para_end": false,
+  "text": "Thứ nhất: hiểu số nào quan trọng trên sao kê.",
+  "tts": "Thứ nhất: hiểu số nào quan trọng trên sao kê.",
+  "words": 10
+ },
+ {
+  "id": 161,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 1,
+  "para_end": false,
+  "text": "Số thanh toán tối thiểu chỉ để tránh bị phạt.",
+  "tts": "Số thanh toán tối thiểu chỉ để tránh bị phạt.",
+  "words": 10
+ },
+ {
+  "id": 162,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 1,
+  "para_end": true,
+  "text": "Số dư cuối kỳ mới là số bạn cần trả để không mất lãi.",
+  "tts": "Số dư cuối kỳ mới là số bạn cần trả để không mất lãi.",
+  "words": 14
+ },
+ {
+  "id": 163,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 2,
+  "para_end": false,
+  "text": "Thứ hai: chỉ quẹt khi bạn đã biết mình sẽ có tiền trả đủ.",
+  "tts": "Thứ hai: chỉ quẹt khi bạn đã biết mình sẽ có tiền trả đủ.",
+  "words": 14
+ },
+ {
+  "id": 164,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 2,
+  "para_end": false,
+  "text": "Thẻ tín dụng không phải thu nhập thêm.",
+  "tts": "Thẻ tín dụng không phải thu nhập thêm.",
+  "words": 8
+ },
+ {
+  "id": 165,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 2,
+  "para_end": true,
+  "text": "Nó chỉ là tiền của tháng sau, được tiêu trước.",
+  "tts": "Nó chỉ là tiền của tháng sau, được tiêu trước.",
+  "words": 10
+ },
+ {
+  "id": 166,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 3,
+  "para_end": true,
+  "text": "Thứ ba: tránh rút tiền mặt bằng thẻ tín dụng, vì lãi thường tính ngay và có phí.",
+  "tts": "Thứ ba: tránh rút tiền mặt bằng thẻ tín dụng, vì lãi thường tính ngay và có phí.",
+  "words": 18
+ },
+ {
+  "id": 167,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 4,
+  "para_end": true,
+  "text": "Thứ tư: đặt nhắc nhở hoặc trả tự động, để không bị phí chậm thanh toán.",
+  "tts": "Thứ tư: đặt nhắc nhở hoặc trả tự động, để không bị phí chậm thanh toán.",
+  "words": 16
+ },
+ {
+  "id": 168,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 5,
+  "para_end": false,
+  "text": "Thứ năm: đọc kỹ biểu phí, gồm lãi suất, phí thường niên, phí chậm thanh toán, phí đổi ngoại tệ.",
+  "tts": "Thứ năm: đọc kỹ biểu phí, gồm lãi suất, phí thường niên, phí chậm thanh toán, phí đổi ngoại tệ.",
+  "words": 20
+ },
+ {
+  "id": 169,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 5,
+  "para_end": true,
+  "text": "Đừng chỉ nhìn vào quà tặng.",
+  "tts": "Đừng chỉ nhìn vào quà tặng.",
+  "words": 6
+ },
+ {
+  "id": 170,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 6,
+  "para_end": false,
+  "text": "Còn về an toàn.",
+  "tts": "Còn về an toàn.",
+  "words": 4
+ },
+ {
+  "id": 171,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 6,
+  "para_end": false,
+  "text": "Hãy giữ kín số thẻ, mã xác minh, mã OTP và mật khẩu.",
+  "tts": "Hãy giữ kín số thẻ, mã xác minh, mã âu ti pi và mật khẩu.",
+  "words": 13
+ },
+ {
+  "id": 172,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 6,
+  "para_end": false,
+  "text": "Ngân hàng thật sự sẽ không hỏi bạn mã OTP qua điện thoại.",
+  "tts": "Ngân hàng thật sự sẽ không hỏi bạn mã âu ti pi qua điện thoại.",
+  "words": 13
+ },
+ {
+  "id": 173,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 6,
+  "para_end": false,
+  "text": "Chỉ nhập thông tin thẻ trên trang web và ứng dụng đáng tin.",
+  "tts": "Chỉ nhập thông tin thẻ trên trang web và ứng dụng đáng tin.",
+  "words": 13
+ },
+ {
+  "id": 174,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 6,
+  "para_end": false,
+  "text": "Bật thông báo giao dịch để phát hiện sớm khoản chi lạ.",
+  "tts": "Bật thông báo giao dịch để phát hiện sớm khoản chi lạ.",
+  "words": 12
+ },
+ {
+  "id": 175,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 6,
+  "para_end": true,
+  "text": "Và nếu thấy giao dịch bất thường, hãy báo ngân hàng ngay.",
+  "tts": "Và nếu thấy giao dịch bất thường, hãy báo ngân hàng ngay.",
+  "words": 12
+ },
+ {
+  "id": 176,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 7,
+  "para_end": false,
+  "text": "Cuối cùng, hãy nhớ rằng thẻ tín dụng được thiết kế để ngân hàng có lợi nhuận.",
+  "tts": "Cuối cùng, hãy nhớ rằng thẻ tín dụng được thiết kế để ngân hàng có lợi nhuận.",
+  "words": 17
+ },
+ {
+  "id": 177,
+  "part": 8,
+  "part_title": "DÙNG THẺ AN TOÀN VÀ CÁC NGUYÊN TẮC CƠ BẢN",
+  "para": 7,
+  "para_end": true,
+  "text": "Việc của bạn là dùng nó sao cho lợi nhuận đó đến từ cửa hàng, không đến từ túi bạn.",
+  "tts": "Việc của bạn là dùng nó sao cho lợi nhuận đó đến từ cửa hàng, không đến từ túi bạn.",
+  "words": 20
+ },
+ {
+  "id": 178,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tóm tắt lại.",
+  "tts": "Hãy tóm tắt lại.",
+  "words": 4
+ },
+ {
+  "id": 179,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": true,
+  "text": "Một cú quẹt thẻ có năm bên tham gia: chủ thẻ, cửa hàng, ngân hàng thanh toán, ngân hàng phát hành và mạng lưới thẻ.",
+  "tts": "Một cú quẹt thẻ có năm bên tham gia: chủ thẻ, cửa hàng, ngân hàng thanh toán, ngân hàng phát hành và mạng lưới thẻ.",
+  "words": 25
+ },
+ {
+  "id": 180,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngân hàng phát hành kiếm tiền từ ba nguồn: phí liên ngân hàng do cửa hàng trả, lãi trên dư nợ, và các loại phí.",
+  "tts": "Ngân hàng phát hành kiếm tiền từ ba nguồn: phí liên ngân hàng do cửa hàng trả, lãi trên dư nợ, và các loại phí.",
+  "words": 25
+ },
+ {
+  "id": 181,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": false,
+  "text": "Thời gian miễn lãi chỉ có khi bạn trả hết toàn bộ số dư.",
+  "tts": "Thời gian miễn lãi chỉ có khi bạn trả hết toàn bộ số dư.",
+  "words": 14
+ },
+ {
+  "id": 182,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": false,
+  "text": "Còn thanh toán tối thiểu là bẫy, vì nó kéo dài khoản nợ và làm tiền lãi tăng mạnh.",
+  "tts": "Còn thanh toán tối thiểu là bẫy, vì nó kéo dài khoản nợ và làm tiền lãi tăng mạnh.",
+  "words": 19
+ },
+ {
+  "id": 183,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": false,
+  "text": "Trong ví dụ của chúng ta,",
+  "tts": "Trong ví dụ của chúng ta,",
+  "words": 6
+ },
+ {
+  "id": 184,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": true,
+  "text": "hai mươi triệu đồng trả theo mức tối thiểu mất khoảng tám năm rưỡi và tốn khoảng mười hai triệu sáu trăm nghìn đồng tiền lãi.",
+  "tts": "hai mươi triệu đồng trả theo mức tối thiểu mất khoảng tám năm rưỡi và tốn khoảng mười hai triệu sáu trăm nghìn đồng tiền lãi.",
+  "words": 26
+ },
+ {
+  "id": 185,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Thẻ tín dụng là công cụ.",
+  "tts": "Thẻ tín dụng là công cụ.",
+  "words": 6
+ },
+ {
+  "id": 186,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Dùng đúng, nó tiện và an toàn.",
+  "tts": "Dùng đúng, nó tiện và an toàn.",
+  "words": 7
+ },
+ {
+  "id": 187,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": true,
+  "text": "Dùng sai, nó là một trong những khoản vay đắt nhất.",
+  "tts": "Dùng sai, nó là một trong những khoản vay đắt nhất.",
+  "words": 11
+ },
+ {
+  "id": 188,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Chúng ta đã nói về tiền chạy giữa bạn, cửa hàng và ngân hàng trong cùng một nước.",
+  "tts": "Chúng ta đã nói về tiền chạy giữa bạn, cửa hàng và ngân hàng trong cùng một nước.",
+  "words": 18
+ },
+ {
+  "id": 189,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhưng khi tiền phải đi từ ngân hàng này sang ngân hàng ở một quốc gia khác thì sao?",
+  "tts": "Nhưng khi tiền phải đi từ ngân hàng này sang ngân hàng ở một quốc gia khác thì sao?",
+  "words": 19
+ },
+ {
+  "id": 190,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Khi bạn chuyển tiền cho người thân ở nước ngoài, tiền có thật sự bay qua biên giới không?",
+  "tts": "Khi bạn chuyển tiền cho người thân ở nước ngoài, tiền có thật sự bay qua biên giới không?",
+  "words": 19
+ },
+ {
+  "id": 191,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "SWIFT là gì, và làm thế nào tiền di chuyển giữa các quốc gia?",
+  "tts": "Suýp là gì, và làm thế nào tiền di chuyển giữa các quốc gia?",
+  "words": 14
+ },
+ {
+  "id": 192,
+  "part": 9,
+  "part_title": "KẾT LUẬN VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": true,
+  "text": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo.",
+  "tts": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo.",
+  "words": 10
+ },
+ {
+  "id": 193,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 194,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 195,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 196,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

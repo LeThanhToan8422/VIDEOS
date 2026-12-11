@@ -1,0 +1,1582 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 0,
+  "para_end": false,
+  "text": "Hãy tưởng tượng chị Mai, một nhân viên văn phòng ở thành phố lớn.",
+  "tts": "Hãy tưởng tượng chị Mai, một nhân viên văn phòng ở thành phố lớn.",
+  "words": 14
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 0,
+  "para_end": true,
+  "text": "Chị và chồng có tổng thu nhập khoảng bốn mươi triệu đồng một tháng, và mỗi tháng để dành được mười triệu.",
+  "tts": "Chị và chồng có tổng thu nhập khoảng bốn mươi triệu đồng một tháng, và mỗi tháng để dành được mười triệu.",
+  "words": 22
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 1,
+  "para_end": true,
+  "text": "Họ muốn mua một căn hộ giá ba tỷ đồng.",
+  "tts": "Họ muốn mua một căn hộ giá ba tỷ đồng.",
+  "words": 10
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 2,
+  "para_end": false,
+  "text": "Nếu chỉ dựa vào tiền tiết kiệm, và giả sử chưa tính lãi, thì mười triệu mỗi tháng là một trăm hai mươi triệu mỗi năm.",
+  "tts": "Nếu chỉ dựa vào tiền tiết kiệm, và giả sử chưa tính lãi, thì mười triệu mỗi tháng là một trăm hai mươi triệu mỗi năm.",
+  "words": 26
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 2,
+  "para_end": true,
+  "text": "Để đủ ba tỷ, họ cần hai mươi lăm năm.",
+  "tts": "Để đủ ba tỷ, họ cần hai mươi lăm năm.",
+  "words": 10
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 3,
+  "para_end": false,
+  "text": "Vì vậy, hầu hết các gia đình sẽ phải vay ngân hàng.",
+  "tts": "Vì vậy, hầu hết các gia đình sẽ phải vay ngân hàng.",
+  "words": 12
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 3,
+  "para_end": false,
+  "text": "Giả sử họ có một tỷ đồng để trả trước và vay hai tỷ, trong hai mươi năm, với lãi suất tám phần trăm một năm.",
+  "tts": "Giả sử họ có một tỷ đồng để trả trước và vay hai tỷ, trong hai mươi năm, với lãi suất tám phần trăm một năm.",
+  "words": 26
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 3,
+  "para_end": true,
+  "text": "Mỗi tháng họ phải trả khoảng mười sáu phẩy bảy triệu đồng, tức là hơn bốn mươi phần trăm thu nhập.",
+  "tts": "Mỗi tháng họ phải trả khoảng mười sáu phẩy bảy triệu đồng, tức là hơn bốn mươi phần trăm thu nhập.",
+  "words": 21
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 4,
+  "para_end": true,
+  "text": "Đây là một ví dụ giả định, nhưng nó giúp ta thấy vì sao rất nhiều người cảm thấy nhà ở ngày càng xa tầm tay.",
+  "tts": "Đây là một ví dụ giả định, nhưng nó giúp ta thấy vì sao rất nhiều người cảm thấy nhà ở ngày càng xa tầm tay.",
+  "words": 26
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 5,
+  "para_end": false,
+  "text": "Vậy vì sao giá nhà lại cao như vậy?",
+  "tts": "Vậy vì sao giá nhà lại cao như vậy?",
+  "words": 9
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 5,
+  "para_end": false,
+  "text": "Có phải chỉ vì ai đó đầu cơ?",
+  "tts": "Có phải chỉ vì ai đó đầu cơ?",
+  "words": 8
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 5,
+  "para_end": false,
+  "text": "Hay có những lý do sâu hơn?",
+  "tts": "Hay có những lý do sâu hơn?",
+  "words": 7
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 5,
+  "para_end": false,
+  "text": "Trong video này, chúng ta sẽ đi qua từng lớp nguyên nhân, từ đất đai, cung cầu,",
+  "tts": "Trong video này, chúng ta sẽ đi qua từng lớp nguyên nhân, từ đất đai, cung cầu,",
+  "words": 17
+ },
+ {
+  "id": 14,
+  "part": 1,
+  "part_title": "CĂN HỘ BA TỶ VÀ CHIẾC TÚI TIẾT KIỆM",
+  "para": 5,
+  "para_end": true,
+  "text": "tín dụng, lãi suất cho đến thu nhập, để hiểu bức tranh một cách công bằng.",
+  "tts": "tín dụng, lãi suất cho đến thu nhập, để hiểu bức tranh một cách công bằng.",
+  "words": 16
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy bắt đầu bằng một câu hỏi đơn giản: giá của một căn nhà gồm những gì?",
+  "tts": "Hãy bắt đầu bằng một câu hỏi đơn giản: giá của một căn nhà gồm những gì?",
+  "words": 17
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 1,
+  "para_end": true,
+  "text": "Với một căn hộ chung cư, giá bán thường được tạo thành từ nhiều phần.",
+  "tts": "Với một căn hộ chung cư, giá bán thường được tạo thành từ nhiều phần.",
+  "words": 15
+ },
+ {
+  "id": 17,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Phần thứ nhất là đất.",
+  "tts": "Phần thứ nhất là đất.",
+  "words": 5
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Chủ đầu tư phải có quyền sử dụng đất, và phải trả tiền cho việc đó, hoặc qua đấu giá, hoặc qua nộp tiền sử dụng đất theo quy định.",
+  "tts": "Chủ đầu tư phải có quyền sử dụng đất, và phải trả tiền cho việc đó, hoặc qua đấu giá, hoặc qua nộp tiền sử dụng đất theo quy định.",
+  "words": 30
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Phần thứ hai là chi phí xây dựng, gồm vật liệu, nhân công và thiết bị.",
+  "tts": "Phần thứ hai là chi phí xây dựng, gồm vật liệu, nhân công và thiết bị.",
+  "words": 16
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Phần thứ ba là chi phí tài chính.",
+  "tts": "Phần thứ ba là chi phí tài chính.",
+  "words": 8
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Chủ đầu tư thường phải vay vốn để làm dự án, nên phải trả lãi cho ngân hàng, hoặc cho những người mua trái phiếu của họ.",
+  "tts": "Chủ đầu tư thường phải vay vốn để làm dự án, nên phải trả lãi cho ngân hàng, hoặc cho những người mua trái phiếu của họ.",
+  "words": 27
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 5,
+  "para_end": true,
+  "text": "Phần thứ tư là các khoản chi phí khác, như thuế, phí, tiếp thị và bán hàng.",
+  "tts": "Phần thứ tư là các khoản chi phí khác, như thuế, phí, tiếp thị và bán hàng.",
+  "words": 17
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 6,
+  "para_end": true,
+  "text": "Cuối cùng là lợi nhuận mà chủ đầu tư kỳ vọng.",
+  "tts": "Cuối cùng là lợi nhuận mà chủ đầu tư kỳ vọng.",
+  "words": 11
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 7,
+  "para_end": false,
+  "text": "Theo đại diện của Bộ Xây dựng, giá đất và chi phí tài chính là hai yếu tố quan trọng, chiếm tỷ trọng lớn trong cơ cấu giá thành.",
+  "tts": "Theo đại diện của Bộ Xây dựng, giá đất và chi phí tài chính là hai yếu tố quan trọng, chiếm tỷ trọng lớn trong cơ cấu giá thành.",
+  "words": 29
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhưng cũng chính đại diện này nhấn mạnh rằng không thể quy toàn bộ nguyên nhân giá nhà cao cho chi phí đất đai.",
+  "tts": "Nhưng cũng chính đại diện này nhấn mạnh rằng không thể quy toàn bộ nguyên nhân giá nhà cao cho chi phí đất đai.",
+  "words": 24
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 8,
+  "para_end": false,
+  "text": "Điều đó cho thấy giá nhà không có một thủ phạm duy nhất.",
+  "tts": "Điều đó cho thấy giá nhà không có một thủ phạm duy nhất.",
+  "words": 13
+ },
+ {
+  "id": 27,
+  "part": 2,
+  "part_title": "MỘT CĂN NHÀ ĐƯỢC TẠO THÀNH TỪ NHỮNG GÌ?",
+  "para": 8,
+  "para_end": true,
+  "text": "Đó là kết quả của nhiều yếu tố cộng lại.",
+  "tts": "Đó là kết quả của nhiều yếu tố cộng lại.",
+  "words": 10
+ },
+ {
+  "id": 28,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy bắt đầu từ phía cầu, tức là những người cần nhà.",
+  "tts": "Hãy bắt đầu từ phía cầu, tức là những người cần nhà.",
+  "words": 12
+ },
+ {
+  "id": 29,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 1,
+  "para_end": false,
+  "text": "Theo Tổng cục Thống kê, năm 2023, khoảng ba mươi tám phần trăm dân số Việt Nam sống ở thành thị.",
+  "tts": "Theo Tổng cục Thống kê, năm hai nghìn không trăm hai mươi ba, khoảng ba mươi tám phần trăm dân số Việt Nam sống ở thành thị.",
+  "words": 21
+ },
+ {
+  "id": 30,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 1,
+  "para_end": true,
+  "text": "Con số này đã tăng đều qua nhiều năm, vì ngày càng nhiều người rời quê lên thành phố để học tập và làm việc.",
+  "tts": "Con số này đã tăng đều qua nhiều năm, vì ngày càng nhiều người rời quê lên thành phố để học tập và làm việc.",
+  "words": 25
+ },
+ {
+  "id": 31,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 2,
+  "para_end": false,
+  "text": "Việc làm tốt, trường học, bệnh viện tập trung nhiều ở một số thành phố lớn, đặc biệt là Hà Nội và Thành phố Hồ Chí Minh.",
+  "tts": "Việc làm tốt, trường học, bệnh viện tập trung nhiều ở một số thành phố lớn, đặc biệt là Hà Nội và Thành phố Hồ Chí Minh.",
+  "words": 27
+ },
+ {
+  "id": 32,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 2,
+  "para_end": true,
+  "text": "Vì vậy nhu cầu ở các nơi này luôn rất mạnh.",
+  "tts": "Vì vậy nhu cầu ở các nơi này luôn rất mạnh.",
+  "words": 11
+ },
+ {
+  "id": 33,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 3,
+  "para_end": false,
+  "text": "Ngoài ra, nhiều người trẻ muốn sống riêng thay vì ở chung nhiều thế hệ.",
+  "tts": "Ngoài ra, nhiều người trẻ muốn sống riêng thay vì ở chung nhiều thế hệ.",
+  "words": 15
+ },
+ {
+  "id": 34,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 3,
+  "para_end": true,
+  "text": "Khi các hộ gia đình tách nhỏ ra, cùng một số dân cũng cần nhiều căn nhà hơn.",
+  "tts": "Khi các hộ gia đình tách nhỏ ra, cùng một số dân cũng cần nhiều căn nhà hơn.",
+  "words": 18
+ },
+ {
+  "id": 35,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 4,
+  "para_end": false,
+  "text": "Và còn một yếu tố văn hóa khá quan trọng.",
+  "tts": "Và còn một yếu tố văn hóa khá quan trọng.",
+  "words": 10
+ },
+ {
+  "id": 36,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 4,
+  "para_end": false,
+  "text": "Với nhiều gia đình Việt Nam, sở hữu một căn nhà không chỉ là chỗ ở, mà còn là sự ổn định và là một dạng tài sản để dành.",
+  "tts": "Với nhiều gia đình Việt Nam, sở hữu một căn nhà không chỉ là chỗ ở, mà còn là sự ổn định và là một dạng tài sản để dành.",
+  "words": 30
+ },
+ {
+  "id": 37,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 4,
+  "para_end": true,
+  "text": "Chính vì thế, nhu cầu mua để ở và nhu cầu mua để giữ giá trị cùng đổ vào một thị trường.",
+  "tts": "Chính vì thế, nhu cầu mua để ở và nhu cầu mua để giữ giá trị cùng đổ vào một thị trường.",
+  "words": 22
+ },
+ {
+  "id": 38,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhưng chỉ có cầu thì chưa đủ để giá tăng mãi.",
+  "tts": "Nhưng chỉ có cầu thì chưa đủ để giá tăng mãi.",
+  "words": 11
+ },
+ {
+  "id": 39,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Giá còn phụ thuộc vào việc có bao nhiêu nhà được xây thêm.",
+  "tts": "Giá còn phụ thuộc vào việc có bao nhiêu nhà được xây thêm.",
+  "words": 13
+ },
+ {
+  "id": 40,
+  "part": 3,
+  "part_title": "VÌ SAO NHU CẦU Ở CÁC THÀNH PHỐ LUÔN CAO?",
+  "para": 5,
+  "para_end": true,
+  "text": "Và đây là phía cung.",
+  "tts": "Và đây là phía cung.",
+  "words": 5
+ },
+ {
+  "id": 41,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 0,
+  "para_end": false,
+  "text": "Nhà ở cần đất, và đất ở những khu vực trung tâm thì có hạn.",
+  "tts": "Nhà ở cần đất, và đất ở những khu vực trung tâm thì có hạn.",
+  "words": 15
+ },
+ {
+  "id": 42,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 0,
+  "para_end": true,
+  "text": "Không ai tạo thêm được đất ở giữa thành phố.",
+  "tts": "Không ai tạo thêm được đất ở giữa thành phố.",
+  "words": 10
+ },
+ {
+  "id": 43,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 1,
+  "para_end": false,
+  "text": "Ở Việt Nam, đất đai còn có một đặc điểm pháp lý riêng.",
+  "tts": "Ở Việt Nam, đất đai còn có một đặc điểm pháp lý riêng.",
+  "words": 13
+ },
+ {
+  "id": 44,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 1,
+  "para_end": false,
+  "text": "Theo pháp luật, đất đai thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu.",
+  "tts": "Theo pháp luật, đất đai thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu.",
+  "words": 18
+ },
+ {
+  "id": 45,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 1,
+  "para_end": false,
+  "text": "Người dân và doanh nghiệp được Nhà nước giao đất, cho thuê đất, và có quyền sử dụng đất theo luật.",
+  "tts": "Người dân và doanh nghiệp được Nhà nước giao đất, cho thuê đất, và có quyền sử dụng đất theo luật.",
+  "words": 21
+ },
+ {
+  "id": 46,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 1,
+  "para_end": false,
+  "text": "Vì vậy, để có một dự án nhà ở, chủ đầu tư phải trải qua nhiều bước, như quy hoạch,",
+  "tts": "Vì vậy, để có một dự án nhà ở, chủ đầu tư phải trải qua nhiều bước, như quy hoạch,",
+  "words": 20
+ },
+ {
+  "id": 47,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 1,
+  "para_end": true,
+  "text": "giao đất hoặc đấu giá, xác định tiền sử dụng đất, rồi xin phép xây dựng.",
+  "tts": "giao đất hoặc đấu giá, xác định tiền sử dụng đất, rồi xin phép xây dựng.",
+  "words": 16
+ },
+ {
+  "id": 48,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 2,
+  "para_end": false,
+  "text": "Mỗi bước đều cần thời gian.",
+  "tts": "Mỗi bước đều cần thời gian.",
+  "words": 6
+ },
+ {
+  "id": 49,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 2,
+  "para_end": false,
+  "text": "Theo Bộ Xây dựng, quá trình chuẩn bị đầu tư và triển khai dự án kéo dài vì vướng mắc pháp lý làm chi phí tăng lên,",
+  "tts": "Theo Bộ Xây dựng, quá trình chuẩn bị đầu tư và triển khai dự án kéo dài vì vướng mắc pháp lý làm chi phí tăng lên,",
+  "words": 27
+ },
+ {
+  "id": 50,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 2,
+  "para_end": false,
+  "text": "mà chi phí đó cuối cùng được tính vào giá bán.",
+  "tts": "mà chi phí đó cuối cùng được tính vào giá bán.",
+  "words": 11
+ },
+ {
+  "id": 51,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 2,
+  "para_end": true,
+  "text": "Bộ cũng nêu rằng nguồn cung đang tập trung nhiều ở phân khúc trung cấp và cao cấp, vượt khả năng chi trả của một bộ phận người dân.",
+  "tts": "Bộ cũng nêu rằng nguồn cung đang tập trung nhiều ở phân khúc trung cấp và cao cấp, vượt khả năng chi trả của một bộ phận người dân.",
+  "words": 29
+ },
+ {
+  "id": 52,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 3,
+  "para_end": false,
+  "text": "Để giải quyết vướng mắc, Quốc hội đã sửa đổi nhiều quy định.",
+  "tts": "Để giải quyết vướng mắc, Quốc hội đã sửa đổi nhiều quy định.",
+  "words": 13
+ },
+ {
+  "id": 53,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 3,
+  "para_end": false,
+  "text": "Luật Đất đai, Luật Nhà ở và Luật Kinh doanh bất động sản có hiệu lực từ ngày một tháng tám năm 2024,",
+  "tts": "Luật Đất đai, Luật Nhà ở và Luật Kinh doanh bất động sản có hiệu lực từ ngày một tháng tám năm hai nghìn không trăm hai mươi bốn,",
+  "words": 23
+ },
+ {
+  "id": 54,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 3,
+  "para_end": false,
+  "text": "sớm hơn so với dự kiến ban đầu.",
+  "tts": "sớm hơn so với dự kiến ban đầu.",
+  "words": 8
+ },
+ {
+  "id": 55,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 3,
+  "para_end": false,
+  "text": "Luật Đất đai mới bỏ khung giá đất do Chính phủ ban hành,",
+  "tts": "Luật Đất đai mới bỏ khung giá đất do Chính phủ ban hành,",
+  "words": 13
+ },
+ {
+  "id": 56,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 3,
+  "para_end": true,
+  "text": "và giao cho các tỉnh xây dựng bảng giá đất, điều chỉnh hằng năm, nhằm sát hơn với giá thị trường.",
+  "tts": "và giao cho các tỉnh xây dựng bảng giá đất, điều chỉnh hằng năm, nhằm sát hơn với giá thị trường.",
+  "words": 21
+ },
+ {
+  "id": 57,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng chúng ta cũng cần nhìn hai mặt.",
+  "tts": "Nhưng chúng ta cũng cần nhìn hai mặt.",
+  "words": 8
+ },
+ {
+  "id": 58,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 4,
+  "para_end": false,
+  "text": "Bảng giá đất sát thị trường giúp việc bồi thường và định giá minh bạch hơn.",
+  "tts": "Bảng giá đất sát thị trường giúp việc bồi thường và định giá minh bạch hơn.",
+  "words": 16
+ },
+ {
+  "id": 59,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 4,
+  "para_end": false,
+  "text": "Tuy nhiên, theo nhận định của một số chuyên gia,",
+  "tts": "Tuy nhiên, theo nhận định của một số chuyên gia,",
+  "words": 10
+ },
+ {
+  "id": 60,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 4,
+  "para_end": true,
+  "text": "nó cũng có thể làm tăng chi phí đất của dự án, và vì vậy có thể ảnh hưởng đến giá bán.",
+  "tts": "nó cũng có thể làm tăng chi phí đất của dự án, và vì vậy có thể ảnh hưởng đến giá bán.",
+  "words": 22
+ },
+ {
+  "id": 61,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 5,
+  "para_end": false,
+  "text": "Tóm lại, cung nhà ở không chỉ bị giới hạn bởi đất, mà còn bởi thời gian và thủ tục.",
+  "tts": "Tóm lại, cung nhà ở không chỉ bị giới hạn bởi đất, mà còn bởi thời gian và thủ tục.",
+  "words": 20
+ },
+ {
+  "id": 62,
+  "part": 4,
+  "part_title": "VÌ SAO NGUỒN CUNG KHÓ TĂNG NHANH?",
+  "para": 5,
+  "para_end": true,
+  "text": "Khi cầu tăng nhanh hơn cung, giá có xu hướng đi lên.",
+  "tts": "Khi cầu tăng nhanh hơn cung, giá có xu hướng đi lên.",
+  "words": 12
+ },
+ {
+  "id": 63,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 0,
+  "para_end": true,
+  "text": "Bây giờ là phần liên quan đến những điều chúng ta đã học ở series trước: tín dụng.",
+  "tts": "Bây giờ là phần liên quan đến những điều chúng ta đã học ở series trước: tín dụng.",
+  "words": 18
+ },
+ {
+  "id": 64,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 1,
+  "para_end": false,
+  "text": "Như bạn đã biết, ngân hàng nhận tiền gửi và cho vay.",
+  "tts": "Như bạn đã biết, ngân hàng nhận tiền gửi và cho vay.",
+  "words": 12
+ },
+ {
+  "id": 65,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 1,
+  "para_end": false,
+  "text": "Khi ngân hàng cho vay, tiền trong nền kinh tế tăng lên.",
+  "tts": "Khi ngân hàng cho vay, tiền trong nền kinh tế tăng lên.",
+  "words": 12
+ },
+ {
+  "id": 66,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 1,
+  "para_end": true,
+  "text": "Vậy tiền vay đã đi đâu?",
+  "tts": "Vậy tiền vay đã đi đâu?",
+  "words": 6
+ },
+ {
+  "id": 67,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Theo báo cáo của Thống đốc Ngân hàng Nhà nước trước Quốc hội vào tháng mười năm 2024,",
+  "tts": "Theo báo cáo của Thống đốc Ngân hàng Nhà nước trước Quốc hội vào tháng mười năm hai nghìn không trăm hai mươi bốn,",
+  "words": 18
+ },
+ {
+  "id": 68,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "dư nợ tín dụng liên quan đến bất động sản đạt khoảng ba phẩy mười lăm triệu tỷ đồng,",
+  "tts": "dư nợ tín dụng liên quan đến bất động sản đạt khoảng ba phẩy mười lăm triệu tỷ đồng,",
+  "words": 19
+ },
+ {
+  "id": 69,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "chiếm khoảng hai mươi phần trăm tổng dư nợ của toàn nền kinh tế.",
+  "tts": "chiếm khoảng hai mươi phần trăm tổng dư nợ của toàn nền kinh tế.",
+  "words": 14
+ },
+ {
+  "id": 70,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 2,
+  "para_end": true,
+  "text": "Hiểu đơn giản, cứ năm đồng mà ngân hàng đang cho vay, thì có khoảng một đồng liên quan đến bất động sản.",
+  "tts": "Hiểu đơn giản, cứ năm đồng mà ngân hàng đang cho vay, thì có khoảng một đồng liên quan đến bất động sản.",
+  "words": 23
+ },
+ {
+  "id": 71,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Khoản tiền này đến từ hai phía.",
+  "tts": "Khoản tiền này đến từ hai phía.",
+  "words": 7
+ },
+ {
+  "id": 72,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Một phía là doanh nghiệp vay để làm dự án.",
+  "tts": "Một phía là doanh nghiệp vay để làm dự án.",
+  "words": 10
+ },
+ {
+  "id": 73,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 3,
+  "para_end": true,
+  "text": "Phía kia là người dân vay để mua nhà.",
+  "tts": "Phía kia là người dân vay để mua nhà.",
+  "words": 9
+ },
+ {
+  "id": 74,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Khi vay dễ dàng, nhiều người có thể mua nhà hơn, và họ sẵn sàng trả giá cao hơn.",
+  "tts": "Khi vay dễ dàng, nhiều người có thể mua nhà hơn, và họ sẵn sàng trả giá cao hơn.",
+  "words": 19
+ },
+ {
+  "id": 75,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Điều đó làm tăng cầu.",
+  "tts": "Điều đó làm tăng cầu.",
+  "words": 5
+ },
+ {
+  "id": 76,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 4,
+  "para_end": true,
+  "text": "Ngược lại, khi ngân hàng siết tín dụng, người mua khó vay hơn, và chủ đầu tư cũng khó có vốn để xây.",
+  "tts": "Ngược lại, khi ngân hàng siết tín dụng, người mua khó vay hơn, và chủ đầu tư cũng khó có vốn để xây.",
+  "words": 23
+ },
+ {
+  "id": 77,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là điểm đáng chú ý: tín dụng tác động lên cả cung lẫn cầu cùng lúc.",
+  "tts": "Đây là điểm đáng chú ý: tín dụng tác động lên cả cung lẫn cầu cùng lúc.",
+  "words": 17
+ },
+ {
+  "id": 78,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Và ở đây, lãi suất đóng vai trò rất lớn.",
+  "tts": "Và ở đây, lãi suất đóng vai trò rất lớn.",
+  "words": 10
+ },
+ {
+  "id": 79,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Quay lại ví dụ của chị Mai.",
+  "tts": "Quay lại ví dụ của chị Mai.",
+  "words": 7
+ },
+ {
+  "id": 80,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Khoản vay hai tỷ, hai mươi năm, lãi suất tám phần trăm, tiền trả mỗi tháng khoảng mười sáu phẩy bảy triệu đồng.",
+  "tts": "Khoản vay hai tỷ, hai mươi năm, lãi suất tám phần trăm, tiền trả mỗi tháng khoảng mười sáu phẩy bảy triệu đồng.",
+  "words": 23
+ },
+ {
+  "id": 81,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Nếu lãi suất giảm xuống sáu phần trăm, con số này còn khoảng mười bốn phẩy ba triệu đồng, ít hơn khoảng hai phẩy bốn triệu mỗi tháng.",
+  "tts": "Nếu lãi suất giảm xuống sáu phần trăm, con số này còn khoảng mười bốn phẩy ba triệu đồng, ít hơn khoảng hai phẩy bốn triệu mỗi tháng.",
+  "words": 28
+ },
+ {
+  "id": 82,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 6,
+  "para_end": true,
+  "text": "Và ngược lại, nếu lãi suất tăng lên chín phần trăm, tiền trả mỗi tháng tăng lên khoảng mười tám triệu đồng.",
+  "tts": "Và ngược lại, nếu lãi suất tăng lên chín phần trăm, tiền trả mỗi tháng tăng lên khoảng mười tám triệu đồng.",
+  "words": 22
+ },
+ {
+  "id": 83,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 7,
+  "para_end": false,
+  "text": "Lãi suất thấp khiến nhiều người đủ sức vay hơn, và vì vậy giá nhà có thể được đẩy lên.",
+  "tts": "Lãi suất thấp khiến nhiều người đủ sức vay hơn, và vì vậy giá nhà có thể được đẩy lên.",
+  "words": 20
+ },
+ {
+  "id": 84,
+  "part": 5,
+  "part_title": "TÍN DỤNG: TIỀN VAY ĐI ĐÂU VỀ ĐÂU?",
+  "para": 7,
+  "para_end": true,
+  "text": "Chúng ta đã nói về cơ chế này trong tập về lãi suất ngân hàng.",
+  "tts": "Chúng ta đã nói về cơ chế này trong tập về lãi suất ngân hàng.",
+  "words": 15
+ },
+ {
+  "id": 85,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 0,
+  "para_end": true,
+  "text": "Đến đây ta đến với câu hỏi cốt lõi: giá nhà so với thu nhập là bao nhiêu?",
+  "tts": "Đến đây ta đến với câu hỏi cốt lõi: giá nhà so với thu nhập là bao nhiêu?",
+  "words": 18
+ },
+ {
+  "id": 86,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 1,
+  "para_end": false,
+  "text": "Các chuyên gia thường dùng một chỉ số đơn giản: giá nhà bằng bao nhiêu năm thu nhập của một hộ gia đình.",
+  "tts": "Các chuyên gia thường dùng một chỉ số đơn giản: giá nhà bằng bao nhiêu năm thu nhập của một hộ gia đình.",
+  "words": 23
+ },
+ {
+  "id": 87,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 1,
+  "para_end": true,
+  "text": "Chỉ số này khác nhau tùy cách tính, vì mỗi tổ chức chọn một loại thu nhập và một loại căn hộ khác nhau.",
+  "tts": "Chỉ số này khác nhau tùy cách tính, vì mỗi tổ chức chọn một loại thu nhập và một loại căn hộ khác nhau.",
+  "words": 24
+ },
+ {
+  "id": 88,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Chẳng hạn, một số tổ chức nghiên cứu ước tính rằng ở Hà Nội và Thành phố Hồ Chí Minh,",
+  "tts": "Chẳng hạn, một số tổ chức nghiên cứu ước tính rằng ở Hà Nội và Thành phố Hồ Chí Minh,",
+  "words": 20
+ },
+ {
+  "id": 89,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "giá một căn hộ trung bình tương đương hơn hai mươi năm thu nhập của một hộ gia đình,",
+  "tts": "giá một căn hộ trung bình tương đương hơn hai mươi năm thu nhập của một hộ gia đình,",
+  "words": 19
+ },
+ {
+  "id": 90,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "và ở Thành phố Hồ Chí Minh thậm chí còn cao hơn.",
+  "tts": "và ở Thành phố Hồ Chí Minh thậm chí còn cao hơn.",
+  "words": 12
+ },
+ {
+  "id": 91,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Tuy nhiên, các con số này dao động khá nhiều giữa các nguồn,",
+  "tts": "Tuy nhiên, các con số này dao động khá nhiều giữa các nguồn,",
+  "words": 13
+ },
+ {
+  "id": 92,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 2,
+  "para_end": true,
+  "text": "nên bạn nên xem đó là một ước tính về quy mô, không phải con số chính xác.",
+  "tts": "nên bạn nên xem đó là một ước tính về quy mô, không phải con số chính xác.",
+  "words": 18
+ },
+ {
+  "id": 93,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 3,
+  "para_end": false,
+  "text": "Điều đáng chú ý là hầu hết các ước tính đều đi theo một hướng chung:",
+  "tts": "Điều đáng chú ý là hầu hết các ước tính đều đi theo một hướng chung:",
+  "words": 16
+ },
+ {
+  "id": 94,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 3,
+  "para_end": true,
+  "text": "khoảng cách giữa giá nhà và thu nhập ở các thành phố lớn là rất đáng kể.",
+  "tts": "khoảng cách giữa giá nhà và thu nhập ở các thành phố lớn là rất đáng kể.",
+  "words": 17
+ },
+ {
+  "id": 95,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Vì sao có khoảng cách này?",
+  "tts": "Vì sao có khoảng cách này?",
+  "words": 6
+ },
+ {
+  "id": 96,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Vì giá nhà phản ánh nhiều thứ, như giá đất, vị trí, và kỳ vọng của thị trường.",
+  "tts": "Vì giá nhà phản ánh nhiều thứ, như giá đất, vị trí, và kỳ vọng của thị trường.",
+  "words": 18
+ },
+ {
+  "id": 97,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 4,
+  "para_end": false,
+  "text": "Còn thu nhập chỉ tăng theo năng suất lao động và tiền lương.",
+  "tts": "Còn thu nhập chỉ tăng theo năng suất lao động và tiền lương.",
+  "words": 13
+ },
+ {
+  "id": 98,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 4,
+  "para_end": true,
+  "text": "Hai thứ này không tăng cùng tốc độ.",
+  "tts": "Hai thứ này không tăng cùng tốc độ.",
+  "words": 8
+ },
+ {
+  "id": 99,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 5,
+  "para_end": false,
+  "text": "Quay lại chị Mai.",
+  "tts": "Quay lại chị Mai.",
+  "words": 4
+ },
+ {
+  "id": 100,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 5,
+  "para_end": false,
+  "text": "Nếu giá căn hộ tăng thêm mười phần trăm, từ ba tỷ lên ba phẩy ba tỷ, thì khoản vay tăng từ hai tỷ lên hai phẩy ba tỷ.",
+  "tts": "Nếu giá căn hộ tăng thêm mười phần trăm, từ ba tỷ lên ba phẩy ba tỷ, thì khoản vay tăng từ hai tỷ lên hai phẩy ba tỷ.",
+  "words": 29
+ },
+ {
+  "id": 101,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 5,
+  "para_end": false,
+  "text": "Với lãi suất tám phần trăm, tiền trả mỗi tháng khoảng mười chín phẩy hai triệu đồng, tức là tăng thêm khoảng hai phẩy năm triệu.",
+  "tts": "Với lãi suất tám phần trăm, tiền trả mỗi tháng khoảng mười chín phẩy hai triệu đồng, tức là tăng thêm khoảng hai phẩy năm triệu.",
+  "words": 26
+ },
+ {
+  "id": 102,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 5,
+  "para_end": true,
+  "text": "Trong khi đó thu nhập của gia đình có thể không tăng được mười phần trăm trong cùng thời gian.",
+  "tts": "Trong khi đó thu nhập của gia đình có thể không tăng được mười phần trăm trong cùng thời gian.",
+  "words": 20
+ },
+ {
+  "id": 103,
+  "part": 6,
+  "part_title": "GIÁ NHÀ VÀ THU NHẬP: KHOẢNG CÁCH ĐANG LỚN ĐẾN ĐÂU?",
+  "para": 6,
+  "para_end": true,
+  "text": "Khoảng cách chỉ càng rộng thêm nếu giá tăng nhanh hơn thu nhập.",
+  "tts": "Khoảng cách chỉ càng rộng thêm nếu giá tăng nhanh hơn thu nhập.",
+  "words": 13
+ },
+ {
+  "id": 104,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 0,
+  "para_end": true,
+  "text": "Có một yếu tố khó đo hơn nhưng rất quan trọng: kỳ vọng.",
+  "tts": "Có một yếu tố khó đo hơn nhưng rất quan trọng: kỳ vọng.",
+  "words": 13
+ },
+ {
+  "id": 105,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 1,
+  "para_end": false,
+  "text": "Khi nhiều người tin rằng giá nhà sẽ còn tăng, họ có xu hướng mua sớm để khỏi lỡ cơ hội.",
+  "tts": "Khi nhiều người tin rằng giá nhà sẽ còn tăng, họ có xu hướng mua sớm để khỏi lỡ cơ hội.",
+  "words": 21
+ },
+ {
+  "id": 106,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 1,
+  "para_end": false,
+  "text": "Việc mua sớm này lại đẩy giá lên, và củng cố thêm niềm tin ban đầu.",
+  "tts": "Việc mua sớm này lại đẩy giá lên, và củng cố thêm niềm tin ban đầu.",
+  "words": 16
+ },
+ {
+  "id": 107,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 1,
+  "para_end": true,
+  "text": "Đây là một vòng lặp mà các nhà kinh tế gọi là kỳ vọng tự thực hiện.",
+  "tts": "Đây là một vòng lặp mà các nhà kinh tế gọi là kỳ vọng tự thực hiện.",
+  "words": 17
+ },
+ {
+  "id": 108,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 2,
+  "para_end": false,
+  "text": "Theo đại diện Bộ Xây dựng, hoạt động của nhóm nhà đầu tư ngắn hạn cũng có thể đẩy giá bán lên thêm.",
+  "tts": "Theo đại diện Bộ Xây dựng, hoạt động của nhóm nhà đầu tư ngắn hạn cũng có thể đẩy giá bán lên thêm.",
+  "words": 23
+ },
+ {
+  "id": 109,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng đầu cơ không phải là nguyên nhân duy nhất, và cũng không phải ai mua nhà cũng là đầu cơ.",
+  "tts": "Nhưng đầu cơ không phải là nguyên nhân duy nhất, và cũng không phải ai mua nhà cũng là đầu cơ.",
+  "words": 21
+ },
+ {
+  "id": 110,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 2,
+  "para_end": true,
+  "text": "Phần lớn người mua vẫn là những gia đình cần chỗ ở.",
+  "tts": "Phần lớn người mua vẫn là những gia đình cần chỗ ở.",
+  "words": 12
+ },
+ {
+  "id": 111,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 3,
+  "para_end": true,
+  "text": "Vậy Nhà nước đang làm gì để giải quyết khoảng cách này?",
+  "tts": "Vậy Nhà nước đang làm gì để giải quyết khoảng cách này?",
+  "words": 12
+ },
+ {
+  "id": 112,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 4,
+  "para_end": false,
+  "text": "Một trong những giải pháp là nhà ở xã hội.",
+  "tts": "Một trong những giải pháp là nhà ở xã hội.",
+  "words": 10
+ },
+ {
+  "id": 113,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 4,
+  "para_end": false,
+  "text": "Năm 2023, Thủ tướng Chính phủ phê duyệt đề án đầu tư xây dựng ít nhất một triệu căn hộ nhà ở xã hội cho người thu nhập thấp và công nhân khu công nghiệp,",
+  "tts": "Năm hai nghìn không trăm hai mươi ba, Thủ tướng Chính phủ phê duyệt đề án đầu tư xây dựng ít nhất một triệu căn hộ nhà ở xã hội cho người thu nhập thấp và công nhân khu công nghiệp,",
+  "words": 35
+ },
+ {
+  "id": 114,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 4,
+  "para_end": false,
+  "text": "giai đoạn từ năm 2021 đến năm 2030.",
+  "tts": "giai đoạn từ năm hai nghìn không trăm hai mươi mốt đến năm hai nghìn không trăm ba mươi.",
+  "words": 8
+ },
+ {
+  "id": 115,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 4,
+  "para_end": true,
+  "text": "Mục tiêu này nhằm tăng nguồn cung ở mức giá phù hợp hơn với thu nhập.",
+  "tts": "Mục tiêu này nhằm tăng nguồn cung ở mức giá phù hợp hơn với thu nhập.",
+  "words": 16
+ },
+ {
+  "id": 116,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 5,
+  "para_end": false,
+  "text": "Tuy nhiên, việc thực hiện không hề đơn giản.",
+  "tts": "Tuy nhiên, việc thực hiện không hề đơn giản.",
+  "words": 9
+ },
+ {
+  "id": 117,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhà ở xã hội cần quỹ đất, vốn, và những quy định rõ ràng về đối tượng được mua.",
+  "tts": "Nhà ở xã hội cần quỹ đất, vốn, và những quy định rõ ràng về đối tượng được mua.",
+  "words": 19
+ },
+ {
+  "id": 118,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 5,
+  "para_end": true,
+  "text": "Để đạt mục tiêu, cần thời gian và sự phối hợp của nhiều bên.",
+  "tts": "Để đạt mục tiêu, cần thời gian và sự phối hợp của nhiều bên.",
+  "words": 14
+ },
+ {
+  "id": 119,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 6,
+  "para_end": false,
+  "text": "Ngoài ra, các nhà hoạch định chính sách còn cân nhắc những công cụ khác, như đẩy nhanh thủ tục dự án,",
+  "tts": "Ngoài ra, các nhà hoạch định chính sách còn cân nhắc những công cụ khác, như đẩy nhanh thủ tục dự án,",
+  "words": 22
+ },
+ {
+  "id": 120,
+  "part": 7,
+  "part_title": "KỲ VỌNG, ĐẦU CƠ VÀ NHÀ Ở XÃ HỘI",
+  "para": 6,
+  "para_end": true,
+  "text": "hoàn thiện cơ sở dữ liệu thị trường, và điều chỉnh tín dụng cho bất động sản.",
+  "tts": "hoàn thiện cơ sở dữ liệu thị trường, và điều chỉnh tín dụng cho bất động sản.",
+  "words": 17
+ },
+ {
+  "id": 121,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 0,
+  "para_end": false,
+  "text": "Bây giờ, hãy nhìn vấn đề công bằng hơn.",
+  "tts": "Bây giờ, hãy nhìn vấn đề công bằng hơn.",
+  "words": 9
+ },
+ {
+  "id": 122,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 0,
+  "para_end": true,
+  "text": "Giá nhà cao không đơn giản là xấu cho tất cả mọi người.",
+  "tts": "Giá nhà cao không đơn giản là xấu cho tất cả mọi người.",
+  "words": 13
+ },
+ {
+  "id": 123,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 1,
+  "para_end": false,
+  "text": "Với những người đang sở hữu nhà, giá tăng làm tài sản của họ tăng giá trị trên giấy.",
+  "tts": "Với những người đang sở hữu nhà, giá tăng làm tài sản của họ tăng giá trị trên giấy.",
+  "words": 19
+ },
+ {
+  "id": 124,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 1,
+  "para_end": false,
+  "text": "Với chủ đầu tư và ngành xây dựng, thị trường sôi động tạo việc làm và doanh thu.",
+  "tts": "Với chủ đầu tư và ngành xây dựng, thị trường sôi động tạo việc làm và doanh thu.",
+  "words": 18
+ },
+ {
+  "id": 125,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 1,
+  "para_end": false,
+  "text": "Bất động sản cũng liên quan đến nhiều ngành khác, như vật liệu xây dựng, nội thất và dịch vụ.",
+  "tts": "Bất động sản cũng liên quan đến nhiều ngành khác, như vật liệu xây dựng, nội thất và dịch vụ.",
+  "words": 20
+ },
+ {
+  "id": 126,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 1,
+  "para_end": true,
+  "text": "Và các khoản thu từ đất cũng là một nguồn thu của ngân sách.",
+  "tts": "Và các khoản thu từ đất cũng là một nguồn thu của ngân sách.",
+  "words": 14
+ },
+ {
+  "id": 127,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng với những người chưa có nhà, đặc biệt là người trẻ,",
+  "tts": "Nhưng với những người chưa có nhà, đặc biệt là người trẻ,",
+  "words": 12
+ },
+ {
+  "id": 128,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 2,
+  "para_end": false,
+  "text": "giá cao nghĩa là phải để dành lâu hơn, vay nhiều hơn, và dành một phần lớn thu nhập để trả nợ.",
+  "tts": "giá cao nghĩa là phải để dành lâu hơn, vay nhiều hơn, và dành một phần lớn thu nhập để trả nợ.",
+  "words": 22
+ },
+ {
+  "id": 129,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 2,
+  "para_end": true,
+  "text": "Điều này ảnh hưởng đến chi tiêu, đến việc lập gia đình, và thậm chí đến việc chọn nơi làm việc.",
+  "tts": "Điều này ảnh hưởng đến chi tiêu, đến việc lập gia đình, và thậm chí đến việc chọn nơi làm việc.",
+  "words": 21
+ },
+ {
+  "id": 130,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 3,
+  "para_end": false,
+  "text": "Ở tầm vĩ mô, tín dụng đổ nhiều vào bất động sản cũng mang theo một rủi ro.",
+  "tts": "Ở tầm vĩ mô, tín dụng đổ nhiều vào bất động sản cũng mang theo một rủi ro.",
+  "words": 18
+ },
+ {
+  "id": 131,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 3,
+  "para_end": false,
+  "text": "Nếu giá nhà giảm mạnh, những người vay nhiều có thể gặp khó khăn trả nợ, và điều đó có thể ảnh hưởng đến cả ngân hàng.",
+  "tts": "Nếu giá nhà giảm mạnh, những người vay nhiều có thể gặp khó khăn trả nợ, và điều đó có thể ảnh hưởng đến cả ngân hàng.",
+  "words": 27
+ },
+ {
+  "id": 132,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 3,
+  "para_end": true,
+  "text": "Đó là lý do Ngân hàng Nhà nước thường theo dõi chặt tín dụng bất động sản.",
+  "tts": "Đó là lý do Ngân hàng Nhà nước thường theo dõi chặt tín dụng bất động sản.",
+  "words": 17
+ },
+ {
+  "id": 133,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 4,
+  "para_end": false,
+  "text": "Cũng cần nói thêm rằng, giá tăng không có nghĩa là mọi nơi đều tăng như nhau.",
+  "tts": "Cũng cần nói thêm rằng, giá tăng không có nghĩa là mọi nơi đều tăng như nhau.",
+  "words": 17
+ },
+ {
+  "id": 134,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 4,
+  "para_end": false,
+  "text": "Giá ở các thành phố lớn khác xa so với nhiều tỉnh.",
+  "tts": "Giá ở các thành phố lớn khác xa so với nhiều tỉnh.",
+  "words": 12
+ },
+ {
+  "id": 135,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 4,
+  "para_end": false,
+  "text": "Và không có một mức giá nhà \"đúng\" tuyệt đối.",
+  "tts": "Và không có một mức giá nhà đúng tuyệt đối.",
+  "words": 10
+ },
+ {
+  "id": 136,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 4,
+  "para_end": true,
+  "text": "Nó phụ thuộc vào vị trí, chất lượng, và khả năng chi trả của người mua trong từng thời điểm.",
+  "tts": "Nó phụ thuộc vào vị trí, chất lượng, và khả năng chi trả của người mua trong từng thời điểm.",
+  "words": 20
+ },
+ {
+  "id": 137,
+  "part": 8,
+  "part_title": "GIÁ NHÀ CAO: AI ĐƯỢC, AI MẤT?",
+  "para": 5,
+  "para_end": true,
+  "text": "Vì vậy, các chính sách luôn phải cân bằng giữa việc giữ cho thị trường ổn định và việc giúp người thu nhập trung bình và thấp có thể tiếp cận nhà ở.",
+  "tts": "Vì vậy, các chính sách luôn phải cân bằng giữa việc giữ cho thị trường ổn định và việc giúp người thu nhập trung bình và thấp có thể tiếp cận nhà ở.",
+  "words": 33
+ },
+ {
+  "id": 138,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tóm tắt lại những điều chúng ta đã đi qua.",
+  "tts": "Hãy tóm tắt lại những điều chúng ta đã đi qua.",
+  "words": 11
+ },
+ {
+  "id": 139,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": false,
+  "text": "Giá nhà là kết quả của nhiều lớp.",
+  "tts": "Giá nhà là kết quả của nhiều lớp.",
+  "words": 8
+ },
+ {
+  "id": 140,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": false,
+  "text": "Có đất đai và thủ tục, có chi phí xây dựng và chi phí tài chính,",
+  "tts": "Có đất đai và thủ tục, có chi phí xây dựng và chi phí tài chính,",
+  "words": 16
+ },
+ {
+  "id": 141,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": true,
+  "text": "có cung cầu ở các thành phố lớn, có tín dụng và lãi suất, và có kỳ vọng của thị trường.",
+  "tts": "có cung cầu ở các thành phố lớn, có tín dụng và lãi suất, và có kỳ vọng của thị trường.",
+  "words": 21
+ },
+ {
+  "id": 142,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 2,
+  "para_end": false,
+  "text": "Cầu tăng vì đô thị hóa và nhu cầu ở thật.",
+  "tts": "Cầu tăng vì đô thị hóa và nhu cầu ở thật.",
+  "words": 11
+ },
+ {
+  "id": 143,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 2,
+  "para_end": false,
+  "text": "Cung bị giới hạn bởi đất và thời gian.",
+  "tts": "Cung bị giới hạn bởi đất và thời gian.",
+  "words": 9
+ },
+ {
+  "id": 144,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 2,
+  "para_end": false,
+  "text": "Tín dụng làm tăng sức mua, nhưng cũng mang theo rủi ro.",
+  "tts": "Tín dụng làm tăng sức mua, nhưng cũng mang theo rủi ro.",
+  "words": 12
+ },
+ {
+  "id": 145,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 2,
+  "para_end": true,
+  "text": "Và khoảng cách giữa giá nhà và thu nhập khiến nhiều gia đình khó mua nhà hơn.",
+  "tts": "Và khoảng cách giữa giá nhà và thu nhập khiến nhiều gia đình khó mua nhà hơn.",
+  "words": 17
+ },
+ {
+  "id": 146,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": false,
+  "text": "Không có một giải pháp nào làm giá nhà giảm nhanh mà không có đánh đổi.",
+  "tts": "Không có một giải pháp nào làm giá nhà giảm nhanh mà không có đánh đổi.",
+  "words": 16
+ },
+ {
+  "id": 147,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": false,
+  "text": "Điều quan trọng là hiểu bức tranh, để đưa ra quyết định tài chính phù hợp với hoàn cảnh của mình.",
+  "tts": "Điều quan trọng là hiểu bức tranh, để đưa ra quyết định tài chính phù hợp với hoàn cảnh của mình.",
+  "words": 21
+ },
+ {
+  "id": 148,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": true,
+  "text": "Video này không phải là lời khuyên nên mua hay không nên mua nhà.",
+  "tts": "Video này không phải là lời khuyên nên mua hay không nên mua nhà.",
+  "words": 14
+ },
+ {
+  "id": 149,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng nhà ở chỉ là một phần của câu chuyện kinh tế.",
+  "tts": "Nhưng nhà ở chỉ là một phần của câu chuyện kinh tế.",
+  "words": 12
+ },
+ {
+  "id": 150,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Để thu nhập tăng, và để nhiều người đủ sức mua nhà hơn, nền kinh tế phải tạo ra thu nhập.",
+  "tts": "Để thu nhập tăng, và để nhiều người đủ sức mua nhà hơn, nền kinh tế phải tạo ra thu nhập.",
+  "words": 21
+ },
+ {
+  "id": 151,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Vậy Việt Nam kiếm tiền từ đâu?",
+  "tts": "Vậy Việt Nam kiếm tiền từ đâu?",
+  "words": 7
+ },
+ {
+  "id": 152,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Xuất khẩu, tiêu dùng, đầu tư, dịch vụ, sản xuất và FDI đóng vai trò gì?",
+  "tts": "Xuất khẩu, tiêu dùng, đầu tư, dịch vụ, sản xuất và ép đi ai đóng vai trò gì?",
+  "words": 16
+ },
+ {
+  "id": 153,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo: Việt Nam kiếm tiền từ đâu?",
+  "tts": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo: Việt Nam kiếm tiền từ đâu?",
+  "words": 16
+ },
+ {
+  "id": 154,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": true,
+  "text": "Những động lực đằng sau nền kinh tế.",
+  "tts": "Những động lực đằng sau nền kinh tế.",
+  "words": 8
+ },
+ {
+  "id": 155,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về kinh tế Việt Nam và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về kinh tế Việt Nam và những câu chuyện phía sau đồng tiền,",
+  "words": 19
+ },
+ {
+  "id": 156,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 157,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 158,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

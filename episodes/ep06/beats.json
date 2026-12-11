@@ -1,0 +1,1912 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tưởng tượng hôm nay một tô phở giá 50 nghìn đồng.",
+  "tts": "Hãy tưởng tượng hôm nay một tô phở giá năm mươi nghìn đồng.",
+  "words": 12
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 1,
+  "para_end": false,
+  "text": "Giả sử giá cả trong nền kinh tế tăng đều 4 phần trăm mỗi năm.",
+  "tts": "Giả sử giá cả trong nền kinh tế tăng đều bốn phần trăm mỗi năm.",
+  "words": 15
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 1,
+  "para_end": true,
+  "text": "Con số này chỉ là giả định để tính toán.",
+  "tts": "Con số này chỉ là giả định để tính toán.",
+  "words": 10
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 2,
+  "para_end": true,
+  "text": "Sau 10 năm, tô phở đó sẽ có giá khoảng 74 nghìn đồng.",
+  "tts": "Sau mười năm, tô phở đó sẽ có giá khoảng bảy mươi bốn nghìn đồng.",
+  "words": 13
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 3,
+  "para_end": false,
+  "text": "Bây giờ, hãy nhìn sang chiếc tài khoản tiết kiệm của bạn.",
+  "tts": "Bây giờ, hãy nhìn sang chiếc tài khoản tiết kiệm của bạn.",
+  "words": 12
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 3,
+  "para_end": false,
+  "text": "Giả sử bạn có 100 triệu đồng, và ngân hàng trả lãi 4 phần trăm mỗi năm.",
+  "tts": "Giả sử bạn có một trăm triệu đồng, và ngân hàng trả lãi bốn phần trăm mỗi năm.",
+  "words": 17
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 3,
+  "para_end": true,
+  "text": "Số dư của bạn đúng là tăng lên, đều đặn, mỗi năm.",
+  "tts": "Số dư của bạn đúng là tăng lên, đều đặn, mỗi năm.",
+  "words": 12
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhưng nếu giá cả cũng tăng với đúng tốc độ đó, thì số tiền tăng thêm ấy không giúp bạn mua được thêm gì cả.",
+  "tts": "Nhưng nếu giá cả cũng tăng với đúng tốc độ đó, thì số tiền tăng thêm ấy không giúp bạn mua được thêm gì cả.",
+  "words": 25
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 5,
+  "para_end": true,
+  "text": "Bạn có nhiều tiền hơn trên giấy, nhưng mua được đúng bằng ngày đầu.",
+  "tts": "Bạn có nhiều tiền hơn trên giấy, nhưng mua được đúng bằng ngày đầu.",
+  "words": 14
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 6,
+  "para_end": true,
+  "text": "Còn nếu giá cả tăng nhanh hơn lãi suất, bạn thậm chí mua được ít hơn.",
+  "tts": "Còn nếu giá cả tăng nhanh hơn lãi suất, bạn thậm chí mua được ít hơn.",
+  "words": 16
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 7,
+  "para_end": true,
+  "text": "Đây chính là lý do vì sao gửi tiền ngân hàng có thể không giúp bạn giàu lên, dù số dư của bạn không bao giờ giảm.",
+  "tts": "Đây chính là lý do vì sao gửi tiền ngân hàng có thể không giúp bạn giàu lên, dù số dư của bạn không bao giờ giảm.",
+  "words": 27
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 8,
+  "para_end": false,
+  "text": "Trong video này, chúng ta sẽ phân biệt lãi suất ghi trên giấy với lãi suất thực sự,",
+  "tts": "Trong video này, chúng ta sẽ phân biệt lãi suất ghi trên giấy với lãi suất thực sự,",
+  "words": 18
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "MỘT TÔ PHỞ VÀ KHOẢN TIẾT KIỆM",
+  "para": 8,
+  "para_end": true,
+  "text": "tính bằng những ví dụ cụ thể, và tìm hiểu cách mỗi người có thể tự bảo vệ sức mua của đồng tiền.",
+  "tts": "tính bằng những ví dụ cụ thể, và tìm hiểu cách mỗi người có thể tự bảo vệ sức mua của đồng tiền.",
+  "words": 23
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 0,
+  "para_end": true,
+  "text": "Ở video trước, chúng ta đã nói lãi suất là cái giá của việc dùng tiền.",
+  "tts": "Ở video trước, chúng ta đã nói lãi suất là cái giá của việc dùng tiền.",
+  "words": 16
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 1,
+  "para_end": true,
+  "text": "Khi bạn gửi tiền, mức lãi mà ngân hàng công bố gọi là lãi suất danh nghĩa.",
+  "tts": "Khi bạn gửi tiền, mức lãi mà ngân hàng công bố gọi là lãi suất danh nghĩa.",
+  "words": 17
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 2,
+  "para_end": true,
+  "text": "Danh nghĩa nghĩa là con số ghi trên hợp đồng, trên bảng niêm yết, hay trên ứng dụng ngân hàng.",
+  "tts": "Danh nghĩa nghĩa là con số ghi trên hợp đồng, trên bảng niêm yết, hay trên ứng dụng ngân hàng.",
+  "words": 20
+ },
+ {
+  "id": 17,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 3,
+  "para_end": false,
+  "text": "Ví dụ, bạn gửi 100 triệu đồng, lãi suất 6 phần trăm một năm.",
+  "tts": "Ví dụ, bạn gửi một trăm triệu đồng, lãi suất sáu phần trăm một năm.",
+  "words": 14
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 3,
+  "para_end": true,
+  "text": "Sau một năm, ngân hàng trả bạn 6 triệu đồng tiền lãi.",
+  "tts": "Sau một năm, ngân hàng trả bạn sáu triệu đồng tiền lãi.",
+  "words": 12
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 4,
+  "para_end": false,
+  "text": "Con số 106 triệu đồng này hoàn toàn có thật.",
+  "tts": "Con số một trăm linh sáu triệu đồng này hoàn toàn có thật.",
+  "words": 10
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 4,
+  "para_end": true,
+  "text": "Bạn nhìn thấy nó trong tài khoản.",
+  "tts": "Bạn nhìn thấy nó trong tài khoản.",
+  "words": 7
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhưng danh nghĩa chỉ cho biết bạn nhận được bao nhiêu tiền.",
+  "tts": "Nhưng danh nghĩa chỉ cho biết bạn nhận được bao nhiêu tiền.",
+  "words": 12
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 5,
+  "para_end": true,
+  "text": "Nó không cho biết số tiền đó mua được bao nhiêu hàng hóa.",
+  "tts": "Nó không cho biết số tiền đó mua được bao nhiêu hàng hóa.",
+  "words": 13
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 6,
+  "para_end": false,
+  "text": "Để biết điều thứ hai, chúng ta cần thêm một yếu tố nữa.",
+  "tts": "Để biết điều thứ hai, chúng ta cần thêm một yếu tố nữa.",
+  "words": 13
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "LÃI SUẤT DANH NGHĨA: CON SỐ GHI TRÊN GIẤY",
+  "para": 6,
+  "para_end": true,
+  "text": "Đó là giá cả.",
+  "tts": "Đó là giá cả.",
+  "words": 4
+ },
+ {
+  "id": 25,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 0,
+  "para_end": true,
+  "text": "Lạm phát là hiện tượng mặt bằng giá chung của hàng hóa và dịch vụ tăng lên theo thời gian.",
+  "tts": "Lạm phát là hiện tượng mặt bằng giá chung của hàng hóa và dịch vụ tăng lên theo thời gian.",
+  "words": 20
+ },
+ {
+  "id": 26,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 1,
+  "para_end": false,
+  "text": "Khi lạm phát xảy ra, cùng một đồng tiền mua được ít hàng hơn trước.",
+  "tts": "Khi lạm phát xảy ra, cùng một đồng tiền mua được ít hàng hơn trước.",
+  "words": 15
+ },
+ {
+  "id": 27,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 1,
+  "para_end": true,
+  "text": "Người ta gọi đó là sức mua của đồng tiền giảm.",
+  "tts": "Người ta gọi đó là sức mua của đồng tiền giảm.",
+  "words": 11
+ },
+ {
+  "id": 28,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 2,
+  "para_end": false,
+  "text": "Làm sao đo được lạm phát?",
+  "tts": "Làm sao đo được lạm phát?",
+  "words": 6
+ },
+ {
+  "id": 29,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 2,
+  "para_end": false,
+  "text": "Các cơ quan thống kê, như Tổng cục Thống kê ở Việt Nam, theo dõi giá của một rổ hàng hóa và dịch vụ mà hộ gia đình thường mua.",
+  "tts": "Các cơ quan thống kê, như Tổng cục Thống kê ở Việt Nam, theo dõi giá của một rổ hàng hóa và dịch vụ mà hộ gia đình thường mua.",
+  "words": 30
+ },
+ {
+  "id": 30,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 2,
+  "para_end": true,
+  "text": "Rổ hàng này có thực phẩm, nhà ở, đi lại, giáo dục, y tế và nhiều thứ khác.",
+  "tts": "Rổ hàng này có thực phẩm, nhà ở, đi lại, giáo dục, y tế và nhiều thứ khác.",
+  "words": 18
+ },
+ {
+  "id": 31,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 3,
+  "para_end": false,
+  "text": "So sánh chi phí của rổ hàng này giữa hai thời điểm, ta có chỉ số giá tiêu dùng, thường được gọi tắt là CPI.",
+  "tts": "So sánh chi phí của rổ hàng này giữa hai thời điểm, ta có chỉ số giá tiêu dùng, thường được gọi tắt là xê pê i.",
+  "words": 25
+ },
+ {
+  "id": 32,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 3,
+  "para_end": true,
+  "text": "Phần trăm thay đổi của CPI sau một năm chính là tỷ lệ lạm phát của năm đó.",
+  "tts": "Phần trăm thay đổi của xê pê i sau một năm chính là tỷ lệ lạm phát của năm đó.",
+  "words": 18
+ },
+ {
+  "id": 33,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 4,
+  "para_end": false,
+  "text": "Cần hiểu đúng một điểm.",
+  "tts": "Cần hiểu đúng một điểm.",
+  "words": 5
+ },
+ {
+  "id": 34,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 4,
+  "para_end": false,
+  "text": "Lạm phát là mức trung bình.",
+  "tts": "Lạm phát là mức trung bình.",
+  "words": 6
+ },
+ {
+  "id": 35,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 4,
+  "para_end": true,
+  "text": "Giá của từng thứ bạn mua có thể tăng nhiều hơn hoặc ít hơn mức này.",
+  "tts": "Giá của từng thứ bạn mua có thể tăng nhiều hơn hoặc ít hơn mức này.",
+  "words": 16
+ },
+ {
+  "id": 36,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 5,
+  "para_end": false,
+  "text": "Một điểm khác cũng hay bị nhầm.",
+  "tts": "Một điểm khác cũng hay bị nhầm.",
+  "words": 7
+ },
+ {
+  "id": 37,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 5,
+  "para_end": false,
+  "text": "Lạm phát giảm không có nghĩa là giá giảm.",
+  "tts": "Lạm phát giảm không có nghĩa là giá giảm.",
+  "words": 9
+ },
+ {
+  "id": 38,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 5,
+  "para_end": true,
+  "text": "Nó chỉ có nghĩa là giá vẫn tăng, nhưng tăng chậm hơn trước.",
+  "tts": "Nó chỉ có nghĩa là giá vẫn tăng, nhưng tăng chậm hơn trước.",
+  "words": 13
+ },
+ {
+  "id": 39,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 6,
+  "para_end": true,
+  "text": "Vì sao lạm phát lại âm thầm đến vậy?",
+  "tts": "Vì sao lạm phát lại âm thầm đến vậy?",
+  "words": 9
+ },
+ {
+  "id": 40,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 7,
+  "para_end": false,
+  "text": "Bởi vì nó không làm số dư của bạn thay đổi.",
+  "tts": "Bởi vì nó không làm số dư của bạn thay đổi.",
+  "words": 11
+ },
+ {
+  "id": 41,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 7,
+  "para_end": false,
+  "text": "Không ai trừ tiền của bạn.",
+  "tts": "Không ai trừ tiền của bạn.",
+  "words": 6
+ },
+ {
+  "id": 42,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 7,
+  "para_end": true,
+  "text": "Chỉ là mỗi năm, cùng một số tiền mua được ít hơn một chút.",
+  "tts": "Chỉ là mỗi năm, cùng một số tiền mua được ít hơn một chút.",
+  "words": 14
+ },
+ {
+  "id": 43,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 8,
+  "para_end": false,
+  "text": "Hãy xem một con số.",
+  "tts": "Hãy xem một con số.",
+  "words": 5
+ },
+ {
+  "id": 44,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 8,
+  "para_end": false,
+  "text": "Nếu lạm phát là 4 phần trăm mỗi năm, và bạn cất 100 triệu đồng trong két sắt, không sinh lãi,",
+  "tts": "Nếu lạm phát là bốn phần trăm mỗi năm, và bạn cất một trăm triệu đồng trong két sắt, không sinh lãi,",
+  "words": 21
+ },
+ {
+  "id": 45,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 8,
+  "para_end": true,
+  "text": "thì sau 10 năm sức mua của số tiền đó chỉ còn khoảng 67,6 triệu đồng tính theo giá ngày hôm nay.",
+  "tts": "thì sau mười năm sức mua của số tiền đó chỉ còn khoảng sáu mươi bảy phẩy sáu triệu đồng tính theo giá ngày hôm nay.",
+  "words": 22
+ },
+ {
+  "id": 46,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 9,
+  "para_end": true,
+  "text": "Nghĩa là bạn đã mất khoảng một phần ba sức mua, mà trong két sắt vẫn còn nguyên 100 triệu đồng.",
+  "tts": "Nghĩa là bạn đã mất khoảng một phần ba sức mua, mà trong két sắt vẫn còn nguyên một trăm triệu đồng.",
+  "words": 21
+ },
+ {
+  "id": 47,
+  "part": 3,
+  "part_title": "LẠM PHÁT VÀ SỨC MUA",
+  "para": 10,
+  "para_end": true,
+  "text": "Sau 20 năm, nếu giả định vẫn giữ nguyên 4 phần trăm, sức mua chỉ còn khoảng 45,6 triệu đồng, tức là chưa tới một nửa.",
+  "tts": "Sau hai mươi năm, nếu giả định vẫn giữ nguyên bốn phần trăm, sức mua chỉ còn khoảng bốn mươi lăm phẩy sáu triệu đồng, tức là chưa tới một nửa.",
+  "words": 26
+ },
+ {
+  "id": 48,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 0,
+  "para_end": true,
+  "text": "Bây giờ chúng ta ghép hai mảnh lại.",
+  "tts": "Bây giờ chúng ta ghép hai mảnh lại.",
+  "words": 8
+ },
+ {
+  "id": 49,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 1,
+  "para_end": false,
+  "text": "Lãi suất thực là phần lãi còn lại sau khi trừ đi ảnh hưởng của lạm phát.",
+  "tts": "Lãi suất thực là phần lãi còn lại sau khi trừ đi ảnh hưởng của lạm phát.",
+  "words": 17
+ },
+ {
+  "id": 50,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 1,
+  "para_end": true,
+  "text": "Nó cho biết sức mua của bạn thực sự tăng hay giảm bao nhiêu.",
+  "tts": "Nó cho biết sức mua của bạn thực sự tăng hay giảm bao nhiêu.",
+  "words": 14
+ },
+ {
+  "id": 51,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 2,
+  "para_end": true,
+  "text": "Cách tính nhanh nhất là lấy lãi suất danh nghĩa trừ đi lạm phát.",
+  "tts": "Cách tính nhanh nhất là lấy lãi suất danh nghĩa trừ đi lạm phát.",
+  "words": 14
+ },
+ {
+  "id": 52,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 3,
+  "para_end": false,
+  "text": "Theo Ngân hàng Trung ương châu Âu, lãi suất thực bằng lãi suất danh nghĩa trừ lạm phát,",
+  "tts": "Theo Ngân hàng Trung ương châu Âu, lãi suất thực bằng lãi suất danh nghĩa trừ lạm phát,",
+  "words": 18
+ },
+ {
+  "id": 53,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 3,
+  "para_end": true,
+  "text": "và nó cho thấy lợi suất thực sự của tiền tiết kiệm sau khi tính đến giá cả.",
+  "tts": "và nó cho thấy lợi suất thực sự của tiền tiết kiệm sau khi tính đến giá cả.",
+  "words": 18
+ },
+ {
+  "id": 54,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 4,
+  "para_end": false,
+  "text": "Ví dụ của chính ECB như sau.",
+  "tts": "Ví dụ của chính ê xê bê như sau.",
+  "words": 7
+ },
+ {
+  "id": 55,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 4,
+  "para_end": false,
+  "text": "Gửi 1000 euro một năm với lãi suất 2,5 phần trăm, bạn nhận được 1025 euro.",
+  "tts": "Gửi một nghìn ơ-rô một năm với lãi suất hai phẩy năm phần trăm, bạn nhận được một nghìn không trăm hai mươi lăm ơ-rô.",
+  "words": 16
+ },
+ {
+  "id": 56,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng nếu lạm phát là 3 phần trăm, bạn cần 1030 euro mới mua được cùng một giỏ hàng.",
+  "tts": "Nhưng nếu lạm phát là ba phần trăm, bạn cần một nghìn không trăm ba mươi ơ-rô mới mua được cùng một giỏ hàng.",
+  "words": 19
+ },
+ {
+  "id": 57,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 4,
+  "para_end": true,
+  "text": "Lãi suất thực là âm 0,5 phần trăm.",
+  "tts": "Lãi suất thực là âm không phẩy năm phần trăm.",
+  "words": 8
+ },
+ {
+  "id": 58,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 5,
+  "para_end": false,
+  "text": "Cục Dự trữ Liên bang chi nhánh thành phố Xanh Lu-ít mô tả điều này bằng hình ảnh một chiếc xô nước.",
+  "tts": "Cục Dự trữ Liên bang chi nhánh thành phố Xanh Lu-ít mô tả điều này bằng hình ảnh một chiếc xô nước.",
+  "words": 22
+ },
+ {
+  "id": 59,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 5,
+  "para_end": false,
+  "text": "Lãi suất là dòng nước nhỏ giọt vào xô.",
+  "tts": "Lãi suất là dòng nước nhỏ giọt vào xô.",
+  "words": 9
+ },
+ {
+  "id": 60,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 5,
+  "para_end": false,
+  "text": "Lạm phát là cái lỗ nhỏ dưới đáy xô, làm sức mua rỉ ra ngoài.",
+  "tts": "Lạm phát là cái lỗ nhỏ dưới đáy xô, làm sức mua rỉ ra ngoài.",
+  "words": 15
+ },
+ {
+  "id": 61,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 5,
+  "para_end": true,
+  "text": "Điều quan trọng là xô đầy lên hay vơi đi.",
+  "tts": "Điều quan trọng là xô đầy lên hay vơi đi.",
+  "words": 10
+ },
+ {
+  "id": 62,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 6,
+  "para_end": true,
+  "text": "Hãy thử một vài tình huống, đều là giả định.",
+  "tts": "Hãy thử một vài tình huống, đều là giả định.",
+  "words": 10
+ },
+ {
+  "id": 63,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 7,
+  "para_end": false,
+  "text": "Tình huống thứ nhất.",
+  "tts": "Tình huống thứ nhất.",
+  "words": 4
+ },
+ {
+  "id": 64,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 7,
+  "para_end": false,
+  "text": "Lãi suất gửi 6 phần trăm, lạm phát 4 phần trăm.",
+  "tts": "Lãi suất gửi sáu phần trăm, lạm phát bốn phần trăm.",
+  "words": 11
+ },
+ {
+  "id": 65,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 7,
+  "para_end": false,
+  "text": "Lãi suất thực xấp xỉ 2 phần trăm.",
+  "tts": "Lãi suất thực xấp xỉ hai phần trăm.",
+  "words": 8
+ },
+ {
+  "id": 66,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 7,
+  "para_end": false,
+  "text": "Tính chính xác hơn, 1,06 chia cho 1,04 trừ đi 1, ra khoảng 1,92 phần trăm.",
+  "tts": "Tính chính xác hơn, một phẩy không sáu chia cho một phẩy không bốn trừ đi một, ra khoảng một phẩy chín hai phần trăm.",
+  "words": 16
+ },
+ {
+  "id": 67,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 7,
+  "para_end": true,
+  "text": "Sức mua của bạn tăng lên, nhưng chậm hơn nhiều so với con số 6 phần trăm.",
+  "tts": "Sức mua của bạn tăng lên, nhưng chậm hơn nhiều so với con số sáu phần trăm.",
+  "words": 17
+ },
+ {
+  "id": 68,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 8,
+  "para_end": false,
+  "text": "Tình huống thứ hai.",
+  "tts": "Tình huống thứ hai.",
+  "words": 4
+ },
+ {
+  "id": 69,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 8,
+  "para_end": false,
+  "text": "Lãi suất gửi 4 phần trăm, lạm phát cũng 4 phần trăm.",
+  "tts": "Lãi suất gửi bốn phần trăm, lạm phát cũng bốn phần trăm.",
+  "words": 12
+ },
+ {
+  "id": 70,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 8,
+  "para_end": false,
+  "text": "Lãi suất thực bằng không.",
+  "tts": "Lãi suất thực bằng không.",
+  "words": 5
+ },
+ {
+  "id": 71,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 8,
+  "para_end": true,
+  "text": "Số dư tăng, sức mua đứng yên.",
+  "tts": "Số dư tăng, sức mua đứng yên.",
+  "words": 7
+ },
+ {
+  "id": 72,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 9,
+  "para_end": false,
+  "text": "Tình huống thứ ba.",
+  "tts": "Tình huống thứ ba.",
+  "words": 4
+ },
+ {
+  "id": 73,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 9,
+  "para_end": false,
+  "text": "Lãi suất gửi 3 phần trăm, lạm phát 5 phần trăm.",
+  "tts": "Lãi suất gửi ba phần trăm, lạm phát năm phần trăm.",
+  "words": 11
+ },
+ {
+  "id": 74,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 9,
+  "para_end": false,
+  "text": "Lãi suất thực khoảng âm 2 phần trăm.",
+  "tts": "Lãi suất thực khoảng âm hai phần trăm.",
+  "words": 8
+ },
+ {
+  "id": 75,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 9,
+  "para_end": true,
+  "text": "Mỗi năm, bạn nghèo đi một chút về sức mua, dù số dư vẫn tăng.",
+  "tts": "Mỗi năm, bạn nghèo đi một chút về sức mua, dù số dư vẫn tăng.",
+  "words": 15
+ },
+ {
+  "id": 76,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 10,
+  "para_end": false,
+  "text": "Phép trừ đơn giản là cách tính gần đúng.",
+  "tts": "Phép trừ đơn giản là cách tính gần đúng.",
+  "words": 9
+ },
+ {
+  "id": 77,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 10,
+  "para_end": false,
+  "text": "Khi lãi suất và lạm phát đều thấp, nó khá chính xác.",
+  "tts": "Khi lãi suất và lạm phát đều thấp, nó khá chính xác.",
+  "words": 12
+ },
+ {
+  "id": 78,
+  "part": 4,
+  "part_title": "LÃI SUẤT THỰC: CON SỐ QUAN TRỌNG HƠN",
+  "para": 10,
+  "para_end": true,
+  "text": "Khi các con số lớn hơn, nên dùng cách tính đầy đủ: một cộng lãi danh nghĩa, chia cho một cộng lạm phát, rồi trừ đi một.",
+  "tts": "Khi các con số lớn hơn, nên dùng cách tính đầy đủ: một cộng lãi danh nghĩa, chia cho một cộng lạm phát, rồi trừ đi một.",
+  "words": 27
+ },
+ {
+  "id": 79,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 0,
+  "para_end": false,
+  "text": "Hãy theo dõi một khoản tiết kiệm trong 10 năm.",
+  "tts": "Hãy theo dõi một khoản tiết kiệm trong mười năm.",
+  "words": 10
+ },
+ {
+  "id": 80,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 0,
+  "para_end": true,
+  "text": "Tất cả đều là giả định, để các con số dễ so sánh.",
+  "tts": "Tất cả đều là giả định, để các con số dễ so sánh.",
+  "words": 13
+ },
+ {
+  "id": 81,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 1,
+  "para_end": false,
+  "text": "Bạn gửi 100 triệu đồng, lãi suất 6 phần trăm một năm, mỗi năm lãi được cộng vào gốc để tiếp tục sinh lãi.",
+  "tts": "Bạn gửi một trăm triệu đồng, lãi suất sáu phần trăm một năm, mỗi năm lãi được cộng vào gốc để tiếp tục sinh lãi.",
+  "words": 24
+ },
+ {
+  "id": 82,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 1,
+  "para_end": true,
+  "text": "Tức là có lãi kép.",
+  "tts": "Tức là có lãi kép.",
+  "words": 5
+ },
+ {
+  "id": 83,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 2,
+  "para_end": false,
+  "text": "Sau 10 năm, số dư là khoảng 179,1 triệu đồng.",
+  "tts": "Sau mười năm, số dư là khoảng một trăm bảy mươi chín phẩy một triệu đồng.",
+  "words": 10
+ },
+ {
+  "id": 84,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 2,
+  "para_end": true,
+  "text": "Trên giấy, bạn đã lãi gần 80 triệu.",
+  "tts": "Trên giấy, bạn đã lãi gần tám mươi triệu.",
+  "words": 8
+ },
+ {
+  "id": 85,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhưng trong 10 năm đó, lạm phát giả định là 4 phần trăm mỗi năm.",
+  "tts": "Nhưng trong mười năm đó, lạm phát giả định là bốn phần trăm mỗi năm.",
+  "words": 15
+ },
+ {
+  "id": 86,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 3,
+  "para_end": true,
+  "text": "Một rổ hàng giá 100 triệu đồng ngày hôm nay sẽ có giá khoảng 148 triệu đồng.",
+  "tts": "Một rổ hàng giá một trăm triệu đồng ngày hôm nay sẽ có giá khoảng một trăm bốn mươi tám triệu đồng.",
+  "words": 17
+ },
+ {
+  "id": 87,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 4,
+  "para_end": true,
+  "text": "Vậy 179,1 triệu đồng mua được bao nhiêu so với lúc đầu?",
+  "tts": "Vậy một trăm bảy mươi chín phẩy một triệu đồng mua được bao nhiêu so với lúc đầu?",
+  "words": 12
+ },
+ {
+  "id": 88,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Lấy 179,1 chia cho 148, ta được khoảng 1,21.",
+  "tts": "Lấy một trăm bảy mươi chín phẩy một chia cho một trăm bốn mươi tám, ta được khoảng một phẩy hai một.",
+  "words": 9
+ },
+ {
+  "id": 89,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Nghĩa là sức mua của bạn tăng khoảng 21 phần trăm sau 10 năm.",
+  "tts": "Nghĩa là sức mua của bạn tăng khoảng hai mươi mốt phần trăm sau mười năm.",
+  "words": 14
+ },
+ {
+  "id": 90,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 5,
+  "para_end": true,
+  "text": "Chia đều ra, tương đương khoảng 1,9 phần trăm mỗi năm.",
+  "tts": "Chia đều ra, tương đương khoảng một phẩy chín phần trăm mỗi năm.",
+  "words": 11
+ },
+ {
+  "id": 91,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 6,
+  "para_end": false,
+  "text": "Phần lạm phát đã ăn mất rất nhiều.",
+  "tts": "Phần lạm phát đã ăn mất rất nhiều.",
+  "words": 8
+ },
+ {
+  "id": 92,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 6,
+  "para_end": true,
+  "text": "Lãi trên giấy là gần 80 phần trăm, nhưng lãi thực chỉ khoảng 21 phần trăm.",
+  "tts": "Lãi trên giấy là gần tám mươi phần trăm, nhưng lãi thực chỉ khoảng hai mươi mốt phần trăm.",
+  "words": 16
+ },
+ {
+  "id": 93,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 7,
+  "para_end": false,
+  "text": "Bây giờ so sánh với tình huống xấu hơn.",
+  "tts": "Bây giờ so sánh với tình huống xấu hơn.",
+  "words": 9
+ },
+ {
+  "id": 94,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 7,
+  "para_end": true,
+  "text": "Cũng 100 triệu đồng, lãi suất gửi 3 phần trăm, lạm phát 5 phần trăm.",
+  "tts": "Cũng một trăm triệu đồng, lãi suất gửi ba phần trăm, lạm phát năm phần trăm.",
+  "words": 15
+ },
+ {
+  "id": 95,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 8,
+  "para_end": false,
+  "text": "Sau 10 năm, số dư là khoảng 134,4 triệu đồng.",
+  "tts": "Sau mười năm, số dư là khoảng một trăm ba mươi bốn phẩy bốn triệu đồng.",
+  "words": 10
+ },
+ {
+  "id": 96,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 8,
+  "para_end": true,
+  "text": "Nhưng rổ hàng 100 triệu ngày nay đã có giá khoảng 162,9 triệu.",
+  "tts": "Nhưng rổ hàng một trăm triệu ngày nay đã có giá khoảng một trăm sáu mươi hai phẩy chín triệu.",
+  "words": 13
+ },
+ {
+  "id": 97,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 9,
+  "para_end": false,
+  "text": "Chia ra, sức mua của khoản tiết kiệm chỉ còn khoảng 82,5 triệu đồng tính theo giá hôm nay.",
+  "tts": "Chia ra, sức mua của khoản tiết kiệm chỉ còn khoảng tám mươi hai phẩy năm triệu đồng tính theo giá hôm nay.",
+  "words": 19
+ },
+ {
+  "id": 98,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 9,
+  "para_end": true,
+  "text": "Bạn đã mất khoảng 17,5 phần trăm sức mua.",
+  "tts": "Bạn đã mất khoảng mười bảy phẩy năm phần trăm sức mua.",
+  "words": 9
+ },
+ {
+  "id": 99,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 10,
+  "para_end": false,
+  "text": "Số dư tăng gần 34 phần trăm.",
+  "tts": "Số dư tăng gần ba mươi bốn phần trăm.",
+  "words": 7
+ },
+ {
+  "id": 100,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 10,
+  "para_end": false,
+  "text": "Sức mua giảm gần 18 phần trăm.",
+  "tts": "Sức mua giảm gần mười tám phần trăm.",
+  "words": 7
+ },
+ {
+  "id": 101,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 10,
+  "para_end": true,
+  "text": "Cả hai điều này đều đúng cùng một lúc.",
+  "tts": "Cả hai điều này đều đúng cùng một lúc.",
+  "words": 9
+ },
+ {
+  "id": 102,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 11,
+  "para_end": false,
+  "text": "Đó là cái bẫy của ảo giác tiền tệ.",
+  "tts": "Đó là cái bẫy của ảo giác tiền tệ.",
+  "words": 9
+ },
+ {
+  "id": 103,
+  "part": 5,
+  "part_title": "VÍ DỤ 10 NĂM: SỐ DƯ TĂNG, SỨC MUA THÌ SAO?",
+  "para": 11,
+  "para_end": true,
+  "text": "Người ta nhìn vào con số trên màn hình mà quên hỏi nó mua được gì.",
+  "tts": "Người ta nhìn vào con số trên màn hình mà quên hỏi nó mua được gì.",
+  "words": 16
+ },
+ {
+  "id": 104,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 0,
+  "para_end": false,
+  "text": "Lãi suất thực âm nghĩa là lạm phát cao hơn lãi suất gửi.",
+  "tts": "Lãi suất thực âm nghĩa là lạm phát cao hơn lãi suất gửi.",
+  "words": 13
+ },
+ {
+  "id": 105,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 0,
+  "para_end": true,
+  "text": "Điều này không phải là chuyện hiếm hay chuyện lý thuyết.",
+  "tts": "Điều này không phải là chuyện hiếm hay chuyện lý thuyết.",
+  "words": 11
+ },
+ {
+  "id": 106,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 1,
+  "para_end": false,
+  "text": "Nó xảy ra khi lạm phát tăng nhanh mà lãi suất tiền gửi chưa kịp điều chỉnh.",
+  "tts": "Nó xảy ra khi lạm phát tăng nhanh mà lãi suất tiền gửi chưa kịp điều chỉnh.",
+  "words": 17
+ },
+ {
+  "id": 107,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 1,
+  "para_end": true,
+  "text": "Cũng có lúc lãi suất bị giữ thấp vì lý do chính sách hoặc để hỗ trợ nền kinh tế.",
+  "tts": "Cũng có lúc lãi suất bị giữ thấp vì lý do chính sách hoặc để hỗ trợ nền kinh tế.",
+  "words": 20
+ },
+ {
+  "id": 108,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 2,
+  "para_end": false,
+  "text": "Việt Nam có một bài học lịch sử rõ ràng về lạm phát.",
+  "tts": "Việt Nam có một bài học lịch sử rõ ràng về lạm phát.",
+  "words": 13
+ },
+ {
+  "id": 109,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 2,
+  "para_end": false,
+  "text": "Vào cuối thập niên tám mươi của thế kỷ hai mươi,",
+  "tts": "Vào cuối thập niên tám mươi của thế kỷ hai mươi,",
+  "words": 11
+ },
+ {
+  "id": 110,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 2,
+  "para_end": false,
+  "text": "nước ta trải qua giai đoạn lạm phát rất cao, theo nhiều nguồn là hàng trăm phần trăm mỗi năm.",
+  "tts": "nước ta trải qua giai đoạn lạm phát rất cao, theo nhiều nguồn là hàng trăm phần trăm mỗi năm.",
+  "words": 20
+ },
+ {
+  "id": 111,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 2,
+  "para_end": false,
+  "text": "Các nguồn khác nhau đưa ra con số khác nhau cho từng năm,",
+  "tts": "Các nguồn khác nhau đưa ra con số khác nhau cho từng năm,",
+  "words": 13
+ },
+ {
+  "id": 112,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 2,
+  "para_end": true,
+  "text": "nên ở đây chúng ta chỉ nói đến mức độ, không nhấn mạnh một con số cụ thể.",
+  "tts": "nên ở đây chúng ta chỉ nói đến mức độ, không nhấn mạnh một con số cụ thể.",
+  "words": 18
+ },
+ {
+  "id": 113,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 3,
+  "para_end": false,
+  "text": "Theo IMF, để đưa lạm phát xuống, Việt Nam đã nới lỏng kiểm soát giá, tăng lãi suất,",
+  "tts": "Theo ai em ép, để đưa lạm phát xuống, Việt Nam đã nới lỏng kiểm soát giá, tăng lãi suất,",
+  "words": 18
+ },
+ {
+  "id": 114,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 3,
+  "para_end": false,
+  "text": "hạn chế hỗ trợ cho các doanh nghiệp nhà nước kém hiệu quả và điều chỉnh tỷ giá.",
+  "tts": "hạn chế hỗ trợ cho các doanh nghiệp nhà nước kém hiệu quả và điều chỉnh tỷ giá.",
+  "words": 18
+ },
+ {
+  "id": 115,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 3,
+  "para_end": true,
+  "text": "Đến năm 1993, lạm phát hằng năm giảm xuống còn khoảng 8 phần trăm.",
+  "tts": "Đến năm một nghìn chín trăm chín mươi ba, lạm phát hằng năm giảm xuống còn khoảng tám phần trăm.",
+  "words": 14
+ },
+ {
+  "id": 116,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 4,
+  "para_end": false,
+  "text": "Ở mức lạm phát hàng trăm phần trăm, một khoản tiền gửi với lãi suất thấp hơn lạm phát sẽ mất sức mua rất nhanh.",
+  "tts": "Ở mức lạm phát hàng trăm phần trăm, một khoản tiền gửi với lãi suất thấp hơn lạm phát sẽ mất sức mua rất nhanh.",
+  "words": 25
+ },
+ {
+  "id": 117,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 4,
+  "para_end": true,
+  "text": "Với người dân, đó là một trải nghiệm đau đớn: tiền để dành cả năm có thể không còn mua được bao nhiêu.",
+  "tts": "Với người dân, đó là một trải nghiệm đau đớn: tiền để dành cả năm có thể không còn mua được bao nhiêu.",
+  "words": 23
+ },
+ {
+  "id": 118,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 5,
+  "para_end": false,
+  "text": "Việc tăng lãi suất mạnh là một trong những công cụ để chặn lạm phát.",
+  "tts": "Việc tăng lãi suất mạnh là một trong những công cụ để chặn lạm phát.",
+  "words": 15
+ },
+ {
+  "id": 119,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 5,
+  "para_end": true,
+  "text": "Điều này nối với những gì chúng ta đã học ở video trước: lãi suất là công cụ để giữ giá cả ổn định.",
+  "tts": "Điều này nối với những gì chúng ta đã học ở video trước: lãi suất là công cụ để giữ giá cả ổn định.",
+  "words": 24
+ },
+ {
+  "id": 120,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 6,
+  "para_end": false,
+  "text": "Hiện nay, nhiều ngân hàng trung ương lớn đặt mục tiêu lạm phát quanh mức 2 phần trăm mỗi năm.",
+  "tts": "Hiện nay, nhiều ngân hàng trung ương lớn đặt mục tiêu lạm phát quanh mức hai phần trăm mỗi năm.",
+  "words": 20
+ },
+ {
+  "id": 121,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 6,
+  "para_end": false,
+  "text": "Cục Dự trữ Liên bang Mỹ và Ngân hàng Trung ương châu Âu đều nói như vậy.",
+  "tts": "Cục Dự trữ Liên bang Mỹ và Ngân hàng Trung ương châu Âu đều nói như vậy.",
+  "words": 17
+ },
+ {
+  "id": 122,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 6,
+  "para_end": true,
+  "text": "Họ cho rằng lạm phát thấp và ổn định là điều kiện tốt nhất cho nền kinh tế.",
+  "tts": "Họ cho rằng lạm phát thấp và ổn định là điều kiện tốt nhất cho nền kinh tế.",
+  "words": 18
+ },
+ {
+  "id": 123,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 7,
+  "para_end": false,
+  "text": "Nhưng mục tiêu không phải lúc nào cũng đạt được.",
+  "tts": "Nhưng mục tiêu không phải lúc nào cũng đạt được.",
+  "words": 10
+ },
+ {
+  "id": 124,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 7,
+  "para_end": true,
+  "text": "Và mức lạm phát của mỗi nước, mỗi thời kỳ lại khác nhau.",
+  "tts": "Và mức lạm phát của mỗi nước, mỗi thời kỳ lại khác nhau.",
+  "words": 13
+ },
+ {
+  "id": 125,
+  "part": 6,
+  "part_title": "KHI LÃI SUẤT THỰC ÂM",
+  "para": 8,
+  "para_end": true,
+  "text": "Vì vậy, thay vì ghi nhớ một con số, bạn nên hình thành thói quen: mỗi lần nhìn một mức lãi suất, hãy hỏi lạm phát đang ở đâu.",
+  "tts": "Vì vậy, thay vì ghi nhớ một con số, bạn nên hình thành thói quen: mỗi lần nhìn một mức lãi suất, hãy hỏi lạm phát đang ở đâu.",
+  "words": 29
+ },
+ {
+  "id": 126,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 0,
+  "para_end": false,
+  "text": "Đến đây, bạn có thể nghĩ rằng gửi tiết kiệm là một việc làm vô ích.",
+  "tts": "Đến đây, bạn có thể nghĩ rằng gửi tiết kiệm là một việc làm vô ích.",
+  "words": 16
+ },
+ {
+  "id": 127,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 0,
+  "para_end": true,
+  "text": "Điều đó không đúng.",
+  "tts": "Điều đó không đúng.",
+  "words": 4
+ },
+ {
+  "id": 128,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 1,
+  "para_end": true,
+  "text": "Gửi tiết kiệm có vai trò riêng, và nó rất quan trọng.",
+  "tts": "Gửi tiết kiệm có vai trò riêng, và nó rất quan trọng.",
+  "words": 12
+ },
+ {
+  "id": 129,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 2,
+  "para_end": false,
+  "text": "Thứ nhất, nó giữ tiền của bạn an toàn hơn nhiều so với để ở nhà,",
+  "tts": "Thứ nhất, nó giữ tiền của bạn an toàn hơn nhiều so với để ở nhà,",
+  "words": 16
+ },
+ {
+  "id": 130,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 2,
+  "para_end": true,
+  "text": "và hầu hết số dư của bạn không dao động như giá của nhiều loại tài sản khác.",
+  "tts": "và hầu hết số dư của bạn không dao động như giá của nhiều loại tài sản khác.",
+  "words": 18
+ },
+ {
+  "id": 131,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 3,
+  "para_end": false,
+  "text": "Thứ hai, tiền trong tài khoản có tính thanh khoản cao.",
+  "tts": "Thứ hai, tiền trong tài khoản có tính thanh khoản cao.",
+  "words": 11
+ },
+ {
+  "id": 132,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 3,
+  "para_end": true,
+  "text": "Khi cần, bạn rút ra được, nhất là với tiền gửi không kỳ hạn hoặc kỳ hạn ngắn.",
+  "tts": "Khi cần, bạn rút ra được, nhất là với tiền gửi không kỳ hạn hoặc kỳ hạn ngắn.",
+  "words": 18
+ },
+ {
+  "id": 133,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 4,
+  "para_end": true,
+  "text": "Thứ ba, khoản tiền chắc chắn có lãi, dù nhiều hay ít, tốt hơn khoản tiền nằm im.",
+  "tts": "Thứ ba, khoản tiền chắc chắn có lãi, dù nhiều hay ít, tốt hơn khoản tiền nằm im.",
+  "words": 18
+ },
+ {
+  "id": 134,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 5,
+  "para_end": false,
+  "text": "Vì vậy, tiền gửi ngân hàng phù hợp nhất với những mục tiêu cần sự chắc chắn.",
+  "tts": "Vì vậy, tiền gửi ngân hàng phù hợp nhất với những mục tiêu cần sự chắc chắn.",
+  "words": 17
+ },
+ {
+  "id": 135,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 5,
+  "para_end": true,
+  "text": "Chẳng hạn quỹ dự phòng khẩn cấp, tiền học phí sắp phải đóng, tiền đặt cọc nhà trong vài tháng tới.",
+  "tts": "Chẳng hạn quỹ dự phòng khẩn cấp, tiền học phí sắp phải đóng, tiền đặt cọc nhà trong vài tháng tới.",
+  "words": 21
+ },
+ {
+  "id": 136,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 6,
+  "para_end": true,
+  "text": "Những khoản tiền đó có nhiệm vụ là sẵn sàng khi cần, không phải là sinh lời cao nhất.",
+  "tts": "Những khoản tiền đó có nhiệm vụ là sẵn sàng khi cần, không phải là sinh lời cao nhất.",
+  "words": 19
+ },
+ {
+  "id": 137,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 7,
+  "para_end": false,
+  "text": "Vấn đề chỉ xuất hiện khi chúng ta kỳ vọng sai.",
+  "tts": "Vấn đề chỉ xuất hiện khi chúng ta kỳ vọng sai.",
+  "words": 11
+ },
+ {
+  "id": 138,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 7,
+  "para_end": false,
+  "text": "Nếu bạn gửi tiền để giữ an toàn, đó là hợp lý.",
+  "tts": "Nếu bạn gửi tiền để giữ an toàn, đó là hợp lý.",
+  "words": 12
+ },
+ {
+  "id": 139,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhưng nếu bạn kỳ vọng nó làm bạn giàu lên trong 20 năm tới, hãy kiểm tra lại lãi suất thực.",
+  "tts": "Nhưng nếu bạn kỳ vọng nó làm bạn giàu lên trong hai mươi năm tới, hãy kiểm tra lại lãi suất thực.",
+  "words": 21
+ },
+ {
+  "id": 140,
+  "part": 7,
+  "part_title": "VẬY CÓ NÊN GỬI TIẾT KIỆM KHÔNG?",
+  "para": 8,
+  "para_end": true,
+  "text": "Một cách nghĩ hữu ích: mục tiêu của tiền tiết kiệm trước hết là không thua lạm phát quá nhiều, không phải là chiến thắng thị trường.",
+  "tts": "Một cách nghĩ hữu ích: mục tiêu của tiền tiết kiệm trước hết là không thua lạm phát quá nhiều, không phải là chiến thắng thị trường.",
+  "words": 27
+ },
+ {
+  "id": 141,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 0,
+  "para_end": false,
+  "text": "Vậy mỗi người có thể làm gì?",
+  "tts": "Vậy mỗi người có thể làm gì?",
+  "words": 7
+ },
+ {
+  "id": 142,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 0,
+  "para_end": false,
+  "text": "Dưới đây là những nguyên tắc giáo dục tài chính cơ bản.",
+  "tts": "Dưới đây là những nguyên tắc giáo dục tài chính cơ bản.",
+  "words": 12
+ },
+ {
+  "id": 143,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 0,
+  "para_end": true,
+  "text": "Chúng không phải lời khuyên mua một sản phẩm nào cả.",
+  "tts": "Chúng không phải lời khuyên mua một sản phẩm nào cả.",
+  "words": 11
+ },
+ {
+  "id": 144,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Nguyên tắc thứ nhất.",
+  "tts": "Nguyên tắc thứ nhất.",
+  "words": 4
+ },
+ {
+  "id": 145,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Luôn nhìn vào lãi suất thực, không chỉ lãi suất danh nghĩa.",
+  "tts": "Luôn nhìn vào lãi suất thực, không chỉ lãi suất danh nghĩa.",
+  "words": 12
+ },
+ {
+  "id": 146,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 1,
+  "para_end": true,
+  "text": "Khi so sánh các khoản tiền gửi, hãy ghi lại lạm phát mà cơ quan thống kê công bố, và trừ đi.",
+  "tts": "Khi so sánh các khoản tiền gửi, hãy ghi lại lạm phát mà cơ quan thống kê công bố, và trừ đi.",
+  "words": 22
+ },
+ {
+  "id": 147,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Nguyên tắc thứ hai.",
+  "tts": "Nguyên tắc thứ hai.",
+  "words": 4
+ },
+ {
+  "id": 148,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Chia tiền theo mục tiêu và thời gian.",
+  "tts": "Chia tiền theo mục tiêu và thời gian.",
+  "words": 8
+ },
+ {
+  "id": 149,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Tiền cần dùng trong một hai năm tới nên để ở nơi an toàn và dễ rút.",
+  "tts": "Tiền cần dùng trong một hai năm tới nên để ở nơi an toàn và dễ rút.",
+  "words": 17
+ },
+ {
+  "id": 150,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 2,
+  "para_end": true,
+  "text": "Tiền chưa cần dùng trong nhiều năm thì cần suy nghĩ xem sức mua của nó có đang bị bào mòn hay không.",
+  "tts": "Tiền chưa cần dùng trong nhiều năm thì cần suy nghĩ xem sức mua của nó có đang bị bào mòn hay không.",
+  "words": 23
+ },
+ {
+  "id": 151,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Nguyên tắc thứ ba.",
+  "tts": "Nguyên tắc thứ ba.",
+  "words": 4
+ },
+ {
+  "id": 152,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Trả nợ lãi cao cũng là một cách bảo vệ tài sản.",
+  "tts": "Trả nợ lãi cao cũng là một cách bảo vệ tài sản.",
+  "words": 12
+ },
+ {
+  "id": 153,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Nếu bạn đang vay với lãi suất cao hơn nhiều so với lãi tiết kiệm, thì trả bớt nợ giúp bạn tránh một khoản chi phí chắc chắn.",
+  "tts": "Nếu bạn đang vay với lãi suất cao hơn nhiều so với lãi tiết kiệm, thì trả bớt nợ giúp bạn tránh một khoản chi phí chắc chắn.",
+  "words": 28
+ },
+ {
+  "id": 154,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 3,
+  "para_end": true,
+  "text": "Mức lãi cao đang chạy mỗi ngày là một khoản bạn biết rõ.",
+  "tts": "Mức lãi cao đang chạy mỗi ngày là một khoản bạn biết rõ.",
+  "words": 13
+ },
+ {
+  "id": 155,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 4,
+  "para_end": false,
+  "text": "Nguyên tắc thứ tư.",
+  "tts": "Nguyên tắc thứ tư.",
+  "words": 4
+ },
+ {
+  "id": 156,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 4,
+  "para_end": false,
+  "text": "Đa dạng hóa, không dồn tất cả vào một nơi.",
+  "tts": "Đa dạng hóa, không dồn tất cả vào một nơi.",
+  "words": 10
+ },
+ {
+  "id": 157,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 4,
+  "para_end": false,
+  "text": "Các loại tài sản khác nhau phản ứng khác nhau với lạm phát.",
+  "tts": "Các loại tài sản khác nhau phản ứng khác nhau với lạm phát.",
+  "words": 13
+ },
+ {
+  "id": 158,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng cũng nhớ rằng nhiều loại tài sản có thể tăng giá khi lạm phát, và cũng có thể giảm giá, thậm chí lỗ vốn.",
+  "tts": "Nhưng cũng nhớ rằng nhiều loại tài sản có thể tăng giá khi lạm phát, và cũng có thể giảm giá, thậm chí lỗ vốn.",
+  "words": 25
+ },
+ {
+  "id": 159,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 4,
+  "para_end": true,
+  "text": "Mỗi loại đều có rủi ro, và không có loại nào đảm bảo thắng lạm phát.",
+  "tts": "Mỗi loại đều có rủi ro, và không có loại nào đảm bảo thắng lạm phát.",
+  "words": 16
+ },
+ {
+  "id": 160,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 5,
+  "para_end": false,
+  "text": "Nguyên tắc thứ năm.",
+  "tts": "Nguyên tắc thứ năm.",
+  "words": 4
+ },
+ {
+  "id": 161,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 5,
+  "para_end": false,
+  "text": "Hãy cảnh giác với mọi lời hứa lãi suất cao bất thường mà không nói rõ rủi ro.",
+  "tts": "Hãy cảnh giác với mọi lời hứa lãi suất cao bất thường mà không nói rõ rủi ro.",
+  "words": 18
+ },
+ {
+  "id": 162,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 5,
+  "para_end": false,
+  "text": "Trong tài chính, lợi suất cao hơn thường đi cùng rủi ro cao hơn.",
+  "tts": "Trong tài chính, lợi suất cao hơn thường đi cùng rủi ro cao hơn.",
+  "words": 14
+ },
+ {
+  "id": 163,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 5,
+  "para_end": true,
+  "text": "Nếu ai đó hứa chắc chắn lãi rất cao và không có rủi ro, hãy dừng lại và tìm hiểu.",
+  "tts": "Nếu ai đó hứa chắc chắn lãi rất cao và không có rủi ro, hãy dừng lại và tìm hiểu.",
+  "words": 20
+ },
+ {
+  "id": 164,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 6,
+  "para_end": false,
+  "text": "Nguyên tắc thứ sáu.",
+  "tts": "Nguyên tắc thứ sáu.",
+  "words": 4
+ },
+ {
+  "id": 165,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 6,
+  "para_end": false,
+  "text": "Đầu tư vào năng lực kiếm tiền của chính mình.",
+  "tts": "Đầu tư vào năng lực kiếm tiền của chính mình.",
+  "words": 10
+ },
+ {
+  "id": 166,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 6,
+  "para_end": false,
+  "text": "Kỹ năng, kiến thức và thu nhập tăng lên là cách chống lại lạm phát đáng tin cậy,",
+  "tts": "Kỹ năng, kiến thức và thu nhập tăng lên là cách chống lại lạm phát đáng tin cậy,",
+  "words": 18
+ },
+ {
+  "id": 167,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 6,
+  "para_end": true,
+  "text": "bởi nó tăng nguồn tiền vào, thay vì chỉ cố giữ số tiền đã có.",
+  "tts": "bởi nó tăng nguồn tiền vào, thay vì chỉ cố giữ số tiền đã có.",
+  "words": 15
+ },
+ {
+  "id": 168,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 7,
+  "para_end": false,
+  "text": "Nguyên tắc cuối cùng.",
+  "tts": "Nguyên tắc cuối cùng.",
+  "words": 4
+ },
+ {
+  "id": 169,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 7,
+  "para_end": false,
+  "text": "Hiểu rõ thứ mình đang giữ.",
+  "tts": "Hiểu rõ thứ mình đang giữ.",
+  "words": 6
+ },
+ {
+  "id": 170,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 7,
+  "para_end": false,
+  "text": "Nếu bạn không hiểu một khoản đầu tư hoạt động ra sao, rủi ro nằm ở đâu,",
+  "tts": "Nếu bạn không hiểu một khoản đầu tư hoạt động ra sao, rủi ro nằm ở đâu,",
+  "words": 17
+ },
+ {
+  "id": 171,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 7,
+  "para_end": true,
+  "text": "và tiền có thể rút ra như thế nào, thì chưa nên bỏ tiền vào đó.",
+  "tts": "và tiền có thể rút ra như thế nào, thì chưa nên bỏ tiền vào đó.",
+  "words": 16
+ },
+ {
+  "id": 172,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 8,
+  "para_end": false,
+  "text": "Video này không đề xuất cụ thể bạn nên mua hay đầu tư vào đâu.",
+  "tts": "Video này không đề xuất cụ thể bạn nên mua hay đầu tư vào đâu.",
+  "words": 15
+ },
+ {
+  "id": 173,
+  "part": 8,
+  "part_title": "TỰ BẢO VỆ SỨC MUA: NHỮNG NGUYÊN TẮC CHUNG",
+  "para": 8,
+  "para_end": true,
+  "text": "Nếu cần quyết định lớn, hãy tìm hiểu từ các nguồn chính thức và cân nhắc hỏi chuyên gia tài chính được cấp phép.",
+  "tts": "Nếu cần quyết định lớn, hãy tìm hiểu từ các nguồn chính thức và cân nhắc hỏi chuyên gia tài chính được cấp phép.",
+  "words": 24
+ },
+ {
+  "id": 174,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tóm tắt những điều chúng ta đã đi qua.",
+  "tts": "Hãy tóm tắt những điều chúng ta đã đi qua.",
+  "words": 10
+ },
+ {
+  "id": 175,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 1,
+  "para_end": false,
+  "text": "Lãi suất danh nghĩa là con số ghi trên hợp đồng.",
+  "tts": "Lãi suất danh nghĩa là con số ghi trên hợp đồng.",
+  "words": 11
+ },
+ {
+  "id": 176,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 1,
+  "para_end": false,
+  "text": "Lạm phát là mức tăng của mặt bằng giá.",
+  "tts": "Lạm phát là mức tăng của mặt bằng giá.",
+  "words": 9
+ },
+ {
+  "id": 177,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 1,
+  "para_end": true,
+  "text": "Lãi suất thực, xấp xỉ bằng lãi danh nghĩa trừ lạm phát, cho biết sức mua của bạn thực sự tăng hay giảm.",
+  "tts": "Lãi suất thực, xấp xỉ bằng lãi danh nghĩa trừ lạm phát, cho biết sức mua của bạn thực sự tăng hay giảm.",
+  "words": 23
+ },
+ {
+  "id": 178,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 2,
+  "para_end": false,
+  "text": "Với ví dụ giả định, 6 phần trăm một năm trong 10 năm làm số dư tăng 79 phần trăm,",
+  "tts": "Với ví dụ giả định, sáu phần trăm một năm trong mười năm làm số dư tăng bảy mươi chín phần trăm,",
+  "words": 20
+ },
+ {
+  "id": 179,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 2,
+  "para_end": false,
+  "text": "nhưng sau khi trừ lạm phát 4 phần trăm, sức mua chỉ tăng khoảng 21 phần trăm.",
+  "tts": "nhưng sau khi trừ lạm phát bốn phần trăm, sức mua chỉ tăng khoảng hai mươi mốt phần trăm.",
+  "words": 17
+ },
+ {
+  "id": 180,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 2,
+  "para_end": true,
+  "text": "Còn với lãi suất 3 phần trăm trong lúc lạm phát là 5 phần trăm, số dư tăng nhưng sức mua giảm.",
+  "tts": "Còn với lãi suất ba phần trăm trong lúc lạm phát là năm phần trăm, số dư tăng nhưng sức mua giảm.",
+  "words": 22
+ },
+ {
+  "id": 181,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 3,
+  "para_end": false,
+  "text": "Gửi tiết kiệm không phải là sai.",
+  "tts": "Gửi tiết kiệm không phải là sai.",
+  "words": 7
+ },
+ {
+  "id": 182,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 3,
+  "para_end": false,
+  "text": "Nó an toàn, dễ rút, rất hợp với quỹ dự phòng và các mục tiêu ngắn hạn.",
+  "tts": "Nó an toàn, dễ rút, rất hợp với quỹ dự phòng và các mục tiêu ngắn hạn.",
+  "words": 17
+ },
+ {
+  "id": 183,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng nó không phải là phép màu giúp bạn giàu lên, nếu lãi suất không theo kịp giá cả.",
+  "tts": "Nhưng nó không phải là phép màu giúp bạn giàu lên, nếu lãi suất không theo kịp giá cả.",
+  "words": 19
+ },
+ {
+  "id": 184,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 4,
+  "para_end": true,
+  "text": "Điều quan trọng nhất là thói quen đặt câu hỏi: lãi suất này, trừ đi lạm phát, còn lại bao nhiêu?",
+  "tts": "Điều quan trọng nhất là thói quen đặt câu hỏi: lãi suất này, trừ đi lạm phát, còn lại bao nhiêu?",
+  "words": 21
+ },
+ {
+  "id": 185,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 5,
+  "para_end": false,
+  "text": "Từ đầu đến giờ, nhân vật đứng sau lãi suất và mục tiêu giữ giá cả ổn định chính là ngân hàng trung ương.",
+  "tts": "Từ đầu đến giờ, nhân vật đứng sau lãi suất và mục tiêu giữ giá cả ổn định chính là ngân hàng trung ương.",
+  "words": 24
+ },
+ {
+  "id": 186,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 5,
+  "para_end": false,
+  "text": "Vậy ngân hàng trung ương thực sự có quyền lực đến mức nào, và vì sao quyền lực đó lại đặc biệt đến vậy?",
+  "tts": "Vậy ngân hàng trung ương thực sự có quyền lực đến mức nào, và vì sao quyền lực đó lại đặc biệt đến vậy?",
+  "words": 24
+ },
+ {
+  "id": 187,
+  "part": 9,
+  "part_title": "KẾT LUẬN: ĐỪNG CHỈ NHÌN SỐ DƯ",
+  "para": 5,
+  "para_end": true,
+  "text": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo: Vì sao ngân hàng trung ương có quyền lực đến vậy?",
+  "tts": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo: Vì sao ngân hàng trung ương có quyền lực đến vậy?",
+  "words": 21
+ },
+ {
+  "id": 188,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 189,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 190,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 191,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

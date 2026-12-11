@@ -1,0 +1,52 @@
+# Đăng video lên YouTube / Facebook / TikTok
+
+Công cụ: `studio/tools/publish.py` (chạy từ gốc repo, `python -X utf8 ...`). Khóa/token để trong `.secrets/publish.json` (git bỏ qua; mẫu ở `publish/publish.example.json`). Mật khẩu tài khoản không bao giờ đi qua công cụ.
+
+## Quy trình một lô
+1. `publish.py meta [epNN ...]` – tạo `episodes/<ep>/publish.json` cho video dài + từng short: tiêu đề (lấy từ `Series.md`), mô tả (đoạn mở đầu + **chương** theo mốc phần + nguồn tham khảo + miễn trừ "giả định/không phải lời khuyên đầu tư/giọng AI" + hashtag). **Đọc và sửa tay file này nếu muốn** (`--force` mới ghi đè).
+2. `publish.py plan --start 2026-12-14 [--long-every 4 --shorts-per-day 3]` – xếp lịch vào `publish/queue.json` (mặc định: 1 video dài lúc 20:00 mỗi 4 ngày; shorts của tập đó đăng 3 lần/ngày lúc 12:00, 17:00, 21:00 trong những ngày sau; giờ Việt Nam). Chỉnh giờ trong `publish/config.json` (xem `DEFAULT_CONFIG` trong code).
+3. `publish.py status` – xem trạng thái từng mục.
+4. `publish.py run [--platform youtube] [--ep ep21] [--limit 3]` – **chạy thử**, chỉ in ra việc sẽ làm.
+5. `publish.py run --go ...` – gửi thật. Luôn gửi dưới dạng **riêng tư + hẹn giờ** (YouTube, Facebook) hoặc **nháp** (TikTok). Tới giờ hẹn nền tảng tự công khai; muốn dừng thì xóa/đổi lịch trên Studio. Có thể chạy lại nhiều lần: mục nào đã `uploaded` thì bỏ qua, mục lỗi sẽ thử lại.
+
+## Quy tắc đăng YouTube (đã rút kinh nghiệm, làm đúng thế này)
+- **Giờ công khai:** không dùng lịch cũ. Khi tải lên, giờ hẹn = giờ hiện tại + ~10 phút, làm tròn lên mốc 15 phút (10:30 -> 10:45) để lên sóng ngay. Video đã tải mà muốn đổi giờ: `publish.py resched --ep epNN` (cần quyền `youtube` đầy đủ, đã cấp lại bằng `auth youtube`).
+- **Thứ tự:** video dài đăng trước, short sau (mô tả short chứa link video dài). Theo thứ tự thư mục epNN.
+- **Hạn mức:** ~6 lần tải/ngày, đặt lại ~15:00 giờ VN. Lỗi `quotaExceeded` = đợi sang ngày. `--limit N` để chặn số lượng.
+- **KHÔNG ngắt lệnh `run --go` giữa chừng.** Ngắt lúc video đã lên mà hàng đợi chưa ghi sẽ tải trùng (đã xảy ra: 2 bản phần 9/9 của ep04, phải xóa 1). Code nay tự chống: trước khi tải kiểm tra kênh có video cùng tiêu đề chưa (nhận lại, không tải lại) và ghi `queue.json` ngay sau khi tải xong. Nếu vẫn nghi trùng: liệt kê kênh theo tiêu đề rồi xóa bản thừa.
+- **Khai báo nội dung AI/tổng hợp: luôn BẬT** (`containsSyntheticMedia: true`; mọi video của kênh do AI/TTS làm). Mặc định trong code đã là True.
+- **Thẻ & mô tả:** thẻ ≤ 45 ký tự/thẻ (từ khóa, không phải câu dài), gồm tên kênh, chủ đề series, từ khóa chung, cụm tiêu đề các phần. Sửa thẻ/mô tả cho video đã tải: sửa `publish.json` -> `meta --force` -> `plan` -> `fixmeta --ep epNN` (giữ nguyên chế độ hiển thị).
+- **Ảnh bìa:** video dài `output/<ep>/thumbnail_v.jpg`; mỗi short `output/<ep>/shorts_thumbs/shortKK.jpg` (`make_thumbs.mjs --v|--short`). Tự gắn khi tải lên; gắn lại cho video đã tải: `publish.py thumbs --ep epNN`.
+- Short/video thường do YouTube tự phân: dọc/vuông và <= 3 phút = Short; video dài của kênh dài hơn 3 phút nên là video thường.
+
+## Hai kênh YouTube (cùng email, khác nhánh git)
+- Nhánh `master` -> kênh **SAU ĐỒNG TIỀN**; nhánh `histories` -> kênh **Một Phút Sử Việt**. Công cụ tự chọn kênh theo nhánh hiện tại (hoặc đặt `PUBLISH_CHANNEL=main|histories`).
+- Kênh `histories` có hàng đợi riêng `publish/queue_histories.json` và token riêng (`youtube_histories` trong `.secrets/publish.json`; `client_id/secret` dùng chung). Cấp quyền: `PUBLISH_CHANNEL=histories python -X utf8 studio/tools/publish.py auth youtube` rồi **chọn đúng kênh Một Phút Sử Việt** trong cửa sổ Google (kênh thương hiệu nằm trong danh sách chọn tài khoản).
+- Chống đăng nhầm kênh: `run --go` kiểm tra tên kênh của token phải khớp (`EXPECT` trong code), sai là dừng.
+- Hai kênh dùng chung một dự án Google Cloud nên **chung hạn mức 100 lượt tải/ngày**.
+- Ảnh bìa kênh histories: `node studio/tools/make_thumbs_h.mjs bd1288 bd938 nn1077 clxg1427 cdht1285` -> `output/<id>/thumbnail_v.jpg` (trang vẽ `studio/engine/thumb_h.html` nằm trong worktree `../VIDEOS_hist` của nhánh histories: `git worktree add ../VIDEOS_hist histories`; thêm trận mới thì thêm một dòng vào bảng `T` trong thumb_h.html). Hàng đợi đăng: `publish/queue_histories.json` (mỗi trận một mục: title, description, tags, file); chạy `PUBLISH_CHANNEL=histories python -X utf8 studio/tools/publish.py run --platform youtube --go`.
+- Kênh histories chưa có `meta`/`plan` tự sinh (video khác cấu trúc: battle reels dưới 3 phút); làm khi tới lúc đăng.
+
+## Cấp khóa từng nền tảng (làm một lần)
+### YouTube (dễ nhất)
+1. console.cloud.google.com → tạo dự án → bật **YouTube Data API v3**.
+2. Màn hình đồng ý OAuth: loại *External*, thêm email của bạn vào *Test users*. (Dự án chưa xác minh có thể bị YouTube khóa video ở chế độ riêng tư và có hạn mức thấp ~vài video/ngày; muốn đăng công khai ổn định cần gửi xác minh/duyệt API.)
+3. Credentials → *OAuth client ID* loại **Desktop app** → ghi `client_id`, `client_secret` vào `.secrets/publish.json`.
+4. `publish.py auth youtube` → trình duyệt mở, đăng nhập đúng kênh, cho phép → công cụ lưu `refresh_token`.
+- Mặc định bật khai báo *nội dung tổng hợp/AI* (`synthetic_disclosure`) vì cả hình lẫn giọng đều do AI/code tạo; đổi trong `publish/config.json` nếu bạn thấy không cần.
+- Mỗi lần tải lên tốn khoảng 1.600 đơn vị hạn mức/ngày (mặc định 10.000) → ~6 video/ngày.
+
+### Facebook Page (video dài + Reels)
+1. developers.facebook.com → tạo App (loại Business) → thêm quyền `pages_manage_posts`, `pages_read_engagement`, `pages_show_list` (quyền cho trang bạn quản trị dùng được ở chế độ Development; đăng cho người khác cần Meta duyệt).
+2. Graph API Explorer → lấy *User token* → đổi sang *Page token dài hạn* → ghi `page_id`, `page_token`.
+3. Facebook chỉ cho hẹn giờ từ 10 phút đến ~30 ngày sau: mục xa hơn sẽ báo "BỎ QUA" và được gửi ở lần `run --go` sau.
+
+### TikTok (khó nhất)
+1. developers.tiktok.com → tạo App → bật *Content Posting API* (scope `video.upload`). Ứng dụng chưa được TikTok duyệt chỉ dùng được cho tài khoản thử nghiệm.
+2. Lấy `access_token` (OAuth) ghi vào `.secrets/publish.json` (token hết hạn nhanh: cần lấy lại/làm mới).
+3. Công cụ chỉ đẩy short vào **hộp nháp** của TikTok. Bạn mở app, chọn nháp, dán caption từ `publish/tiktok_captions.md` rồi bấm đăng. Nếu thấy phiền, dùng công cụ hẹn giờ bên thứ ba (Buffer, Metricool, Publer...) cho riêng TikTok với các file trong `output/<ep>/shorts/`.
+
+## Lưu ý
+- Code tải lên YouTube/Facebook/TikTok được viết theo tài liệu API, **chưa thử với tài khoản thật** (chưa có khóa). Lần đầu hãy chạy `--go --limit 1 --ep <một tập>` và kiểm tra bài trên Studio trước khi chạy cả lô.
+- Mô tả của short có `{long_url}`: được thay bằng link YouTube của video dài nếu video đó đã được tải lên trước.
+- Đăng công khai là quyết định của người dùng: Claude chỉ chạy `run --go` khi được bảo.

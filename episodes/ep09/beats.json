@@ -1,0 +1,1842 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tưởng tượng chị Lan, một chủ xưởng nhỏ ở Hà Nội, chuyển một khoản tiền cho nhà cung cấp ở nước ngoài.",
+  "tts": "Hãy tưởng tượng chị Lan, một chủ xưởng nhỏ ở Hà Nội, chuyển một khoản tiền cho nhà cung cấp ở nước ngoài.",
+  "words": 23
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 1,
+  "para_end": false,
+  "text": "Chị bấm nút xác nhận trên ứng dụng ngân hàng.",
+  "tts": "Chị bấm nút xác nhận trên ứng dụng ngân hàng.",
+  "words": 10
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 1,
+  "para_end": true,
+  "text": "Chỉ vài giây sau, màn hình báo thành công.",
+  "tts": "Chỉ vài giây sau, màn hình báo thành công.",
+  "words": 9
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng nhà cung cấp thì chưa thấy tiền đâu.",
+  "tts": "Nhưng nhà cung cấp thì chưa thấy tiền đâu.",
+  "words": 9
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 2,
+  "para_end": false,
+  "text": "Hôm sau vẫn chưa thấy.",
+  "tts": "Hôm sau vẫn chưa thấy.",
+  "words": 5
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 2,
+  "para_end": true,
+  "text": "Có khi phải mấy ngày sau, tiền mới về, và còn bị trừ thêm vài khoản phí mà không ai giải thích rõ.",
+  "tts": "Có khi phải mấy ngày sau, tiền mới về, và còn bị trừ thêm vài khoản phí mà không ai giải thích rõ.",
+  "words": 23
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 3,
+  "para_end": true,
+  "text": "Trong khi đó, chuyển tiền cho bạn bè ở cùng thành phố chỉ mất vài giây.",
+  "tts": "Trong khi đó, chuyển tiền cho bạn bè ở cùng thành phố chỉ mất vài giây.",
+  "words": 16
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 4,
+  "para_end": true,
+  "text": "Tiền là những con số trong máy tính, vậy vì sao nó không bay qua biên giới nhanh như một tin nhắn?",
+  "tts": "Tiền là những con số trong máy tính, vậy vì sao nó không bay qua biên giới nhanh như một tin nhắn?",
+  "words": 22
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 5,
+  "para_end": false,
+  "text": "Câu trả lời nằm ở một cái tên mà bạn có thể đã nghe nhiều lần: SWIFT.",
+  "tts": "Câu trả lời nằm ở một cái tên mà bạn có thể đã nghe nhiều lần: Sờ-uýp.",
+  "words": 17
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhiều người nghĩ đây là nơi cất tiền, hoặc là một ngân hàng khổng lồ của thế giới.",
+  "tts": "Nhiều người nghĩ đây là nơi cất tiền, hoặc là một ngân hàng khổng lồ của thế giới.",
+  "words": 18
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 5,
+  "para_end": true,
+  "text": "Cả hai đều không đúng.",
+  "tts": "Cả hai đều không đúng.",
+  "words": 5
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 6,
+  "para_end": false,
+  "text": "Trong video này, chúng ta sẽ tìm hiểu SWIFT thật sự là gì, tiền đi từ nước này sang nước khác bằng con đường nào,",
+  "tts": "Trong video này, chúng ta sẽ tìm hiểu Sờ-uýp thật sự là gì, tiền đi từ nước này sang nước khác bằng con đường nào,",
+  "words": 25
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "TIỀN ĐI VÒNG QUANH THẾ GIỚI TRONG BAO LÂU?",
+  "para": 6,
+  "para_end": true,
+  "text": "và vì sao việc bị cắt khỏi mạng lưới này lại là một đòn trừng phạt nặng nề đến vậy.",
+  "tts": "và vì sao việc bị cắt khỏi mạng lưới này lại là một đòn trừng phạt nặng nề đến vậy.",
+  "words": 20
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy bắt đầu với điều quan trọng nhất.",
+  "tts": "Hãy bắt đầu với điều quan trọng nhất.",
+  "words": 8
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 1,
+  "para_end": false,
+  "text": "SWIFT là tên viết tắt của một tổ chức có trụ sở gần Brúc-xen, Bỉ.",
+  "tts": "Sờ-uýp là tên viết tắt của một tổ chức có trụ sở gần Brúc-xen, Bỉ.",
+  "words": 15
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 1,
+  "para_end": false,
+  "text": "Nó được thành lập năm 1973, và theo Ngân hàng Trung ương Pháp,",
+  "tts": "Nó được thành lập năm một nghìn chín trăm bảy mươi ba, và theo Ngân hàng Trung ương Pháp,",
+  "words": 13
+ },
+ {
+  "id": 17,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 1,
+  "para_end": true,
+  "text": "là một hợp tác xã theo luật Bỉ, do chính các ngân hàng sử dụng sở hữu và kiểm soát.",
+  "tts": "là một hợp tác xã theo luật Bỉ, do chính các ngân hàng sử dụng sở hữu và kiểm soát.",
+  "words": 20
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 2,
+  "para_end": true,
+  "text": "Công việc của SWIFT là cung cấp dịch vụ nhắn tin và kết nối cho các tổ chức tài chính.",
+  "tts": "Công việc của Sờ-uýp là cung cấp dịch vụ nhắn tin và kết nối cho các tổ chức tài chính.",
+  "words": 20
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 3,
+  "para_end": false,
+  "text": "Hiểu đơn giản, SWIFT giống như một hệ thống bưu điện chuyên dụng của các ngân hàng.",
+  "tts": "Hiểu đơn giản, Sờ-uýp giống như một hệ thống bưu điện chuyên dụng của các ngân hàng.",
+  "words": 17
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 3,
+  "para_end": false,
+  "text": "Nó không giữ tiền của ai.",
+  "tts": "Nó không giữ tiền của ai.",
+  "words": 6
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 3,
+  "para_end": true,
+  "text": "Nó chỉ chuyển đi những bức thư.",
+  "tts": "Nó chỉ chuyển đi những bức thư.",
+  "words": 7
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 4,
+  "para_end": false,
+  "text": "Bức thư ấy nói gì?",
+  "tts": "Bức thư ấy nói gì?",
+  "words": 5
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 4,
+  "para_end": true,
+  "text": "Ví dụ: Ngân hàng A thông báo cho Ngân hàng B, hãy trả cho ông X số tiền này, từ tài khoản này, vào ngày này.",
+  "tts": "Ví dụ: Ngân hàng A thông báo cho Ngân hàng B, hãy trả cho ông X số tiền này, từ tài khoản này, vào ngày này.",
+  "words": 26
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 5,
+  "para_end": false,
+  "text": "Chính trang web của SWIFT cũng nói rõ rằng việc chuyển tiền thực tế diễn ra thông qua các ngân hàng và các tổ chức khác,",
+  "tts": "Chính trang web của Sờ-uýp cũng nói rõ rằng việc chuyển tiền thực tế diễn ra thông qua các ngân hàng và các tổ chức khác,",
+  "words": 26
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 5,
+  "para_end": false,
+  "text": "chứ không phải bản thân SWIFT.",
+  "tts": "chứ không phải bản thân Sờ-uýp.",
+  "words": 6
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo Ngân hàng Trung ương Pháp, SWIFT truyền đi những chỉ dẫn thanh toán đã được chuẩn hóa, nhưng không tự thực hiện việc thanh toán.",
+  "tts": "Theo Ngân hàng Trung ương Pháp, Sờ-uýp truyền đi những chỉ dẫn thanh toán đã được chuẩn hóa, nhưng không tự thực hiện việc thanh toán.",
+  "words": 26
+ },
+ {
+  "id": 27,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 6,
+  "para_end": false,
+  "text": "Vì sao cần một hệ thống như vậy?",
+  "tts": "Vì sao cần một hệ thống như vậy?",
+  "words": 8
+ },
+ {
+  "id": 28,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 6,
+  "para_end": false,
+  "text": "Vì mỗi ngân hàng trên thế giới nói một kiểu khác nhau.",
+  "tts": "Vì mỗi ngân hàng trên thế giới nói một kiểu khác nhau.",
+  "words": 12
+ },
+ {
+  "id": 29,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 6,
+  "para_end": false,
+  "text": "Nếu mỗi nơi viết thư theo một mẫu riêng, sẽ vô cùng rối rắm và dễ sai sót.",
+  "tts": "Nếu mỗi nơi viết thư theo một mẫu riêng, sẽ vô cùng rối rắm và dễ sai sót.",
+  "words": 18
+ },
+ {
+  "id": 30,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 6,
+  "para_end": true,
+  "text": "SWIFT đặt ra khuôn mẫu chung, để một ngân hàng ở Việt Nam và một ngân hàng ở Đức hiểu nhau chính xác từng dòng.",
+  "tts": "Sờ-uýp đặt ra khuôn mẫu chung, để một ngân hàng ở Việt Nam và một ngân hàng ở Đức hiểu nhau chính xác từng dòng.",
+  "words": 25
+ },
+ {
+  "id": 31,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 7,
+  "para_end": false,
+  "text": "Về quy mô, các nguồn của SWIFT và Ngân hàng Trung ương Pháp cho biết mạng lưới này phục vụ hơn mười một nghìn tổ chức ở hơn hai trăm quốc gia và vùng lãnh thổ.",
+  "tts": "Về quy mô, các nguồn của Sờ-uýp và Ngân hàng Trung ương Pháp cho biết mạng lưới này phục vụ hơn mười một nghìn tổ chức ở hơn hai trăm quốc gia và vùng lãnh thổ.",
+  "words": 36
+ },
+ {
+  "id": 32,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 7,
+  "para_end": true,
+  "text": "Con số cụ thể thay đổi theo từng năm.",
+  "tts": "Con số cụ thể thay đổi theo từng năm.",
+  "words": 9
+ },
+ {
+  "id": 33,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 8,
+  "para_end": false,
+  "text": "Nhưng nếu SWIFT chỉ gửi tin nhắn, thì tiền thật sự di chuyển bằng cách nào?",
+  "tts": "Nhưng nếu Sờ-uýp chỉ gửi tin nhắn, thì tiền thật sự di chuyển bằng cách nào?",
+  "words": 16
+ },
+ {
+  "id": 34,
+  "part": 2,
+  "part_title": "SWIFT LÀ MẠNG NHẮN TIN, KHÔNG PHẢI KÉT SẮT",
+  "para": 8,
+  "para_end": true,
+  "text": "Đó là phần thú vị nhất.",
+  "tts": "Đó là phần thú vị nhất.",
+  "words": 6
+ },
+ {
+  "id": 35,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 0,
+  "para_end": true,
+  "text": "Có một sự thật khiến nhiều người ngạc nhiên: khi bạn chuyển tiền ra nước ngoài, không có đồng tiền nào thật sự bay qua biên giới.",
+  "tts": "Có một sự thật khiến nhiều người ngạc nhiên: khi bạn chuyển tiền ra nước ngoài, không có đồng tiền nào thật sự bay qua biên giới.",
+  "words": 27
+ },
+ {
+  "id": 36,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 1,
+  "para_end": true,
+  "text": "Cái thật sự thay đổi là những con số trong sổ sách của các ngân hàng.",
+  "tts": "Cái thật sự thay đổi là những con số trong sổ sách của các ngân hàng.",
+  "words": 16
+ },
+ {
+  "id": 37,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 2,
+  "para_end": false,
+  "text": "Hãy nhớ lại cách chuyển tiền trong nước.",
+  "tts": "Hãy nhớ lại cách chuyển tiền trong nước.",
+  "words": 8
+ },
+ {
+  "id": 38,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 2,
+  "para_end": false,
+  "text": "Khi bạn chuyển cho một người dùng ngân hàng khác,",
+  "tts": "Khi bạn chuyển cho một người dùng ngân hàng khác,",
+  "words": 10
+ },
+ {
+  "id": 39,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 2,
+  "para_end": true,
+  "text": "hai ngân hàng sẽ thanh toán bù trừ với nhau thông qua hệ thống chung, thường có sự tham gia của ngân hàng trung ương.",
+  "tts": "hai ngân hàng sẽ thanh toán bù trừ với nhau thông qua hệ thống chung, thường có sự tham gia của ngân hàng trung ương.",
+  "words": 25
+ },
+ {
+  "id": 40,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhưng giữa hai quốc gia, không có một ngân hàng trung ương chung và không có một cuốn sổ cái chung cho cả thế giới.",
+  "tts": "Nhưng giữa hai quốc gia, không có một ngân hàng trung ương chung và không có một cuốn sổ cái chung cho cả thế giới.",
+  "words": 25
+ },
+ {
+  "id": 41,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 3,
+  "para_end": true,
+  "text": "Mỗi nước có đồng tiền, luật lệ và hệ thống thanh toán riêng.",
+  "tts": "Mỗi nước có đồng tiền, luật lệ và hệ thống thanh toán riêng.",
+  "words": 13
+ },
+ {
+  "id": 42,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 4,
+  "para_end": false,
+  "text": "Vậy các ngân hàng giải quyết bằng cách nào?",
+  "tts": "Vậy các ngân hàng giải quyết bằng cách nào?",
+  "words": 9
+ },
+ {
+  "id": 43,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 4,
+  "para_end": true,
+  "text": "Họ mở tài khoản cho nhau.",
+  "tts": "Họ mở tài khoản cho nhau.",
+  "words": 6
+ },
+ {
+  "id": 44,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Giả sử một ngân hàng ở Việt Nam cần chuyển đô la Mỹ cho khách hàng.",
+  "tts": "Giả sử một ngân hàng ở Việt Nam cần chuyển đô la Mỹ cho khách hàng.",
+  "words": 16
+ },
+ {
+  "id": 45,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Ngân hàng này không thể có tài khoản trong hệ thống thanh toán của nước Mỹ.",
+  "tts": "Ngân hàng này không thể có tài khoản trong hệ thống thanh toán của nước Mỹ.",
+  "words": 16
+ },
+ {
+  "id": 46,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 5,
+  "para_end": true,
+  "text": "Vì vậy, nó mở một tài khoản bằng đô la Mỹ tại một ngân hàng lớn ở Mỹ.",
+  "tts": "Vì vậy, nó mở một tài khoản bằng đô la Mỹ tại một ngân hàng lớn ở Mỹ.",
+  "words": 18
+ },
+ {
+  "id": 47,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 6,
+  "para_end": false,
+  "text": "Tài khoản này có hai cái tên tùy theo góc nhìn.",
+  "tts": "Tài khoản này có hai cái tên tùy theo góc nhìn.",
+  "words": 11
+ },
+ {
+  "id": 48,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 6,
+  "para_end": false,
+  "text": "Ngân hàng Việt Nam gọi đó là tài khoản nostro, nghĩa là tài khoản của chúng tôi ở chỗ các bạn.",
+  "tts": "Ngân hàng Việt Nam gọi đó là tài khoản nốt-sờ-rô, nghĩa là tài khoản của chúng tôi ở chỗ các bạn.",
+  "words": 21
+ },
+ {
+  "id": 49,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 6,
+  "para_end": true,
+  "text": "Còn ngân hàng Mỹ gọi chính tài khoản đó là vostro, nghĩa là tài khoản của các bạn ở chỗ chúng tôi.",
+  "tts": "Còn ngân hàng Mỹ gọi chính tài khoản đó là vốt-sờ-rô, nghĩa là tài khoản của các bạn ở chỗ chúng tôi.",
+  "words": 22
+ },
+ {
+  "id": 50,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 7,
+  "para_end": true,
+  "text": "Cùng một tài khoản, hai cách gọi, như hai mặt của một đồng xu.",
+  "tts": "Cùng một tài khoản, hai cách gọi, như hai mặt của một đồng xu.",
+  "words": 14
+ },
+ {
+  "id": 51,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 8,
+  "para_end": false,
+  "text": "Ngân hàng nhận mở tài khoản như vậy được gọi là ngân hàng đại lý.",
+  "tts": "Ngân hàng nhận mở tài khoản như vậy được gọi là ngân hàng đại lý.",
+  "words": 15
+ },
+ {
+  "id": 52,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 8,
+  "para_end": true,
+  "text": "Mối quan hệ giữa hai bên gọi là ngân hàng đại lý, hay correspondent banking.",
+  "tts": "Mối quan hệ giữa hai bên gọi là ngân hàng đại lý, hay co-rét-spon-đần banh-king.",
+  "words": 15
+ },
+ {
+  "id": 53,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 9,
+  "para_end": false,
+  "text": "Ngân hàng đại lý giống như người bạn ở nước ngoài cho bạn một chỗ để gửi và rút đồ.",
+  "tts": "Ngân hàng đại lý giống như người bạn ở nước ngoài cho bạn một chỗ để gửi và rút đồ.",
+  "words": 20
+ },
+ {
+  "id": 54,
+  "part": 3,
+  "part_title": "TIỀN THẬT SỰ DI CHUYỂN NHƯ THẾ NÀO?",
+  "para": 9,
+  "para_end": true,
+  "text": "Bạn không cần tự xây nhà ở đó.",
+  "tts": "Bạn không cần tự xây nhà ở đó.",
+  "words": 8
+ },
+ {
+  "id": 55,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy theo dõi một khoản chuyển tiền giả định, để thấy mọi thứ ghép lại ra sao.",
+  "tts": "Hãy theo dõi một khoản chuyển tiền giả định, để thấy mọi thứ ghép lại ra sao.",
+  "words": 17
+ },
+ {
+  "id": 56,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 1,
+  "para_end": false,
+  "text": "Chị Lan ở Hà Nội muốn gửi một nghìn đô la Mỹ cho nhà cung cấp ở Brazil.",
+  "tts": "Chị Lan ở Hà Nội muốn gửi một nghìn đô la Mỹ cho nhà cung cấp ở Bra-din.",
+  "words": 18
+ },
+ {
+  "id": 57,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 1,
+  "para_end": false,
+  "text": "Ngân hàng của chị gọi là Ngân hàng A.",
+  "tts": "Ngân hàng của chị gọi là Ngân hàng A.",
+  "words": 9
+ },
+ {
+  "id": 58,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngân hàng của nhà cung cấp gọi là Ngân hàng D.",
+  "tts": "Ngân hàng của nhà cung cấp gọi là Ngân hàng D.",
+  "words": 11
+ },
+ {
+  "id": 59,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 2,
+  "para_end": false,
+  "text": "Chị Lan trả cho Ngân hàng A bằng đồng Việt Nam.",
+  "tts": "Chị Lan trả cho Ngân hàng A bằng đồng Việt Nam.",
+  "words": 11
+ },
+ {
+  "id": 60,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngân hàng A quy đổi sang đô la Mỹ theo tỷ giá của mình.",
+  "tts": "Ngân hàng A quy đổi sang đô la Mỹ theo tỷ giá của mình.",
+  "words": 14
+ },
+ {
+  "id": 61,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 3,
+  "para_end": true,
+  "text": "Bước một: Ngân hàng A kiểm tra thông tin, kiểm tra các quy định chống rửa tiền và các danh sách trừng phạt.",
+  "tts": "Bước một: Ngân hàng A kiểm tra thông tin, kiểm tra các quy định chống rửa tiền và các danh sách trừng phạt.",
+  "words": 23
+ },
+ {
+  "id": 62,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 4,
+  "para_end": false,
+  "text": "Bước hai: Ngân hàng A gửi một tin nhắn qua SWIFT.",
+  "tts": "Bước hai: Ngân hàng A gửi một tin nhắn qua Sờ-uýp.",
+  "words": 11
+ },
+ {
+  "id": 63,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 4,
+  "para_end": true,
+  "text": "Nội dung là yêu cầu chuyển tiền cho nhà cung cấp ở Ngân hàng D.",
+  "tts": "Nội dung là yêu cầu chuyển tiền cho nhà cung cấp ở Ngân hàng D.",
+  "words": 15
+ },
+ {
+  "id": 64,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhưng Ngân hàng A và Ngân hàng D có thể không có tài khoản ở chỗ nhau.",
+  "tts": "Nhưng Ngân hàng A và Ngân hàng D có thể không có tài khoản ở chỗ nhau.",
+  "words": 17
+ },
+ {
+  "id": 65,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 5,
+  "para_end": true,
+  "text": "Cả hai cùng có tài khoản tại một ngân hàng lớn ở Mỹ, gọi là Ngân hàng B.",
+  "tts": "Cả hai cùng có tài khoản tại một ngân hàng lớn ở Mỹ, gọi là Ngân hàng B.",
+  "words": 18
+ },
+ {
+  "id": 66,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 6,
+  "para_end": false,
+  "text": "Bước ba: Ngân hàng B nhận tin nhắn.",
+  "tts": "Bước ba: Ngân hàng B nhận tin nhắn.",
+  "words": 8
+ },
+ {
+  "id": 67,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 6,
+  "para_end": false,
+  "text": "Nó trừ một nghìn đô la khỏi tài khoản vostro của Ngân hàng A.",
+  "tts": "Nó trừ một nghìn đô la khỏi tài khoản vốt-sờ-rô của Ngân hàng A.",
+  "words": 14
+ },
+ {
+  "id": 68,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 6,
+  "para_end": true,
+  "text": "Rồi nó cộng số tiền ấy vào tài khoản của Ngân hàng D, hoặc gửi tiếp một tin nhắn cho ngân hàng khác.",
+  "tts": "Rồi nó cộng số tiền ấy vào tài khoản của Ngân hàng D, hoặc gửi tiếp một tin nhắn cho ngân hàng khác.",
+  "words": 23
+ },
+ {
+  "id": 69,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 7,
+  "para_end": true,
+  "text": "Bước bốn: Ngân hàng D nhận được tiền, đối chiếu thông tin, rồi ghi có vào tài khoản của nhà cung cấp.",
+  "tts": "Bước bốn: Ngân hàng D nhận được tiền, đối chiếu thông tin, rồi ghi có vào tài khoản của nhà cung cấp.",
+  "words": 22
+ },
+ {
+  "id": 70,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 8,
+  "para_end": false,
+  "text": "Để ý rằng, tiền thật ra chưa hề rời khỏi nước Mỹ.",
+  "tts": "Để ý rằng, tiền thật ra chưa hề rời khỏi nước Mỹ.",
+  "words": 12
+ },
+ {
+  "id": 71,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 8,
+  "para_end": true,
+  "text": "Chỉ có các con số trên sổ sách của các ngân hàng đổi chỗ, theo những tin nhắn mà SWIFT chuyển đi.",
+  "tts": "Chỉ có các con số trên sổ sách của các ngân hàng đổi chỗ, theo những tin nhắn mà Sờ-uýp chuyển đi.",
+  "words": 22
+ },
+ {
+  "id": 72,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 9,
+  "para_end": false,
+  "text": "Và trong thực tế, đôi khi chuỗi còn dài hơn.",
+  "tts": "Và trong thực tế, đôi khi chuỗi còn dài hơn.",
+  "words": 10
+ },
+ {
+  "id": 73,
+  "part": 4,
+  "part_title": "VÍ DỤ: MỘT KHOẢN TIỀN ĐI QUA NHỮNG AI?",
+  "para": 9,
+  "para_end": true,
+  "text": "Có thể có thêm ngân hàng trung gian thứ hai, thứ ba, tùy vào việc hai bên có chung mối quan hệ đại lý hay không.",
+  "tts": "Có thể có thêm ngân hàng trung gian thứ hai, thứ ba, tùy vào việc hai bên có chung mối quan hệ đại lý hay không.",
+  "words": 26
+ },
+ {
+  "id": 74,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Bây giờ chúng ta có thể hiểu vì sao chuyển tiền quốc tế không nhanh như một tin nhắn.",
+  "tts": "Bây giờ chúng ta có thể hiểu vì sao chuyển tiền quốc tế không nhanh như một tin nhắn.",
+  "words": 19
+ },
+ {
+  "id": 75,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Lý do thứ nhất: nhiều chặng.",
+  "tts": "Lý do thứ nhất: nhiều chặng.",
+  "words": 6
+ },
+ {
+  "id": 76,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Mỗi ngân hàng trong chuỗi phải nhận tin, kiểm tra, rồi xử lý theo hệ thống của mình.",
+  "tts": "Mỗi ngân hàng trong chuỗi phải nhận tin, kiểm tra, rồi xử lý theo hệ thống của mình.",
+  "words": 18
+ },
+ {
+  "id": 77,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 1,
+  "para_end": true,
+  "text": "Mỗi chặng thêm một chút thời gian.",
+  "tts": "Mỗi chặng thêm một chút thời gian.",
+  "words": 7
+ },
+ {
+  "id": 78,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Lý do thứ hai: múi giờ và giờ làm việc.",
+  "tts": "Lý do thứ hai: múi giờ và giờ làm việc.",
+  "words": 10
+ },
+ {
+  "id": 79,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Hệ thống thanh toán của mỗi nước chỉ hoạt động vào những khung giờ nhất định.",
+  "tts": "Hệ thống thanh toán của mỗi nước chỉ hoạt động vào những khung giờ nhất định.",
+  "words": 16
+ },
+ {
+  "id": 80,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Một ngân hàng ở Mỹ có thể đang ngủ khi ngân hàng ở Việt Nam đang làm việc.",
+  "tts": "Một ngân hàng ở Mỹ có thể đang ngủ khi ngân hàng ở Việt Nam đang làm việc.",
+  "words": 18
+ },
+ {
+  "id": 81,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngày nghỉ lễ của mỗi nước cũng khác nhau.",
+  "tts": "Ngày nghỉ lễ của mỗi nước cũng khác nhau.",
+  "words": 9
+ },
+ {
+  "id": 82,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Lý do thứ ba: kiểm tra tuân thủ.",
+  "tts": "Lý do thứ ba: kiểm tra tuân thủ.",
+  "words": 8
+ },
+ {
+  "id": 83,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Mỗi ngân hàng phải bảo đảm khoản tiền không liên quan đến rửa tiền hay các đối tượng bị trừng phạt.",
+  "tts": "Mỗi ngân hàng phải bảo đảm khoản tiền không liên quan đến rửa tiền hay các đối tượng bị trừng phạt.",
+  "words": 21
+ },
+ {
+  "id": 84,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Khi có điểm nghi vấn, giao dịch có thể bị giữ lại để hỏi thêm thông tin.",
+  "tts": "Khi có điểm nghi vấn, giao dịch có thể bị giữ lại để hỏi thêm thông tin.",
+  "words": 17
+ },
+ {
+  "id": 85,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Lý do thứ tư: sai sót thông tin.",
+  "tts": "Lý do thứ tư: sai sót thông tin.",
+  "words": 8
+ },
+ {
+  "id": 86,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Chỉ cần gõ sai một chữ trong tên người nhận, hoặc thiếu một số của tài khoản, khoản tiền có thể bị trả lại hoặc kẹt giữa đường.",
+  "tts": "Chỉ cần gõ sai một chữ trong tên người nhận, hoặc thiếu một số của tài khoản, khoản tiền có thể bị trả lại hoặc kẹt giữa đường.",
+  "words": 28
+ },
+ {
+  "id": 87,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Còn về chi phí, mỗi bên trong chuỗi đều có thể thu một khoản phí.",
+  "tts": "Còn về chi phí, mỗi bên trong chuỗi đều có thể thu một khoản phí.",
+  "words": 15
+ },
+ {
+  "id": 88,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Ngân hàng của bạn có thể thu phí chuyển tiền.",
+  "tts": "Ngân hàng của bạn có thể thu phí chuyển tiền.",
+  "words": 10
+ },
+ {
+  "id": 89,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Ngân hàng trung gian có thể trừ phí xử lý.",
+  "tts": "Ngân hàng trung gian có thể trừ phí xử lý.",
+  "words": 10
+ },
+ {
+  "id": 90,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 5,
+  "para_end": true,
+  "text": "Ngoài ra còn có chênh lệch tỷ giá, là khoản mà nhiều người không nhận ra vì nó không hiện thành một dòng phí riêng.",
+  "tts": "Ngoài ra còn có chênh lệch tỷ giá, là khoản mà nhiều người không nhận ra vì nó không hiện thành một dòng phí riêng.",
+  "words": 25
+ },
+ {
+  "id": 91,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 6,
+  "para_end": true,
+  "text": "Mức phí cụ thể khác nhau rất nhiều giữa các ngân hàng, các nước và loại giao dịch, nên bạn nên hỏi kỹ ngân hàng của mình trước khi chuyển.",
+  "tts": "Mức phí cụ thể khác nhau rất nhiều giữa các ngân hàng, các nước và loại giao dịch, nên bạn nên hỏi kỹ ngân hàng của mình trước khi chuyển.",
+  "words": 30
+ },
+ {
+  "id": 92,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 7,
+  "para_end": false,
+  "text": "Ở tầm thế giới, đây là một vấn đề được các nhà hoạch định chính sách quan tâm.",
+  "tts": "Ở tầm thế giới, đây là một vấn đề được các nhà hoạch định chính sách quan tâm.",
+  "words": 18
+ },
+ {
+  "id": 93,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 7,
+  "para_end": false,
+  "text": "Nhóm G hai mươi đã đồng ý một lộ trình cải thiện thanh toán xuyên biên giới, với các mục tiêu về chi phí,",
+  "tts": "Nhóm G hai mươi đã đồng ý một lộ trình cải thiện thanh toán xuyên biên giới, với các mục tiêu về chi phí,",
+  "words": 24
+ },
+ {
+  "id": 94,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 7,
+  "para_end": false,
+  "text": "tốc độ, khả năng tiếp cận và tính minh bạch, phần lớn đặt ra đến cuối năm 2027.",
+  "tts": "tốc độ, khả năng tiếp cận và tính minh bạch, phần lớn đặt ra đến cuối năm hai nghìn không trăm hai mươi bảy.",
+  "words": 18
+ },
+ {
+  "id": 95,
+  "part": 5,
+  "part_title": "VÌ SAO CHUYỂN TIỀN QUỐC TẾ LẠI CHẬM VÀ TỐN PHÍ?",
+  "para": 7,
+  "para_end": true,
+  "text": "Nhưng báo cáo năm 2025 của Hội đồng Ổn định Tài chính cho biết tiến bộ mới chỉ ở mức nhỏ, và khó đạt kịp thời hạn.",
+  "tts": "Nhưng báo cáo năm hai nghìn không trăm hai mươi lăm của Hội đồng Ổn định Tài chính cho biết tiến bộ mới chỉ ở mức nhỏ, và khó đạt kịp thời hạn.",
+  "words": 27
+ },
+ {
+  "id": 96,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 0,
+  "para_end": false,
+  "text": "Để tin nhắn đến đúng nơi, mỗi ngân hàng cần một địa chỉ.",
+  "tts": "Để tin nhắn đến đúng nơi, mỗi ngân hàng cần một địa chỉ.",
+  "words": 13
+ },
+ {
+  "id": 97,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 0,
+  "para_end": true,
+  "text": "Địa chỉ đó chính là mã SWIFT, tên chính thức là mã BIC, viết tắt của Business Identifier Code, tức mã định danh doanh nghiệp.",
+  "tts": "Địa chỉ đó chính là mã Sờ-uýp, tên chính thức là mã bi ai xi, viết tắt của Bi-dơ-nịt Ai-đen-ti-phai-ơ Cốt, tức mã định danh doanh nghiệp.",
+  "words": 25
+ },
+ {
+  "id": 98,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 1,
+  "para_end": true,
+  "text": "Mã này có tám ký tự, hoặc mười một ký tự nếu có thêm phần chi nhánh.",
+  "tts": "Mã này có tám ký tự, hoặc mười một ký tự nếu có thêm phần chi nhánh.",
+  "words": 17
+ },
+ {
+  "id": 99,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 2,
+  "para_end": false,
+  "text": "Cấu trúc của nó có bốn phần.",
+  "tts": "Cấu trúc của nó có bốn phần.",
+  "words": 7
+ },
+ {
+  "id": 100,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 2,
+  "para_end": false,
+  "text": "Bốn chữ cái đầu là mã ngân hàng.",
+  "tts": "Bốn chữ cái đầu là mã ngân hàng.",
+  "words": 8
+ },
+ {
+  "id": 101,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 2,
+  "para_end": false,
+  "text": "Hai chữ cái tiếp theo là mã quốc gia.",
+  "tts": "Hai chữ cái tiếp theo là mã quốc gia.",
+  "words": 9
+ },
+ {
+  "id": 102,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 2,
+  "para_end": false,
+  "text": "Hai ký tự tiếp là mã địa phương.",
+  "tts": "Hai ký tự tiếp là mã địa phương.",
+  "words": 8
+ },
+ {
+  "id": 103,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 2,
+  "para_end": true,
+  "text": "Và ba ký tự cuối, nếu có, là mã chi nhánh.",
+  "tts": "Và ba ký tự cuối, nếu có, là mã chi nhánh.",
+  "words": 11
+ },
+ {
+  "id": 104,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 3,
+  "para_end": false,
+  "text": "Ví dụ, mã của Vietcombank là B F T V V N V X.",
+  "tts": "Ví dụ, mã của Việt-com-banh là bê ép tê vê vê en vê ếch.",
+  "words": 14
+ },
+ {
+  "id": 105,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 3,
+  "para_end": true,
+  "text": "Bạn có thể nhận ra hai chữ V N ở giữa, chính là mã nước Việt Nam.",
+  "tts": "Bạn có thể nhận ra hai chữ vê en ở giữa, chính là mã nước Việt Nam.",
+  "words": 17
+ },
+ {
+  "id": 106,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 4,
+  "para_end": false,
+  "text": "Với những chi nhánh khác nhau, ngân hàng có thể có thêm ba ký tự ở cuối.",
+  "tts": "Với những chi nhánh khác nhau, ngân hàng có thể có thêm ba ký tự ở cuối.",
+  "words": 17
+ },
+ {
+  "id": 107,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 4,
+  "para_end": true,
+  "text": "Nếu người nhận yêu cầu mã chi nhánh cụ thể, hãy dùng đúng mã họ cung cấp.",
+  "tts": "Nếu người nhận yêu cầu mã chi nhánh cụ thể, hãy dùng đúng mã họ cung cấp.",
+  "words": 17
+ },
+ {
+  "id": 108,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 5,
+  "para_end": false,
+  "text": "Còn IBAN, viết tắt của International Bank Account Number, là số tài khoản quốc tế.",
+  "tts": "Còn ai-ban, viết tắt của In-tơ-nát-sơ-nồ Banh Ơ-cao Năm-bơ, là số tài khoản quốc tế.",
+  "words": 15
+ },
+ {
+  "id": 109,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 5,
+  "para_end": false,
+  "text": "Nó được chuẩn hóa để nhiều nước, nhất là ở châu Âu, dùng chung một định dạng,",
+  "tts": "Nó được chuẩn hóa để nhiều nước, nhất là ở châu Âu, dùng chung một định dạng,",
+  "words": 17
+ },
+ {
+  "id": 110,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 5,
+  "para_end": true,
+  "text": "giúp máy tính tự kiểm tra xem số tài khoản có hợp lệ hay không và giảm sai sót.",
+  "tts": "giúp máy tính tự kiểm tra xem số tài khoản có hợp lệ hay không và giảm sai sót.",
+  "words": 19
+ },
+ {
+  "id": 111,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 6,
+  "para_end": false,
+  "text": "Còn ở Việt Nam thì sao?",
+  "tts": "Còn ở Việt Nam thì sao?",
+  "words": 6
+ },
+ {
+  "id": 112,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 6,
+  "para_end": false,
+  "text": "Theo các hướng dẫn của một số tổ chức thanh toán, Việt Nam hiện chưa dùng IBAN.",
+  "tts": "Theo các hướng dẫn của một số tổ chức thanh toán, Việt Nam hiện chưa dùng ai-ban.",
+  "words": 17
+ },
+ {
+  "id": 113,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 6,
+  "para_end": true,
+  "text": "Khi nhận tiền từ nước ngoài, thường bạn cần cung cấp mã SWIFT của ngân hàng, số tài khoản, họ tên và địa chỉ.",
+  "tts": "Khi nhận tiền từ nước ngoài, thường bạn cần cung cấp mã Sờ-uýp của ngân hàng, số tài khoản, họ tên và địa chỉ.",
+  "words": 24
+ },
+ {
+  "id": 114,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 7,
+  "para_end": false,
+  "text": "Một lời khuyên thực tế: trước khi chuyển hoặc nhận, hãy xác nhận lại các thông tin này với chính ngân hàng của bạn.",
+  "tts": "Một lời khuyên thực tế: trước khi chuyển hoặc nhận, hãy xác nhận lại các thông tin này với chính ngân hàng của bạn.",
+  "words": 24
+ },
+ {
+  "id": 115,
+  "part": 6,
+  "part_title": "MÃ BIC VÀ IBAN: ĐỊA CHỈ CỦA TIỀN",
+  "para": 7,
+  "para_end": true,
+  "text": "Mỗi ngân hàng có thể có yêu cầu riêng.",
+  "tts": "Mỗi ngân hàng có thể có yêu cầu riêng.",
+  "words": 9
+ },
+ {
+  "id": 116,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 0,
+  "para_end": false,
+  "text": "Vì SWIFT là hệ thống nhắn tin mà hầu hết ngân hàng trên thế giới dùng,",
+  "tts": "Vì Sờ-uýp là hệ thống nhắn tin mà hầu hết ngân hàng trên thế giới dùng,",
+  "words": 16
+ },
+ {
+  "id": 117,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 0,
+  "para_end": true,
+  "text": "bị cắt khỏi mạng lưới này đồng nghĩa với việc gần như không thể liên lạc theo cách chuẩn với phần còn lại của thế giới.",
+  "tts": "bị cắt khỏi mạng lưới này đồng nghĩa với việc gần như không thể liên lạc theo cách chuẩn với phần còn lại của thế giới.",
+  "words": 26
+ },
+ {
+  "id": 118,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhưng ai có quyền quyết định chuyện đó?",
+  "tts": "Nhưng ai có quyền quyết định chuyện đó?",
+  "words": 8
+ },
+ {
+  "id": 119,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 1,
+  "para_end": false,
+  "text": "SWIFT là tổ chức theo luật Bỉ và luật của Liên minh châu Âu, và theo Ngân hàng Trung ương Pháp,",
+  "tts": "Sờ-uýp là tổ chức theo luật Bỉ và luật của Liên minh châu Âu, và theo Ngân hàng Trung ương Pháp,",
+  "words": 21
+ },
+ {
+  "id": 120,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 1,
+  "para_end": false,
+  "text": "nó theo nguyên tắc trung lập, không tự đặt ra lệnh trừng phạt.",
+  "tts": "nó theo nguyên tắc trung lập, không tự đặt ra lệnh trừng phạt.",
+  "words": 13
+ },
+ {
+  "id": 121,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 1,
+  "para_end": true,
+  "text": "Khi luật yêu cầu, SWIFT buộc phải tuân thủ.",
+  "tts": "Khi luật yêu cầu, Sờ-uýp buộc phải tuân thủ.",
+  "words": 9
+ },
+ {
+  "id": 122,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 2,
+  "para_end": false,
+  "text": "Trường hợp thứ nhất là Iran.",
+  "tts": "Trường hợp thứ nhất là Iran.",
+  "words": 6
+ },
+ {
+  "id": 123,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 2,
+  "para_end": false,
+  "text": "Tháng ba năm 2012, SWIFT thông báo họ được yêu cầu ngừng cung cấp dịch vụ cho các tổ chức tài chính Iran bị Liên minh châu Âu trừng phạt,",
+  "tts": "Tháng ba năm hai nghìn không trăm mười hai, Sờ-uýp thông báo họ được yêu cầu ngừng cung cấp dịch vụ cho các tổ chức tài chính Iran bị Liên minh châu Âu trừng phạt,",
+  "words": 30
+ },
+ {
+  "id": 124,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 2,
+  "para_end": false,
+  "text": "có hiệu lực từ ngày mười bảy tháng ba.",
+  "tts": "có hiệu lực từ ngày mười bảy tháng ba.",
+  "words": 9
+ },
+ {
+  "id": 125,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 2,
+  "para_end": true,
+  "text": "Cơ sở là một quy định của Liên minh châu Âu.",
+  "tts": "Cơ sở là một quy định của Liên minh châu Âu.",
+  "words": 11
+ },
+ {
+  "id": 126,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 3,
+  "para_end": false,
+  "text": "Đến tháng một năm 2016, khi nhiều ngân hàng Iran được Liên minh châu Âu đưa ra khỏi danh sách trừng phạt, họ được kết nối lại.",
+  "tts": "Đến tháng một năm hai nghìn không trăm mười sáu, khi nhiều ngân hàng Iran được Liên minh châu Âu đưa ra khỏi danh sách trừng phạt, họ được kết nối lại.",
+  "words": 27
+ },
+ {
+  "id": 127,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 3,
+  "para_end": true,
+  "text": "Việc kết nối lại diễn ra vào khoảng tháng hai năm 2016.",
+  "tts": "Việc kết nối lại diễn ra vào khoảng tháng hai năm hai nghìn không trăm mười sáu.",
+  "words": 12
+ },
+ {
+  "id": 128,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 4,
+  "para_end": true,
+  "text": "Các nguồn tin khác nhau về số ngân hàng cụ thể được kết nối lại, nên chúng tôi không nêu con số.",
+  "tts": "Các nguồn tin khác nhau về số ngân hàng cụ thể được kết nối lại, nên chúng tôi không nêu con số.",
+  "words": 22
+ },
+ {
+  "id": 129,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 5,
+  "para_end": false,
+  "text": "Trường hợp thứ hai là Nga.",
+  "tts": "Trường hợp thứ hai là Nga.",
+  "words": 6
+ },
+ {
+  "id": 130,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 5,
+  "para_end": false,
+  "text": "Ngày hai tháng ba năm 2022, SWIFT thông báo sẽ ngắt kết nối bảy ngân hàng Nga khỏi ngày mười hai tháng ba,",
+  "tts": "Ngày hai tháng ba năm hai nghìn không trăm hai mươi hai, Sờ-uýp thông báo sẽ ngắt kết nối bảy ngân hàng Nga khỏi ngày mười hai tháng ba,",
+  "words": 23
+ },
+ {
+  "id": 131,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 5,
+  "para_end": false,
+  "text": "theo các quy định của Liên minh châu Âu.",
+  "tts": "theo các quy định của Liên minh châu Âu.",
+  "words": 9
+ },
+ {
+  "id": 132,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 5,
+  "para_end": true,
+  "text": "Sau đó, ba thực thể của Belarus cũng bị ngắt vào ngày hai mươi tháng ba.",
+  "tts": "Sau đó, ba thực thể của Bê-la-rút cũng bị ngắt vào ngày hai mươi tháng ba.",
+  "words": 16
+ },
+ {
+  "id": 133,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 6,
+  "para_end": false,
+  "text": "Cách làm là gỡ mã BIC của ngân hàng đó khỏi danh bạ.",
+  "tts": "Cách làm là gỡ mã bi ai xi của ngân hàng đó khỏi danh bạ.",
+  "words": 13
+ },
+ {
+  "id": 134,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 6,
+  "para_end": true,
+  "text": "Từ đó, ngân hàng này không thể gửi hay nhận tin nhắn qua SWIFT.",
+  "tts": "Từ đó, ngân hàng này không thể gửi hay nhận tin nhắn qua Sờ-uýp.",
+  "words": 14
+ },
+ {
+  "id": 135,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 7,
+  "para_end": false,
+  "text": "Cần lưu ý, không phải mọi ngân hàng Nga đều bị ngắt vào thời điểm đó.",
+  "tts": "Cần lưu ý, không phải mọi ngân hàng Nga đều bị ngắt vào thời điểm đó.",
+  "words": 16
+ },
+ {
+  "id": 136,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 7,
+  "para_end": true,
+  "text": "Danh sách chỉ gồm một số ngân hàng nhất định, và sau này còn được mở rộng thêm.",
+  "tts": "Danh sách chỉ gồm một số ngân hàng nhất định, và sau này còn được mở rộng thêm.",
+  "words": 18
+ },
+ {
+  "id": 137,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 8,
+  "para_end": false,
+  "text": "Bị cắt khỏi SWIFT có nghĩa là hết tiền không?",
+  "tts": "Bị cắt khỏi Sờ-uýp có nghĩa là hết tiền không?",
+  "words": 10
+ },
+ {
+  "id": 138,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 8,
+  "para_end": false,
+  "text": "Không hẳn. Ngân hàng bị loại vẫn còn tài sản của mình.",
+  "tts": "Không hẳn. Ngân hàng bị loại vẫn còn tài sản của mình.",
+  "words": 12
+ },
+ {
+  "id": 139,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 8,
+  "para_end": false,
+  "text": "Nhưng họ phải dùng những cách thay thế, như điện thoại, thư điện tử hoặc các hệ thống riêng, vốn chậm và kém hiệu quả hơn nhiều.",
+  "tts": "Nhưng họ phải dùng những cách thay thế, như điện thoại, thư điện tử hoặc các hệ thống riêng, vốn chậm và kém hiệu quả hơn nhiều.",
+  "words": 27
+ },
+ {
+  "id": 140,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 8,
+  "para_end": true,
+  "text": "Và nếu ngân hàng khác giúp họ lách qua, chính ngân hàng đó có thể vi phạm lệnh trừng phạt.",
+  "tts": "Và nếu ngân hàng khác giúp họ lách qua, chính ngân hàng đó có thể vi phạm lệnh trừng phạt.",
+  "words": 20
+ },
+ {
+  "id": 141,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 9,
+  "para_end": false,
+  "text": "Mức độ tác động chính xác của các biện pháp này vẫn là chủ đề các nhà kinh tế còn tranh luận,",
+  "tts": "Mức độ tác động chính xác của các biện pháp này vẫn là chủ đề các nhà kinh tế còn tranh luận,",
+  "words": 22
+ },
+ {
+  "id": 142,
+  "part": 7,
+  "part_title": "KHI MỘT NGÂN HÀNG BỊ CẮT KHỎI SWIFT",
+  "para": 9,
+  "para_end": true,
+  "text": "nên chúng ta không nên kết luận quá chắc chắn.",
+  "tts": "nên chúng ta không nên kết luận quá chắc chắn.",
+  "words": 10
+ },
+ {
+  "id": 143,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 0,
+  "para_end": false,
+  "text": "Sau những sự kiện đó, nhiều nước bắt đầu tìm cách giảm phụ thuộc vào một mạng lưới duy nhất.",
+  "tts": "Sau những sự kiện đó, nhiều nước bắt đầu tìm cách giảm phụ thuộc vào một mạng lưới duy nhất.",
+  "words": 20
+ },
+ {
+  "id": 144,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 0,
+  "para_end": true,
+  "text": "Vậy có những lựa chọn nào?",
+  "tts": "Vậy có những lựa chọn nào?",
+  "words": 6
+ },
+ {
+  "id": 145,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 1,
+  "para_end": false,
+  "text": "Thứ nhất, hệ thống riêng của từng nước hoặc khu vực.",
+  "tts": "Thứ nhất, hệ thống riêng của từng nước hoặc khu vực.",
+  "words": 11
+ },
+ {
+  "id": 146,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 1,
+  "para_end": false,
+  "text": "Trung Quốc có hệ thống CIPS, viết tắt của Cross-Border Interbank Payment System,",
+  "tts": "Trung Quốc có hệ thống xi ai pi ét, viết tắt của Crót Boóc-đơ In-tơ-banh Pây-mần Sít-tơm,",
+  "words": 13
+ },
+ {
+  "id": 147,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 1,
+  "para_end": false,
+  "text": "do Ngân hàng Nhân dân Trung Quốc ra mắt ngày tám tháng mười năm 2015, chủ yếu cho các giao dịch bằng đồng nhân dân tệ.",
+  "tts": "do Ngân hàng Nhân dân Trung Quốc ra mắt ngày tám tháng mười năm hai nghìn không trăm mười lăm, chủ yếu cho các giao dịch bằng đồng nhân dân tệ.",
+  "words": 26
+ },
+ {
+  "id": 148,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 1,
+  "para_end": true,
+  "text": "Nga có hệ thống nhắn tin tài chính riêng, tên là SPFS.",
+  "tts": "Nga có hệ thống nhắn tin tài chính riêng, tên là ét pi ép ét.",
+  "words": 12
+ },
+ {
+  "id": 149,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 2,
+  "para_end": false,
+  "text": "Tuy nhiên, theo Ngân hàng Trung ương Pháp,",
+  "tts": "Tuy nhiên, theo Ngân hàng Trung ương Pháp,",
+  "words": 8
+ },
+ {
+  "id": 150,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 2,
+  "para_end": true,
+  "text": "những hệ thống này thường được nhắc đến nhưng chưa có phạm vi toàn cầu và chưa có đầy đủ chức năng như SWIFT.",
+  "tts": "những hệ thống này thường được nhắc đến nhưng chưa có phạm vi toàn cầu và chưa có đầy đủ chức năng như Sờ-uýp.",
+  "words": 24
+ },
+ {
+  "id": 151,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 3,
+  "para_end": false,
+  "text": "Thứ hai, liên kết thanh toán nhanh giữa các hệ thống trong nước.",
+  "tts": "Thứ hai, liên kết thanh toán nhanh giữa các hệ thống trong nước.",
+  "words": 13
+ },
+ {
+  "id": 152,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 3,
+  "para_end": false,
+  "text": "Một ví dụ gần Việt Nam: năm 2021, ngân hàng trung ương Việt Nam và Thái Lan công bố liên kết thanh toán bằng mã QR.",
+  "tts": "Một ví dụ gần Việt Nam: năm hai nghìn không trăm hai mươi mốt, ngân hàng trung ương Việt Nam và Thái Lan công bố liên kết thanh toán bằng mã kiu a.",
+  "words": 26
+ },
+ {
+  "id": 153,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 3,
+  "para_end": false,
+  "text": "Người dùng có thể quét mã để thanh toán khi du lịch, thay vì phải qua chuỗi ngân hàng đại lý.",
+  "tts": "Người dùng có thể quét mã để thanh toán khi du lịch, thay vì phải qua chuỗi ngân hàng đại lý.",
+  "words": 21
+ },
+ {
+  "id": 154,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 3,
+  "para_end": true,
+  "text": "Sau đó, Napas của Việt Nam tiếp tục kết nối thêm với một số nước láng giềng.",
+  "tts": "Sau đó, Na-pát của Việt Nam tiếp tục kết nối thêm với một số nước láng giềng.",
+  "words": 17
+ },
+ {
+  "id": 155,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 4,
+  "para_end": false,
+  "text": "Thứ ba, cải tiến ngay trên nền SWIFT.",
+  "tts": "Thứ ba, cải tiến ngay trên nền Sờ-uýp.",
+  "words": 8
+ },
+ {
+  "id": 156,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 4,
+  "para_end": false,
+  "text": "SWIFT đã triển khai một dịch vụ gọi là gpi.",
+  "tts": "Sờ-uýp đã triển khai một dịch vụ gọi là gi pi ai.",
+  "words": 10
+ },
+ {
+  "id": 157,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 4,
+  "para_end": false,
+  "text": "Điểm chính là mỗi khoản thanh toán có một mã theo dõi duy nhất,",
+  "tts": "Điểm chính là mỗi khoản thanh toán có một mã theo dõi duy nhất,",
+  "words": 14
+ },
+ {
+  "id": 158,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 4,
+  "para_end": true,
+  "text": "giúp ngân hàng truy vết khoản tiền đang ở đâu trên đường đi, giống như tra cứu bưu kiện.",
+  "tts": "giúp ngân hàng truy vết khoản tiền đang ở đâu trên đường đi, giống như tra cứu bưu kiện.",
+  "words": 19
+ },
+ {
+  "id": 159,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 5,
+  "para_end": false,
+  "text": "SWIFT công bố rằng một tỷ lệ lớn thanh toán gpi đến tài khoản người nhận trong vòng ba mươi phút.",
+  "tts": "Sờ-uýp công bố rằng một tỷ lệ lớn thanh toán gi pi ai đến tài khoản người nhận trong vòng ba mươi phút.",
+  "words": 21
+ },
+ {
+  "id": 160,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 5,
+  "para_end": false,
+  "text": "Con số này do chính SWIFT đưa ra và thay đổi theo từng thời kỳ,",
+  "tts": "Con số này do chính Sờ-uýp đưa ra và thay đổi theo từng thời kỳ,",
+  "words": 15
+ },
+ {
+  "id": 161,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 5,
+  "para_end": true,
+  "text": "nên chúng tôi chỉ nói rằng tốc độ đã được cải thiện đáng kể ở nhiều tuyến.",
+  "tts": "nên chúng tôi chỉ nói rằng tốc độ đã được cải thiện đáng kể ở nhiều tuyến.",
+  "words": 17
+ },
+ {
+  "id": 162,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 6,
+  "para_end": false,
+  "text": "Cuối cùng, một số người nhắc đến tiền mã hóa như lời giải.",
+  "tts": "Cuối cùng, một số người nhắc đến tiền mã hóa như lời giải.",
+  "words": 13
+ },
+ {
+  "id": 163,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhưng chính Ngân hàng Trung ương Pháp đánh giá khả năng này là khó xảy ra, đặc biệt với thanh toán giữa các ngân hàng và doanh nghiệp.",
+  "tts": "Nhưng chính Ngân hàng Trung ương Pháp đánh giá khả năng này là khó xảy ra, đặc biệt với thanh toán giữa các ngân hàng và doanh nghiệp.",
+  "words": 28
+ },
+ {
+  "id": 164,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 7,
+  "para_end": false,
+  "text": "Không có giải pháp nào hoàn hảo.",
+  "tts": "Không có giải pháp nào hoàn hảo.",
+  "words": 7
+ },
+ {
+  "id": 165,
+  "part": 8,
+  "part_title": "NHỮNG HƯỚNG ĐI THAY THẾ",
+  "para": 7,
+  "para_end": true,
+  "text": "Mỗi cách đều đánh đổi giữa tốc độ, chi phí, an toàn và khả năng tuân thủ pháp luật.",
+  "tts": "Mỗi cách đều đánh đổi giữa tốc độ, chi phí, an toàn và khả năng tuân thủ pháp luật.",
+  "words": 19
+ },
+ {
+  "id": 166,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy tóm tắt lại những điều chúng ta đã đi qua.",
+  "tts": "Hãy tóm tắt lại những điều chúng ta đã đi qua.",
+  "words": 11
+ },
+ {
+  "id": 167,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 1,
+  "para_end": false,
+  "text": "SWIFT là mạng nhắn tin của các ngân hàng, không phải nơi giữ tiền.",
+  "tts": "Sờ-uýp là mạng nhắn tin của các ngân hàng, không phải nơi giữ tiền.",
+  "words": 14
+ },
+ {
+  "id": 168,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 1,
+  "para_end": true,
+  "text": "Nó chuyển đi những chỉ dẫn đã được chuẩn hóa, còn tiền thật sự di chuyển trên sổ sách của các ngân hàng.",
+  "tts": "Nó chuyển đi những chỉ dẫn đã được chuẩn hóa, còn tiền thật sự di chuyển trên sổ sách của các ngân hàng.",
+  "words": 23
+ },
+ {
+  "id": 169,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 2,
+  "para_end": true,
+  "text": "Để làm được điều đó, các ngân hàng mở tài khoản cho nhau, gọi là tài khoản nostro và vostro, tạo thành chuỗi ngân hàng đại lý.",
+  "tts": "Để làm được điều đó, các ngân hàng mở tài khoản cho nhau, gọi là tài khoản nốt-sờ-rô và vốt-sờ-rô, tạo thành chuỗi ngân hàng đại lý.",
+  "words": 27
+ },
+ {
+  "id": 170,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 3,
+  "para_end": false,
+  "text": "Chuỗi này càng dài, khoản tiền càng đi qua nhiều chặng kiểm tra, nhiều khung giờ và nhiều khoản phí.",
+  "tts": "Chuỗi này càng dài, khoản tiền càng đi qua nhiều chặng kiểm tra, nhiều khung giờ và nhiều khoản phí.",
+  "words": 20
+ },
+ {
+  "id": 171,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 3,
+  "para_end": true,
+  "text": "Đó là lý do chuyển tiền quốc tế chậm và đắt hơn chuyển tiền trong nước.",
+  "tts": "Đó là lý do chuyển tiền quốc tế chậm và đắt hơn chuyển tiền trong nước.",
+  "words": 16
+ },
+ {
+  "id": 172,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 4,
+  "para_end": false,
+  "text": "Mã BIC là địa chỉ của ngân hàng trên mạng lưới.",
+  "tts": "Mã bi ai xi là địa chỉ của ngân hàng trên mạng lưới.",
+  "words": 11
+ },
+ {
+  "id": 173,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 4,
+  "para_end": true,
+  "text": "Còn IBAN là số tài khoản quốc tế, được dùng nhiều ở châu Âu nhưng chưa phổ biến ở Việt Nam.",
+  "tts": "Còn ai-ban là số tài khoản quốc tế, được dùng nhiều ở châu Âu nhưng chưa phổ biến ở Việt Nam.",
+  "words": 21
+ },
+ {
+  "id": 174,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 5,
+  "para_end": false,
+  "text": "Và vì gần như mọi ngân hàng đều cần kết nối này,",
+  "tts": "Và vì gần như mọi ngân hàng đều cần kết nối này,",
+  "words": 12
+ },
+ {
+  "id": 175,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 5,
+  "para_end": false,
+  "text": "việc bị cắt khỏi SWIFT trở thành công cụ trừng phạt mạnh, như trường hợp của Iran và Nga.",
+  "tts": "việc bị cắt khỏi Sờ-uýp trở thành công cụ trừng phạt mạnh, như trường hợp của Iran và Nga.",
+  "words": 19
+ },
+ {
+  "id": 176,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 5,
+  "para_end": true,
+  "text": "Cũng vì vậy, nhiều nước đang tìm kiếm những hệ thống thay thế.",
+  "tts": "Cũng vì vậy, nhiều nước đang tìm kiếm những hệ thống thay thế.",
+  "words": 13
+ },
+ {
+  "id": 177,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 6,
+  "para_end": false,
+  "text": "Đến đây, chúng ta đã đi gần hết hành trình của hệ thống ngân hàng, từ tiền gửi, tín dụng, lãi suất cho đến thanh toán quốc tế.",
+  "tts": "Đến đây, chúng ta đã đi gần hết hành trình của hệ thống ngân hàng, từ tiền gửi, tín dụng, lãi suất cho đến thanh toán quốc tế.",
+  "words": 28
+ },
+ {
+  "id": 178,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 6,
+  "para_end": false,
+  "text": "Nhưng còn một câu hỏi lớn cuối cùng.",
+  "tts": "Nhưng còn một câu hỏi lớn cuối cùng.",
+  "words": 8
+ },
+ {
+  "id": 179,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 6,
+  "para_end": false,
+  "text": "Nếu tất cả những điều này biến mất, nếu không có ngân hàng, nền kinh tế sẽ hoạt động như thế nào?",
+  "tts": "Nếu tất cả những điều này biến mất, nếu không có ngân hàng, nền kinh tế sẽ hoạt động như thế nào?",
+  "words": 22
+ },
+ {
+  "id": 180,
+  "part": 9,
+  "part_title": "KẾT LUẬN: SWIFT LÀ BƯU ĐIỆN, KHÔNG PHẢI KÉT SẮT",
+  "para": 6,
+  "para_end": true,
+  "text": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo.",
+  "tts": "Chúng ta sẽ cùng tìm hiểu trong video tiếp theo.",
+  "words": 10
+ },
+ {
+  "id": 181,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 182,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 183,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 184,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

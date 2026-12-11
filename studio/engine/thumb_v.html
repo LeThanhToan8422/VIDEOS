@@ -1,0 +1,52 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#t{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Segoe UI Black","Segoe UI",Arial,sans-serif;background:radial-gradient(ellipse at 50% 68%,#2a5fb8 0%,#17335f 40%,#09132a 85%)}
+#t>*{position:absolute}
+.stroke{-webkit-text-stroke:22px #0a0a0a;paint-order:stroke fill;font-weight:900;line-height:1;white-space:nowrap;letter-spacing:-2px;text-align:center}
+</style></head>
+<body><div id="t"></div>
+<script type="module">
+import { C, ic } from '/studio/engine/lib.js';
+import { drawCharacter } from '/studio/characters/rig.js';
+import { CAST } from '/studio/characters/cast.js';
+const QS = new URLSearchParams(location.search); const EP = QS.get('ep'); const K = +(QS.get('k') || 0);
+const TH = await (await fetch(`/episodes/${EP}/thumb.json`)).json();
+let SJ = null; if (K) SJ = await (await fetch(`/episodes/${EP}/shorts.json`)).json();
+if (K) {  // thumbnail cho short: tiêu đề của phần K, ngắt dòng theo từ
+  const words = SJ.titles[K - 1].toUpperCase().split(' '); const ls = []; let cur = '';
+  for (const w of words) { if ((cur + ' ' + w).trim().length > 15 && cur) { ls.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); }
+  if (cur) ls.push(cur); TH.lines = ls; TH.badge = `PHẦN ${K}/${SJ.titles.length}`;
+  const EX = ['shock', 'confused', 'happy', 'worried', 'determined', 'suspicious', 'smug', 'proud', 'shock']; TH.expr = EX[(K - 1) % EX.length];
+  const ICN = ['coin', 'bank', 'bag', 'card', 'gov', 'scale', 'globe', 'doc', 'house']; if (K > 1) TH.icon = ICN[(K + (+EP.slice(2))) % ICN.length];
+}
+const BR = (await import(`/episodes/${EP}/plan.js`)).BRAND;
+const el = document.getElementById('t'); const num = +EP.replace('ep', '');
+const rays = Array.from({ length: 16 }, (_, i) => `<path d="M540 1300 L${540 + 2600 * Math.cos(i * Math.PI / 8)} ${1300 + 2600 * Math.sin(i * Math.PI / 8)} L${540 + 2600 * Math.cos((i + .5) * Math.PI / 8)} ${1300 + 2600 * Math.sin((i + .5) * Math.PI / 8)}Z" fill="rgba(255,255,255,.05)"/>`).join('');
+const coins = [[110,520,.8],[980,1000,.9],[100,1700,.8],[960,1780,.7],[930,560,.6]].map(([x,y,s]) => ic('coin', x, y, s, C.gold, undefined, .35, -15)).join('');
+el.innerHTML = `<svg viewBox="0 0 1080 1920" width="1080" height="1920" style="left:0;top:0">${rays}${coins}</svg>`;
+const host = BR.hosts.L; const d = document.createElement('div');
+d.style.cssText = 'left:90px;top:850px;width:900px;height:1800px;filter:drop-shadow(0 20px 26px rgba(0,0,0,.55))';
+d.innerHTML = drawCharacter(CAST[host.cast], { t: 0.3, expr: TH.expr || 'shock', pose: TH.pose || 'shock', facing: 0 });
+el.appendChild(d);
+const ico = document.createElement('div'); ico.style.cssText = 'left:0;top:0;width:1080px;height:1920px;pointer-events:none';
+ico.innerHTML = `<svg viewBox="0 0 1080 1920" width="1080" height="1920">${ic(TH.icon || 'coin', 905, 1090, 2.6, undefined, undefined, 1, 8)}<g font-family="Segoe UI Black" font-weight="900" font-size="230" fill="#ffd400" stroke="#0a0a0a" stroke-width="16" paint-order="stroke"><text x="110" y="1110" transform="rotate(-12 110 1110)">?</text></g></svg>`;
+el.appendChild(ico);
+const L = TH.lines, W = 980; let y = 345; const FS0 = Math.min(170, Math.floor(615 / L.length) - 44);
+L.forEach((txt, i) => {
+  const last = i === L.length - 1; const s = document.createElement('div'); s.className = 'stroke'; s.textContent = txt;
+  s.style.cssText = `left:0;top:${y}px;font-size:${FS0}px;color:${last ? '#fff' : '#ffd400'}`;
+  el.appendChild(s); let fs = FS0; while (s.offsetWidth > W && fs > 60) { fs -= 4; s.style.fontSize = fs + 'px'; }
+  s.style.left = (1080 - s.offsetWidth) / 2 + 'px';
+  if (last) { const bx = document.createElement('div'); bx.style.cssText = `left:${(1080 - s.offsetWidth) / 2 - 28}px;top:${y - 10}px;width:${s.offsetWidth + 56}px;height:${fs + 30}px;background:#e11d2e;border:8px solid #0a0a0a;border-radius:14px;transform:skewX(-6deg)`; el.insertBefore(bx, s); s.style.zIndex = 1; s.style.webkitTextStroke = '0'; s.style.textShadow = '0 4px 0 #000'; }
+  y += fs + 44;
+});
+const pill = document.createElement('div'); pill.style.cssText = 'left:50%;transform:translateX(-50%);top:50px;white-space:nowrap;background:#0a0a0a;border:6px solid #f6c453;border-radius:60px;padding:10px 36px 10px 24px;color:#ffd400;font-size:50px;font-weight:900;display:flex;gap:16px;align-items:center';
+pill.innerHTML = `<svg width="62" height="62" viewBox="-50 -50 100 100">${ic('coin', 0, 0, 1)}</svg><span>SAU ĐỒNG TIỀN</span>`;
+el.appendChild(pill);
+const badge = document.createElement('div'); badge.style.cssText = 'right:44px;top:150px;background:#e11d2e;color:#fff;border:7px solid #0a0a0a;border-radius:16px;padding:8px 30px;font-size:54px;font-weight:900;transform:rotate(3deg);box-shadow:0 6px 0 #000';
+badge.textContent = `TẬP ${num} · ${TH.badge || 'TRỌN BỘ'}`;
+badge.style.cssText += ';top:165px;right:auto;left:50%;white-space:nowrap;transform:translateX(-50%) rotate(-2deg)'; el.appendChild(badge);
+await document.fonts.ready; window.READY = true;
+</script></body></html>

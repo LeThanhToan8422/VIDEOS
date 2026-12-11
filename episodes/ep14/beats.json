@@ -1,0 +1,1322 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 0,
+  "para_end": false,
+  "text": "Hãy tưởng tượng chị Mai có con gái đang học đại học ở nước ngoài.",
+  "tts": "Hãy tưởng tượng chị Mai có con gái đang học đại học ở nước ngoài.",
+  "words": 15
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 0,
+  "para_end": true,
+  "text": "Mỗi năm, chị cần gửi hai mươi nghìn đô la Mỹ để đóng học phí.",
+  "tts": "Mỗi năm, chị cần gửi hai mươi nghìn đô la Mỹ để đóng học phí.",
+  "words": 15
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 1,
+  "para_end": false,
+  "text": "Giả sử đầu năm, một đô la Mỹ đổi được hai mươi bốn nghìn đồng.",
+  "tts": "Giả sử đầu năm, một đô la Mỹ đổi được hai mươi bốn nghìn đồng.",
+  "words": 15
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 1,
+  "para_end": true,
+  "text": "Chị Mai cần đúng bốn trăm tám mươi triệu đồng.",
+  "tts": "Chị Mai cần đúng bốn trăm tám mươi triệu đồng.",
+  "words": 10
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng nếu đến lúc chuyển tiền, một đô la đã lên hai mươi lăm nghìn đồng, chị phải bỏ ra năm trăm triệu.",
+  "tts": "Nhưng nếu đến lúc chuyển tiền, một đô la đã lên hai mươi lăm nghìn đồng, chị phải bỏ ra năm trăm triệu.",
+  "words": 23
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 2,
+  "para_end": true,
+  "text": "Chênh lệch là hai mươi triệu đồng, chỉ vì tỷ giá nhích lên khoảng bốn phần trăm.",
+  "tts": "Chênh lệch là hai mươi triệu đồng, chỉ vì tỷ giá nhích lên khoảng bốn phần trăm.",
+  "words": 17
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 3,
+  "para_end": false,
+  "text": "Đây là các con số giả định, nhưng câu chuyện thì rất thật.",
+  "tts": "Đây là các con số giả định, nhưng câu chuyện thì rất thật.",
+  "words": 13
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 3,
+  "para_end": false,
+  "text": "Chị Mai không thay đổi gì cả.",
+  "tts": "Chị Mai không thay đổi gì cả.",
+  "words": 7
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 3,
+  "para_end": true,
+  "text": "Con số duy nhất thay đổi là giá của đô la Mỹ tính bằng đồng Việt Nam.",
+  "tts": "Con số duy nhất thay đổi là giá của đô la Mỹ tính bằng đồng Việt Nam.",
+  "words": 17
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 4,
+  "para_end": false,
+  "text": "Vậy giá đó do ai quyết định?",
+  "tts": "Vậy giá đó do ai quyết định?",
+  "words": 7
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 4,
+  "para_end": false,
+  "text": "Thị trường tự do định giá, hay có ai đứng sau điều hành?",
+  "tts": "Thị trường tự do định giá, hay có ai đứng sau điều hành?",
+  "words": 13
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 4,
+  "para_end": true,
+  "text": "Và nếu đồng tiền chịu áp lực, nhà nước có những công cụ gì?",
+  "tts": "Và nếu đồng tiền chịu áp lực, nhà nước có những công cụ gì?",
+  "words": 14
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "CÙNG MỘT KHOẢN HỌC PHÍ, HAI CON SỐ KHÁC NHAU",
+  "para": 5,
+  "para_end": true,
+  "text": "Trong video này, chúng ta sẽ tìm hiểu đồng tiền Việt Nam được quản lý như thế nào, tập trung vào tỷ giá và dự trữ ngoại hối.",
+  "tts": "Trong video này, chúng ta sẽ tìm hiểu đồng tiền Việt Nam được quản lý như thế nào, tập trung vào tỷ giá và dự trữ ngoại hối.",
+  "words": 28
+ },
+ {
+  "id": 14,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Trước hết, hãy nói rõ một điều: quản lý đồng tiền không có nghĩa là quyết định giá của từng món hàng.",
+  "tts": "Trước hết, hãy nói rõ một điều: quản lý đồng tiền không có nghĩa là quyết định giá của từng món hàng.",
+  "words": 22
+ },
+ {
+  "id": 15,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Theo Luật Ngân hàng Nhà nước, chính sách tiền tệ quốc gia gồm các quyết định về tiền tệ ở tầm quốc gia,",
+  "tts": "Theo Luật Ngân hàng Nhà nước, chính sách tiền tệ quốc gia gồm các quyết định về tiền tệ ở tầm quốc gia,",
+  "words": 23
+ },
+ {
+  "id": 16,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 1,
+  "para_end": true,
+  "text": "và mục tiêu cốt lõi là ổn định giá trị đồng tiền, được thể hiện bằng chỉ tiêu lạm phát.",
+  "tts": "và mục tiêu cốt lõi là ổn định giá trị đồng tiền, được thể hiện bằng chỉ tiêu lạm phát.",
+  "words": 20
+ },
+ {
+  "id": 17,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Ổn định giá trị đồng tiền có hai mặt.",
+  "tts": "Ổn định giá trị đồng tiền có hai mặt.",
+  "words": 9
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Mặt thứ nhất là giá trị đối nội.",
+  "tts": "Mặt thứ nhất là giá trị đối nội.",
+  "words": 8
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Đó là sức mua của đồng tiền ngay trong nước, tức là mức lạm phát mà chúng ta đã nói đến ở các tập trước.",
+  "tts": "Đó là sức mua của đồng tiền ngay trong nước, tức là mức lạm phát mà chúng ta đã nói đến ở các tập trước.",
+  "words": 25
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Mặt thứ hai là giá trị đối ngoại.",
+  "tts": "Mặt thứ hai là giá trị đối ngoại.",
+  "words": 8
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Đó chính là tỷ giá, tức là một đồng Việt Nam đổi được bao nhiêu ngoại tệ.",
+  "tts": "Đó chính là tỷ giá, tức là một đồng Việt Nam đổi được bao nhiêu ngoại tệ.",
+  "words": 17
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Ở các tập về ngân hàng, chúng ta đã nói về lãi suất và về vai trò của ngân hàng trung ương.",
+  "tts": "Ở các tập về ngân hàng, chúng ta đã nói về lãi suất và về vai trò của ngân hàng trung ương.",
+  "words": 22
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Hôm nay, ta đi vào mặt đối ngoại.",
+  "tts": "Hôm nay, ta đi vào mặt đối ngoại.",
+  "words": 8
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Theo luật, Thống đốc Ngân hàng Nhà nước sử dụng nhiều công cụ cùng lúc,",
+  "tts": "Theo luật, Thống đốc Ngân hàng Nhà nước sử dụng nhiều công cụ cùng lúc,",
+  "words": 15
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "QUẢN LÝ ĐỒNG TIỀN NGHĨA LÀ GÌ?",
+  "para": 5,
+  "para_end": true,
+  "text": "và tỷ giá hối đoái là một trong số đó, bên cạnh lãi suất, tái cấp vốn, dự trữ bắt buộc và thị trường mở.",
+  "tts": "và tỷ giá hối đoái là một trong số đó, bên cạnh lãi suất, tái cấp vốn, dự trữ bắt buộc và thị trường mở.",
+  "words": 25
+ },
+ {
+  "id": 26,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 0,
+  "para_end": true,
+  "text": "Tỷ giá đơn giản là giá của một đồng tiền tính bằng một đồng tiền khác.",
+  "tts": "Tỷ giá đơn giản là giá của một đồng tiền tính bằng một đồng tiền khác.",
+  "words": 16
+ },
+ {
+  "id": 27,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 1,
+  "para_end": true,
+  "text": "Khi bạn thấy bảng niêm yết ở ngân hàng ghi một đô la Mỹ bằng bao nhiêu đồng Việt Nam, đó chính là tỷ giá.",
+  "tts": "Khi bạn thấy bảng niêm yết ở ngân hàng ghi một đô la Mỹ bằng bao nhiêu đồng Việt Nam, đó chính là tỷ giá.",
+  "words": 25
+ },
+ {
+  "id": 28,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 2,
+  "para_end": false,
+  "text": "Nó quan trọng vì Việt Nam là một nền kinh tế mở.",
+  "tts": "Nó quan trọng vì Việt Nam là một nền kinh tế mở.",
+  "words": 12
+ },
+ {
+  "id": 29,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 2,
+  "para_end": false,
+  "text": "Chúng ta nhập khẩu máy móc, nguyên liệu, xăng dầu, và xuất khẩu hàng hóa ra khắp thế giới.",
+  "tts": "Chúng ta nhập khẩu máy móc, nguyên liệu, xăng dầu, và xuất khẩu hàng hóa ra khắp thế giới.",
+  "words": 19
+ },
+ {
+  "id": 30,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 2,
+  "para_end": true,
+  "text": "Mỗi giao dịch như vậy đều phải đổi tiền.",
+  "tts": "Mỗi giao dịch như vậy đều phải đổi tiền.",
+  "words": 9
+ },
+ {
+  "id": 31,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 3,
+  "para_end": false,
+  "text": "Khi tỷ giá thay đổi, rất nhiều người cảm nhận được.",
+  "tts": "Khi tỷ giá thay đổi, rất nhiều người cảm nhận được.",
+  "words": 11
+ },
+ {
+  "id": 32,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 3,
+  "para_end": false,
+  "text": "Người đi du học như chị Mai.",
+  "tts": "Người đi du học như chị Mai.",
+  "words": 7
+ },
+ {
+  "id": 33,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 3,
+  "para_end": false,
+  "text": "Doanh nghiệp nhập nguyên liệu bằng đô la.",
+  "tts": "Doanh nghiệp nhập nguyên liệu bằng đô la.",
+  "words": 8
+ },
+ {
+  "id": 34,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 3,
+  "para_end": false,
+  "text": "Người có khoản vay bằng ngoại tệ.",
+  "tts": "Người có khoản vay bằng ngoại tệ.",
+  "words": 7
+ },
+ {
+  "id": 35,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 3,
+  "para_end": true,
+  "text": "Và cả những người nhận tiền từ nước ngoài gửi về.",
+  "tts": "Và cả những người nhận tiền từ nước ngoài gửi về.",
+  "words": 11
+ },
+ {
+  "id": 36,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 4,
+  "para_end": false,
+  "text": "Tác động của tỷ giá lên giá hàng hóa trong nước là một chủ đề lớn, và chúng ta sẽ dành một video riêng cho nó.",
+  "tts": "Tác động của tỷ giá lên giá hàng hóa trong nước là một chủ đề lớn, và chúng ta sẽ dành một video riêng cho nó.",
+  "words": 26
+ },
+ {
+  "id": 37,
+  "part": 3,
+  "part_title": "TỶ GIÁ LÀ GÌ, VÀ VÌ SAO NÓ QUAN TRỌNG?",
+  "para": 4,
+  "para_end": true,
+  "text": "Hôm nay, ta tập trung vào câu hỏi: ai điều hành tỷ giá, và điều hành bằng cách nào?",
+  "tts": "Hôm nay, ta tập trung vào câu hỏi: ai điều hành tỷ giá, và điều hành bằng cách nào?",
+  "words": 19
+ },
+ {
+  "id": 38,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 0,
+  "para_end": false,
+  "text": "Việt Nam không để tỷ giá hoàn toàn thả nổi, và cũng không giữ nó cố định tuyệt đối.",
+  "tts": "Việt Nam không để tỷ giá hoàn toàn thả nổi, và cũng không giữ nó cố định tuyệt đối.",
+  "words": 19
+ },
+ {
+  "id": 39,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 0,
+  "para_end": true,
+  "text": "Cách làm hiện nay thường được mô tả là một cơ chế điều hành, dựa trên hai khái niệm: tỷ giá trung tâm và biên độ.",
+  "tts": "Cách làm hiện nay thường được mô tả là một cơ chế điều hành, dựa trên hai khái niệm: tỷ giá trung tâm và biên độ.",
+  "words": 26
+ },
+ {
+  "id": 40,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo Pháp lệnh ngoại hối, Ngân hàng Nhà nước công bố tỷ giá hối đoái, quyết định chế độ tỷ giá và cơ chế điều hành tỷ giá.",
+  "tts": "Theo Pháp lệnh ngoại hối, Ngân hàng Nhà nước công bố tỷ giá hối đoái, quyết định chế độ tỷ giá và cơ chế điều hành tỷ giá.",
+  "words": 28
+ },
+ {
+  "id": 41,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 2,
+  "para_end": false,
+  "text": "Từ ngày bốn tháng một năm hai nghìn không trăm mười sáu, theo Quyết định của Ngân hàng Nhà nước ban hành cuối năm hai nghìn không trăm mười lăm,",
+  "tts": "Từ ngày bốn tháng một năm hai nghìn không trăm mười sáu, theo Quyết định của Ngân hàng Nhà nước ban hành cuối năm hai nghìn không trăm mười lăm,",
+  "words": 30
+ },
+ {
+  "id": 42,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 2,
+  "para_end": true,
+  "text": "mỗi ngày Ngân hàng Nhà nước công bố một tỷ giá trung tâm giữa đồng Việt Nam và đô la Mỹ trên trang thông tin điện tử của mình.",
+  "tts": "mỗi ngày Ngân hàng Nhà nước công bố một tỷ giá trung tâm giữa đồng Việt Nam và đô la Mỹ trên trang thông tin điện tử của mình.",
+  "words": 29
+ },
+ {
+  "id": 43,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 3,
+  "para_end": false,
+  "text": "Theo quyết định này, tỷ giá trung tâm được xác định dựa trên diễn biến tỷ giá bình quân trên thị trường liên ngân hàng,",
+  "tts": "Theo quyết định này, tỷ giá trung tâm được xác định dựa trên diễn biến tỷ giá bình quân trên thị trường liên ngân hàng,",
+  "words": 25
+ },
+ {
+  "id": 44,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 3,
+  "para_end": true,
+  "text": "tỷ giá của các ngoại tệ của những đối tác thương mại và đầu tư lớn, các cân đối vĩ mô và mục tiêu chính sách tiền tệ.",
+  "tts": "tỷ giá của các ngoại tệ của những đối tác thương mại và đầu tư lớn, các cân đối vĩ mô và mục tiêu chính sách tiền tệ.",
+  "words": 28
+ },
+ {
+  "id": 45,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 4,
+  "para_end": false,
+  "text": "Nói cách khác, đây không phải là một con số được chọn tùy ý.",
+  "tts": "Nói cách khác, đây không phải là một con số được chọn tùy ý.",
+  "words": 14
+ },
+ {
+  "id": 46,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 4,
+  "para_end": true,
+  "text": "Nó được tính từ nhiều yếu tố, và thay đổi hằng ngày theo cả hai chiều.",
+  "tts": "Nó được tính từ nhiều yếu tố, và thay đổi hằng ngày theo cả hai chiều.",
+  "words": 16
+ },
+ {
+  "id": 47,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 5,
+  "para_end": false,
+  "text": "Rồi đến biên độ.",
+  "tts": "Rồi đến biên độ.",
+  "words": 4
+ },
+ {
+  "id": 48,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 5,
+  "para_end": false,
+  "text": "Các ngân hàng được phép mua bán đô la Mỹ giao ngay với khách hàng,",
+  "tts": "Các ngân hàng được phép mua bán đô la Mỹ giao ngay với khách hàng,",
+  "words": 15
+ },
+ {
+  "id": 49,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 5,
+  "para_end": true,
+  "text": "nhưng tỷ giá họ niêm yết không được vượt quá một khoảng quanh tỷ giá trung tâm.",
+  "tts": "nhưng tỷ giá họ niêm yết không được vượt quá một khoảng quanh tỷ giá trung tâm.",
+  "words": 17
+ },
+ {
+  "id": 50,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 6,
+  "para_end": false,
+  "text": "Từ ngày mười bảy tháng mười năm hai nghìn không trăm hai mươi hai,",
+  "tts": "Từ ngày mười bảy tháng mười năm hai nghìn không trăm hai mươi hai,",
+  "words": 14
+ },
+ {
+  "id": 51,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 6,
+  "para_end": true,
+  "text": "Ngân hàng Nhà nước điều chỉnh biên độ này từ cộng trừ ba phần trăm lên cộng trừ năm phần trăm.",
+  "tts": "Ngân hàng Nhà nước điều chỉnh biên độ này từ cộng trừ ba phần trăm lên cộng trừ năm phần trăm.",
+  "words": 21
+ },
+ {
+  "id": 52,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 7,
+  "para_end": false,
+  "text": "Ví dụ để dễ hình dung, và đây chỉ là con số giả định: nếu tỷ giá trung tâm là hai mươi bốn nghìn đồng,",
+  "tts": "Ví dụ để dễ hình dung, và đây chỉ là con số giả định: nếu tỷ giá trung tâm là hai mươi bốn nghìn đồng,",
+  "words": 25
+ },
+ {
+  "id": 53,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 7,
+  "para_end": false,
+  "text": "biên độ năm phần trăm tương ứng một nghìn hai trăm đồng.",
+  "tts": "biên độ năm phần trăm tương ứng một nghìn hai trăm đồng.",
+  "words": 12
+ },
+ {
+  "id": 54,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 7,
+  "para_end": true,
+  "text": "Khi đó, giá bán đô la tại ngân hàng được phép dao động trong khoảng từ hai mươi hai nghìn tám trăm đến hai mươi lăm nghìn hai trăm đồng.",
+  "tts": "Khi đó, giá bán đô la tại ngân hàng được phép dao động trong khoảng từ hai mươi hai nghìn tám trăm đến hai mươi lăm nghìn hai trăm đồng.",
+  "words": 30
+ },
+ {
+  "id": 55,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 8,
+  "para_end": false,
+  "text": "Nhưng cũng cần nhớ rằng biên độ là khung cho phép.",
+  "tts": "Nhưng cũng cần nhớ rằng biên độ là khung cho phép.",
+  "words": 11
+ },
+ {
+  "id": 56,
+  "part": 4,
+  "part_title": "TỶ GIÁ TRUNG TÂM VÀ BIÊN ĐỘ",
+  "para": 8,
+  "para_end": true,
+  "text": "Trong khung đó, giá cụ thể do từng ngân hàng xác định, và chênh lệch giữa giá mua và giá bán cũng do ngân hàng quyết định.",
+  "tts": "Trong khung đó, giá cụ thể do từng ngân hàng xác định, và chênh lệch giữa giá mua và giá bán cũng do ngân hàng quyết định.",
+  "words": 27
+ },
+ {
+  "id": 57,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 0,
+  "para_end": true,
+  "text": "Vậy điều gì xảy ra khi áp lực lên đồng tiền tăng cao?",
+  "tts": "Vậy điều gì xảy ra khi áp lực lên đồng tiền tăng cao?",
+  "words": 13
+ },
+ {
+  "id": 58,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 1,
+  "para_end": true,
+  "text": "Hãy nhìn vào năm hai nghìn không trăm hai mươi hai.",
+  "tts": "Hãy nhìn vào năm hai nghìn không trăm hai mươi hai.",
+  "words": 11
+ },
+ {
+  "id": 59,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 2,
+  "para_end": false,
+  "text": "Theo chính Ngân hàng Nhà nước, từ đầu năm đó,",
+  "tts": "Theo chính Ngân hàng Nhà nước, từ đầu năm đó,",
+  "words": 10
+ },
+ {
+  "id": 60,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 2,
+  "para_end": false,
+  "text": "Cục Dự trữ Liên bang Mỹ và nhiều ngân hàng trung ương lớn đẩy nhanh việc thắt chặt chính sách tiền tệ, tăng nhanh lãi suất điều hành.",
+  "tts": "Cục Dự trữ Liên bang Mỹ và nhiều ngân hàng trung ương lớn đẩy nhanh việc thắt chặt chính sách tiền tệ, tăng nhanh lãi suất điều hành.",
+  "words": 28
+ },
+ {
+  "id": 61,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 2,
+  "para_end": true,
+  "text": "Xung đột Nga và Ukraine làm chuỗi cung ứng toàn cầu gián đoạn, giá xăng dầu và hàng hóa tăng cao.",
+  "tts": "Xung đột Nga và Ukraine làm chuỗi cung ứng toàn cầu gián đoạn, giá xăng dầu và hàng hóa tăng cao.",
+  "words": 21
+ },
+ {
+  "id": 62,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 3,
+  "para_end": false,
+  "text": "Khi lãi suất ở Mỹ tăng, đồng đô la trở nên hấp dẫn hơn.",
+  "tts": "Khi lãi suất ở Mỹ tăng, đồng đô la trở nên hấp dẫn hơn.",
+  "words": 14
+ },
+ {
+  "id": 63,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhu cầu đô la tăng, và các đồng tiền khác chịu áp lực mất giá.",
+  "tts": "Nhu cầu đô la tăng, và các đồng tiền khác chịu áp lực mất giá.",
+  "words": 15
+ },
+ {
+  "id": 64,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 3,
+  "para_end": true,
+  "text": "Quỹ Tiền tệ Quốc tế, tức IMF, cũng ghi nhận áp lực lên tỷ giá của Việt Nam trong giai đoạn cuối năm hai nghìn không trăm hai mươi hai.",
+  "tts": "Quỹ Tiền tệ Quốc tế, tức i em ép, cũng ghi nhận áp lực lên tỷ giá của Việt Nam trong giai đoạn cuối năm hai nghìn không trăm hai mươi hai.",
+  "words": 30
+ },
+ {
+  "id": 65,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 4,
+  "para_end": false,
+  "text": "Ngân hàng Nhà nước đã phản ứng.",
+  "tts": "Ngân hàng Nhà nước đã phản ứng.",
+  "words": 7
+ },
+ {
+  "id": 66,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 4,
+  "para_end": false,
+  "text": "Trong thông cáo ngày mười bảy tháng mười năm đó, họ cho biết sẽ theo dõi sát thị trường,",
+  "tts": "Trong thông cáo ngày mười bảy tháng mười năm đó, họ cho biết sẽ theo dõi sát thị trường,",
+  "words": 19
+ },
+ {
+  "id": 67,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 4,
+  "para_end": true,
+  "text": "phối hợp các công cụ chính sách tiền tệ, và sẵn sàng bán ngoại tệ can thiệp để ổn định thị trường.",
+  "tts": "phối hợp các công cụ chính sách tiền tệ, và sẵn sàng bán ngoại tệ can thiệp để ổn định thị trường.",
+  "words": 22
+ },
+ {
+  "id": 68,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 5,
+  "para_end": true,
+  "text": "Từ đây, ta thấy ba công cụ chính.",
+  "tts": "Từ đây, ta thấy ba công cụ chính.",
+  "words": 8
+ },
+ {
+  "id": 69,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 6,
+  "para_end": true,
+  "text": "Thứ nhất, tỷ giá trung tâm, tức là tín hiệu hằng ngày về mặt bằng giá.",
+  "tts": "Thứ nhất, tỷ giá trung tâm, tức là tín hiệu hằng ngày về mặt bằng giá.",
+  "words": 16
+ },
+ {
+  "id": 70,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 7,
+  "para_end": true,
+  "text": "Thứ hai, biên độ, tức là khung giới hạn mà các ngân hàng phải tuân theo.",
+  "tts": "Thứ hai, biên độ, tức là khung giới hạn mà các ngân hàng phải tuân theo.",
+  "words": 16
+ },
+ {
+  "id": 71,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN CHỊU ÁP LỰC",
+  "para": 8,
+  "para_end": true,
+  "text": "Và thứ ba, dự trữ ngoại hối, tức là kho ngoại tệ để can thiệp khi cần.",
+  "tts": "Và thứ ba, dự trữ ngoại hối, tức là kho ngoại tệ để can thiệp khi cần.",
+  "words": 17
+ },
+ {
+  "id": 72,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Dự trữ ngoại hối là một khoản tài sản bằng ngoại tệ mà nhà nước giữ lại, do Ngân hàng Nhà nước quản lý.",
+  "tts": "Dự trữ ngoại hối là một khoản tài sản bằng ngoại tệ mà nhà nước giữ lại, do Ngân hàng Nhà nước quản lý.",
+  "words": 24
+ },
+ {
+  "id": 73,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Theo Luật Ngân hàng Nhà nước, dự trữ này gồm nhiều thành phần: ngoại tệ tiền mặt và tiền gửi ở nước ngoài,",
+  "tts": "Theo Luật Ngân hàng Nhà nước, dự trữ này gồm nhiều thành phần: ngoại tệ tiền mặt và tiền gửi ở nước ngoài,",
+  "words": 23
+ },
+ {
+  "id": 74,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 1,
+  "para_end": false,
+  "text": "các chứng khoán bằng ngoại tệ do chính phủ hoặc tổ chức quốc tế phát hành,",
+  "tts": "các chứng khoán bằng ngoại tệ do chính phủ hoặc tổ chức quốc tế phát hành,",
+  "words": 16
+ },
+ {
+  "id": 75,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 1,
+  "para_end": true,
+  "text": "quyền rút vốn đặc biệt và vị thế dự trữ tại Quỹ Tiền tệ Quốc tế, và cả vàng do Ngân hàng Nhà nước quản lý.",
+  "tts": "quyền rút vốn đặc biệt và vị thế dự trữ tại Quỹ Tiền tệ Quốc tế, và cả vàng do Ngân hàng Nhà nước quản lý.",
+  "words": 26
+ },
+ {
+  "id": 76,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Mục đích, theo luật, là hỗ trợ chính sách tiền tệ quốc gia,",
+  "tts": "Mục đích, theo luật, là hỗ trợ chính sách tiền tệ quốc gia,",
+  "words": 13
+ },
+ {
+  "id": 77,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 2,
+  "para_end": true,
+  "text": "bảo đảm khả năng thanh toán quốc tế, và bảo toàn giá trị của chính khoản dự trữ đó.",
+  "tts": "bảo đảm khả năng thanh toán quốc tế, và bảo toàn giá trị của chính khoản dự trữ đó.",
+  "words": 19
+ },
+ {
+  "id": 78,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Hãy hình dung nó như quỹ dự phòng của một gia đình.",
+  "tts": "Hãy hình dung nó như quỹ dự phòng của một gia đình.",
+  "words": 12
+ },
+ {
+  "id": 79,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Chị Mai có thể để dành một khoản tiết kiệm.",
+  "tts": "Chị Mai có thể để dành một khoản tiết kiệm.",
+  "words": 10
+ },
+ {
+  "id": 80,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Khi có chuyện bất ngờ, như con ốm hay cần chuyển tiền gấp, chị dùng khoản này mà không phải đi vay ngay với lãi suất cao.",
+  "tts": "Khi có chuyện bất ngờ, như con ốm hay cần chuyển tiền gấp, chị dùng khoản này mà không phải đi vay ngay với lãi suất cao.",
+  "words": 27
+ },
+ {
+  "id": 81,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Dự trữ ngoại hối cũng vậy, nhưng ở quy mô quốc gia.",
+  "tts": "Dự trữ ngoại hối cũng vậy, nhưng ở quy mô quốc gia.",
+  "words": 12
+ },
+ {
+  "id": 82,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 4,
+  "para_end": false,
+  "text": "Khi thị trường thiếu đô la, nhà nước có thể bán ngoại tệ ra để cân bằng cung cầu, giảm áp lực lên tỷ giá.",
+  "tts": "Khi thị trường thiếu đô la, nhà nước có thể bán ngoại tệ ra để cân bằng cung cầu, giảm áp lực lên tỷ giá.",
+  "words": 25
+ },
+ {
+  "id": 83,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Dự trữ cũng là bằng chứng cho thị trường và các nhà đầu tư thấy quốc gia đủ khả năng thanh toán các khoản nợ nước ngoài và nhập khẩu.",
+  "tts": "Dự trữ cũng là bằng chứng cho thị trường và các nhà đầu tư thấy quốc gia đủ khả năng thanh toán các khoản nợ nước ngoài và nhập khẩu.",
+  "words": 30
+ },
+ {
+  "id": 84,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Về quản lý, luật quy định Thủ tướng quyết định việc sử dụng dự trữ cho các nhu cầu cấp bách của nhà nước.",
+  "tts": "Về quản lý, luật quy định Thủ tướng quyết định việc sử dụng dự trữ cho các nhu cầu cấp bách của nhà nước.",
+  "words": 24
+ },
+ {
+  "id": 85,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 5,
+  "para_end": false,
+  "text": "Ngân hàng Nhà nước phải báo cáo định kỳ và khi cần, và Bộ Tài chính thanh tra việc quản lý này.",
+  "tts": "Ngân hàng Nhà nước phải báo cáo định kỳ và khi cần, và Bộ Tài chính thanh tra việc quản lý này.",
+  "words": 22
+ },
+ {
+  "id": 86,
+  "part": 6,
+  "part_title": "DỰ TRỮ NGOẠI HỐI LÀ GÌ?",
+  "para": 5,
+  "para_end": true,
+  "text": "Theo nghị định hướng dẫn, việc quản lý phải bảo đảm an toàn, thanh khoản và sinh lời.",
+  "tts": "Theo nghị định hướng dẫn, việc quản lý phải bảo đảm an toàn, thanh khoản và sinh lời.",
+  "words": 18
+ },
+ {
+  "id": 87,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 0,
+  "para_end": true,
+  "text": "Tại sao không cứ dùng dự trữ thật nhiều để giữ tỷ giá thật ổn định?",
+  "tts": "Tại sao không cứ dùng dự trữ thật nhiều để giữ tỷ giá thật ổn định?",
+  "words": 16
+ },
+ {
+  "id": 88,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 1,
+  "para_end": false,
+  "text": "Vì dự trữ là hữu hạn.",
+  "tts": "Vì dự trữ là hữu hạn.",
+  "words": 6
+ },
+ {
+  "id": 89,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 1,
+  "para_end": true,
+  "text": "Mỗi lần ngân hàng trung ương bán đô la để can thiệp, kho dự trữ bị vơi đi.",
+  "tts": "Mỗi lần ngân hàng trung ương bán đô la để can thiệp, kho dự trữ bị vơi đi.",
+  "words": 18
+ },
+ {
+  "id": 90,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 2,
+  "para_end": false,
+  "text": "Trong năm hai nghìn không trăm hai mươi hai, theo các số liệu được báo chí trích dẫn từ các công ty chứng khoán,",
+  "tts": "Trong năm hai nghìn không trăm hai mươi hai, theo các số liệu được báo chí trích dẫn từ các công ty chứng khoán,",
+  "words": 24
+ },
+ {
+  "id": 91,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 2,
+  "para_end": false,
+  "text": "dự trữ ngoại hối của Việt Nam giảm so với mức đỉnh hồi đầu năm, một phần do Ngân hàng Nhà nước bán ngoại tệ để ổn định tỷ giá.",
+  "tts": "dự trữ ngoại hối của Việt Nam giảm so với mức đỉnh hồi đầu năm, một phần do Ngân hàng Nhà nước bán ngoại tệ để ổn định tỷ giá.",
+  "words": 30
+ },
+ {
+  "id": 92,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 2,
+  "para_end": false,
+  "text": "Số liệu của IMF cũng cho thấy dự trữ cuối năm hai nghìn không trăm hai mươi hai thấp hơn cuối năm trước đó.",
+  "tts": "Số liệu của i em ép cũng cho thấy dự trữ cuối năm hai nghìn không trăm hai mươi hai thấp hơn cuối năm trước đó.",
+  "words": 24
+ },
+ {
+  "id": 93,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 2,
+  "para_end": true,
+  "text": "Do các nguồn tính toán khác nhau, chúng ta chỉ nên hiểu đây là xu hướng giảm, chứ không nên bám vào một con số cụ thể.",
+  "tts": "Do các nguồn tính toán khác nhau, chúng ta chỉ nên hiểu đây là xu hướng giảm, chứ không nên bám vào một con số cụ thể.",
+  "words": 27
+ },
+ {
+  "id": 94,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 3,
+  "para_end": false,
+  "text": "Điều này cho thấy một bài toán khó.",
+  "tts": "Điều này cho thấy một bài toán khó.",
+  "words": 8
+ },
+ {
+  "id": 95,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 3,
+  "para_end": false,
+  "text": "Giữ tỷ giá quá chặt thì phải tiêu hao dự trữ nhiều hơn.",
+  "tts": "Giữ tỷ giá quá chặt thì phải tiêu hao dự trữ nhiều hơn.",
+  "words": 13
+ },
+ {
+  "id": 96,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 3,
+  "para_end": true,
+  "text": "Khi dự trữ mỏng đi, niềm tin của thị trường có thể yếu đi, và áp lực lại tăng lên.",
+  "tts": "Khi dự trữ mỏng đi, niềm tin của thị trường có thể yếu đi, và áp lực lại tăng lên.",
+  "words": 20
+ },
+ {
+  "id": 97,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 4,
+  "para_end": false,
+  "text": "Ngược lại, cho tỷ giá linh hoạt hơn thì dự trữ được bảo toàn, nhưng đồng tiền có thể biến động mạnh hơn.",
+  "tts": "Ngược lại, cho tỷ giá linh hoạt hơn thì dự trữ được bảo toàn, nhưng đồng tiền có thể biến động mạnh hơn.",
+  "words": 23
+ },
+ {
+  "id": 98,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 4,
+  "para_end": true,
+  "text": "Chính IMF cũng ghi nhận và khuyến khích những bước tiến tới tỷ giá linh hoạt hơn của Việt Nam.",
+  "tts": "Chính i em ép cũng ghi nhận và khuyến khích những bước tiến tới tỷ giá linh hoạt hơn của Việt Nam.",
+  "words": 20
+ },
+ {
+  "id": 99,
+  "part": 7,
+  "part_title": "DỰ TRỮ CÓ PHẢI VÔ HẠN?",
+  "para": 5,
+  "para_end": true,
+  "text": "Đây là lý do vì sao Ngân hàng Nhà nước phải luôn cân nhắc giữa nhiều mục tiêu, thay vì chỉ chạy theo một mục tiêu duy nhất.",
+  "tts": "Đây là lý do vì sao Ngân hàng Nhà nước phải luôn cân nhắc giữa nhiều mục tiêu, thay vì chỉ chạy theo một mục tiêu duy nhất.",
+  "words": 28
+ },
+ {
+  "id": 100,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy nhìn cả hai mặt, một cách cân bằng.",
+  "tts": "Hãy nhìn cả hai mặt, một cách cân bằng.",
+  "words": 9
+ },
+ {
+  "id": 101,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 1,
+  "para_end": false,
+  "text": "Về ưu điểm. Tỷ giá ít biến động đột ngột giúp doanh nghiệp tính toán chi phí, giá bán và kế hoạch đầu tư dễ hơn.",
+  "tts": "Về ưu điểm. Tỷ giá ít biến động đột ngột giúp doanh nghiệp tính toán chi phí, giá bán và kế hoạch đầu tư dễ hơn.",
+  "words": 26
+ },
+ {
+  "id": 102,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 1,
+  "para_end": false,
+  "text": "Người dân và doanh nghiệp có khoản vay hay khoản phải trả bằng ngoại tệ cũng bớt lo những cú sốc lớn.",
+  "tts": "Người dân và doanh nghiệp có khoản vay hay khoản phải trả bằng ngoại tệ cũng bớt lo những cú sốc lớn.",
+  "words": 22
+ },
+ {
+  "id": 103,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 1,
+  "para_end": true,
+  "text": "Việc có tỷ giá trung tâm công bố hằng ngày cũng giúp thị trường có một điểm tham chiếu rõ ràng.",
+  "tts": "Việc có tỷ giá trung tâm công bố hằng ngày cũng giúp thị trường có một điểm tham chiếu rõ ràng.",
+  "words": 21
+ },
+ {
+  "id": 104,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 2,
+  "para_end": false,
+  "text": "Còn về cái giá phải trả, hay những giới hạn.",
+  "tts": "Còn về cái giá phải trả, hay những giới hạn.",
+  "words": 10
+ },
+ {
+  "id": 105,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 2,
+  "para_end": true,
+  "text": "Thứ nhất, can thiệp bằng dự trữ là hữu hạn, như chúng ta vừa nói.",
+  "tts": "Thứ nhất, can thiệp bằng dự trữ là hữu hạn, như chúng ta vừa nói.",
+  "words": 15
+ },
+ {
+  "id": 106,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 3,
+  "para_end": false,
+  "text": "Thứ hai, khi ngân hàng trung ương muốn giữ tỷ giá ổn định trong lúc lãi suất thế giới tăng,",
+  "tts": "Thứ hai, khi ngân hàng trung ương muốn giữ tỷ giá ổn định trong lúc lãi suất thế giới tăng,",
+  "words": 20
+ },
+ {
+  "id": 107,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 3,
+  "para_end": false,
+  "text": "họ có thể phải cân nhắc lại cả mục tiêu về lãi suất trong nước.",
+  "tts": "họ có thể phải cân nhắc lại cả mục tiêu về lãi suất trong nước.",
+  "words": 15
+ },
+ {
+  "id": 108,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 3,
+  "para_end": false,
+  "text": "Một số công cụ có thể kéo nhau theo những hướng khác nhau.",
+  "tts": "Một số công cụ có thể kéo nhau theo những hướng khác nhau.",
+  "words": 13
+ },
+ {
+  "id": 109,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 3,
+  "para_end": true,
+  "text": "Trong thông cáo năm hai nghìn không trăm hai mươi hai, Ngân hàng Nhà nước nói rõ cần phối hợp đồng bộ các công cụ.",
+  "tts": "Trong thông cáo năm hai nghìn không trăm hai mươi hai, Ngân hàng Nhà nước nói rõ cần phối hợp đồng bộ các công cụ.",
+  "words": 25
+ },
+ {
+  "id": 110,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 4,
+  "para_end": false,
+  "text": "Thứ ba, nếu tỷ giá được giữ chặt trong thời gian dài mà thị trường không còn tin,",
+  "tts": "Thứ ba, nếu tỷ giá được giữ chặt trong thời gian dài mà thị trường không còn tin,",
+  "words": 18
+ },
+ {
+  "id": 111,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 4,
+  "para_end": true,
+  "text": "có thể xuất hiện chênh lệch giữa giá chính thức và giá trên thị trường không chính thức, gây khó cho doanh nghiệp.",
+  "tts": "có thể xuất hiện chênh lệch giữa giá chính thức và giá trên thị trường không chính thức, gây khó cho doanh nghiệp.",
+  "words": 23
+ },
+ {
+  "id": 112,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 5,
+  "para_end": false,
+  "text": "Không có chế độ tỷ giá nào hoàn hảo.",
+  "tts": "Không có chế độ tỷ giá nào hoàn hảo.",
+  "words": 9
+ },
+ {
+  "id": 113,
+  "part": 8,
+  "part_title": "ƯU ĐIỂM VÀ CÁI GIÁ CỦA CÁCH ĐIỀU HÀNH NÀY",
+  "para": 5,
+  "para_end": true,
+  "text": "Mỗi lựa chọn đều là một sự đánh đổi giữa ổn định, linh hoạt và nguồn lực.",
+  "tts": "Mỗi lựa chọn đều là một sự đánh đổi giữa ổn định, linh hoạt và nguồn lực.",
+  "words": 17
+ },
+ {
+  "id": 114,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy cùng nhìn lại những điều chính.",
+  "tts": "Hãy cùng nhìn lại những điều chính.",
+  "words": 7
+ },
+ {
+  "id": 115,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": false,
+  "text": "Quản lý đồng tiền nghĩa là giữ giá trị của đồng tiền.",
+  "tts": "Quản lý đồng tiền nghĩa là giữ giá trị của đồng tiền.",
+  "words": 12
+ },
+ {
+  "id": 116,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": false,
+  "text": "Trong nước, điều đó thể hiện ở lạm phát.",
+  "tts": "Trong nước, điều đó thể hiện ở lạm phát.",
+  "words": 9
+ },
+ {
+  "id": 117,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 1,
+  "para_end": true,
+  "text": "Với thế giới bên ngoài, điều đó thể hiện ở tỷ giá.",
+  "tts": "Với thế giới bên ngoài, điều đó thể hiện ở tỷ giá.",
+  "words": 12
+ },
+ {
+  "id": 118,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 2,
+  "para_end": false,
+  "text": "Ngân hàng Nhà nước công bố tỷ giá trung tâm mỗi ngày, và các ngân hàng thương mại phải giữ giá giao ngay trong biên độ quanh tỷ giá đó.",
+  "tts": "Ngân hàng Nhà nước công bố tỷ giá trung tâm mỗi ngày, và các ngân hàng thương mại phải giữ giá giao ngay trong biên độ quanh tỷ giá đó.",
+  "words": 30
+ },
+ {
+  "id": 119,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 2,
+  "para_end": true,
+  "text": "Từ tháng mười năm hai nghìn không trăm hai mươi hai, biên độ với đô la Mỹ là cộng trừ năm phần trăm.",
+  "tts": "Từ tháng mười năm hai nghìn không trăm hai mươi hai, biên độ với đô la Mỹ là cộng trừ năm phần trăm.",
+  "words": 23
+ },
+ {
+  "id": 120,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": false,
+  "text": "Khi có áp lực, Ngân hàng Nhà nước có thể dùng dự trữ ngoại hối để bán ngoại tệ can thiệp.",
+  "tts": "Khi có áp lực, Ngân hàng Nhà nước có thể dùng dự trữ ngoại hối để bán ngoại tệ can thiệp.",
+  "words": 21
+ },
+ {
+  "id": 121,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng dự trữ không vô hạn, nên việc điều hành luôn là một sự cân bằng.",
+  "tts": "Nhưng dự trữ không vô hạn, nên việc điều hành luôn là một sự cân bằng.",
+  "words": 16
+ },
+ {
+  "id": 122,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": false,
+  "text": "Với chị Mai, điều này có nghĩa là tỷ giá không đứng yên, nhưng cũng không được thả hoàn toàn.",
+  "tts": "Với chị Mai, điều này có nghĩa là tỷ giá không đứng yên, nhưng cũng không được thả hoàn toàn.",
+  "words": 20
+ },
+ {
+  "id": 123,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 4,
+  "para_end": true,
+  "text": "Hiểu cơ chế giúp chị đặt kế hoạch tài chính thực tế hơn, thay vì giật mình mỗi khi thấy con số thay đổi.",
+  "tts": "Hiểu cơ chế giúp chị đặt kế hoạch tài chính thực tế hơn, thay vì giật mình mỗi khi thấy con số thay đổi.",
+  "words": 24
+ },
+ {
+  "id": 124,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Nhưng quản lý đồng tiền còn một câu hỏi lớn khác, liên quan đến chuyện nhà nước cũng cần tiền.",
+  "tts": "Nhưng quản lý đồng tiền còn một câu hỏi lớn khác, liên quan đến chuyện nhà nước cũng cần tiền.",
+  "words": 20
+ },
+ {
+  "id": 125,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Khi chi tiêu nhiều hơn thu, nhà nước phải vay.",
+  "tts": "Khi chi tiêu nhiều hơn thu, nhà nước phải vay.",
+  "words": 10
+ },
+ {
+  "id": 126,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Khoản vay đó gọi là nợ công.",
+  "tts": "Khoản vay đó gọi là nợ công.",
+  "words": 7
+ },
+ {
+  "id": 127,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": false,
+  "text": "Nợ công Việt Nam là gì, và rốt cuộc ai sẽ phải trả khoản nợ đó?",
+  "tts": "Nợ công Việt Nam là gì, và rốt cuộc ai sẽ phải trả khoản nợ đó?",
+  "words": 16
+ },
+ {
+  "id": 128,
+  "part": 9,
+  "part_title": "TỔNG KẾT VÀ VIDEO TIẾP THEO",
+  "para": 5,
+  "para_end": true,
+  "text": "Hãy cùng tìm hiểu trong video tiếp theo.",
+  "tts": "Hãy cùng tìm hiểu trong video tiếp theo.",
+  "words": 8
+ },
+ {
+  "id": 129,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 130,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 131,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 132,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]
