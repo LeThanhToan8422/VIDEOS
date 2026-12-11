@@ -15,19 +15,9 @@ import requests
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 os.chdir(ROOT)
 SECRETS = '.secrets/publish.json'
-def _channel():
-    """kênh đăng: biến PUBLISH_CHANNEL, nếu không có thì theo nhánh git (master -> main, histories -> histories)"""
-    c = os.environ.get('PUBLISH_CHANNEL')
-    if c: return c
-    try:
-        b = subprocess.run(['git', 'rev-parse', '--abbrev-ref', 'HEAD'], capture_output=True, text=True).stdout.strip()
-    except Exception: b = ''
-    return 'histories' if b == 'histories' else 'main'
-
-
-CHANNEL = _channel()
-EXPECT = {'main': 'SAU ĐỒNG TIỀN', 'histories': 'Một Phút Sử Việt'}  # tên kênh phải khớp mới được đăng
-QUEUE = 'publish/queue.json' if CHANNEL == 'main' else f'publish/queue_{CHANNEL}.json'
+CHANNEL = 'main'  # kênh SAU ĐỒNG TIỀN (kênh Một Phút Sử Việt nằm ở nhánh histories, công cụ riêng)
+EXPECT = {'main': 'SAU ĐỒNG TIỀN'}  # tên kênh phải khớp mới được đăng
+QUEUE = 'publish/queue.json'
 CONFIG = 'publish/config.json'
 INTRO_SEC = 5.0  # intro kênh ở đầu video đã ghép (brand.py attach), chương YouTube lệch tương ứng
 
@@ -274,11 +264,8 @@ def save_secrets(s):
 
 
 def yt_cred():
-    """khóa YouTube của kênh hiện tại: kênh main dùng mục 'youtube'; kênh khác dùng 'youtube_<kênh>' (chỉ riêng refresh_token, client dùng chung)"""
-    S = secrets(); base = S.get('youtube') or sys.exit('Thiếu mục youtube trong .secrets/publish.json (chạy: auth youtube)')
-    if CHANNEL == 'main': return base
-    ch = S.get('youtube_' + CHANNEL) or sys.exit(f'Chưa cấp quyền cho kênh {CHANNEL}: chạy PUBLISH_CHANNEL={CHANNEL} python -X utf8 studio/tools/publish.py auth youtube')
-    return {**base, **ch}
+    """khóa YouTube của kênh SAU ĐỒNG TIỀN (mục 'youtube' trong .secrets/publish.json)"""
+    return secrets().get('youtube') or sys.exit('Thiếu mục youtube trong .secrets/publish.json (chạy: auth youtube)')
 
 
 def check_channel():
@@ -322,8 +309,7 @@ def cmd_auth(a):
         'code': got['code'], 'client_id': y['client_id'], 'client_secret': y['client_secret'],
         'redirect_uri': redirect, 'grant_type': 'authorization_code'}, timeout=60)
     r.raise_for_status(); rt = r.json()['refresh_token']
-    if CHANNEL == 'main': y['refresh_token'] = rt
-    else: s['youtube_' + CHANNEL] = {'refresh_token': rt}
+    y['refresh_token'] = rt
     save_secrets(s)
     print('OK: đã lưu refresh_token vào', SECRETS)
 

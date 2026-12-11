@@ -19,13 +19,10 @@ Công cụ: `studio/tools/publish.py` (chạy từ gốc repo, `python -X utf8 .
 - **Ảnh bìa:** video dài `output/<ep>/thumbnail_v.jpg`; mỗi short `output/<ep>/shorts_thumbs/shortKK.jpg` (`make_thumbs.mjs --v|--short`). Tự gắn khi tải lên; gắn lại cho video đã tải: `publish.py thumbs --ep epNN`.
 - Short/video thường do YouTube tự phân: dọc/vuông và <= 3 phút = Short; video dài của kênh dài hơn 3 phút nên là video thường.
 
-## Hai kênh YouTube (cùng email, khác nhánh git)
-- Nhánh `master` -> kênh **SAU ĐỒNG TIỀN**; nhánh `histories` -> kênh **Một Phút Sử Việt**. Công cụ tự chọn kênh theo nhánh hiện tại (hoặc đặt `PUBLISH_CHANNEL=main|histories`).
-- Kênh `histories` có hàng đợi riêng `publish/queue_histories.json` và token riêng (`youtube_histories` trong `.secrets/publish.json`; `client_id/secret` dùng chung). Cấp quyền: `PUBLISH_CHANNEL=histories python -X utf8 studio/tools/publish.py auth youtube` rồi **chọn đúng kênh Một Phút Sử Việt** trong cửa sổ Google (kênh thương hiệu nằm trong danh sách chọn tài khoản).
-- Chống đăng nhầm kênh: `run --go` kiểm tra tên kênh của token phải khớp (`EXPECT` trong code), sai là dừng.
-- Hai kênh dùng chung một dự án Google Cloud nên **chung hạn mức 100 lượt tải/ngày**.
-- Ảnh bìa kênh histories: `node studio/tools/make_thumbs_h.mjs bd1288 bd938 nn1077 clxg1427 cdht1285` -> `output/<id>/thumbnail_v.jpg` (trang vẽ `studio/engine/thumb_h.html` nằm trong worktree `../VIDEOS_hist` của nhánh histories: `git worktree add ../VIDEOS_hist histories`; thêm trận mới thì thêm một dòng vào bảng `T` trong thumb_h.html). Hàng đợi đăng: `publish/queue_histories.json` (mỗi trận một mục: title, description, tags, file); chạy `PUBLISH_CHANNEL=histories python -X utf8 studio/tools/publish.py run --platform youtube --go`.
-- Kênh histories chưa có `meta`/`plan` tự sinh (video khác cấu trúc: battle reels dưới 3 phút); làm khi tới lúc đăng.
+## Kênh YouTube
+- Nhánh `master` chỉ đăng cho kênh **SAU ĐỒNG TIỀN**; công cụ chặn đăng nhầm kênh (`run --go` kiểm tra tên kênh của token phải khớp `EXPECT` trong code, sai là dừng).
+- Kênh Một Phút Sử Việt có nhánh riêng `histories`, không dùng chung mã với nhánh này.
+- Hạn mức YouTube: 100 lượt tải/ngày cho mỗi dự án Google Cloud.
 
 ## Cấp khóa từng nền tảng (làm một lần)
 ### YouTube (dễ nhất)
