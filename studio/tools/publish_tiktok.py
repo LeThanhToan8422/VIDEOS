@@ -179,8 +179,8 @@ def cmd_status(a):
 def cmd_run(a):
     st = jload(STATE, {})
     allp = [i for i in shorts() if st.get(i['id'], {}).get('state') != 'queued']
-    ep0 = a.ep or (allp[0]['ep'] if allp else None)  # chỉ 1 tập mỗi lần
-    todo = [i for i in allp if i['ep'] == ep0]
+    ep0 = a.ep or (allp[0]['ep'] if allp else None)  # chỉ 1 tập mỗi lần (watch: lấp slot trống theo thứ tự, qua tập kế nếu cần)
+    todo = [i for i in allp if i['ep'] == ep0 or (getattr(a, 'fill', False) and not a.ep)]
     if a.limit: todo = todo[:a.limit]
     when = slots(a.start, a.per_day, len(todo), a.every)
     org = ch = None
@@ -230,6 +230,38 @@ def cmd_fix(a):
         jsave(STATE, st); time.sleep(1)
 
 
+def buffer_state():
+    """(số bài đang chờ, giờ hẹn muộn nhất) của kênh hiện tại trên Buffer"""
+    org, ch = channel()
+    d = gql('query($i:PostsInput!){ posts(first:100,input:$i){ edges{ node{ id dueAt } } } }',
+            {'i': {'organizationId': org, 'filter': {'status': ['scheduled', 'sending'], 'channelIds': [ch]}}})
+    due = [e['node']['dueAt'] for e in d['posts']['edges']]
+    return len(due), max(due) if due else None
+
+
+def cmd_watch(a):
+    """theo dõi Buffer: kênh nào còn slot trống (<10 bài chờ) thì đẩy tiếp video kế tiếp, nối liền sau bài cuối"""
+    global SERVICE, STATE
+    import types
+    print('Theo dõi Buffer mỗi', a.interval, 'phút. Ctrl+C để dừng.', flush=True)
+    while True:
+        for plat in a.platforms:
+            SERVICE = plat; STATE = 'publish/tiktok_state.json' if plat == 'tiktok' else 'publish/facebook_state.json'
+            try:
+                n, last = buffer_state(); free = 10 - n
+                st = jload(STATE, {}); pend = [i for i in shorts() if st.get(i['id'], {}).get('state') != 'queued']
+                if free <= 0 or not pend:
+                    print(dt.datetime.now().strftime('%H:%M'), plat, f'chờ {n}/10', '' if pend else '(hết video)', flush=True); continue
+                start = dt.datetime.now().astimezone() + dt.timedelta(minutes=10)
+                if last: start = max(start, dt.datetime.fromisoformat(last.replace('Z', '+00:00')).astimezone() + dt.timedelta(minutes=15))
+                print(dt.datetime.now().strftime('%H:%M'), plat, f'trống {free} slot -> đẩy', flush=True)
+                cmd_run(types.SimpleNamespace(go=True, ep=None, limit=free, fill=True, every=15, per_day=2,
+                                              start=start.isoformat(timespec='minutes')))
+            except Exception as e:  # noqa
+                print(dt.datetime.now().strftime('%H:%M'), plat, 'LỖI watch:', str(e)[:200], flush=True)
+        time.sleep(a.interval * 60)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sp = p.add_subparsers(required=True)
     sp.add_parser('status').set_defaults(f=cmd_status)
@@ -237,6 +269,7 @@ def main():
     r = sp.add_parser('run'); r.add_argument('--ep'); r.add_argument('--limit', type=int, default=10)
     r.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes'))
     r.add_argument('--per-day', type=int, default=2); r.add_argument('--every', type=int, default=15, help='đăng liên tiếp cách nhau N phút (bỏ qua --per-day)'); r.add_argument('--go', action='store_true'); r.set_defaults(f=cmd_run)
+    w = sp.add_parser('watch'); w.add_argument('--interval', type=int, default=10); w.add_argument('--platforms', nargs='+', default=['tiktok', 'facebook']); w.set_defaults(f=cmd_watch)
     x = sp.add_parser('fix'); x.add_argument('--ep'); x.add_argument('--per-day', type=int, default=2); x.add_argument('--every', type=int, default=15); x.add_argument('--go', action='store_true')
     x.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); x.set_defaults(f=cmd_fix)
     for q in (p, *sp.choices.values()): q.add_argument('--platform', choices=['tiktok', 'facebook'], default='tiktok')
