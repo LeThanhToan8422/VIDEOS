@@ -2,6 +2,17 @@
 // unless you want a brand-new hat/outfit style (add it in rig.js HATS / OUTFITS).
 export const CAST = {
   // --- Series "Các trận đánh lịch sử" · Bạch Đằng 1288: hai bên của trận đánh ---
+  // --- Vân Đồn 1288: Trần Khánh Dư (Đại Việt) và Trương Văn Hổ (chỉ huy thuyền lương nhà Nguyên) ---
+  khanhdu: {
+    name: 'Trần Khánh Dư', hat: { type: 'vhelm', color: '#5a3a1c' }, hair: null, glasses: null, mustache: '#3a3a3a',
+    outfit: { type: 'armor', coat: '#8a2430', accent: '#f2c14e' },
+    body: { width: 1.1, belly: 2 }, leg: '#241812',
+  },
+  vanho: {
+    name: 'Trương Văn Hổ', hat: { type: 'mongol', color: '#4a2f1f' }, hair: null, glasses: null, mustache: '#222222',
+    outfit: { type: 'armor', coat: '#3a4f7a', accent: '#d6b25a' },
+    body: { width: 1.12, belly: 6 }, leg: '#1a2030',
+  },
   hungdao: {
     name: 'Trần Hưng Đạo', hat: { type: 'vhelm', color: '#d9a92b' }, hair: null, glasses: null, mustache: '#8a8a8a',
     outfit: { type: 'armor', coat: '#a9262c', accent: '#f2c14e' },

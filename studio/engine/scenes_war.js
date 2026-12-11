@@ -22,7 +22,7 @@ function keyed(c, keys, dflt = 0) {
   return lerp(k.v, to, eio(clamp((c.lt - t0) / Math.max(0.05, k.dur ?? (t1 - t0)))));
 }
 // text overlays: labels [{at, text, slot, y, size, fill, max}] (newest of each slot wins)
-function labels(c, p) {
+export function labels(c, p) {
   const slots = {};
   for (const l of p.labels || []) { const a = c.at(l.at) - (l.dl || 0); if (a >= 0) { const sl = l.slot ?? 0; if (!slots[sl] || c.st(l.at) >= slots[sl].st) slots[sl] = { ...l, a, st: c.st(l.at) + (l.dl || 0) }; } }
   let s = '';
@@ -35,7 +35,7 @@ function labels(c, p) {
 }
 const sky = (id, c1, c2, y0 = 0, y1 = 520, x = 0, w = 1080) => `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect x="${x}" y="${y0}" width="${w}" height="${y1 - y0}" fill="url(#${id})"/>`;
 const hills = (y, col, amp = 60, seed = 1, w = 1080, dx = 0) => { let d = `M${-20 + dx} ${y + 200}`; for (let x = -20; x <= w + 40; x += 40) d += ` L${x + dx} ${y - amp * (0.5 + 0.5 * Math.sin(x / 130 + seed) * Math.cos(x / 70 + seed * 2))}`; return `<path d="${d} V${y + 300} H${-20 + dx}Z" fill="${col}"/>`; };
-const vign = (a = 0.5) => `<defs><radialGradient id="vg"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="${a}"/></radialGradient></defs><rect width="1080" height="1000" fill="url(#vg)"/>`;
+export const vign = (a = 0.5) => `<defs><radialGradient id="vg"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="${a}"/></radialGradient></defs><rect width="1080" height="1000" fill="url(#vg)"/>`;
 
 // ----- the map used by several scenes -----
 const PINS = { TL: { x: 300, y: 640, t: 'THĂNG LONG' }, VK: { x: 560, y: 440, t: 'VẠN KIẾP' }, LS: { x: 600, y: 140, t: 'LẠNG SƠN' }, VD: { x: 925, y: 330, t: 'VÂN ĐỒN' }, BD: { x: 790, y: 565, t: 'BẠCH ĐẰNG' } };

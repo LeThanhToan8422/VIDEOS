@@ -1,7 +1,7 @@
 // Episode engine: layout (header / stage / captions / hosts / progress), background, segment scheduling.
-import { SCENES_WAR } from './scenes_war.js';
+import { SCENES_WAR, labels, vign } from './scenes_war.js';
 import { wi } from './war.js';
-const SCENES = SCENES_WAR;
+const SCENES = { ...SCENES_WAR };
 import { C, T, R, ic, clamp, lerp, eo3, eio, FONT } from './lib.js';
 import { drawCharacter } from '../characters/rig.js';
 import { CAST } from '../characters/cast.js';
@@ -12,6 +12,18 @@ const TL = await (await fetch(`/build/${EP}/timeline.json`)).json();
 const PLAN = (await import(`/episodes/${EP}/plan.js`)).PLAN;
 const BR = (await import(`/episodes/${EP}/plan.js`)).BRAND;
 
+// ---- cảnh 3D (tùy chọn theo tập: BRAND.three = true): nhân vật 2D đứng trong thế giới 3D low-poly
+if (BR.three) {
+  const W3 = await (await import('/studio/engine3d/vandon.js')).init({ W: 1080, H: 1000 });
+  const mix = (a, b, e) => a.map((v, i) => v + (b[i] - v) * e);
+  SCENES.three = (c, p) => {
+    const e = eio(c.u), cm = p.cam, pos = mix(cm.p0, cm.p1 || cm.p0, e), look = mix(cm.l0, cm.l1 || cm.l0, e), sk = p.shake || 0;
+    if (sk) { pos[0] += Math.sin(c.t * 41) * sk; pos[1] += Math.cos(c.t * 37) * sk; }
+    const s = p.s[0] + (p.s[1] - p.s[0]) * c.u;
+    const url = W3.render({ t: c.t, s, pos, look, fov: cm.fov || 58 });
+    return `<image href="${url}" x="0" y="0" width="1080" height="1000" preserveAspectRatio="none"/>` + vign(0.4) + labels(c, p);
+  };
+}
 const bg = document.getElementById('bg'), scene = document.getElementById('scene'), hud = document.getElementById('hud');
 const cap = document.getElementById('cap'), chars = document.getElementById('chars');
 

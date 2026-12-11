@@ -75,7 +75,7 @@ json.dump(beats, open('beats.json', 'w', encoding='utf-8'), ensure_ascii=False, 
 tpl = open('../../studio/tools/voice_run.py', encoding='utf-8').read()
 tpl = re.sub(r'^LINES = .*$', lambda m: 'LINES = ' + json.dumps([b['tts'] for b in beats], ensure_ascii=False), tpl, count=1, flags=re.M)
 open('voice/run.py', 'w', encoding='utf-8').write(tpl)
-json.dump({"id": "minchill/hist-bd938-voice", "title": "hist ep02_bd938 voice", "code_file": "run.py", "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True}, open('voice/kernel-metadata.json', 'w'))
+json.dump({"id": "minchill/hist-bd938-voice", "title": "hist bd938 voice", "code_file": "run.py", "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True}, open('voice/kernel-metadata.json', 'w'))
 tot = sum(b['words'] for b in beats)
 print('beats', len(beats), 'words', tot, 'est min', round((tot / 3.4 + len(beats) * 0.35) / 60, 1))
 for P in parts: print(' part', P['part'], 'beats', [b['id'] for b in beats if b['part'] == P['part']][0], '-', [b['id'] for b in beats if b['part'] == P['part']][-1])

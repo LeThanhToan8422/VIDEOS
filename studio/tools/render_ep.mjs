@@ -7,7 +7,7 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace
 const [,, EP, mode, a, b, c] = process.argv; const PORT = +(process.env.PORT || 8140);
 const mime = { '.jpg': 'image/jpeg', '.png': 'image/png', '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json' };
 const srv = http.createServer((q, r) => { const p = path.join(root, decodeURIComponent(q.url.split('?')[0]).replace(/^\//, '')); fs.readFile(p, (e, d) => { if (e) { r.writeHead(404); r.end(); } else { r.writeHead(200, { 'content-type': mime[path.extname(p)] || 'application/octet-stream' }); r.end(d); } }); }).listen(PORT);
-const launch = () => puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: 'new', args: ['--hide-scrollbars', '--force-device-scale-factor=1', '--disable-gpu-vsync'] });
+const launch = () => puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: 'new', args: ['--hide-scrollbars', '--force-device-scale-factor=1', '--disable-gpu-vsync', '--ignore-gpu-blocklist', '--enable-webgl'] });
 async function open(browser) { const page = await browser.newPage(); await page.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 1 }); page.on('pageerror', e => console.log('[err]', e.message)); page.on('console', m => { const t = m.text(); if (/error/i.test(t)) console.log('[page]', t); }); await page.goto(`http://localhost:${PORT}/studio/engine/ep.html?ep=${EP}`); await page.waitForFunction('window.ready===true', { timeout: 60000 }); return page; }
 const outDir = `build/${EP}`; fs.mkdirSync(outDir, { recursive: true });
 if (mode === 'still') {
