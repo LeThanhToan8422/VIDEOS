@@ -182,9 +182,9 @@ def cmd_run(a):
     ep0 = a.ep or (allp[0]['ep'] if allp else None)  # chỉ 1 tập mỗi lần (watch: lấp slot trống theo thứ tự, qua tập kế nếu cần)
     todo = [i for i in allp if i['ep'] == ep0 or (getattr(a, 'fill', False) and not a.ep)]
     if a.limit: todo = todo[:a.limit]
-    when = slots(a.start, a.per_day, len(todo), a.every)
     org = ch = None
     if a.go: org, ch = channel(); print('Kênh OK:', SERVICE)
+    when = tt_slots(a.start, len(todo)) if (SERVICE == 'tiktok' and a.go) else slots(a.start, a.per_day, len(todo), a.every)
     for it, due in zip(todo, when):
         ep = it['id']; text, title = caption(it); f = it['file']
         print(f"{'GỬI' if a.go else 'CHẠY THỬ'} {ep}  hẹn {due.isoformat(timespec='minutes')}  {os.path.getsize(f) / 1e6:.0f} MB  {title[:55]}")
@@ -230,6 +230,43 @@ def cmd_fix(a):
         jsave(STATE, st); time.sleep(1)
 
 
+TT_DAILY = 14  # TikTok chặn 15 video/ngày/kênh (lỗi "daily posting limit") -> giữ <= 14 trong mọi cửa sổ 24 giờ
+
+
+def channel_posts(statuses):
+    org, ch = channel()
+    d = gql('query($i:PostsInput!){ posts(first:100,input:$i){ edges{ node{ id dueAt } } } }',
+            {'i': {'organizationId': org, 'filter': {'status': statuses, 'channelIds': [ch]}}})
+    return [e['node'] for e in d['posts']['edges']]
+
+
+def parse_t(x):
+    return dt.datetime.fromisoformat(x.replace('Z', '+00:00'))
+
+
+def reconcile():
+    """bài bị Buffer báo lỗi (vd vượt giới hạn ngày) -> xóa khỏi Buffer + bỏ trạng thái queued để đẩy lại sau"""
+    st = jload(STATE, {}); bad = {p['id'] for p in channel_posts(['error'])}
+    for k, v in list(st.items()):
+        if v.get('post') in bad:
+            gql('mutation($i:DeletePostInput!){ deletePost(input:$i){ __typename } }', {'i': {'id': v['post']}})
+            del st[k]; print('  dọn bài lỗi', k, flush=True)
+    jsave(STATE, st)
+
+
+def tt_slots(start, n):
+    """TikTok: n mốc 15' từ start, mỗi cửa sổ 24 giờ quanh mốc có <= TT_DAILY bài (tính cả bài đã đăng/đang chờ)"""
+    ex = [parse_t(p['dueAt']) for p in channel_posts(['scheduled', 'sending', 'sent'])]
+    t0 = dt.datetime.fromisoformat(start).replace(second=0, microsecond=0)
+    t0 += dt.timedelta(minutes=(-t0.minute) % 15)
+    out, d1 = [], dt.timedelta(hours=24)
+    while len(out) < n:
+        c = t0.astimezone(dt.timezone.utc); allp = ex + out
+        if sum(c - d1 < x <= c for x in allp) < TT_DAILY and sum(c <= x < c + d1 for x in allp) < TT_DAILY: out.append(c)
+        t0 += dt.timedelta(minutes=15)
+    return [x.astimezone() for x in out]
+
+
 def buffer_state():
     """(số bài đang chờ, giờ hẹn muộn nhất) của kênh hiện tại trên Buffer"""
     org, ch = channel()
@@ -248,7 +285,7 @@ def cmd_watch(a):
         for plat in a.platforms:
             SERVICE = plat; STATE = 'publish/tiktok_state.json' if plat == 'tiktok' else 'publish/facebook_state.json'
             try:
-                n, last = buffer_state(); free = 10 - n
+                reconcile(); n, last = buffer_state(); free = 10 - n
                 st = jload(STATE, {}); pend = [i for i in shorts() if st.get(i['id'], {}).get('state') != 'queued']
                 if free <= 0 or not pend:
                     print(dt.datetime.now().strftime('%H:%M'), plat, f'chờ {n}/10', '' if pend else '(hết video)', flush=True); continue
