@@ -108,34 +108,6 @@
   "state": "error",
   "error": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
  },
- "ep05-s07": {
-  "state": "queued",
-  "post": "6b1cc3a9669944ad5fb11c63",
-  "dueAt": "2026-12-12T15:00:00.000Z",
-  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep05-s07_tt.mp4",
-  "thumb": true
- },
- "ep05-s08": {
-  "state": "queued",
-  "post": "6b1cc3ad669944ad5fb11c69",
-  "dueAt": "2026-12-12T15:15:00.000Z",
-  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep05-s08_tt.mp4",
-  "thumb": true
- },
- "ep05-s09": {
-  "state": "queued",
-  "post": "6b1cc3b0e4127730e13c9b08",
-  "dueAt": "2026-12-12T15:30:00.000Z",
-  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep05-s09_tt.mp4",
-  "thumb": true
- },
- "ep06-s01": {
-  "state": "queued",
-  "post": "6b1cc3b46424bceeb2f666cd",
-  "dueAt": "2026-12-12T15:45:00.000Z",
-  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep06-s01_tt.mp4",
-  "thumb": true
- },
  "ep06-s02": {
   "state": "queued",
   "post": "6b1cc3b7e4127730e13c9b41",
@@ -176,6 +148,34 @@
   "post": "6b1cc3c96424bceeb2f66b49",
   "dueAt": "2026-12-12T17:15:00.000Z",
   "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep06-s07_tt.mp4",
+  "thumb": true
+ },
+ "ep05-s07": {
+  "state": "queued",
+  "post": "6b1cceaef30f22d706a741ce",
+  "dueAt": "2026-12-12T17:30:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep05-s07_tt.mp4",
+  "thumb": true
+ },
+ "ep05-s08": {
+  "state": "queued",
+  "post": "6b1cd39af30f22d706a80e81",
+  "dueAt": "2026-12-12T17:45:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep05-s08_tt.mp4",
+  "thumb": true
+ },
+ "ep05-s09": {
+  "state": "queued",
+  "post": "6b1cd626669944ad5fb56e46",
+  "dueAt": "2026-12-12T18:00:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep05-s09_tt.mp4",
+  "thumb": true
+ },
+ "ep06-s01": {
+  "state": "queued",
+  "post": "6b1cd8ade4127730e141909e",
+  "dueAt": "2026-12-12T18:15:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep06-s01_tt.mp4",
   "thumb": true
  }
 }

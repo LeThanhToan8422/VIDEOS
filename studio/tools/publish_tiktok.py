@@ -63,7 +63,15 @@ def gql(query, variables=None):
     return d['data']
 
 
+_CH = {}
+
+
 def channel():
+    if SERVICE in _CH: return _CH[SERVICE]  # Buffer API chỉ 600 request/24 giờ -> không hỏi lại mỗi lần
+    _CH[SERVICE] = _channel(); return _CH[SERVICE]
+
+
+def _channel():
     org = gql('{ account { organizations { id } } }')['account']['organizations'][0]['id']
     tt = [c for c in gql('query($o:OrganizationId!){ channels(input:{organizationId:$o}){ id name service } }', {'o': org})['channels']
           if c['service'] == SERVICE]
@@ -230,12 +238,12 @@ def cmd_fix(a):
         jsave(STATE, st); time.sleep(1)
 
 
-TT_DAILY = 15  # TikTok chặn 15 video/ngày/kênh, đếm cả theo ngày UTC (lúc đăng: vượt thì bài báo lỗi) lẫn ngày giờ VN (lúc xếp lịch: Buffer từ chối)
+TT_DAILY = 15  # TikTok chặn 15 video/ngày/kênh, đếm theo 24 giờ trượt (lúc đăng: vượt thì bài báo lỗi) và theo ngày giờ VN (lúc xếp lịch: Buffer từ chối)
 
 
 def channel_posts(statuses):
     org, ch = channel()
-    d = gql('query($i:PostsInput!){ posts(first:100,input:$i){ edges{ node{ id dueAt } } } }',
+    d = gql('query($i:PostsInput!){ posts(first:100,input:$i){ edges{ node{ id dueAt error{ message } } } } }',
             {'i': {'organizationId': org, 'filter': {'status': statuses, 'channelIds': [ch]}}})
     return [e['node'] for e in d['posts']['edges']]
 
@@ -246,7 +254,8 @@ def parse_t(x):
 
 def reconcile():
     """bài bị Buffer báo lỗi (vd vượt giới hạn ngày) -> xóa khỏi Buffer + bỏ trạng thái queued để đẩy lại sau"""
-    st = jload(STATE, {}); bad = {p['id'] for p in channel_posts(['error'])}
+    st = jload(STATE, {}); errs = channel_posts(['error']); bad = {p['id'] for p in errs}
+    for p in errs: print('  LỖI Buffer:', (p.get('error') or {}).get('message'), '| due', p['dueAt'], flush=True)
     for k, v in list(st.items()):
         if v.get('post') in bad:
             gql('mutation($i:DeletePostInput!){ deletePost(input:$i){ __typename } }', {'i': {'id': v['post']}})
@@ -259,12 +268,12 @@ def tt_slots(start, n, skip_ids=()):
     ex = [parse_t(p['dueAt']).astimezone(dt.timezone.utc) for p in channel_posts(['scheduled', 'sending', 'sent']) if p['id'] not in skip_ids]
     t0 = dt.datetime.fromisoformat(start).replace(second=0, microsecond=0)
     t0 += dt.timedelta(minutes=(-t0.minute) % 15)
-    out = []
+    out, d1 = [], dt.timedelta(hours=24)
     while len(out) < n:
-        c = t0.astimezone(dt.timezone.utc)
-        allp = ex + out; loc = lambda x: x.astimezone().date()
-        # đã thấy cả hai: lúc xếp lịch Buffer đếm theo ngày giờ VN, lúc đăng TikTok đếm theo ngày UTC -> giữ <= 15 ở cả hai
-        if sum(x.date() == c.date() for x in allp) < TT_DAILY and sum(loc(x) == loc(c) for x in allp) < TT_DAILY: out.append(c)
+        c = t0.astimezone(dt.timezone.utc); allp = ex + out; loc = lambda x: x.astimezone().date()
+        # đã thấy: lúc xếp lịch Buffer đếm theo ngày giờ VN; lúc đăng TikTok đếm theo 24 giờ trượt (15 bài đã đăng -> các bài sau báo lỗi "daily posting limit")
+        if (sum(loc(x) == loc(c) for x in allp) < TT_DAILY and sum(c - d1 < x <= c for x in allp) < TT_DAILY
+                and sum(c <= x < c + d1 for x in allp) < TT_DAILY): out.append(c)
         t0 += dt.timedelta(minutes=15)
     return [x.astimezone() for x in out]
 
@@ -310,6 +319,8 @@ def cmd_watch(a):
                                               start=start.isoformat(timespec='minutes')))
             except Exception as e:  # noqa
                 print(dt.datetime.now().strftime('%H:%M'), plat, 'LỖI watch:', str(e)[:200], flush=True)
+                if '429' in str(e):  # hết hạn mức API 24 giờ: dừng hẳn, không gõ thêm (mỗi lần gõ cũng bị tính)
+                    print('Hết hạn mức Buffer API (600 request/24 giờ). Dừng watch; chạy lại sau khi hạn mức được đặt lại.', flush=True); return
         time.sleep(a.interval * 60)
 
 
@@ -320,7 +331,7 @@ def main():
     r = sp.add_parser('run'); r.add_argument('--ep'); r.add_argument('--limit', type=int, default=10)
     r.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes'))
     r.add_argument('--per-day', type=int, default=2); r.add_argument('--every', type=int, default=15, help='đăng liên tiếp cách nhau N phút (bỏ qua --per-day)'); r.add_argument('--go', action='store_true'); r.set_defaults(f=cmd_run)
-    w = sp.add_parser('watch'); w.add_argument('--interval', type=int, default=10); w.add_argument('--platforms', nargs='+', default=['tiktok', 'facebook']); w.set_defaults(f=cmd_watch)
+    w = sp.add_parser('watch'); w.add_argument('--interval', type=int, default=30); w.add_argument('--platforms', nargs='+', default=['tiktok', 'facebook']); w.set_defaults(f=cmd_watch)
     r2 = sp.add_parser('resched'); r2.add_argument('--go', action='store_true'); r2.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); r2.set_defaults(f=cmd_resched)
     x = sp.add_parser('fix'); x.add_argument('--ep'); x.add_argument('--per-day', type=int, default=2); x.add_argument('--every', type=int, default=15); x.add_argument('--go', action='store_true')
     x.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); x.set_defaults(f=cmd_fix)
