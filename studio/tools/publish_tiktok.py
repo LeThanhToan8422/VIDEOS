@@ -230,7 +230,7 @@ def cmd_fix(a):
         jsave(STATE, st); time.sleep(1)
 
 
-TT_DAILY = 14  # TikTok chặn 15 video/ngày/kênh (lỗi "daily posting limit") -> giữ <= 14 trong mọi cửa sổ 24 giờ
+TT_DAILY = 15  # TikTok chặn 15 video/ngày/kênh, đếm cả theo ngày UTC (lúc đăng: vượt thì bài báo lỗi) lẫn ngày giờ VN (lúc xếp lịch: Buffer từ chối)
 
 
 def channel_posts(statuses):
@@ -254,17 +254,31 @@ def reconcile():
     jsave(STATE, st)
 
 
-def tt_slots(start, n):
-    """TikTok: n mốc 15' từ start, mỗi cửa sổ 24 giờ quanh mốc có <= TT_DAILY bài (tính cả bài đã đăng/đang chờ)"""
-    ex = [parse_t(p['dueAt']) for p in channel_posts(['scheduled', 'sending', 'sent'])]
+def tt_slots(start, n, skip_ids=()):
+    """TikTok: n mốc 15' gần nhất từ start, mỗi ngày UTC <= 15 bài (tính cả bài đã đăng/đang chờ, trừ skip_ids)"""
+    ex = [parse_t(p['dueAt']).astimezone(dt.timezone.utc) for p in channel_posts(['scheduled', 'sending', 'sent']) if p['id'] not in skip_ids]
     t0 = dt.datetime.fromisoformat(start).replace(second=0, microsecond=0)
     t0 += dt.timedelta(minutes=(-t0.minute) % 15)
-    out, d1 = [], dt.timedelta(hours=24)
+    out = []
     while len(out) < n:
-        c = t0.astimezone(dt.timezone.utc); allp = ex + out
-        if sum(c - d1 < x <= c for x in allp) < TT_DAILY and sum(c <= x < c + d1 for x in allp) < TT_DAILY: out.append(c)
+        c = t0.astimezone(dt.timezone.utc)
+        allp = ex + out; loc = lambda x: x.astimezone().date()
+        # đã thấy cả hai: lúc xếp lịch Buffer đếm theo ngày giờ VN, lúc đăng TikTok đếm theo ngày UTC -> giữ <= 15 ở cả hai
+        if sum(x.date() == c.date() for x in allp) < TT_DAILY and sum(loc(x) == loc(c) for x in allp) < TT_DAILY: out.append(c)
         t0 += dt.timedelta(minutes=15)
     return [x.astimezone() for x in out]
+
+
+def cmd_resched(a):
+    """dời các bài đang chờ về mốc gần nhất (TikTok: tôn trọng 15 bài/ngày UTC)"""
+    posts = sorted(channel_posts(['scheduled']), key=lambda p: p['dueAt'])
+    ids = {p['id'] for p in posts}
+    when = tt_slots(a.start, len(posts), ids) if SERVICE == 'tiktok' else slots(a.start, 2, len(posts), 15)
+    for p, due in zip(posts, when):
+        print(p['dueAt'][:16], '->', due.isoformat(timespec='minutes'), flush=True)
+        if not a.go: continue
+        gql(EDIT, {'i': {'id': p['id'], 'mode': 'customScheduled', 'dueAt': due.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')}})
+        time.sleep(1)
 
 
 def buffer_state():
@@ -307,6 +321,7 @@ def main():
     r.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes'))
     r.add_argument('--per-day', type=int, default=2); r.add_argument('--every', type=int, default=15, help='đăng liên tiếp cách nhau N phút (bỏ qua --per-day)'); r.add_argument('--go', action='store_true'); r.set_defaults(f=cmd_run)
     w = sp.add_parser('watch'); w.add_argument('--interval', type=int, default=10); w.add_argument('--platforms', nargs='+', default=['tiktok', 'facebook']); w.set_defaults(f=cmd_watch)
+    r2 = sp.add_parser('resched'); r2.add_argument('--go', action='store_true'); r2.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); r2.set_defaults(f=cmd_resched)
     x = sp.add_parser('fix'); x.add_argument('--ep'); x.add_argument('--per-day', type=int, default=2); x.add_argument('--every', type=int, default=15); x.add_argument('--go', action='store_true')
     x.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); x.set_defaults(f=cmd_fix)
     for q in (p, *sp.choices.values()): q.add_argument('--platform', choices=['tiktok', 'facebook'], default='tiktok')
