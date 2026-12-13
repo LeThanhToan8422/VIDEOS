@@ -33,7 +33,9 @@ jobs:
           printf '%s' "$BUFFER_JSON" > .secrets/buffer.json
           printf '{"token":"%s"}' "$GH_TOKEN" > .secrets/github.json
       - name: Một vòng watch
-        run: python -X utf8 -u studio/tools/publish_tiktok.py watch --once --platforms tiktok facebook instagram
+        env:
+          PLATFORMS: ${{ vars.BUFFER_PLATFORMS || 'tiktok facebook instagram' }}  # Settings → Variables → BUFFER_PLATFORMS để tạm tắt kênh
+        run: python -X utf8 -u studio/tools/publish_tiktok.py watch --once --platforms $PLATFORMS
       - name: Lưu trạng thái về repo
         if: always()
         run: |

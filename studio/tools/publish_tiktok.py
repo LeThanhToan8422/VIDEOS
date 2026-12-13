@@ -118,14 +118,14 @@ def bake(it):
     if os.path.exists(out) and os.path.getmtime(out) >= max(os.path.getmtime(path), os.path.getmtime(th)): return out
     os.makedirs('build/tiktok_video', exist_ok=True)
     w, h = (int(x) for x in subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
-                                                      '-of', 'csv=p=0', path], text=True).strip().split(',')[:2])
+                                                      '-of', 'csv=p=0', path], text=True, stdin=subprocess.DEVNULL, timeout=120).strip().split(',')[:2])
     tmp = out + '.part.mp4'
     try:
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-framerate', '30', '-t', '0.2', '-i', th, '-i', path,
+        subprocess.run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-loop', '1', '-framerate', '30', '-t', '0.2', '-i', th, '-i', path,
                     '-f', 'lavfi', '-t', '0.2', '-i', 'anullsrc=r=48000:cl=mono',
                     '-filter_complex', f'[0:v]scale={w}:{h},format=yuv420p,setsar=1[a];[1:v]format=yuv420p,setsar=1[b];[a][2:a][b][1:a]concat=n=2:v=1:a=1[v][au]',
                     '-map', '[v]', '-map', '[au]', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', '-r', '30',
-                    '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', tmp], check=True)
+                    '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', tmp], check=True, stdin=subprocess.DEVNULL, timeout=900)  # -nostdin/stdin/timeout: trên GitHub Actions ffmpeg từng treo vô hạn
     except BaseException:  # đầy ổ đĩa/ngắt giữa chừng: không để lại file dở dang (lần sau sẽ bị dùng lại như file tốt)
         if os.path.exists(tmp): os.remove(tmp)
         raise
