@@ -11,6 +11,8 @@ Xem docs/PUBLISHING.md để cấp khóa. Khóa/token nằm trong .secrets/publi
 import subprocess, argparse, datetime as dt, json, os, re, sys, time, urllib.parse, webbrowser
 import http.server
 import requests
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import media  # kho video trên GitHub Release (chạy được trên GitHub Actions không có thư mục output/)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 os.chdir(ROOT)
@@ -332,9 +334,9 @@ def thumb_path(ep, item_id=None):
     Short (id dạng epNN-sKK) dùng ảnh riêng output/<ep>/shorts_thumbs/shortKK.jpg"""
     if item_id and '-s' in item_id:
         sp = f"output/{ep}/shorts_thumbs/short{int(item_id.rsplit('-s', 1)[1]):02d}.jpg"
-        return sp if os.path.exists(sp) else None
+        return media.ensure(sp)
     for n in ('thumbnail_v.jpg', 'thumbnail.jpg'):
-        if os.path.exists(f'output/{ep}/{n}'): return f'output/{ep}/{n}'
+        if media.exists(f'output/{ep}/{n}'): return media.ensure(f'output/{ep}/{n}')
     return None
 
 
@@ -514,10 +516,11 @@ def cmd_run(a):
             if p not in plats: continue
             st = it['platforms'].get(p, {})
             if st.get('state') == 'uploaded': continue
-            if not os.path.exists(it['file']): print('THIẾU FILE', it['file']); continue
+            if not media.exists(it['file']): print('THIẾU FILE', it['file']); continue
             if a.limit and n >= a.limit: break
             n += 1
-            mb = os.path.getsize(it['file']) / 1e6
+            if a.go: media.ensure(it['file'])  # trên GitHub Actions: tải từ Release về trước khi đăng
+            mb = (os.path.getsize(it['file']) if os.path.exists(it['file']) else media.manifest().get(it['file'], 0)) / 1e6
             print(f"{'GỬI' if a.go else 'CHẠY THỬ'} {it['id']} -> {p}  hẹn {it['publish_at']}  {mb:.0f} MB  {it['title'][:50]}")
             if not a.go: continue
             try:

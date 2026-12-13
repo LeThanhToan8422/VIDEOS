@@ -1,0 +1,10 @@
+{
+ "lines": [
+  "NGÂN HÀNG",
+  "TẠO RA TIỀN",
+  "NHƯ THẾ NÀO?"
+ ],
+ "icon": "bank",
+ "expr": "shock",
+ "badge": "TRỌN BỘ"
+}

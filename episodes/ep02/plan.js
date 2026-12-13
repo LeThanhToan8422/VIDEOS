@@ -1,5 +1,6 @@
 // Scene plan for episode 02. Beat ids in params are ABSOLUTE; S() converts them to segment-relative indices.
-export const BRAND = { name: 'SAU ĐỒNG TIỀN', epNo: '02', series: 'NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ' };
+export const BRAND = { name: 'SAU ĐỒNG TIỀN', epNo: '02', series: 'NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ',
+  hosts: { L: { cast: 'borrower', label: 'NGƯỜI VAY', col: '#e8833a' }, R: { cast: 'banker', label: 'NGÂN HÀNG', col: '#4aa8d8' } } };  // hosts: chỉ để làm ảnh bìa (make_thumbs)
 import { C } from '/studio/engine/lib.js';
 
 const relKey = k => k === 'at' || /At$/.test(k);

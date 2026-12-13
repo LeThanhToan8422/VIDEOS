@@ -13,6 +13,8 @@ Quy tắc: chỉ --go khi người dùng yêu cầu. Trạng thái: publish/tikt
 """
 import argparse, datetime as dt, json, os, sys, time
 import requests
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import media  # kho video trên GitHub Release (chạy được trên GitHub Actions không có thư mục output/)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 os.chdir(ROOT)
@@ -21,6 +23,10 @@ SERVICE = 'tiktok'  # hoặc 'facebook' (--platform facebook): cùng luồng, đ
 REPO = 'LeThanhToan8422/VIDEOS'
 TAG = 'tiktok-media-sdt'
 BUF = 'https://api.buffer.com'
+
+
+def state_path(plat):
+    return f'publish/{plat}_state.json'
 
 
 def jload(p, d=None):
@@ -39,10 +45,17 @@ def secret(name):
 def shorts():
     """danh sách short theo thứ tự hàng đợi; chỉ lấy short có file và caption"""
     q = (jload('publish/queue.json') or sys.exit('chưa có publish/queue.json'))['items']
-    out = [i for i in q if i['kind'] == 'short' and os.path.exists(i['file']) and i.get('caption')]
-    for l in (q if SERVICE != 'tiktok' else []):  # TikTok chỉ nhận short (video dài > 10' bị Buffer từ chối)
+    out = [i for i in q if i['kind'] == 'short' and media.exists(i['file']) and i.get('caption')]
+    if SERVICE == 'instagram':  # ep02/ep03 đã đăng YouTube nên không nằm trong queue.json; Instagram đăng từ ep02
+        extra = []
+        for ep in ('ep02', 'ep03'):
+            for k, sh in enumerate((jload(f'episodes/{ep}/publish.json') or {}).get('shorts', []), 1):
+                extra.append({'id': f'{ep}-s{k:02d}', 'ep': ep, 'kind': 'short', 'file': sh['file'], 'title': sh['title'],
+                              'description': sh['description'], 'caption': sh['caption']})
+        out = [i for i in extra if media.exists(i['file'])] + out
+    for l in (q if SERVICE == 'facebook' else []):  # TikTok/Instagram chỉ nhận short (video dài > 10' bị Buffer từ chối)
         # mỗi tập: 9 short rồi video hoàn chỉnh = 10 bài (đủ 1 lô Buffer free), xong tập này mới sang tập khác
-        if l['kind'] == 'long' and os.path.exists(l['file']):
+        if l['kind'] == 'long' and media.exists(l['file']):
             n = max([k for k, i in enumerate(out) if i['ep'] == l['ep']] or [-1])
             if n >= 0: out.insert(n + 1, l)
     return out
@@ -50,9 +63,9 @@ def shorts():
 
 def thumb_of(it):
     if it['kind'] == 'long':
-        p = f"output/{it['ep']}/thumbnail_v.jpg"; return p if os.path.exists(p) else None
+        p = f"output/{it['ep']}/thumbnail_v.jpg"; return p if media.exists(p) else None
     p = f"output/{it['ep']}/shorts_thumbs/short{int(it['id'].rsplit('-s', 1)[1]):02d}.jpg"
-    return p if os.path.exists(p) else None
+    return p if media.exists(p) else None
 
 
 def gql(query, variables=None):
@@ -75,7 +88,7 @@ def _channel():
     org = gql('{ account { organizations { id } } }')['account']['organizations'][0]['id']
     tt = [c for c in gql('query($o:OrganizationId!){ channels(input:{organizationId:$o}){ id name service } }', {'o': org})['channels']
           if c['service'] == SERVICE]
-    want = (jload('.secrets/buffer.json') or {}).get('channel_name' if SERVICE == 'tiktok' else 'facebook_channel_name', '').lower()
+    want = (jload('.secrets/buffer.json') or {}).get({'tiktok': 'channel_name'}.get(SERVICE, SERVICE + '_channel_name'), '').lower()
     if not want: sys.exit(f'Thiếu tên kênh {SERVICE} trong .secrets/buffer.json. Kênh có: ' + ', '.join(c['name'] for c in tt))
     for c in tt:
         if c['name'].lower() == want: return org, c['id']
@@ -99,25 +112,39 @@ def release_id():
 def bake(it):
     """bản riêng cho TikTok: chèn ảnh bìa làm 0,2 s đầu (API không nhận ảnh bìa tùy chỉnh)"""
     import subprocess
-    path = it['file']; th = thumb_of(it); out = f"build/tiktok_video/{it['id']}.mp4"
+    path = media.ensure(it['file']) or sys.exit('thiếu file ' + it['file']); th = thumb_of(it); out = f"build/tiktok_video/{it['id']}.mp4"
     if not th: return path
+    th = media.ensure(th) or sys.exit('thiếu ảnh bìa ' + th)
     if os.path.exists(out) and os.path.getmtime(out) >= max(os.path.getmtime(path), os.path.getmtime(th)): return out
     os.makedirs('build/tiktok_video', exist_ok=True)
     w, h = (int(x) for x in subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
                                                       '-of', 'csv=p=0', path], text=True).strip().split(',')[:2])
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-framerate', '30', '-t', '0.2', '-i', th, '-i', path,
+    tmp = out + '.part.mp4'
+    try:
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-framerate', '30', '-t', '0.2', '-i', th, '-i', path,
                     '-f', 'lavfi', '-t', '0.2', '-i', 'anullsrc=r=48000:cl=mono',
                     '-filter_complex', f'[0:v]scale={w}:{h},format=yuv420p,setsar=1[a];[1:v]format=yuv420p,setsar=1[b];[a][2:a][b][1:a]concat=n=2:v=1:a=1[v][au]',
                     '-map', '[v]', '-map', '[au]', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', '-r', '30',
-                    '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out], check=True)
+                    '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', tmp], check=True)
+    except BaseException:  # đầy ổ đĩa/ngắt giữa chừng: không để lại file dở dang (lần sau sẽ bị dùng lại như file tốt)
+        if os.path.exists(tmp): os.remove(tmp)
+        raise
+    os.replace(tmp, out)
     return out
 
 
 def upload_media(it):
     rid, up = release_id()
-    path = bake(it); name = f"{it['id']}_tt.mp4"
-    for a in gh('GET', f'https://api.github.com/repos/{REPO}/releases/{rid}/assets?per_page=100').json():
-        if a['name'] == name: return a['browser_download_url']
+    path = bake(it); name = f"{it['id']}_{'ig' if SERVICE == 'instagram' else 'tt'}.mp4"  # tên riêng: Buffer cache ảnh xem trước theo URL
+    pg = 1
+    while True:  # GitHub trả 100 file/trang; file cùng tên đã có nhưng sai kích thước (tải dở) thì xóa tải lại
+        page = gh('GET', f'https://api.github.com/repos/{REPO}/releases/{rid}/assets?per_page=100&page={pg}').json()
+        if not page: break
+        for a in page:
+            if a['name'] == name:
+                if a['size'] == os.path.getsize(path): return a['browser_download_url']
+                gh('DELETE', f"https://api.github.com/repos/{REPO}/releases/assets/{a['id']}")
+        pg += 1
     with open(path, 'rb') as f:
         r = gh('POST', f'{up}?name={name}', data=f, headers={'Content-Type': 'video/mp4'}, timeout=900)
     r.raise_for_status(); return r.json()['browser_download_url']
@@ -194,7 +221,7 @@ def cmd_run(a):
     if a.go: org, ch = channel(); print('Kênh OK:', SERVICE)
     when = tt_slots(a.start, len(todo)) if (SERVICE == 'tiktok' and a.go) else slots(a.start, a.per_day, len(todo), a.every)
     for it, due in zip(todo, when):
-        ep = it['id']; text, title = caption(it); f = it['file']
+        ep = it['id']; text, title = caption(it); f = media.ensure(it['file']) or it['file']
         print(f"{'GỬI' if a.go else 'CHẠY THỬ'} {ep}  hẹn {due.isoformat(timespec='minutes')}  {os.path.getsize(f) / 1e6:.0f} MB  {title[:55]}")
         if not a.go: continue
         try:
@@ -202,7 +229,9 @@ def cmd_run(a):
             v = {'channelId': ch, 'text': text, 'assets': video_asset(url), 'mode': 'customScheduled',
                  'dueAt': due.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'), 'schedulingType': 'automatic',
                  'needsApproval': False, 'aiAssisted': False,
-                 'metadata': ({'tiktok': {'title': title, 'isAiGenerated': True}} if SERVICE == 'tiktok' else {'facebook': {'type': 'post' if it['kind'] == 'long' else 'reel'}})}
+                 'metadata': ({'tiktok': {'title': title, 'isAiGenerated': True}} if SERVICE == 'tiktok' else
+                          {'instagram': {'type': 'reel', 'shouldShareToFeed': True}} if SERVICE == 'instagram' else
+                          {'facebook': {'type': 'post' if it['kind'] == 'long' else 'reel'}})}
             r = gql(MUT, {'i': v})['createPost']
             if r['__typename'] != 'PostActionSuccess': raise RuntimeError(r.get('message'))
             st[ep] = {'state': 'queued', 'post': r['post']['id'], 'dueAt': r['post']['dueAt'], 'media': url, 'thumb': thumb}
@@ -238,6 +267,8 @@ def cmd_fix(a):
         jsave(STATE, st); time.sleep(1)
 
 
+DEFER_FLAG = 'publish/buffer_defer.json'  # kênh cần dời bài hôm nay sang ngày mai sau khi hết hạn mức (watch --once)
+RETRY_429 = 90  # phút chờ giữa các lần thử lại khi Buffer báo hết hạn mức
 TT_DAILY = 15  # TikTok chặn 15 video/ngày/kênh, đếm theo 24 giờ trượt (lúc đăng: vượt thì bài báo lỗi) và theo ngày giờ VN (lúc xếp lịch: Buffer từ chối)
 
 
@@ -290,6 +321,24 @@ def cmd_resched(a):
         time.sleep(1)
 
 
+def cmd_defer(a):
+    """hết hạn mức hôm nay: dời các bài còn đang chờ, hẹn trong hôm nay (giờ VN, chưa tới giờ) sang ngày mai.
+    TikTok: xếp vào mốc 15' đầu ngày mai, tôn trọng 15 bài/ngày. Facebook: giữ nguyên giờ, +1 ngày."""
+    now = dt.datetime.now().astimezone(); today = now.date()
+    posts = sorted([p for p in channel_posts(['scheduled']) if parse_t(p['dueAt']).astimezone().date() == today],
+                   key=lambda p: p['dueAt'])
+    if not posts: print(SERVICE, 'không có bài nào hẹn trong hôm nay'); return
+    tomorrow0 = (now + dt.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+    if SERVICE == 'tiktok': when = tt_slots(tomorrow0.isoformat(timespec='minutes'), len(posts), {p['id'] for p in posts})
+    else: when = [parse_t(p['dueAt']).astimezone() + dt.timedelta(days=1) for p in posts]
+    for p, due in zip(posts, when):
+        print(SERVICE, p['dueAt'][:16], '->', due.isoformat(timespec='minutes'), flush=True)
+        if not a.go: continue
+        gql(EDIT, {'i': {'id': p['id'], 'mode': 'customScheduled', 'dueAt': due.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')}})
+        time.sleep(1)
+    if not a.go: print('(chạy thử: thêm --go để dời thật)')
+
+
 def buffer_state():
     """(số bài đang chờ, giờ hẹn muộn nhất) của kênh hiện tại trên Buffer"""
     org, ch = channel()
@@ -303,10 +352,11 @@ def cmd_watch(a):
     """theo dõi Buffer: kênh nào còn slot trống (<10 bài chờ) thì đẩy tiếp video kế tiếp, nối liền sau bài cuối"""
     global SERVICE, STATE
     import types
-    print('Theo dõi Buffer mỗi', a.interval, 'phút. Ctrl+C để dừng.', flush=True)
+    print('Chạy 1 vòng rồi thoát (GitHub Actions).' if a.once else f'Theo dõi Buffer mỗi {a.interval} phút. Ctrl+C để dừng.', flush=True)
+    need_defer = set(jload(DEFER_FLAG, []))  # --once: nhớ giữa các lần chạy (file được commit lại)
     while True:
         for plat in a.platforms:
-            SERVICE = plat; STATE = 'publish/tiktok_state.json' if plat == 'tiktok' else 'publish/facebook_state.json'
+            SERVICE = plat; STATE = state_path(plat)
             try:
                 reconcile(); n, last = buffer_state(); free = 10 - n
                 st = jload(STATE, {}); pend = [i for i in shorts() if st.get(i['id'], {}).get('state') != 'queued']
@@ -319,8 +369,20 @@ def cmd_watch(a):
                                               start=start.isoformat(timespec='minutes')))
             except Exception as e:  # noqa
                 print(dt.datetime.now().strftime('%H:%M'), plat, 'LỖI watch:', str(e)[:200], flush=True)
-                if '429' in str(e):  # hết hạn mức API 24 giờ: dừng hẳn, không gõ thêm (mỗi lần gõ cũng bị tính)
-                    print('Hết hạn mức Buffer API (600 request/24 giờ). Dừng watch; chạy lại sau khi hạn mức được đặt lại.', flush=True); return
+                if '429' in str(e):  # hết hạn mức API 24 giờ: không gõ thêm (mỗi lần gõ cũng bị tính), chờ rồi thử lại cả vòng
+                    print('Hết hạn mức Buffer API (600 request/24 giờ). Chờ', RETRY_429, 'phút rồi thử lại; sau khi hồi sẽ dời bài kẹt hôm nay sang ngày mai.', flush=True)
+                    need_defer = set(a.platforms); limited = True; break
+        else: limited = False
+        if limited:
+            if a.once: jsave(DEFER_FLAG, sorted(need_defer)); return
+            time.sleep(RETRY_429 * 60); continue
+        for plat in sorted(need_defer):  # vừa hồi sau 429: dời các bài còn hẹn trong hôm nay sang ngày mai
+            SERVICE = plat; STATE = state_path(plat)
+            try: cmd_defer(types.SimpleNamespace(go=True)); need_defer.discard(plat)
+            except Exception as e:  # noqa
+                print(plat, 'LỖI defer:', str(e)[:200], flush=True)
+                if '429' in str(e): break
+        if a.once: jsave(DEFER_FLAG, sorted(need_defer)); return
         time.sleep(a.interval * 60)
 
 
@@ -331,15 +393,16 @@ def main():
     r = sp.add_parser('run'); r.add_argument('--ep'); r.add_argument('--limit', type=int, default=10)
     r.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes'))
     r.add_argument('--per-day', type=int, default=2); r.add_argument('--every', type=int, default=15, help='đăng liên tiếp cách nhau N phút (bỏ qua --per-day)'); r.add_argument('--go', action='store_true'); r.set_defaults(f=cmd_run)
-    w = sp.add_parser('watch'); w.add_argument('--interval', type=int, default=30); w.add_argument('--platforms', nargs='+', default=['tiktok', 'facebook']); w.set_defaults(f=cmd_watch)
+    w = sp.add_parser('watch'); w.add_argument('--interval', type=int, default=30); w.add_argument('--once', action='store_true', help='chạy 1 vòng rồi thoát (cho GitHub Actions)'); w.add_argument('--platforms', nargs='+', default=['tiktok', 'facebook']); w.set_defaults(f=cmd_watch)
     r2 = sp.add_parser('resched'); r2.add_argument('--go', action='store_true'); r2.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); r2.set_defaults(f=cmd_resched)
+    d = sp.add_parser('defer'); d.add_argument('--go', action='store_true'); d.set_defaults(f=cmd_defer)
     x = sp.add_parser('fix'); x.add_argument('--ep'); x.add_argument('--per-day', type=int, default=2); x.add_argument('--every', type=int, default=15); x.add_argument('--go', action='store_true')
     x.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); x.set_defaults(f=cmd_fix)
-    for q in (p, *sp.choices.values()): q.add_argument('--platform', choices=['tiktok', 'facebook'], default='tiktok')
+    for q in (p, *sp.choices.values()): q.add_argument('--platform', choices=['tiktok', 'facebook', 'instagram'], default='tiktok')
     a = p.parse_args()
     global SERVICE, STATE
     SERVICE = a.platform
-    if SERVICE == 'facebook': STATE = 'publish/facebook_state.json'
+    STATE = state_path(SERVICE)
     a.f(a)
 
 
