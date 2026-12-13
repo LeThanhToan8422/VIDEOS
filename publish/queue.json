@@ -6716,11 +6716,14 @@
     "những điều rút ra cho người việt"
    ],
    "caption": "Những điều rút ra cho người Việt #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T07:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "ZkvJ5aDaoWM",
+     "url": "https://youtu.be/ZkvJ5aDaoWM",
+     "thumb": true,
+     "at": "2026-12-13T11:38:45"
     }
    }
   },
@@ -6753,11 +6756,14 @@
     "cái giá của khoản nợ: tiền lãi"
    ],
    "file": "output/ep23/sau_dong_tien_ep23.mp4",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T19:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "gOhzMaoA5Rg",
+     "url": "https://youtu.be/gOhzMaoA5Rg",
+     "thumb": true,
+     "at": "2026-12-13T11:38:56"
     }
    }
   },
@@ -6785,11 +6791,14 @@
     "khoản vay 1000 đô la của bác hùng"
    ],
    "caption": "Khoản vay 1000 đô la của bác Hùng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T08:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "yoTKKMD5vXc",
+     "url": "https://youtu.be/yoTKKMD5vXc",
+     "thumb": true,
+     "at": "2026-12-13T11:39:04"
     }
    }
   },
@@ -6817,11 +6826,14 @@
     "nợ của mỹ lớn đến mức nào"
    ],
    "caption": "Nợ của Mỹ lớn đến mức nào? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T09:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "U8CxSqAj1kI",
+     "url": "https://youtu.be/U8CxSqAj1kI",
+     "thumb": true,
+     "at": "2026-12-13T11:39:12"
     }
    }
   },
@@ -6849,11 +6861,14 @@
     "trái phiếu chính phủ hoạt động ra sao"
    ],
    "caption": "Trái phiếu chính phủ hoạt động ra sao? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T11:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "qDjVE71U_MI",
+     "url": "https://youtu.be/qDjVE71U_MI",
+     "thumb": true,
+     "at": "2026-12-13T11:39:19"
     }
    }
   },
@@ -6881,11 +6896,14 @@
     "ai cho mỹ vay nhiều nhất"
    ],
    "caption": "Ai cho Mỹ vay nhiều nhất? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T12:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "9QKTap36da0",
+     "url": "https://youtu.be/9QKTap36da0",
+     "thumb": true,
+     "at": "2026-12-13T11:39:27"
     }
    }
   },
@@ -6913,11 +6931,14 @@
     "nhật bản, anh và trung quốc"
    ],
    "caption": "Nhật Bản, Anh và Trung Quốc #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T14:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "gJaHzOKVHI8",
+     "url": "https://youtu.be/gJaHzOKVHI8",
+     "thumb": true,
+     "at": "2026-12-13T11:39:37"
     }
    }
   },
@@ -6945,11 +6966,14 @@
     "fed: người cho vay đặc biệt"
    ],
    "caption": "Fed: người cho vay đặc biệt #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T16:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "YdZZup87SdA",
+     "url": "https://youtu.be/YdZZup87SdA",
+     "thumb": true,
+     "at": "2026-12-13T11:39:44"
     }
    }
   },
@@ -6977,11 +7001,14 @@
     "cái giá của khoản nợ: tiền lãi"
    ],
    "caption": "Cái giá của khoản nợ: tiền lãi #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T18:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "Ghr077moN1M",
+     "url": "https://youtu.be/Ghr077moN1M",
+     "thumb": true,
+     "at": "2026-12-13T11:39:52"
     }
    }
   },
@@ -7009,11 +7036,14 @@
     "mỹ có nguy cơ không trả được nợ"
    ],
    "caption": "Mỹ có nguy cơ không trả được nợ? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T20:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "x7L6TmZoBjk",
+     "url": "https://youtu.be/x7L6TmZoBjk",
+     "thumb": true,
+     "at": "2026-12-13T11:40:01"
     }
    }
   },
@@ -7041,11 +7071,14 @@
     "nợ của mỹ ảnh hưởng gì đến bạn"
    ],
    "caption": "Nợ của Mỹ ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-14T21:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "rfVEUYdLa2o",
+     "url": "https://youtu.be/rfVEUYdLa2o",
+     "thumb": true,
+     "at": "2026-12-13T11:40:08"
     }
    }
   },
