@@ -193,6 +193,45 @@ def slots(start, per_day, n, every=0):
     return out
 
 
+VN = dt.timezone(dt.timedelta(hours=7))  # mọi mốc giờ tính theo giờ Việt Nam (runner GitHub chạy giờ UTC)
+SHORT_HOURS = [(8, 0), (9, 30), (11, 0), (12, 30), (14, 0), (16, 0), (18, 0), (20, 0), (21, 30)]  # phần 1..9 của tập
+LONG_TIME = (19, 0)  # video đầy đủ (Facebook)
+
+
+def cal_time(day, it):
+    """MỖI NGÀY ĐÚNG 1 TẬP (đăng dồn dập dễ bị mạng xã hội coi là tài khoản bất thường): các phần trải đều trong ngày"""
+    if it['kind'] == 'long': h, m = LONG_TIME
+    else: h, m = SHORT_HOURS[(int(it['id'].rsplit('-s', 1)[1]) - 1) % len(SHORT_HOURS)]
+    return dt.datetime.combine(day, dt.time(h, m), tzinfo=VN)
+
+
+def vn_date(x):
+    return (parse_t(x) if isinstance(x, str) else x).astimezone(VN).date()
+
+
+def ep_days(st):
+    """tập -> ngày (giờ VN) của các bài đã xếp lịch; ngày muộn nhất = ngày của tập mới nhất"""
+    out = {}
+    for k, v in st.items():
+        if v.get('state') == 'queued' and v.get('dueAt'): out[k.split('-')[0]] = max(out.get(k.split('-')[0], dt.date.min), vn_date(v['dueAt']))
+    return out
+
+
+def next_free_day(st):
+    now = dt.datetime.now(VN); last = max(ep_days(st).values(), default=dt.date.min)
+    base = now.date() if now.hour < 7 else now.date() + dt.timedelta(days=1)
+    return max(last + dt.timedelta(days=1), base)
+
+
+def plan_due(todo, st):
+    """giờ hẹn cho các bài sắp đẩy: tập đang dở giữ ngày cũ, tập mới lấy ngày kế tiếp (mỗi ngày 1 tập)"""
+    days = ep_days(st); nxt = next_free_day(st); out = []; floor = dt.datetime.now(VN) + dt.timedelta(minutes=10)
+    for it in todo:
+        if it['ep'] not in days: days[it['ep']] = nxt; nxt += dt.timedelta(days=1)
+        out.append(max(cal_time(days[it['ep']], it), floor))
+    return out
+
+
 MUT = '''mutation($i: CreatePostInput!){ createPost(input:$i){ __typename
   ... on PostActionSuccess { post { id status dueAt } }
   ... on MutationError { message } } }'''
@@ -219,7 +258,7 @@ def cmd_run(a):
     if a.limit: todo = todo[:a.limit]
     org = ch = None
     if a.go: org, ch = channel(); print('Kênh OK:', SERVICE)
-    when = tt_slots(a.start, len(todo)) if (SERVICE == 'tiktok' and a.go) else slots(a.start, a.per_day, len(todo), a.every)
+    when = plan_due(todo, st)  # lịch theo ngày của tập (bỏ qua --start/--every)
     for it, due in zip(todo, when):
         ep = it['id']; text, title = caption(it); f = media.ensure(it['file']) or it['file']
         print(f"{'GỬI' if a.go else 'CHẠY THỬ'} {ep}  hẹn {due.isoformat(timespec='minutes')}  {os.path.getsize(f) / 1e6:.0f} MB  {title[:55]}")
@@ -310,33 +349,33 @@ def tt_slots(start, n, skip_ids=()):
 
 
 def cmd_resched(a):
-    """dời các bài đang chờ về mốc gần nhất (TikTok: tôn trọng 15 bài/ngày UTC)"""
-    posts = sorted(channel_posts(['scheduled']), key=lambda p: p['dueAt'])
-    ids = {p['id'] for p in posts}
-    when = tt_slots(a.start, len(posts), ids) if SERVICE == 'tiktok' else slots(a.start, 2, len(posts), 15)
-    for p, due in zip(posts, when):
-        print(p['dueAt'][:16], '->', due.isoformat(timespec='minutes'), flush=True)
+    """xếp lại TOÀN BỘ bài đang chờ theo lịch mỗi ngày 1 tập, bắt đầu từ --start-day (mặc định: ngày mai, giờ VN)"""
+    st = jload(STATE, {}); by_post = {v['post']: k for k, v in st.items() if v.get('state') == 'queued' and v.get('post')}
+    order = {it['id']: n for n, it in enumerate(shorts())}; items = {it['id']: it for it in shorts()}
+    posts = [p for p in channel_posts(['scheduled']) if p['id'] in by_post and by_post[p['id']] in order]
+    posts.sort(key=lambda p: order[by_post[p['id']]])
+    day = dt.date.fromisoformat(a.start_day) if a.start_day else dt.datetime.now(VN).date() + dt.timedelta(days=1)
+    cur = None
+    for p in posts:
+        k = by_post[p['id']]; it = items[k]
+        if cur is not None and it['ep'] != cur: day += dt.timedelta(days=1)
+        cur = it['ep']; due = cal_time(day, it)
+        print(SERVICE, k, p['dueAt'][:16], '->', due.isoformat(timespec='minutes'), flush=True)
         if not a.go: continue
-        gql(EDIT, {'i': {'id': p['id'], 'mode': 'customScheduled', 'dueAt': due.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')}})
-        time.sleep(1)
+        r = gql(EDIT, {'i': {'id': p['id'], 'mode': 'customScheduled', 'dueAt': due.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')}})['editPost']
+        if r['__typename'] == 'PostActionSuccess': st[k]['dueAt'] = r['post']['dueAt']
+        else: print('  LỖI:', r.get('message'))
+        jsave(STATE, st); time.sleep(1)
+    if not a.go: print('(chạy thử: thêm --go để xếp lại thật)')
 
 
 def cmd_defer(a):
-    """hết hạn mức hôm nay: dời các bài còn đang chờ, hẹn trong hôm nay (giờ VN, chưa tới giờ) sang ngày mai.
-    TikTok: xếp vào mốc 15' đầu ngày mai, tôn trọng 15 bài/ngày. Facebook: giữ nguyên giờ, +1 ngày."""
-    now = dt.datetime.now().astimezone(); today = now.date()
-    posts = sorted([p for p in channel_posts(['scheduled']) if parse_t(p['dueAt']).astimezone().date() == today],
-                   key=lambda p: p['dueAt'])
-    if not posts: print(SERVICE, 'không có bài nào hẹn trong hôm nay'); return
-    tomorrow0 = (now + dt.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
-    if SERVICE == 'tiktok': when = tt_slots(tomorrow0.isoformat(timespec='minutes'), len(posts), {p['id'] for p in posts})
-    else: when = [parse_t(p['dueAt']).astimezone() + dt.timedelta(days=1) for p in posts]
-    for p, due in zip(posts, when):
-        print(SERVICE, p['dueAt'][:16], '->', due.isoformat(timespec='minutes'), flush=True)
-        if not a.go: continue
-        gql(EDIT, {'i': {'id': p['id'], 'mode': 'customScheduled', 'dueAt': due.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')}})
-        time.sleep(1)
-    if not a.go: print('(chạy thử: thêm --go để dời thật)')
+    """hết hạn mức/hỏng hôm nay: nếu còn bài hẹn trong hôm nay (giờ VN) thì dời cả lịch xuống 1 ngày (vẫn mỗi ngày 1 tập)"""
+    import types
+    today = dt.datetime.now(VN).date()
+    if not any(vn_date(p['dueAt']) <= today for p in channel_posts(['scheduled'])):
+        print(SERVICE, 'không có bài nào hẹn trong hôm nay'); return
+    cmd_resched(types.SimpleNamespace(go=a.go, start_day=(today + dt.timedelta(days=1)).isoformat()))
 
 
 def buffer_state():
@@ -394,7 +433,7 @@ def main():
     r.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes'))
     r.add_argument('--per-day', type=int, default=2); r.add_argument('--every', type=int, default=15, help='đăng liên tiếp cách nhau N phút (bỏ qua --per-day)'); r.add_argument('--go', action='store_true'); r.set_defaults(f=cmd_run)
     w = sp.add_parser('watch'); w.add_argument('--interval', type=int, default=30); w.add_argument('--once', action='store_true', help='chạy 1 vòng rồi thoát (cho GitHub Actions)'); w.add_argument('--platforms', nargs='+', default=['tiktok', 'facebook']); w.set_defaults(f=cmd_watch)
-    r2 = sp.add_parser('resched'); r2.add_argument('--go', action='store_true'); r2.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); r2.set_defaults(f=cmd_resched)
+    r2 = sp.add_parser('resched'); r2.add_argument('--go', action='store_true'); r2.add_argument('--start-day', help='YYYY-MM-DD (giờ VN) ngày của tập đầu tiên; mặc định ngày mai'); r2.set_defaults(f=cmd_resched)
     d = sp.add_parser('defer'); d.add_argument('--go', action='store_true'); d.set_defaults(f=cmd_defer)
     x = sp.add_parser('fix'); x.add_argument('--ep'); x.add_argument('--per-day', type=int, default=2); x.add_argument('--every', type=int, default=15); x.add_argument('--go', action='store_true')
     x.add_argument('--start', default=(dt.datetime.now().astimezone() + dt.timedelta(minutes=10)).isoformat(timespec='minutes')); x.set_defaults(f=cmd_fix)

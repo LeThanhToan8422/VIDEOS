@@ -32,8 +32,8 @@ jobs:
           mkdir -p .secrets
           printf '%s' "$PUBLISH_JSON" > .secrets/publish.json
           printf '{"token":"%s"}' "$GH_TOKEN" > .secrets/github.json
-      - name: Đăng YouTube (đúng thứ tự, tự kiểm tra trùng tiêu đề)
-        run: python -X utf8 -u studio/tools/publish.py run --platform youtube --go
+      - name: Đăng YouTube - 1 tập mỗi ngày, hẹn công khai ngày kế tiếp (kiểm tra trùng tiêu đề)
+        run: python -X utf8 -u studio/tools/publish.py run --platform youtube --one-ep --go
       - name: Lưu trạng thái về repo
         if: always()
         run: |

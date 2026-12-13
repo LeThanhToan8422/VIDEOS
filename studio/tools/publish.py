@@ -321,6 +321,17 @@ def to_utc_iso(at):
     return dt.datetime.fromisoformat(at).astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
 
 
+VN = dt.timezone(dt.timedelta(hours=7))
+SHORT_HOURS = [(8, 0), (9, 30), (11, 0), (12, 30), (14, 0), (16, 0), (18, 0), (20, 0), (21, 30)]  # phần 1..9 của tập (giờ VN)
+LONG_TIME = (19, 0)
+FIXED_TIMES = False  # --one-ep: dùng giờ hẹn đã đặt sẵn (mỗi ngày 1 tập) thay vì công khai ngay
+
+
+def yt_day_time(day, it):
+    h, m = LONG_TIME if it['kind'] == 'long' else SHORT_HOURS[(int(it['id'].rsplit('-s', 1)[1]) - 1) % len(SHORT_HOURS)]
+    return dt.datetime.combine(day, dt.time(h, m), tzinfo=VN)
+
+
 def soon_iso(minutes=10, step=15):
     """giờ hiện tại + vài phút, làm tròn lên mốc 15 phút (10:30 -> 10:45) để video công khai ngay"""
     n = dt.datetime.now().astimezone() + dt.timedelta(minutes=minutes)
@@ -414,7 +425,7 @@ def up_youtube(it, c, long_urls):
     if ex:  # đã có trên kênh -> nhận lại, không tải lần nữa
         print('  (đã có trên kênh, bỏ qua tải lại)'); res = {'id': ex, 'url': f'https://youtu.be/{ex}'}
         it['platforms']['youtube'] = {'state': 'uploaded', **res}; jsave(QUEUE, QOBJ['q']); return res
-    it['publish_at'] = soon_iso()  # không chờ lịch cũ: công khai ngay mốc 15 phút gần nhất
+    if not FIXED_TIMES: it['publish_at'] = soon_iso()  # không chờ lịch cũ: công khai ngay mốc 15 phút gần nhất (--one-ep: giữ giờ đã hẹn)
     desc = it['description'].replace('{long_url}', long_urls.get(it['ep'], '')).strip()
     body = {'snippet': {'title': it['title'], 'description': desc, 'tags': it.get('tags', []),
                         'categoryId': y['category_id'], 'defaultLanguage': y['language'], 'defaultAudioLanguage': y['language']},
@@ -508,8 +519,24 @@ def cmd_run(a):
     QOBJ['q'] = q
     if a.go and 'youtube' in plats: check_channel()
     long_urls = {i['ep']: i['platforms']['youtube']['url'] for i in q['items'] if i['kind'] == 'long' and i['platforms'].get('youtube', {}).get('url')}
-    n = 0
-    for it in sorted(q['items'], key=lambda i: i['publish_at'] or '9'):
+    n = 0; global FIXED_TIMES
+    order = sorted(q['items'], key=lambda i: i['publish_at'] or '9')
+    if getattr(a, 'one_ep', False):
+        # MỖI NGÀY ĐÚNG 1 TẬP (đăng dồn dập dễ bị coi là bất thường): lấy tập chưa xong nhỏ nhất, hẹn công khai vào NGÀY KẾ TIẾP, trải đều trong ngày
+        pend = [i for i in q['items'] if i['publish_at'] and i['platforms'].get('youtube', {}).get('state') != 'uploaded' and 'youtube' in platforms_for(i)]
+        if not pend: order = []
+        else:
+            ep0 = min((i['ep'] for i in pend), key=lambda e: int(e[2:]))
+            now = dt.datetime.now(VN); used = [dt.datetime.fromisoformat(i['publish_at']).astimezone(VN).date() for i in q['items']
+                                               if i['platforms'].get('youtube', {}).get('state') == 'uploaded' and i['publish_at']]
+            day = max([now.date() + dt.timedelta(days=1)] + [d + dt.timedelta(days=1) for d in used if d > now.date()])
+            eps = sorted({i['ep'] for i in pend}, key=lambda e: int(e[2:])); take = {ep0}
+            if sum(i['ep'] == ep0 for i in pend) <= 3 and len(eps) > 1: take.add(eps[1])  # tập chỉ còn lẻ vài video: gộp chung ngày với tập kế tiếp
+            order = sorted((i for i in pend if i['ep'] in take), key=lambda i: (int(i['ep'][2:]), i['kind'] != 'long', i['id']))  # video dài lên trước (các short dẫn link)
+            left = [i for i in order if i['ep'] == ep0] if len(take) > 1 else []  # video lẻ của tập cũ: đăng sáng sớm, không trùng giờ tập mới
+            for i in order: i['publish_at'] = (dt.datetime.combine(day, dt.time(7, 15 * left.index(i)), tzinfo=VN) if i in left else yt_day_time(day, i)).isoformat(timespec='seconds')
+            FIXED_TIMES = a.go; print(f'--one-ep: {"+".join(sorted(take))} -> công khai ngày {day} (giờ VN), {len(order)} video')
+    for it in order:
         if a.ep and it['ep'] != a.ep: continue
         if not it['publish_at']: continue
         for p in platforms_for(it):
@@ -548,7 +575,8 @@ def main():
     th = sp.add_parser('thumbs'); th.add_argument('--ep'); th.add_argument('--force', action='store_true'); th.set_defaults(f=cmd_thumbs)
     au = sp.add_parser('auth'); au.add_argument('platform'); au.set_defaults(f=cmd_auth)
     r = sp.add_parser('run'); r.add_argument('--platform', choices=['youtube', 'facebook', 'tiktok']); r.add_argument('--ep')
-    r.add_argument('--limit', type=int); r.add_argument('--go', action='store_true'); r.set_defaults(f=cmd_run)
+    r.add_argument('--limit', type=int); r.add_argument('--go', action='store_true')
+    r.add_argument('--one-ep', action='store_true', help='chỉ đăng 1 tập (tập chưa xong nhỏ nhất), hẹn công khai ngày kế tiếp'); r.set_defaults(f=cmd_run)
     a = ap.parse_args(); a.f(a)
 
 

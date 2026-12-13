@@ -170,16 +170,16 @@
 - `ep22-s06` 2026-12-13T15:45:00+07:00: Chu kỳ tăng lãi suất gần đây #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep22-s07` 2026-12-13T15:45:00+07:00: Việt Nam năm 2022: áp lực tỷ giá #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep22-s08` 2026-12-13T15:45:00+07:00: Hai mặt của đồng đô la mạnh #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep22-s09` 2026-12-13T15:45:00+07:00: Những điều rút ra cho người Việt #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep23-s01` 2026-12-13T15:45:00+07:00: Khoản vay 1000 đô la của bác Hùng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep23-s02` 2026-12-13T15:45:00+07:00: Nợ của Mỹ lớn đến mức nào? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep23-s03` 2026-12-13T15:45:00+07:00: Trái phiếu chính phủ hoạt động ra sao? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep23-s04` 2026-12-13T15:45:00+07:00: Ai cho Mỹ vay nhiều nhất? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep23-s05` 2026-12-13T15:45:00+07:00: Nhật Bản, Anh và Trung Quốc #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep23-s06` 2026-12-13T15:45:00+07:00: Fed: người cho vay đặc biệt #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep23-s07` 2026-12-13T15:45:00+07:00: Cái giá của khoản nợ: tiền lãi #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep23-s08` 2026-12-13T15:45:00+07:00: Mỹ có nguy cơ không trả được nợ? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep23-s09` 2026-12-13T15:45:00+07:00: Nợ của Mỹ ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep22-s09` 2026-12-14T07:00:00+07:00: Những điều rút ra cho người Việt #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s01` 2026-12-14T08:00:00+07:00: Khoản vay 1000 đô la của bác Hùng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s02` 2026-12-14T09:30:00+07:00: Nợ của Mỹ lớn đến mức nào? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s03` 2026-12-14T11:00:00+07:00: Trái phiếu chính phủ hoạt động ra sao? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s04` 2026-12-14T12:30:00+07:00: Ai cho Mỹ vay nhiều nhất? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s05` 2026-12-14T14:00:00+07:00: Nhật Bản, Anh và Trung Quốc #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s06` 2026-12-14T16:00:00+07:00: Fed: người cho vay đặc biệt #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s07` 2026-12-14T18:00:00+07:00: Cái giá của khoản nợ: tiền lãi #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s08` 2026-12-14T20:00:00+07:00: Mỹ có nguy cơ không trả được nợ? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep23-s09` 2026-12-14T21:30:00+07:00: Nợ của Mỹ ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep24-s01` 2026-12-13T15:45:00+07:00: Căn hộ của anh Lý #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep24-s02` 2026-12-13T15:45:00+07:00: Vì sao bất động sản là vấn đề lớn #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep24-s03` 2026-12-13T15:45:00+07:00: Khi nhà đất kéo theo cả nền kinh tế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
