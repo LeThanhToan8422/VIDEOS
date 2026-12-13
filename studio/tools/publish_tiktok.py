@@ -119,16 +119,23 @@ def bake(it):
     os.makedirs('build/tiktok_video', exist_ok=True)
     w, h = (int(x) for x in subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
                                                       '-of', 'csv=p=0', path], text=True, stdin=subprocess.DEVNULL, timeout=120).strip().split(',')[:2])
-    tmp = out + '.part.mp4'
+    tmp = out + '.part.mp4'; cover = out + '.cover.mp4'
+    run = lambda cmd, t: subprocess.run(cmd, check=True, stdin=subprocess.DEVNULL, timeout=t)  # từng treo vô hạn trên runner Linux -> luôn có timeout
     try:
-        subprocess.run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-loop', '1', '-framerate', '30', '-t', '0.2', '-i', th, '-i', path,
-                    '-f', 'lavfi', '-t', '0.2', '-i', 'anullsrc=r=48000:cl=mono',
-                    '-filter_complex', f'[0:v]scale={w}:{h},format=yuv420p,setsar=1[a];[1:v]format=yuv420p,setsar=1[b];[a][2:a][b][1:a]concat=n=2:v=1:a=1[v][au]',
-                    '-map', '[v]', '-map', '[au]', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', '-r', '30',
-                    '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', tmp], check=True, stdin=subprocess.DEVNULL, timeout=900)  # -nostdin/stdin/timeout: trên GitHub Actions ffmpeg từng treo vô hạn
-    except BaseException:  # đầy ổ đĩa/ngắt giữa chừng: không để lại file dở dang (lần sau sẽ bị dùng lại như file tốt)
+        # 1) đoạn bìa 0,2 s: giới hạn thời gian ở ĐẦU RA (-t sau -i), nguồn ảnh lặp vô hạn nên giới hạn ở đầu vào từng làm ffmpeg Linux treo
+        run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-loop', '1', '-framerate', '30', '-i', th, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono',
+             '-vf', f'scale={w}:{h},format=yuv420p,setsar=1', '-t', '0.2', '-shortest', '-r', '30', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast',
+             '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '1', cover], 300)
+        # 2) ghép bìa + video
+        run(['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-i', cover, '-i', path,
+             '-filter_complex', '[1:v]format=yuv420p,setsar=1[b];[0:v][0:a][b][1:a]concat=n=2:v=1:a=1[v][au]',  # KHÔNG thêm setpts/fps: từng làm mất vài giây cuối
+             '-map', '[v]', '-map', '[au]', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', '-r', '30',
+             '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', tmp], 900)
+    except BaseException:  # đầy ổ đĩa/ngắt/quá giờ: không để lại file dở dang (lần sau sẽ bị dùng lại như file tốt)
         if os.path.exists(tmp): os.remove(tmp)
         raise
+    finally:
+        if os.path.exists(cover): os.remove(cover)
     os.replace(tmp, out)
     return out
 
