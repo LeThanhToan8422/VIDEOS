@@ -180,15 +180,15 @@
 - `ep23-s07` 2026-12-14T18:00:00+07:00: Cái giá của khoản nợ: tiền lãi #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep23-s08` 2026-12-14T20:00:00+07:00: Mỹ có nguy cơ không trả được nợ? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep23-s09` 2026-12-14T21:30:00+07:00: Nợ của Mỹ ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep24-s01` 2026-12-13T15:45:00+07:00: Căn hộ của anh Lý #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep24-s02` 2026-12-13T15:45:00+07:00: Vì sao bất động sản là vấn đề lớn #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep24-s03` 2026-12-13T15:45:00+07:00: Khi nhà đất kéo theo cả nền kinh tế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep24-s04` 2026-12-13T15:45:00+07:00: Người dân chi tiêu chưa đủ nhiều #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep24-s05` 2026-12-13T15:45:00+07:00: Khi giá cả không tăng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep24-s06` 2026-12-13T15:45:00+07:00: Dân số: ít trẻ em, nhiều người già #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s01` 2026-12-16T08:00:00+07:00: Căn hộ của anh Lý #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s02` 2026-12-16T09:30:00+07:00: Vì sao bất động sản là vấn đề lớn #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s03` 2026-12-16T11:00:00+07:00: Khi nhà đất kéo theo cả nền kinh tế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s04` 2026-12-16T12:30:00+07:00: Người dân chi tiêu chưa đủ nhiều #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s05` 2026-12-16T14:00:00+07:00: Khi giá cả không tăng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s06` 2026-12-16T16:00:00+07:00: Dân số: ít trẻ em, nhiều người già #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep24-s07` 2026-12-12T17:00:00+07:00: Nợ của chính quyền địa phương #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep24-s08` 2026-12-13T15:45:00+07:00: Chuyển đổi mô hình tăng trưởng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep24-s09` 2026-12-13T15:45:00+07:00: Những điều rút ra #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s08` 2026-12-16T20:00:00+07:00: Chuyển đổi mô hình tăng trưởng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep24-s09` 2026-12-16T21:30:00+07:00: Những điều rút ra #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep25-s01` 2026-12-13T15:45:00+07:00: Căn hộ của anh Kenji #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep25-s02` 2026-12-13T15:45:00+07:00: Nhật Bản ở đỉnh cao #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep25-s03` 2026-12-13T15:45:00+07:00: Bong bóng tài sản hình thành #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh

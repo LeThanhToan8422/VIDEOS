@@ -7111,11 +7111,14 @@
     "nợ của chính quyền địa phương"
    ],
    "file": "output/ep24/sau_dong_tien_ep24.mp4",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-16T19:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "ND1zo_wXtUI",
+     "url": "https://youtu.be/ND1zo_wXtUI",
+     "thumb": true,
+     "at": "2026-12-15T05:26:41"
     }
    }
   },
@@ -7143,11 +7146,14 @@
     "căn hộ của anh lý"
    ],
    "caption": "Căn hộ của anh Lý #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-16T08:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "T8Z3HRvQW94",
+     "url": "https://youtu.be/T8Z3HRvQW94",
+     "thumb": true,
+     "at": "2026-12-15T05:26:49"
     }
    }
   },
@@ -7175,11 +7181,14 @@
     "vì sao bất động sản là vấn đề lớn"
    ],
    "caption": "Vì sao bất động sản là vấn đề lớn #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-16T09:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "ShyzMt1EnaI",
+     "url": "https://youtu.be/ShyzMt1EnaI",
+     "thumb": true,
+     "at": "2026-12-15T05:26:56"
     }
    }
   },
@@ -7207,11 +7216,14 @@
     "khi nhà đất kéo theo cả nền kinh tế"
    ],
    "caption": "Khi nhà đất kéo theo cả nền kinh tế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-16T11:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "6dAs1kJI7BM",
+     "url": "https://youtu.be/6dAs1kJI7BM",
+     "thumb": true,
+     "at": "2026-12-15T05:27:06"
     }
    }
   },
@@ -7239,11 +7251,14 @@
     "người dân chi tiêu chưa đủ nhiều"
    ],
    "caption": "Người dân chi tiêu chưa đủ nhiều #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-16T12:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "1mkJ1q6MBdM",
+     "url": "https://youtu.be/1mkJ1q6MBdM",
+     "thumb": true,
+     "at": "2026-12-15T05:27:13"
     }
    }
   },
@@ -7271,11 +7286,14 @@
     "khi giá cả không tăng"
    ],
    "caption": "Khi giá cả không tăng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-16T14:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "ivITtKLgLTQ",
+     "url": "https://youtu.be/ivITtKLgLTQ",
+     "thumb": true,
+     "at": "2026-12-15T05:27:21"
     }
    }
   },
@@ -7303,11 +7321,14 @@
     "dân số: ít trẻ em, nhiều người già"
    ],
    "caption": "Dân số: ít trẻ em, nhiều người già #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-16T16:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "aKa7QtXpu-o",
+     "url": "https://youtu.be/aKa7QtXpu-o",
+     "thumb": true,
+     "at": "2026-12-15T05:27:30"
     }
    }
   },
@@ -7370,11 +7391,14 @@
     "chuyển đổi mô hình tăng trưởng"
    ],
    "caption": "Chuyển đổi mô hình tăng trưởng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-16T20:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "nsjmJf7VXUg",
+     "url": "https://youtu.be/nsjmJf7VXUg",
+     "thumb": true,
+     "at": "2026-12-15T05:27:39"
     }
    }
   },
@@ -7402,11 +7426,14 @@
     "những điều rút ra"
    ],
    "caption": "Những điều rút ra #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-16T21:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "v__EsmtpVKc",
+     "url": "https://youtu.be/v__EsmtpVKc",
+     "thumb": true,
+     "at": "2026-12-15T05:27:48"
     }
    }
   },
