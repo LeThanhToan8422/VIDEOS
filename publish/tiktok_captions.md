@@ -189,15 +189,15 @@
 - `ep24-s07` 2026-12-12T17:00:00+07:00: Nợ của chính quyền địa phương #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep24-s08` 2026-12-16T20:00:00+07:00: Chuyển đổi mô hình tăng trưởng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep24-s09` 2026-12-16T21:30:00+07:00: Những điều rút ra #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep25-s01` 2026-12-13T15:45:00+07:00: Căn hộ của anh Kenji #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep25-s02` 2026-12-13T15:45:00+07:00: Nhật Bản ở đỉnh cao #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep25-s03` 2026-12-13T15:45:00+07:00: Bong bóng tài sản hình thành #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep25-s04` 2026-12-13T15:45:00+07:00: Bong bóng vỡ #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep25-s05` 2026-12-13T15:45:00+07:00: Nợ xấu và ngân hàng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s01` 2026-12-17T08:00:00+07:00: Căn hộ của anh Kenji #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s02` 2026-12-17T09:30:00+07:00: Nhật Bản ở đỉnh cao #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s03` 2026-12-17T11:00:00+07:00: Bong bóng tài sản hình thành #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s04` 2026-12-17T12:30:00+07:00: Bong bóng vỡ #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s05` 2026-12-17T14:00:00+07:00: Nợ xấu và ngân hàng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep25-s06` 2026-12-12T17:00:00+07:00: Giảm phát: giá không tăng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep25-s07` 2026-12-13T15:45:00+07:00: Dân số già hóa #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep25-s08` 2026-12-13T15:45:00+07:00: Những lần thử chính sách #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep25-s09` 2026-12-13T15:45:00+07:00: Bài học từ Nhật Bản #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s07` 2026-12-17T18:00:00+07:00: Dân số già hóa #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s08` 2026-12-17T20:00:00+07:00: Những lần thử chính sách #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep25-s09` 2026-12-17T21:30:00+07:00: Bài học từ Nhật Bản #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep26-s01` 2026-12-13T15:45:00+07:00: Một hợp đồng bằng đô la #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep26-s02` 2026-12-13T15:45:00+07:00: Đồng tiền quyền lực là gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep26-s03` 2026-12-13T15:45:00+07:00: Thế giới trước khi có đô la #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh

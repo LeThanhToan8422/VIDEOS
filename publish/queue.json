@@ -7468,11 +7468,14 @@
     "bài học từ nhật bản"
    ],
    "file": "output/ep25/sau_dong_tien_ep25.mp4",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-17T19:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "z308MKu4g-o",
+     "url": "https://youtu.be/z308MKu4g-o",
+     "thumb": true,
+     "at": "2026-12-16T03:50:27"
     }
    }
   },
@@ -7500,11 +7503,14 @@
     "căn hộ của anh kenji"
    ],
    "caption": "Căn hộ của anh Kenji #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-17T08:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "l5tyZDJe4IY",
+     "url": "https://youtu.be/l5tyZDJe4IY",
+     "thumb": true,
+     "at": "2026-12-16T03:50:36"
     }
    }
   },
@@ -7532,11 +7538,14 @@
     "nhật bản ở đỉnh cao"
    ],
    "caption": "Nhật Bản ở đỉnh cao #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-17T09:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "2kaAi-9XZ_s",
+     "url": "https://youtu.be/2kaAi-9XZ_s",
+     "thumb": true,
+     "at": "2026-12-16T03:50:46"
     }
    }
   },
@@ -7564,11 +7573,14 @@
     "bong bóng tài sản hình thành"
    ],
    "caption": "Bong bóng tài sản hình thành #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-17T11:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "f1D1ZASGtwM",
+     "url": "https://youtu.be/f1D1ZASGtwM",
+     "thumb": true,
+     "at": "2026-12-16T03:50:57"
     }
    }
   },
@@ -7596,11 +7608,14 @@
     "bong bóng vỡ"
    ],
    "caption": "Bong bóng vỡ #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-17T12:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "ULBGKXEK400",
+     "url": "https://youtu.be/ULBGKXEK400",
+     "thumb": true,
+     "at": "2026-12-16T03:51:08"
     }
    }
   },
@@ -7628,11 +7643,14 @@
     "nợ xấu và ngân hàng"
    ],
    "caption": "Nợ xấu và ngân hàng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-17T14:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "Gtbk6dEVg4A",
+     "url": "https://youtu.be/Gtbk6dEVg4A",
+     "thumb": true,
+     "at": "2026-12-16T03:51:21"
     }
    }
   },
@@ -7695,11 +7713,14 @@
     "dân số già hóa"
    ],
    "caption": "Dân số già hóa #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-17T18:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "ZQpOcBoBRnA",
+     "url": "https://youtu.be/ZQpOcBoBRnA",
+     "thumb": true,
+     "at": "2026-12-16T03:51:30"
     }
    }
   },
@@ -7727,11 +7748,14 @@
     "những lần thử chính sách"
    ],
    "caption": "Những lần thử chính sách #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-17T20:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "7hAxI3UVmKQ",
+     "url": "https://youtu.be/7hAxI3UVmKQ",
+     "thumb": true,
+     "at": "2026-12-16T03:51:40"
     }
    }
   },
@@ -7759,11 +7783,14 @@
     "bài học từ nhật bản"
    ],
    "caption": "Bài học từ Nhật Bản #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-17T21:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "dbwdkWoc0cg",
+     "url": "https://youtu.be/dbwdkWoc0cg",
+     "thumb": true,
+     "at": "2026-12-16T03:51:50"
     }
    }
   },
