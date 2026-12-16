@@ -7824,11 +7824,14 @@
     "đặc quyền và cái giá phải trả"
    ],
    "file": "output/ep26/sau_dong_tien_ep26.mp4",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-18T19:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "9QBa7aleRnU",
+     "url": "https://youtu.be/9QBa7aleRnU",
+     "thumb": true,
+     "at": "2026-12-16T19:02:32"
     }
    }
   },
@@ -7856,11 +7859,14 @@
     "một hợp đồng bằng đô la"
    ],
    "caption": "Một hợp đồng bằng đô la #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-18T08:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "pYAO60lzX3M",
+     "url": "https://youtu.be/pYAO60lzX3M",
+     "thumb": true,
+     "at": "2026-12-16T19:02:39"
     }
    }
   },
@@ -7888,11 +7894,14 @@
     "đồng tiền quyền lực là gì"
    ],
    "caption": "Đồng tiền quyền lực là gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-18T09:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "Fw1F2bPcNNY",
+     "url": "https://youtu.be/Fw1F2bPcNNY",
+     "thumb": true,
+     "at": "2026-12-16T19:02:47"
     }
    }
   },
@@ -7920,11 +7929,14 @@
     "thế giới trước khi có đô la"
    ],
    "caption": "Thế giới trước khi có đô la #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-18T11:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "oMRcQlA1ESc",
+     "url": "https://youtu.be/oMRcQlA1ESc",
+     "thumb": true,
+     "at": "2026-12-16T19:02:55"
     }
    }
   },
@@ -7952,11 +7964,14 @@
     "hệ thống bretton woods"
    ],
    "caption": "Hệ thống Bretton Woods #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-18T12:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "aLW5navS430",
+     "url": "https://youtu.be/aLW5navS430",
+     "thumb": true,
+     "at": "2026-12-16T19:03:01"
     }
    }
   },
@@ -7984,11 +7999,14 @@
     "năm 1971: đô la rời vàng"
    ],
    "caption": "Năm 1971: đô la rời vàng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-18T14:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "vDICTbpNCEo",
+     "url": "https://youtu.be/vDICTbpNCEo",
+     "thumb": true,
+     "at": "2026-12-16T19:03:08"
     }
    }
   },
@@ -8016,11 +8034,14 @@
     "thương mại và hiệu ứng mạng lưới"
    ],
    "caption": "Thương mại và hiệu ứng mạng lưới #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-18T16:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "-7w9kkQXTN4",
+     "url": "https://youtu.be/-7w9kkQXTN4",
+     "thumb": true,
+     "at": "2026-12-16T19:03:15"
     }
    }
   },
@@ -8048,11 +8069,14 @@
     "thị trường tài chính và niềm tin"
    ],
    "caption": "Thị trường tài chính và niềm tin #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-18T18:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "zcZiAlLJ-iQ",
+     "url": "https://youtu.be/zcZiAlLJ-iQ",
+     "thumb": true,
+     "at": "2026-12-16T19:03:21"
     }
    }
   },
@@ -8080,11 +8104,14 @@
     "đặc quyền và cái giá phải trả"
    ],
    "caption": "Đặc quyền và cái giá phải trả #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-18T20:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "Wf2AFxpQcoU",
+     "url": "https://youtu.be/Wf2AFxpQcoU",
+     "thumb": true,
+     "at": "2026-12-16T19:03:28"
     }
    }
   },
@@ -8112,11 +8139,14 @@
     "đô la có bị thay thế không"
    ],
    "caption": "Đô la có bị thay thế không? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-18T21:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "-qcij7a6dn8",
+     "url": "https://youtu.be/-qcij7a6dn8",
+     "thumb": true,
+     "at": "2026-12-16T19:03:35"
     }
    }
   },

@@ -198,15 +198,15 @@
 - `ep25-s07` 2026-12-17T18:00:00+07:00: Dân số già hóa #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep25-s08` 2026-12-17T20:00:00+07:00: Những lần thử chính sách #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep25-s09` 2026-12-17T21:30:00+07:00: Bài học từ Nhật Bản #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep26-s01` 2026-12-13T15:45:00+07:00: Một hợp đồng bằng đô la #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep26-s02` 2026-12-13T15:45:00+07:00: Đồng tiền quyền lực là gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep26-s03` 2026-12-13T15:45:00+07:00: Thế giới trước khi có đô la #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep26-s04` 2026-12-13T15:45:00+07:00: Hệ thống Bretton Woods #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep26-s05` 2026-12-13T15:45:00+07:00: Năm 1971: đô la rời vàng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep26-s06` 2026-12-13T15:45:00+07:00: Thương mại và hiệu ứng mạng lưới #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep26-s07` 2026-12-13T15:45:00+07:00: Thị trường tài chính và niềm tin #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep26-s08` 2026-12-13T15:45:00+07:00: Đặc quyền và cái giá phải trả #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep26-s09` 2026-12-13T15:45:00+07:00: Đô la có bị thay thế không? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s01` 2026-12-18T08:00:00+07:00: Một hợp đồng bằng đô la #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s02` 2026-12-18T09:30:00+07:00: Đồng tiền quyền lực là gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s03` 2026-12-18T11:00:00+07:00: Thế giới trước khi có đô la #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s04` 2026-12-18T12:30:00+07:00: Hệ thống Bretton Woods #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s05` 2026-12-18T14:00:00+07:00: Năm 1971: đô la rời vàng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s06` 2026-12-18T16:00:00+07:00: Thương mại và hiệu ứng mạng lưới #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s07` 2026-12-18T18:00:00+07:00: Thị trường tài chính và niềm tin #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s08` 2026-12-18T20:00:00+07:00: Đặc quyền và cái giá phải trả #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep26-s09` 2026-12-18T21:30:00+07:00: Đô la có bị thay thế không? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep27-s01` 2026-12-13T15:45:00+07:00: Hai lần đổi tiền của chị Lan #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep27-s02` 2026-12-13T15:45:00+07:00: BRICS là gì và ai ở trong đó #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep27-s03` 2026-12-13T15:45:00+07:00: BRICS lớn đến đâu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
