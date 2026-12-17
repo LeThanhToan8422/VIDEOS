@@ -46,14 +46,19 @@ def shorts():
     """danh sách short theo thứ tự hàng đợi; chỉ lấy short có file và caption"""
     q = (jload('publish/queue.json') or sys.exit('chưa có publish/queue.json'))['items']
     out = [i for i in q if i['kind'] == 'short' and media.exists(i['file']) and i.get('caption')]
-    if SERVICE == 'instagram':  # ep02/ep03 đã đăng YouTube nên không nằm trong queue.json; Instagram đăng từ ep02
+    if SERVICE in ('instagram', 'facebook'):  # ep02/ep03 đã đăng YouTube nên không nằm trong queue.json; Instagram đăng từ ep02
         extra = []
         for ep in ('ep02', 'ep03'):
             for k, sh in enumerate((jload(f'episodes/{ep}/publish.json') or {}).get('shorts', []), 1):
                 extra.append({'id': f'{ep}-s{k:02d}', 'ep': ep, 'kind': 'short', 'file': sh['file'], 'title': sh['title'],
                               'description': sh['description'], 'caption': sh['caption']})
         out = [i for i in extra if media.exists(i['file'])] + out
-    for l in (q if SERVICE == 'facebook' else []):  # TikTok/Instagram chỉ nhận short (video dài > 10' bị Buffer từ chối)
+    xl = []
+    if SERVICE == 'facebook':  # video đầy đủ ep02/ep03 (không nằm trong queue.json)
+        for ep in ('ep02', 'ep03'):
+            lg = (jload(f'episodes/{ep}/publish.json') or {}).get('long')
+            if lg: xl.append({'id': f'{ep}-long', 'ep': ep, 'kind': 'long', 'file': lg['file'], 'title': lg['title'], 'description': lg['description'], 'tags': lg.get('tags', [])})
+    for l in (xl + q if SERVICE == 'facebook' else []):  # TikTok/Instagram chỉ nhận short (video dài > 10' bị Buffer từ chối)
         # mỗi tập: 9 short rồi video hoàn chỉnh = 10 bài (đủ 1 lô Buffer free), xong tập này mới sang tập khác
         if l['kind'] == 'long' and media.exists(l['file']):
             n = max([k for k, i in enumerate(out) if i['ep'] == l['ep']] or [-1])
@@ -226,16 +231,19 @@ def ep_days(st):
 
 def next_free_day(st):
     now = dt.datetime.now(VN); last = max(ep_days(st).values(), default=dt.date.min)
-    base = now.date() if now.hour < 7 else now.date() + dt.timedelta(days=1)
+    base = now.date() if now.hour < (21 if SERVICE == 'facebook' else 7) else now.date() + dt.timedelta(days=1)  # Facebook: tập mới được đăng ngay trong ngày
     return max(last + dt.timedelta(days=1), base)
 
 
 def plan_due(todo, st):
     """giờ hẹn cho các bài sắp đẩy: tập đang dở giữ ngày cũ, tập mới lấy ngày kế tiếp (mỗi ngày 1 tập)"""
     days = ep_days(st); nxt = next_free_day(st); out = []; floor = dt.datetime.now(VN) + dt.timedelta(minutes=10)
+    prev = {}
     for it in todo:
         if it['ep'] not in days: days[it['ep']] = nxt; nxt += dt.timedelta(days=1)
-        out.append(max(cal_time(days[it['ep']], it), floor))
+        t = max(cal_time(days[it['ep']], it), floor)
+        if it['ep'] in prev and t <= prev[it['ep']]: t = prev[it['ep']] + dt.timedelta(minutes=15)  # phần đã quá giờ: nối nhau cách 15', không dồn một phút
+        prev[it['ep']] = t; out.append(t)
     return out
 
 
