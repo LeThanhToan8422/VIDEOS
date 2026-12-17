@@ -207,15 +207,15 @@
 - `ep26-s07` 2026-12-18T18:00:00+07:00: Thị trường tài chính và niềm tin #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep26-s08` 2026-12-18T20:00:00+07:00: Đặc quyền và cái giá phải trả #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep26-s09` 2026-12-18T21:30:00+07:00: Đô la có bị thay thế không? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep27-s01` 2026-12-13T15:45:00+07:00: Hai lần đổi tiền của chị Lan #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep27-s02` 2026-12-13T15:45:00+07:00: BRICS là gì và ai ở trong đó #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep27-s03` 2026-12-13T15:45:00+07:00: BRICS lớn đến đâu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep27-s04` 2026-12-13T15:45:00+07:00: Vì sao đồng đô la đang đứng đầu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep27-s05` 2026-12-13T15:45:00+07:00: Vì sao một số nước muốn bớt phụ thuộc #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep27-s06` 2026-12-13T15:45:00+07:00: BRICS đang xây những công cụ nào #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep27-s07` 2026-12-13T15:45:00+07:00: Những rào cản và phản ứng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep27-s08` 2026-12-13T16:00:00+07:00: Việt Nam và người dân ở đâu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep27-s09` 2026-12-13T16:00:00+07:00: Những điều rút ra #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s01` 2026-12-19T08:00:00+07:00: Hai lần đổi tiền của chị Lan #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s02` 2026-12-19T09:30:00+07:00: BRICS là gì và ai ở trong đó #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s03` 2026-12-19T11:00:00+07:00: BRICS lớn đến đâu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s04` 2026-12-19T12:30:00+07:00: Vì sao đồng đô la đang đứng đầu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s05` 2026-12-19T14:00:00+07:00: Vì sao một số nước muốn bớt phụ thuộc #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s06` 2026-12-19T16:00:00+07:00: BRICS đang xây những công cụ nào #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s07` 2026-12-19T18:00:00+07:00: Những rào cản và phản ứng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s08` 2026-12-19T20:00:00+07:00: Việt Nam và người dân ở đâu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep27-s09` 2026-12-19T21:30:00+07:00: Những điều rút ra #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep28-s01` 2026-12-13T16:00:00+07:00: Chiếc xe tải của anh Hùng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep28-s02` 2026-12-13T16:00:00+07:00: Dầu mỏ là máu của nền kinh tế? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep28-s03` 2026-12-13T16:00:00+07:00: Giá dầu vì sao dao động dữ dội? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh

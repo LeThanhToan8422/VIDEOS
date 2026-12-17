@@ -8180,11 +8180,14 @@
     "việt nam và người dân ở đâu"
    ],
    "file": "output/ep27/sau_dong_tien_ep27.mp4",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-19T19:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "269qqNz3DD8",
+     "url": "https://youtu.be/269qqNz3DD8",
+     "thumb": true,
+     "at": "2026-12-17T15:15:28"
     }
    }
   },
@@ -8212,11 +8215,14 @@
     "hai lần đổi tiền của chị lan"
    ],
    "caption": "Hai lần đổi tiền của chị Lan #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-19T08:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "VB6Li-YQoZY",
+     "url": "https://youtu.be/VB6Li-YQoZY",
+     "thumb": true,
+     "at": "2026-12-17T15:15:34"
     }
    }
   },
@@ -8244,11 +8250,14 @@
     "brics là gì và ai ở trong đó"
    ],
    "caption": "BRICS là gì và ai ở trong đó #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-19T09:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "dObdgb4AcMI",
+     "url": "https://youtu.be/dObdgb4AcMI",
+     "thumb": true,
+     "at": "2026-12-17T15:15:43"
     }
    }
   },
@@ -8276,11 +8285,14 @@
     "brics lớn đến đâu"
    ],
    "caption": "BRICS lớn đến đâu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-19T11:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "NwEpGxkWb5k",
+     "url": "https://youtu.be/NwEpGxkWb5k",
+     "thumb": true,
+     "at": "2026-12-17T15:15:52"
     }
    }
   },
@@ -8308,11 +8320,14 @@
     "vì sao đồng đô la đang đứng đầu"
    ],
    "caption": "Vì sao đồng đô la đang đứng đầu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-19T12:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "Vvubjnkpjbo",
+     "url": "https://youtu.be/Vvubjnkpjbo",
+     "thumb": true,
+     "at": "2026-12-17T15:16:00"
     }
    }
   },
@@ -8340,11 +8355,14 @@
     "vì sao một số nước muốn bớt phụ thuộc"
    ],
    "caption": "Vì sao một số nước muốn bớt phụ thuộc #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-19T14:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "9jrWcS-MFeE",
+     "url": "https://youtu.be/9jrWcS-MFeE",
+     "thumb": true,
+     "at": "2026-12-17T15:16:10"
     }
    }
   },
@@ -8372,11 +8390,14 @@
     "brics đang xây những công cụ nào"
    ],
    "caption": "BRICS đang xây những công cụ nào #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-19T16:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "Bz7Rt2tOvz0",
+     "url": "https://youtu.be/Bz7Rt2tOvz0",
+     "thumb": true,
+     "at": "2026-12-17T15:16:19"
     }
    }
   },
@@ -8404,11 +8425,14 @@
     "những rào cản và phản ứng"
    ],
    "caption": "Những rào cản và phản ứng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T15:45:00+07:00",
+   "publish_at": "2026-12-19T18:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "9oiSN-w1XA4",
+     "url": "https://youtu.be/9oiSN-w1XA4",
+     "thumb": true,
+     "at": "2026-12-17T15:16:29"
     }
    }
   },
@@ -8436,11 +8460,14 @@
     "việt nam và người dân ở đâu"
    ],
    "caption": "Việt Nam và người dân ở đâu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-19T20:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "wsFF9rjpyxg",
+     "url": "https://youtu.be/wsFF9rjpyxg",
+     "thumb": true,
+     "at": "2026-12-17T15:16:38"
     }
    }
   },
@@ -8468,11 +8495,14 @@
     "những điều rút ra"
    ],
    "caption": "Những điều rút ra #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-19T21:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "SPHzHQLI1A0",
+     "url": "https://youtu.be/SPHzHQLI1A0",
+     "thumb": true,
+     "at": "2026-12-17T15:16:45"
     }
    }
   },
