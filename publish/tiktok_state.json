@@ -446,5 +446,37 @@
   "dueAt": "2026-12-18T01:00:00.000Z",
   "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep11-s01_tt.mp4",
   "thumb": true
+ },
+ "ep11-s02": {
+  "state": "queued",
+  "post": "6b23897bdf101201b0dd9ca3",
+  "dueAt": "2026-12-18T02:30:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep11-s02_tt.mp4",
+  "thumb": true
+ },
+ "ep11-s03": {
+  "state": "queued",
+  "post": "6b23898c9e2b71323a209460",
+  "dueAt": "2026-12-18T04:00:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep11-s03_tt.mp4",
+  "thumb": true
+ },
+ "ep11-s04": {
+  "state": "queued",
+  "post": "6b2389a37f34d5a51fe1316e",
+  "dueAt": "2026-12-18T05:30:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep11-s04_tt.mp4",
+  "thumb": true
+ },
+ "ep11-s05": {
+  "state": "error",
+  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+ },
+ "ep11-s06": {
+  "state": "queued",
+  "post": "6b238a444de1011d29044d4b",
+  "dueAt": "2026-12-18T09:00:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep11-s06_tt.mp4",
+  "thumb": true
  }
 }
