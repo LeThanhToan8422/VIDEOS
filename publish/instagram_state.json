@@ -306,5 +306,12 @@
   "dueAt": "2026-12-18T14:30:00.000Z",
   "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep06-s09_ig.mp4",
   "thumb": true
+ },
+ "ep07-s01": {
+  "state": "queued",
+  "post": "6b243bcd80d995fd03b12b23",
+  "dueAt": "2026-12-19T01:00:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep07-s01_ig.mp4",
+  "thumb": true
  }
 }
