@@ -469,8 +469,11 @@
   "thumb": true
  },
  "ep11-s05": {
-  "state": "error",
-  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "state": "queued",
+  "post": "6b238c139e2b71323a21a057",
+  "dueAt": "2026-12-18T07:00:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep11-s05_tt.mp4",
+  "thumb": true
  },
  "ep11-s06": {
   "state": "queued",
