@@ -509,5 +509,26 @@
   "dueAt": "2026-12-19T01:00:00.000Z",
   "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep12-s01_tt.mp4",
   "thumb": true
+ },
+ "ep12-s02": {
+  "state": "queued",
+  "post": "6b24c2c6fe56bf747ced8037",
+  "dueAt": "2026-12-19T02:30:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep12-s02_tt.mp4",
+  "thumb": true
+ },
+ "ep12-s03": {
+  "state": "queued",
+  "post": "6b24c2d9c0c7ba1de17b2044",
+  "dueAt": "2026-12-19T04:00:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep12-s03_tt.mp4",
+  "thumb": true
+ },
+ "ep12-s04": {
+  "state": "queued",
+  "post": "6b24c2ed51188606e6163b1d",
+  "dueAt": "2026-12-19T05:30:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep12-s04_tt.mp4",
+  "thumb": true
  }
 }
