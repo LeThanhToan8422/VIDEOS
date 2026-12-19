@@ -572,5 +572,12 @@
   "dueAt": "2026-12-20T01:00:00.000Z",
   "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep13-s01_tt.mp4",
   "thumb": true
+ },
+ "ep13-s02": {
+  "state": "queued",
+  "post": "6b25db206bf2cf66f5e6fd6d",
+  "dueAt": "2026-12-20T02:30:00.000Z",
+  "media": "https://github.com/LeThanhToan8422/VIDEOS/releases/download/tiktok-media-sdt/ep13-s02_tt.mp4",
+  "thumb": true
  }
 }
