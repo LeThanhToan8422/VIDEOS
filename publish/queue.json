@@ -8535,11 +8535,14 @@
     "từ giá dầu đến lạm phát"
    ],
    "file": "output/ep28/sau_dong_tien_ep28.mp4",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-23T19:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "kzjljz5JspU",
+     "url": "https://youtu.be/kzjljz5JspU",
+     "thumb": true,
+     "at": "2026-12-22T15:06:06"
     }
    }
   },
@@ -8567,11 +8570,14 @@
     "chiếc xe tải của anh hùng"
    ],
    "caption": "Chiếc xe tải của anh Hùng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-23T08:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "mHlBNDnnLwc",
+     "url": "https://youtu.be/mHlBNDnnLwc",
+     "thumb": true,
+     "at": "2026-12-22T15:06:17"
     }
    }
   },
@@ -8599,11 +8605,14 @@
     "dầu mỏ là máu của nền kinh tế"
    ],
    "caption": "Dầu mỏ là máu của nền kinh tế? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-23T09:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "AVsYmG4jRZA",
+     "url": "https://youtu.be/AVsYmG4jRZA",
+     "thumb": true,
+     "at": "2026-12-22T15:06:27"
     }
    }
   },
@@ -8631,11 +8640,14 @@
     "giá dầu vì sao dao động dữ dội"
    ],
    "caption": "Giá dầu vì sao dao động dữ dội? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-23T11:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "jx7jcXzXv48",
+     "url": "https://youtu.be/jx7jcXzXv48",
+     "thumb": true,
+     "at": "2026-12-22T15:06:37"
     }
    }
   },
@@ -8663,11 +8675,14 @@
     "opec và opec+: ai chỉnh vòi dầu"
    ],
    "caption": "OPEC và OPEC+: ai chỉnh vòi dầu? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-23T12:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "yg4PImh6oms",
+     "url": "https://youtu.be/yg4PImh6oms",
+     "thumb": true,
+     "at": "2026-12-22T15:06:45"
     }
    }
   },
@@ -8695,11 +8710,14 @@
     "địa chính trị: khi dầu thành vũ khí"
    ],
    "caption": "Địa chính trị: khi dầu thành vũ khí #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-23T14:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "mzgNIF_XpGc",
+     "url": "https://youtu.be/mzgNIF_XpGc",
+     "thumb": true,
+     "at": "2026-12-22T15:06:53"
     }
    }
   },
@@ -8727,11 +8745,14 @@
     "vận tải: cả chuỗi cung ứng đi vòng"
    ],
    "caption": "Vận tải: cả chuỗi cung ứng đi vòng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-23T16:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "roIVRZg2GeQ",
+     "url": "https://youtu.be/roIVRZg2GeQ",
+     "thumb": true,
+     "at": "2026-12-22T15:07:02"
     }
    }
   },
@@ -8759,11 +8780,14 @@
     "từ giá dầu đến lạm phát"
    ],
    "caption": "Từ giá dầu đến lạm phát #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-23T18:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "czyLkbxVA4Y",
+     "url": "https://youtu.be/czyLkbxVA4Y",
+     "thumb": true,
+     "at": "2026-12-22T15:07:10"
     }
    }
   },
@@ -8791,11 +8815,14 @@
     "có cách nào giảm cú sốc dầu"
    ],
    "caption": "Có cách nào giảm cú sốc dầu? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-23T20:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "q29ZZM5hN1g",
+     "url": "https://youtu.be/q29ZZM5hN1g",
+     "thumb": true,
+     "at": "2026-12-22T15:07:18"
     }
    }
   },
@@ -8823,11 +8850,14 @@
     "giá dầu ảnh hưởng gì đến bạn"
    ],
    "caption": "Giá dầu ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-23T21:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "194lHBk09oo",
+     "url": "https://youtu.be/194lHBk09oo",
+     "thumb": true,
+     "at": "2026-12-22T15:07:26"
     }
    }
   },

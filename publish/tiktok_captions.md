@@ -216,15 +216,15 @@
 - `ep27-s07` 2026-12-19T18:00:00+07:00: Những rào cản và phản ứng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep27-s08` 2026-12-19T20:00:00+07:00: Việt Nam và người dân ở đâu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep27-s09` 2026-12-19T21:30:00+07:00: Những điều rút ra #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep28-s01` 2026-12-13T16:00:00+07:00: Chiếc xe tải của anh Hùng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep28-s02` 2026-12-13T16:00:00+07:00: Dầu mỏ là máu của nền kinh tế? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep28-s03` 2026-12-13T16:00:00+07:00: Giá dầu vì sao dao động dữ dội? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep28-s04` 2026-12-13T16:00:00+07:00: OPEC và OPEC+: ai chỉnh vòi dầu? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep28-s05` 2026-12-13T16:00:00+07:00: Địa chính trị: khi dầu thành vũ khí #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep28-s06` 2026-12-13T16:00:00+07:00: Vận tải: cả chuỗi cung ứng đi vòng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep28-s07` 2026-12-13T16:00:00+07:00: Từ giá dầu đến lạm phát #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep28-s08` 2026-12-13T16:00:00+07:00: Có cách nào giảm cú sốc dầu? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep28-s09` 2026-12-13T16:00:00+07:00: Giá dầu ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s01` 2026-12-23T08:00:00+07:00: Chiếc xe tải của anh Hùng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s02` 2026-12-23T09:30:00+07:00: Dầu mỏ là máu của nền kinh tế? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s03` 2026-12-23T11:00:00+07:00: Giá dầu vì sao dao động dữ dội? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s04` 2026-12-23T12:30:00+07:00: OPEC và OPEC+: ai chỉnh vòi dầu? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s05` 2026-12-23T14:00:00+07:00: Địa chính trị: khi dầu thành vũ khí #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s06` 2026-12-23T16:00:00+07:00: Vận tải: cả chuỗi cung ứng đi vòng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s07` 2026-12-23T18:00:00+07:00: Từ giá dầu đến lạm phát #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s08` 2026-12-23T20:00:00+07:00: Có cách nào giảm cú sốc dầu? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep28-s09` 2026-12-23T21:30:00+07:00: Giá dầu ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep29-s01` 2026-12-13T16:00:00+07:00: Một xưởng van ở nam nước Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep29-s02` 2026-12-13T16:00:00+07:00: Những con số về nền công nghiệp Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep29-s03` 2026-12-13T16:00:00+07:00: Vì sao chế tạo lại kiếm được nhiều tiền? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
