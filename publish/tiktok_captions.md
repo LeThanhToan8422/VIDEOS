@@ -225,15 +225,15 @@
 - `ep28-s07` 2026-12-23T18:00:00+07:00: Từ giá dầu đến lạm phát #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep28-s08` 2026-12-23T20:00:00+07:00: Có cách nào giảm cú sốc dầu? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep28-s09` 2026-12-23T21:30:00+07:00: Giá dầu ảnh hưởng gì đến bạn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep29-s01` 2026-12-13T16:00:00+07:00: Một xưởng van ở nam nước Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep29-s02` 2026-12-13T16:00:00+07:00: Những con số về nền công nghiệp Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep29-s03` 2026-12-13T16:00:00+07:00: Vì sao chế tạo lại kiếm được nhiều tiền? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep29-s04` 2026-12-13T16:00:00+07:00: Mittelstand: trái tim của nền kinh tế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep29-s05` 2026-12-13T16:00:00+07:00: Những nhà vô địch thầm lặng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep29-s06` 2026-12-13T16:00:00+07:00: Người thợ, trường nghề và nghiên cứu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep29-s07` 2026-12-13T16:00:00+07:00: Năng suất: làm ít giờ hơn, làm giỏi hơn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep29-s08` 2026-12-13T16:00:00+07:00: Những sức ép đang đè lên mô hình Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep29-s09` 2026-12-13T16:00:00+07:00: Đức cho chúng ta biết điều gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s01` 2026-12-24T08:00:00+07:00: Một xưởng van ở nam nước Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s02` 2026-12-24T09:30:00+07:00: Những con số về nền công nghiệp Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s03` 2026-12-24T11:00:00+07:00: Vì sao chế tạo lại kiếm được nhiều tiền? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s04` 2026-12-24T12:30:00+07:00: Mittelstand: trái tim của nền kinh tế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s05` 2026-12-24T14:00:00+07:00: Những nhà vô địch thầm lặng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s06` 2026-12-24T16:00:00+07:00: Người thợ, trường nghề và nghiên cứu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s07` 2026-12-24T18:00:00+07:00: Năng suất: làm ít giờ hơn, làm giỏi hơn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s08` 2026-12-24T20:00:00+07:00: Những sức ép đang đè lên mô hình Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep29-s09` 2026-12-24T21:30:00+07:00: Đức cho chúng ta biết điều gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep30-s01` 2026-12-13T16:00:00+07:00: Một buổi sáng của anh Nam #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep30-s02` 2026-12-13T16:00:00+07:00: Chính phủ: quyền lực trong biên giới #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep30-s03` 2026-12-13T16:00:00+07:00: Ngân hàng trung ương: người giữ nhịp #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh

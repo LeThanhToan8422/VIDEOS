@@ -8889,11 +8889,14 @@
     "người thợ, trường nghề và nghiên cứu"
    ],
    "file": "output/ep29/sau_dong_tien_ep29.mp4",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-24T19:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "r_S_gzJY_eA",
+     "url": "https://youtu.be/r_S_gzJY_eA",
+     "thumb": true,
+     "at": "2026-12-22T16:00:26"
     }
    }
   },
@@ -8921,11 +8924,14 @@
     "một xưởng van ở nam nước đức"
    ],
    "caption": "Một xưởng van ở nam nước Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-24T08:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "GcmR97RqC-c",
+     "url": "https://youtu.be/GcmR97RqC-c",
+     "thumb": true,
+     "at": "2026-12-22T16:00:35"
     }
    }
   },
@@ -8953,11 +8959,14 @@
     "những con số về nền công nghiệp đức"
    ],
    "caption": "Những con số về nền công nghiệp Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-24T09:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "BKPNbFN9eEo",
+     "url": "https://youtu.be/BKPNbFN9eEo",
+     "thumb": true,
+     "at": "2026-12-22T16:00:44"
     }
    }
   },
@@ -8985,11 +8994,14 @@
     "vì sao chế tạo lại kiếm được nhiều tiền"
    ],
    "caption": "Vì sao chế tạo lại kiếm được nhiều tiền? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-24T11:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "EXRYD3yf_Hc",
+     "url": "https://youtu.be/EXRYD3yf_Hc",
+     "thumb": true,
+     "at": "2026-12-22T16:00:56"
     }
    }
   },
@@ -9017,11 +9029,14 @@
     "mittelstand: trái tim của nền kinh tế"
    ],
    "caption": "Mittelstand: trái tim của nền kinh tế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-24T12:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "AeKTr1vDd5k",
+     "url": "https://youtu.be/AeKTr1vDd5k",
+     "thumb": true,
+     "at": "2026-12-22T16:01:08"
     }
    }
   },
@@ -9049,11 +9064,14 @@
     "những nhà vô địch thầm lặng"
    ],
    "caption": "Những nhà vô địch thầm lặng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-24T14:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "y4eDKNHdk-M",
+     "url": "https://youtu.be/y4eDKNHdk-M",
+     "thumb": true,
+     "at": "2026-12-22T16:01:19"
     }
    }
   },
@@ -9081,11 +9099,14 @@
     "người thợ, trường nghề và nghiên cứu"
    ],
    "caption": "Người thợ, trường nghề và nghiên cứu #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-24T16:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "Mg6RUnAyEg8",
+     "url": "https://youtu.be/Mg6RUnAyEg8",
+     "thumb": true,
+     "at": "2026-12-22T16:01:29"
     }
    }
   },
@@ -9113,11 +9134,14 @@
     "năng suất: làm ít giờ hơn, làm giỏi hơn"
    ],
    "caption": "Năng suất: làm ít giờ hơn, làm giỏi hơn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-24T18:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "GR3yket-fEk",
+     "url": "https://youtu.be/GR3yket-fEk",
+     "thumb": true,
+     "at": "2026-12-22T16:01:37"
     }
    }
   },
@@ -9145,11 +9169,14 @@
     "những sức ép đang đè lên mô hình đức"
    ],
    "caption": "Những sức ép đang đè lên mô hình Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-24T20:00:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "rUuxhJLh6kA",
+     "url": "https://youtu.be/rUuxhJLh6kA",
+     "thumb": true,
+     "at": "2026-12-22T16:01:45"
     }
    }
   },
@@ -9177,11 +9204,14 @@
     "đức cho chúng ta biết điều gì"
    ],
    "caption": "Đức cho chúng ta biết điều gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh",
-   "publish_at": "2026-12-13T16:00:00+07:00",
+   "publish_at": "2026-12-24T21:30:00+07:00",
    "platforms": {
     "youtube": {
-     "state": "error",
-     "error": "400 Client Error: Bad Request for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+     "state": "uploaded",
+     "id": "NrfH5-iSB7Y",
+     "url": "https://youtu.be/NrfH5-iSB7Y",
+     "thumb": true,
+     "at": "2026-12-22T16:01:57"
     }
    }
   },
