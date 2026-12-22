@@ -1,0 +1,1 @@
+{"layers": ["far", "mid", "ground", "props", "fg"], "kw": {"exposure": 0.96, "shadow_tint": [0.04, 0.02, 0.08], "hi_tint": [1.05, 1.0, 0.93], "sat": 1.15, "bloom": 0.2, "thr": 0.82, "vig": 0.4, "grain": 0.014}}

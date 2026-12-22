@@ -14,15 +14,11 @@ VIDEOS/
 │       ├── script.md         kịch bản gốc
 │       ├── build_beats.py    script.md -> beats.json (chia nhịp, chuẩn hóa số cho TTS)
 │       ├── beats.json        các nhịp (mỗi nhịp = một câu đọc)
-│       ├── plan.js           kế hoạch cảnh/nhân vật theo nhịp của tập này
 │       └── voice/            job Kaggle sinh giọng (run.py + kernel-metadata.json)
-├── studio/                   CODE DÙNG CHUNG cho mọi tập
-│   ├── engine/               engine đồ họa 2D SVG (engine.js, scenes.js, lib.js, ep.html)
-│   ├── characters/           nhân vật vẽ bằng code (cast.js, rig.js, expressions.js)
-│   └── tools/                công cụ dòng lệnh
+├── studio/                   CODE DÙNG CHUNG: engine/ (chibi 2D pycairo), series/sdt/ (nhân vật, nền, ánh sáng, clip mẫu), tools/ (Kaggle, timeline, shorts, publish)
+│   └── tools/                công cụ dòng lệnh (Actions chạy publish.py, media.py, publish_tiktok.py ở đây: đừng đổi đường dẫn)
 │       ├── kaggle_run.sh     đẩy job giọng lên Kaggle, tự xử lý QUEUED, tải wav về
 │       ├── timeline_ep.py    wav + beats -> timeline.json, phụ đề, voice.wav
-│       ├── render_ep.mjs     render khung hình song song (Chrome headless)
 │       ├── brand.py          intro 5s + outro 16s của kênh (xu vàng ₫, nút ĐĂNG KÝ) và thẻ mở/cuối cho shorts
 │       └── make_shorts.py    cắt shorts từ video dài, thêm thẻ mở/cuối nối tập
 ├── build/<ep>/               (git bỏ qua) file trung gian: wavs/, timeline.json, voice.wav, frames/, stills/, shorts/
@@ -38,10 +34,9 @@ Quy ước: **mọi lệnh chạy từ gốc repo**; dữ liệu riêng của t�
 python episodes/ep02/build_beats.py                      # 1. kịch bản -> beats.json
 bash   studio/tools/kaggle_run.sh ep02                   # 2. giọng trên Kaggle -> build/ep02/wavs/
 python studio/tools/timeline_ep.py ep02                  # 3. timeline + voice.wav
-node   studio/tools/render_ep.mjs ep02 still 5,60,120    # 4. xem khung tĩnh trước
-node   studio/tools/render_ep.mjs ep02 frames 3          # 5. render toàn bộ (chạy tiếp được nếu bị ngắt)
-ffmpeg -framerate 30 -i build/ep02/frames/f%06d.jpg -i build/ep02/voice.wav   -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -shortest output/ep02/sau_dong_tien_ep02.mp4   # 6. ghép
+python -X utf8 studio/series/sdt/pilot_clip.py 1.5 5   # 4. xem khung tĩnh (giây) trước
+python -X utf8 studio/series/sdt/pilot_clip.py        # 5. render đoạn mẫu -> output/_test/ (mẫu để dựng cả tập)
 python -X utf8 studio/tools/make_shorts.py ep02          # 7. shorts -> output/ep02/shorts/
 ```
 
-Tập mới: thêm `episodes/epNN/` (script, beats, plan.js, voice/), nhân vật mới vào `studio/characters/cast.js`.
+Tập mới: thêm `episodes/epNN/` (script, beats, voice/), nhân vật/nền mới vào `studio/series/sdt/`.
