@@ -1,0 +1,10 @@
+# Nguồn đã kiểm — Tập 37 (video 47) "Vì sao một quốc gia không thể tùy ý in tiền để giàu lên?" (Series 05)
+Tra bằng WebSearch 23/12/2026; chưa mở trang gốc. Làng Phước/ông Tâm là nhân vật giả định (minh họa bánh mì–tiền). Tập này tránh lặp ep21 (đã nói Weimar, Zimbabwe 79,6 tỷ %).
+- Ngưỡng siêu lạm phát >50%/tháng (Cagan 1956); Hanke: Hungary 7/1946 giá gấp đôi mỗi ~15 giờ (hạng 1), Zimbabwe 11/2008 hạng 2 (Cato Institute, Nasdaq, Inomics). Lời nêu "khoảng mười lăm giờ". Số Hanke cho Zimbabwe (79,6 tỷ %/tháng, gấp đôi ~25 giờ) đã dùng ở ep21; kết quả tìm kiếm phiên này không xác nhận → tập 47 KHÔNG lặp.
+- Weimar 1923: Pháp–Bỉ chiếm Ruhr 1/1923 vì Đức không giao đủ than bồi thường (34/36 lần); chính phủ trả lương người đình công bằng in tiền; 11/1923 1 USD = 4,2105×10^12 mác; Rentenmark ra đời 15/11/1923 (1 Rentenmark = 1 nghìn tỷ mác); lạm phát tháng đỉnh ~29.500% (một nguồn ghi tháng 11, nguồn khác ghi tháng 10 → lời không nêu tháng); nguyên nhân kết thúc còn tranh luận (Dawes Plan 1924) (Econlib, JCU, Wikipedia). Giá ổ bánh mì nguồn lệch → không dùng.
+- Zimbabwe: tờ 100 nghìn tỷ đô la Zimbabwe "hầu như không mua nổi ổ bánh mì"; bỏ đồng nội tệ năm 2009 cho dùng ngoại tệ (SCMP và các nguồn tìm được). 
+- Venezuela 2018: IMF dự báo lạm phát 1.000.000% (7/2018), sau đó 1,4 triệu % trong WEO 10/2018 (là dự báo, không phải số cuối); cắt 5 số không của đồng bolivar 8/2018 (WEF, PBS, NPR, Quartz).
+- Lạm phát VN: 1985 tổng điều chỉnh giá–lương–tiền + đổi tiền, phát hành vượt kế hoạch; 1986 ~774–775% (587% theo chỉ số giá bán lẻ); xuống hai con số năm 1990 (Tạp chí Công Thương, Đại biểu Nhân dân, Finhay, IMF WP 1996; xem ep31/sources.md).
+- Luật NSNN 83/2015/QH13 Điều 4, 7: bội chi bù đắp bằng vay trong nước và nước ngoài (xem ep15/sources.md) → lời chỉ nêu "các nguồn bù đắp là vay", không khẳng định cấm in tiền (chưa kiểm Luật NHNN).
+- Mỹ 2022: lạm phát ~9% cao nhất 40 năm (ep21/sources.md; 9,1% tháng 6/2022 theo BLS — kiểm lại ở ep21). Nhật Bản tạo tiền lớn, lạm phát thấp nhiều năm: kiến thức nền, nói chung chung.
+- Khẳng định "thuế lạm phát đánh nặng người nghèo": quan điểm kinh tế học thông dụng, lời dùng "thường".

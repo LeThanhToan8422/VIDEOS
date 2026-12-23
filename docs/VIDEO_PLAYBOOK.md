@@ -116,5 +116,16 @@ Video dài + shorts của ep02–ep30 đã render và nằm trong `output/` đ�
 - Cảnh: quán "Cà phê Nam" ở Đà Nẵng, nhân vật anh Nam. Giọng dùng lại `build/ep30/` (Hải Đăng). Dựng bằng `studio/series/sdt/pilot_clip.py`, ra `output/_test/sdt_pilot_cafe.mp4`.
 - Bài học: brow góc > 0 là giận; chữ hex phải đủ 6 ký tự; focus camera phải qua `clampf`; nhân vật quá to che biển hiệu (R≈160 ở cảnh rộng); render ~10 s/khung trên 1 lõi nên phải chạy Pool và tắt đa luồng cv2 trong worker.
 
+### 23/12/2026 — Viết kịch bản Series 05 (ep31–ep40, video 41–50), chưa dựng
+- Quy trình: tra cứu WebSearch -> viết `script.md` (10 PHẦN, 2.200–2.700 chữ nói, nhân vật giả định mỗi tập) -> tự duyệt khó tính (soát số, giảm suy diễn, cắt lặp giữa các tập) -> `sources.md` ghi rõ nguồn mạnh/yếu và mục CHƯA kiểm.
+- Bài học: (1) phải tra giá/tỷ giá HIỆN TẠI trước khi viết: bối cảnh năm 2026 đã đổi (vàng đỉnh ~5.600 USD tháng 1 rồi ~3.600 USD tháng 12; SJC ~190 -> ~134 triệu; USD +8%; Bitcoin −65% từ đỉnh) nên phải viết lại tập 41; (2) Nghị định 24/2012 đã bị Nghị định 232/2025 bãi bỏ độc quyền, đừng viết theo kiến thức cũ; (3) kết quả tìm kiếm hay lệch số giữa các nguồn: chỉ dùng khi ≥2 nguồn khớp hoặc ghi "khoảng"; (4) tránh lặp giữa tập (ep33 nói kỹ chênh lệch SJC, ep31 chỉ nhắc).
+- Việc còn lại trước khi dựng: kiểm các mục "CHƯA kiểm" trong từng `sources.md`; cập nhật số liệu giá nếu dựng sau vài tuần; rồi `build_beats.py` (sao từ ep30, thêm từ TTS: SJC, ETF, LBMA, ICE, DXY, SDR, Bitcoin...), Kaggle giọng, timeline, dựng theo phong cách chibi 2D.
+
+### 23/12/2026 — ep31 (video 41) dựng theo phong cách chibi 2D
+- Mới: nhân vật `ba_lan` (characters.py), cảnh `home` + `goldshop` (backgrounds/scenes_gold.py, sinh bằng `python -X utf8 studio/series/sdt/backgrounds/scenes_gold.py`), thẻ số liệu `cards.py` (stat/bars/drop/list), renderer chung `render_ep.py` đọc `episodes/<ep>/direction.py` (PART = cảnh/zoom/nét mặt theo phần, CARDS = thẻ theo khoảng beat).
+- Render theo từng PHẦN ra `build/<ep>/parts/pNN.mp4` (chạy lại được), `RFPS=15` rồi ffmpeg nhân lên 30 fps; ~0,6 khung/s trên 12 lõi ⇒ video 11 phút ≈ 4–5 giờ. Gộp: `render_ep.py <ep> concat` (cần `PYTHONPATH=episodes/<ep>:studio/series/sdt`). Xem thử: `render_ep.py <ep> still <giây>...`.
+- Rubric duyệt hình: `docs/REVIEW_RUBRIC.md` (cổng 9/10, tham khảo VIDEOS_2D_3D); nhật ký chấm từng tập ở `episodes/<ep>/REVIEW_LOG.md`. Bà Lan có tay riêng (`lan_arms`), 5 cảnh (home, home_night, goldshop, street, street_dusk), biểu cảm theo nội dung câu (`direction.mood`). Render hết RAM khi chạy song song với render khác: dùng `WORKERS` (mặc định 3), render theo đoạn 300 khung chạy lại được.
+- Lỗi gặp: thẻ nền trong suốt làm chữ bảng giá lộ xuyên ⇒ nền thẻ đặc (alpha 252).
+
 ### Đăng bài (publish)
 Sau khi xong video + shorts: `python -X utf8 studio/tools/publish.py meta <ep>` rồi `plan`/`run` (xem docs/PUBLISHING.md). Mô tả/chương/hashtag sinh tự động từ script + shorts.json; lịch mặc định 1 video dài/4 ngày + 3 shorts/ngày. Chỉ `run --go` khi người dùng bảo. Quy tắc đăng YouTube (giờ công khai = hiện tại+~15', không ngắt lệnh, bật khai báo AI, ảnh bìa từng short): xem mục "Quy tắc đăng YouTube" trong docs/PUBLISHING.md.

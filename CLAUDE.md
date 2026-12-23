@@ -21,3 +21,11 @@ Ready-made script: `studio/tools/kaggle_run.sh` (usage: `bash studio/tools/kaggl
 - Layout (see README.md): the ONLY style is 2D chibi (pycairo) in `studio/` (engine + `series/sdt/`), vertical 1080x1920 30fps. Per-episode data in `episodes/<ep>/` (script, beats, `voice/` Kaggle job), generated files only in `build/` and `output/`. Pipeline: Kaggle voice -> `studio/tools/timeline_ep.py` -> render script modelled on `studio/series/sdt/pilot_clip.py` (frames piped to ffmpeg) -> `make_shorts.py`. Run every command from the repo root.
 - **The old SVG + headless-Chrome style (white stick characters, `render_ep.mjs`, `plan.js`, `studio/engine`, `studio/characters`) was deleted on 2026-12-22 at the user's request. NEVER recreate it or follow it.** Style reference: `D:\Projects\VIDEOS_2D_3D`.
 - Characters are code-drawn chibi (pycairo, `studio/series/sdt/characters.py`), not AI images, and must fit each video's story. Review stills with the user before full renders.
+
+## Cổng duyệt hình 9/10 và quy tắc render (MANDATORY, thêm 23/12/2026)
+
+- **Đọc `docs/REVIEW_RUBRIC.md` trước khi dựng/duyệt hình** (tham khảo `D:\Projects\VIDEOS_2D_3D\series\tay_du_ky\docs\DESIGN_RULES.md`, bỏ phần hài/khổ ngang). Claude đóng 2 vai: người thiết kế + người review KHÓ TÍNH. **Mọi hạng mục >= 9/10 mới được render dài hay báo "đạt"; dưới 9 là KHÔNG ĐẠT.** Phải nhìn ảnh thật ở 3 mức (toàn khung, crop 100%, nhân vật + thẻ + phụ đề ở kích thước video, mỗi PHẦN ít nhất 1 khung), ghi điểm thật vào `episodes/<ep>/REVIEW_LOG.md` và báo người dùng. Điểm của người dùng là quyết định cuối.
+- **Thẻ số liệu** (`studio/series/sdt/cards.py`): số khớp kịch bản và `sources.md`, mục "CHƯA kiểm" phải ghi "khoảng/ước tính" trên thẻ; không che mặt/phụ đề; nền thẻ đặc + scrim tối phía sau.
+- **Render** (`studio/series/sdt/render_ep.py`, đọc `episodes/<ep>/direction.py`): máy chỉ có ~15 GB RAM, KHÔNG chạy song song với render khác (từng sập `ArrayMemoryError`). Mặc định `WORKERS=3`, render theo đoạn 300 khung chạy lại được. Chỉ tắt tiến trình do chính mình khởi động. Trước khi treo máy, thử 1 khung ở MỌI phần. Đổi hình/giọng thì phải render lại cả phần đã xong.
+- Không có Node trong dự án này (không cần `.nvmrc`).
+

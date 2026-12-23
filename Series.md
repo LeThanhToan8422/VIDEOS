@@ -1,6 +1,8 @@
 # KẾ HOẠCH 10 SERIES – SAU ĐỒNG TIỀN (100 video)
 
-> **Bắt đầu làm từ Series 02 – Ngân hàng và hệ thống tiền tệ** (video 11 → 20). **Video 11 đã xong** (= `ep01`).
+> **Cập nhật 23/12/2026:** Series 02, 03, 04 (video 11–40) đã render xong (thư mục `ep01`–`ep30`, phong cách SVG cũ). **Series 05 (video 41–50, thư mục `ep31`–`ep40`): kịch bản + nguồn đã viết xong 23/12/2026, CHƯA dựng giọng/hình.** Số thư mục `epNN` ≠ số video (ep01 = video 11, ep10 = video 20, ep11–ep20 = video 21–30, ep21–ep30 = video 31–40).
+> Đăng bài: YouTube ep04–ep29 đã đăng đủ; ep30 lỗi 429 (hết hạn mức), tự thử lại. Facebook/Instagram/TikTok đang đăng dần qua Buffer. Chi tiết: `publish/queue.json`, `docs/PUBLISHING.md`.
+> Chú thích: ✅ đã render xong · 📝 mới có kịch bản (`script.md` + `sources.md`).
 > Ưu tiên: **P1** làm trước · **P2** làm sau · **P3** làm cuối (chủ đề lớn, cần nhiều nghiên cứu).
 
 ## Mục lục
@@ -8,10 +10,10 @@
 | Series | Chủ đề                                              | Video  | Trạng thái                 |
 | :----: | --------------------------------------------------- | :----: | -------------------------- |
 |   01   | [TIỀN BẠC VÀ CUỘC SỐNG](#series-01)                 |  1–10  | ⏳ Chưa làm                |
-|   02   | [NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ](#series-02)         | 11–20  | ▶ **ĐANG LÀM** (1/10 xong) |
-|   03   | [KINH TẾ VIỆT NAM](#series-03)                      | 21–30  | ⏳ Chưa làm                |
-|   04   | [KINH TẾ THẾ GIỚI](#series-04)                      | 31–40  | ⏳ Chưa làm                |
-|   05   | [VÀNG, USD VÀ TỶ GIÁ](#series-05)                   | 41–50  | ⏳ Chưa làm                |
+|   02   | [NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ](#series-02)         | 11–20  | ✅ Xong 10/10 (ep01–ep10) |
+|   03   | [KINH TẾ VIỆT NAM](#series-03)                      | 21–30  | ✅ Xong 10/10 (ep11–ep20)         |
+|   04   | [KINH TẾ THẾ GIỚI](#series-04)                      | 31–40  | ✅ Xong 10/10 (ep21–ep30)         |
+|   05   | [VÀNG, USD VÀ TỶ GIÁ](#series-05)                   | 41–50  | 📝 Kịch bản xong (ep31–ep40) |
 |   06   | [CHỨNG KHOÁN VÀ ĐẦU TƯ](#series-06)                 | 51–60  | ⏳ Chưa làm                |
 |   07   | [BẤT ĐỘNG SẢN](#series-07)                          | 61–70  | ⏳ Chưa làm                |
 |   08   | [KHỦNG HOẢNG TÀI CHÍNH VÀ LỊCH SỬ](#series-08)      | 71–80  | ⏳ Chưa làm                |
@@ -39,20 +41,20 @@
 
 **Mục tiêu:** Giải thích hệ thống tài chính mà hầu hết mọi người đang sử dụng nhưng ít người hiểu rõ.
 
-> ▶ **Series đang làm đầu tiên.** Video 11 đã xong (`ep01`). Tiếp theo: 12, 13 (P1), rồi P2, P3.
+> ✅ Đã xong cả 10 video (ep01–ep10).
 
 |   #   | Tiêu đề                                                                    | Góc khai thác và nội dung chính                                                       | Ưu tiên |
 | :---: | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | :-----: |
 | 11 ✅ | **Ngân Hàng Thực Sự Kiếm Tiền Bằng Cách Nào Từ Tiền Gửi Của Bạn?**         | Huy động vốn, cho vay, chênh lệch lãi suất và phí dịch vụ.                            |  🔴 P1  |
-|  12   | **Ngân Hàng Có Thể Cho Vay Nhiều Tiền Hơn Số Tiền Đang Có Không?**         | Cơ chế tiền gửi, tạo tiền tín dụng, dự trữ và giới hạn thanh khoản.                   |  🔴 P1  |
-|  13   | **Điều Gì Xảy Ra Nếu Hàng Triệu Người Đồng Loạt Rút Tiền Khỏi Ngân Hàng?** | Bank run, thanh khoản, niềm tin và các biện pháp bảo vệ hệ thống.                     |  🔴 P1  |
-|  14   | **Vì Sao Ngân Hàng Trung Ương Có Quyền Lực Đến Vậy?**                      | Vai trò ngân hàng trung ương, điều hành tiền tệ và ổn định giá cả.                    |  🟡 P2  |
-|  15   | **Lãi Suất Ngân Hàng Được Quyết Định Như Thế Nào?**                        | Chi phí vốn, lạm phát, cung cầu tín dụng và chính sách tiền tệ.                       |  🔴 P1  |
-|  16   | **Tiền Mặt Đến Từ Đâu? Ai Có Quyền Tạo Ra Tiền?**                          | Quá trình phát hành tiền mặt và tạo tiền trong hệ thống ngân hàng.                    |  🔴 P1  |
-|  17   | **Vì Sao Gửi Tiền Ngân Hàng Có Thể Không Giúp Bạn Giàu Lên?**              | Lãi suất danh nghĩa, lạm phát và lợi suất thực.                                       |  🟡 P2  |
-|  18   | **Bí Mật Đằng Sau Thẻ Tín Dụng: Ngân Hàng Kiếm Tiền Từ Bạn Ra Sao?**       | Lãi vay, phí, thanh toán và mô hình kinh doanh thẻ.                                   |  🟡 P2  |
-|  19   | **SWIFT Là Gì? Làm Thế Nào Tiền Di Chuyển Giữa Các Quốc Gia?**             | Mạng lưới nhắn tin tài chính quốc tế, ngân hàng đại lý và thanh toán xuyên biên giới. |  🟡 P2  |
-|  20   | **Nếu Không Có Ngân Hàng, Nền Kinh Tế Sẽ Hoạt Động Như Thế Nào?**          | Vai trò trung gian vốn, thanh toán, tín dụng và những hệ quả khi hệ thống biến mất.   |  🟢 P3  |
+|  12 ✅   | **Ngân Hàng Có Thể Cho Vay Nhiều Tiền Hơn Số Tiền Đang Có Không?**         | Cơ chế tiền gửi, tạo tiền tín dụng, dự trữ và giới hạn thanh khoản.                   |  🔴 P1  |
+|  13 ✅   | **Điều Gì Xảy Ra Nếu Hàng Triệu Người Đồng Loạt Rút Tiền Khỏi Ngân Hàng?** | Bank run, thanh khoản, niềm tin và các biện pháp bảo vệ hệ thống.                     |  🔴 P1  |
+|  14 ✅   | **Vì Sao Ngân Hàng Trung Ương Có Quyền Lực Đến Vậy?**                      | Vai trò ngân hàng trung ương, điều hành tiền tệ và ổn định giá cả.                    |  🟡 P2  |
+|  15 ✅   | **Lãi Suất Ngân Hàng Được Quyết Định Như Thế Nào?**                        | Chi phí vốn, lạm phát, cung cầu tín dụng và chính sách tiền tệ.                       |  🔴 P1  |
+|  16 ✅   | **Tiền Mặt Đến Từ Đâu? Ai Có Quyền Tạo Ra Tiền?**                          | Quá trình phát hành tiền mặt và tạo tiền trong hệ thống ngân hàng.                    |  🔴 P1  |
+|  17 ✅   | **Vì Sao Gửi Tiền Ngân Hàng Có Thể Không Giúp Bạn Giàu Lên?**              | Lãi suất danh nghĩa, lạm phát và lợi suất thực.                                       |  🟡 P2  |
+|  18 ✅   | **Bí Mật Đằng Sau Thẻ Tín Dụng: Ngân Hàng Kiếm Tiền Từ Bạn Ra Sao?**       | Lãi vay, phí, thanh toán và mô hình kinh doanh thẻ.                                   |  🟡 P2  |
+|  19 ✅   | **SWIFT Là Gì? Làm Thế Nào Tiền Di Chuyển Giữa Các Quốc Gia?**             | Mạng lưới nhắn tin tài chính quốc tế, ngân hàng đại lý và thanh toán xuyên biên giới. |  🟡 P2  |
+|  20 ✅   | **Nếu Không Có Ngân Hàng, Nền Kinh Tế Sẽ Hoạt Động Như Thế Nào?**          | Vai trò trung gian vốn, thanh toán, tín dụng và những hệ quả khi hệ thống biến mất.   |  🟢 P3  |
 
 ## Series 03 – KINH TẾ VIỆT NAM
 
@@ -60,16 +62,16 @@
 
 |  #  | Tiêu đề                                                            | Góc khai thác và nội dung chính                                                 | Ưu tiên |
 | :-: | ------------------------------------------------------------------ | ------------------------------------------------------------------------------- | :-----: |
-| 21  | **Vì Sao Giá Nhà Ở Việt Nam Ngày Càng Đắt Đỏ?**                    | Cung cầu, quỹ đất, chi phí xây dựng, tín dụng và khả năng chi trả.              |  🔴 P1  |
-| 22  | **Việt Nam Kiếm Tiền Từ Đâu? Những Động Lực Đằng Sau Nền Kinh Tế** | Xuất khẩu, tiêu dùng, đầu tư, dịch vụ, sản xuất và FDI.                         |  🔴 P1  |
-| 23  | **Vì Sao Việt Nam Thu Hút Nhiều Tập Đoàn Nước Ngoài?**             | Chuỗi cung ứng, lao động, hạ tầng, vị trí địa lý và môi trường kinh doanh.      |  🔴 P1  |
-| 24  | **Đồng Tiền Việt Nam Được Quản Lý Như Thế Nào?**                   | Chính sách tiền tệ, tỷ giá, dự trữ ngoại hối và vai trò của Ngân hàng Nhà nước. |  🟡 P2  |
-| 25  | **Nợ Công Việt Nam Là Gì? Ai Sẽ Phải Trả Khoản Nợ Đó?**            | Khái niệm nợ công, vay trong nước, vay nước ngoài và nghĩa vụ trả nợ.           |  🔴 P1  |
-| 26  | **Vì Sao Lương Tăng Nhưng Nhiều Người Vẫn Cảm Thấy Nghèo Hơn?**    | Tốc độ tăng thu nhập so với giá nhà, thực phẩm, y tế và giáo dục.               |  🔴 P1  |
-| 27  | **Thuế Được Thu Và Sử Dụng Như Thế Nào?**                          | Thuế thu nhập, VAT, thuế doanh nghiệp và ngân sách công.                        |  🟡 P2  |
-| 28  | **Vì Sao Tỷ Giá USD/VND Ảnh Hưởng Đến Giá Hàng Hóa Trong Nước?**   | Nhập khẩu, nguyên liệu, chi phí sản xuất, nợ ngoại tệ và lạm phát.              |  🔴 P1  |
-| 29  | **Việt Nam Có Thể Trở Thành Trung Tâm Tài Chính Quốc Tế Không?**   | Điều kiện phát triển, hạ tầng, nhân lực, thể chế và cạnh tranh khu vực.         |  🟡 P2  |
-| 30  | **10 Năm Tới Kinh Tế Việt Nam Có Thể Thay Đổi Như Thế Nào?**       | Các kịch bản về công nghiệp, công nghệ, dân số, tiêu dùng và năng suất.         |  🟢 P3  |
+| 21 ✅  | **Vì Sao Giá Nhà Ở Việt Nam Ngày Càng Đắt Đỏ?**                    | Cung cầu, quỹ đất, chi phí xây dựng, tín dụng và khả năng chi trả.              |  🔴 P1  |
+| 22 ✅  | **Việt Nam Kiếm Tiền Từ Đâu? Những Động Lực Đằng Sau Nền Kinh Tế** | Xuất khẩu, tiêu dùng, đầu tư, dịch vụ, sản xuất và FDI.                         |  🔴 P1  |
+| 23 ✅  | **Vì Sao Việt Nam Thu Hút Nhiều Tập Đoàn Nước Ngoài?**             | Chuỗi cung ứng, lao động, hạ tầng, vị trí địa lý và môi trường kinh doanh.      |  🔴 P1  |
+| 24 ✅  | **Đồng Tiền Việt Nam Được Quản Lý Như Thế Nào?**                   | Chính sách tiền tệ, tỷ giá, dự trữ ngoại hối và vai trò của Ngân hàng Nhà nước. |  🟡 P2  |
+| 25 ✅  | **Nợ Công Việt Nam Là Gì? Ai Sẽ Phải Trả Khoản Nợ Đó?**            | Khái niệm nợ công, vay trong nước, vay nước ngoài và nghĩa vụ trả nợ.           |  🔴 P1  |
+| 26 ✅  | **Vì Sao Lương Tăng Nhưng Nhiều Người Vẫn Cảm Thấy Nghèo Hơn?**    | Tốc độ tăng thu nhập so với giá nhà, thực phẩm, y tế và giáo dục.               |  🔴 P1  |
+| 27 ✅  | **Thuế Được Thu Và Sử Dụng Như Thế Nào?**                          | Thuế thu nhập, VAT, thuế doanh nghiệp và ngân sách công.                        |  🟡 P2  |
+| 28 ✅  | **Vì Sao Tỷ Giá USD/VND Ảnh Hưởng Đến Giá Hàng Hóa Trong Nước?**   | Nhập khẩu, nguyên liệu, chi phí sản xuất, nợ ngoại tệ và lạm phát.              |  🔴 P1  |
+| 29 ✅  | **Việt Nam Có Thể Trở Thành Trung Tâm Tài Chính Quốc Tế Không?**   | Điều kiện phát triển, hạ tầng, nhân lực, thể chế và cạnh tranh khu vực.         |  🟡 P2  |
+| 30 ✅  | **10 Năm Tới Kinh Tế Việt Nam Có Thể Thay Đổi Như Thế Nào?**       | Các kịch bản về công nghiệp, công nghệ, dân số, tiêu dùng và năng suất.         |  🟢 P3  |
 
 ## Series 04 – KINH TẾ THẾ GIỚI
 
@@ -77,16 +79,16 @@
 
 |  #  | Tiêu đề                                                                               | Góc khai thác và nội dung chính                                                   | Ưu tiên |
 | :-: | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | :-----: |
-| 31  | **Vì Sao Mỹ Có Thể In Tiền Và Điều Gì Xảy Ra Nếu In Quá Nhiều?**                      | Cơ chế phát hành USD, chính sách tiền tệ, lạm phát và giới hạn của việc tạo tiền. |  🔴 P1  |
-| 32  | **FED Là Gì? Vì Sao Một Quyết Định Của FED Có Thể Làm Cả Thế Giới Chao Đảo?**         | Lãi suất, USD, dòng vốn quốc tế và tác động đến Việt Nam.                         |  🔴 P1  |
-| 33  | **Mỹ Nợ Hàng Nghìn Tỷ USD: Ai Là Người Cho Mỹ Vay Tiền?**                             | Trái phiếu chính phủ, nhà đầu tư, ngân hàng trung ương và chi phí lãi vay.        |  🔴 P1  |
-| 34  | **Trung Quốc Đang Đối Mặt Với Những Vấn Đề Kinh Tế Nào?**                             | Bất động sản, tiêu dùng, dân số, nợ và chuyển đổi mô hình tăng trưởng.            |  🔴 P1  |
-| 35  | **Vì Sao Nhật Bản Từng Là Cường Quốc Kinh Tế Nhưng Tăng Trưởng Chậm Suốt Nhiều Năm?** | Bong bóng tài sản, giảm phát, dân số và chính sách kinh tế.                       |  🔴 P1  |
-| 36  | **Vì Sao Đồng USD Trở Thành Đồng Tiền Quyền Lực Nhất Thế Giới?**                      | Hệ thống Bretton Woods, thương mại quốc tế, thị trường tài chính và niềm tin.     |  🔴 P1  |
-| 37  | **BRICS Muốn Thay Đổi Trật Tự Kinh Tế Thế Giới Như Thế Nào?**                         | Hợp tác kinh tế, thương mại, thanh toán và vai trò của đồng USD.                  |  🟡 P2  |
-| 38  | **Vì Sao Giá Dầu Có Thể Làm Cả Thế Giới Khủng Hoảng?**                                | OPEC+, cung cầu, địa chính trị, vận tải và lạm phát.                              |  🔴 P1  |
-| 39  | **Đức Kiếm Tiền Như Thế Nào Để Trở Thành Cường Quốc Công Nghiệp?**                    | Công nghiệp chế tạo, xuất khẩu, doanh nghiệp vừa và nhỏ và năng suất.             |  🟡 P2  |
-| 40  | **Ai Thực Sự Kiểm Soát Nền Kinh Tế Toàn Cầu?**                                        | Chính phủ, ngân hàng trung ương, tổ chức quốc tế, tập đoàn và dòng vốn.           |  🟢 P3  |
+| 31 ✅  | **Vì Sao Mỹ Có Thể In Tiền Và Điều Gì Xảy Ra Nếu In Quá Nhiều?**                      | Cơ chế phát hành USD, chính sách tiền tệ, lạm phát và giới hạn của việc tạo tiền. |  🔴 P1  |
+| 32 ✅  | **FED Là Gì? Vì Sao Một Quyết Định Của FED Có Thể Làm Cả Thế Giới Chao Đảo?**         | Lãi suất, USD, dòng vốn quốc tế và tác động đến Việt Nam.                         |  🔴 P1  |
+| 33 ✅  | **Mỹ Nợ Hàng Nghìn Tỷ USD: Ai Là Người Cho Mỹ Vay Tiền?**                             | Trái phiếu chính phủ, nhà đầu tư, ngân hàng trung ương và chi phí lãi vay.        |  🔴 P1  |
+| 34 ✅  | **Trung Quốc Đang Đối Mặt Với Những Vấn Đề Kinh Tế Nào?**                             | Bất động sản, tiêu dùng, dân số, nợ và chuyển đổi mô hình tăng trưởng.            |  🔴 P1  |
+| 35 ✅  | **Vì Sao Nhật Bản Từng Là Cường Quốc Kinh Tế Nhưng Tăng Trưởng Chậm Suốt Nhiều Năm?** | Bong bóng tài sản, giảm phát, dân số và chính sách kinh tế.                       |  🔴 P1  |
+| 36 ✅  | **Vì Sao Đồng USD Trở Thành Đồng Tiền Quyền Lực Nhất Thế Giới?**                      | Hệ thống Bretton Woods, thương mại quốc tế, thị trường tài chính và niềm tin.     |  🔴 P1  |
+| 37 ✅  | **BRICS Muốn Thay Đổi Trật Tự Kinh Tế Thế Giới Như Thế Nào?**                         | Hợp tác kinh tế, thương mại, thanh toán và vai trò của đồng USD.                  |  🟡 P2  |
+| 38 ✅  | **Vì Sao Giá Dầu Có Thể Làm Cả Thế Giới Khủng Hoảng?**                                | OPEC+, cung cầu, địa chính trị, vận tải và lạm phát.                              |  🔴 P1  |
+| 39 ✅  | **Đức Kiếm Tiền Như Thế Nào Để Trở Thành Cường Quốc Công Nghiệp?**                    | Công nghiệp chế tạo, xuất khẩu, doanh nghiệp vừa và nhỏ và năng suất.             |  🟡 P2  |
+| 40 ✅  | **Ai Thực Sự Kiểm Soát Nền Kinh Tế Toàn Cầu?**                                        | Chính phủ, ngân hàng trung ương, tổ chức quốc tế, tập đoàn và dòng vốn.           |  🟢 P3  |
 
 ## Series 05 – VÀNG, USD VÀ TỶ GIÁ
 
@@ -94,16 +96,16 @@
 
 |  #  | Tiêu đề                                                                 | Góc khai thác và nội dung chính                                                | Ưu tiên |
 | :-: | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------ | :-----: |
-| 41  | **Vì Sao Người Việt Thích Mua Vàng Để Tích Trữ?**                       | Văn hóa tích lũy, lạm phát, tâm lý rủi ro và vai trò của vàng.                 |  🔴 P1  |
-| 42  | **Ai Quyết Định Giá Vàng Trên Thế Giới?**                               | Thị trường vàng quốc tế, lãi suất thực, USD, cung cầu và ngân hàng trung ương. |  🔴 P1  |
-| 43  | **Vì Sao Giá Vàng Trong Nước Có Thể Khác Giá Vàng Thế Giới?**           | Cung cầu nội địa, tỷ giá, chi phí và cơ chế quản lý thị trường.                |  🔴 P1  |
-| 44  | **Nếu USD Mất Giá Mạnh, Điều Gì Sẽ Xảy Ra Với Kinh Tế Việt Nam?**       | Tỷ giá, thương mại, dự trữ ngoại hối và dòng vốn.                              |  🟡 P2  |
-| 45  | **Vì Sao Đồng USD Tăng Giá Khi Thế Giới Bất Ổn?**                       | Tài sản trú ẩn, nhu cầu thanh khoản và vai trò của USD.                        |  🔴 P1  |
-| 46  | **Vàng Có Thực Sự Là Nơi Trú Ẩn An Toàn Trong Mọi Cuộc Khủng Hoảng?**   | Lịch sử giá vàng, biến động, chi phí nắm giữ và rủi ro thanh khoản.            |  🟡 P2  |
-| 47  | **Vì Sao Một Quốc Gia Không Thể Tùy Ý In Tiền Để Giàu Lên?**            | Siêu lạm phát, sức mua, niềm tin và các ví dụ lịch sử.                         |  🔴 P1  |
-| 48  | **Dự Trữ Ngoại Hối Là Gì? Vì Sao Quốc Gia Nào Cũng Cần Nó?**            | Vai trò của dự trữ ngoại hối trong thanh toán và ổn định kinh tế.              |  🟡 P2  |
-| 49  | **Tiền Tệ Mạnh Và Yếu: Đồng Tiền Nào Thực Sự Có Lợi Cho Một Quốc Gia?** | Xuất khẩu, nhập khẩu, lạm phát, nợ và sức mua.                                 |  🟡 P2  |
-| 50  | **Vàng, USD Hay Bitcoin: Tài Sản Nào Có Thể Bảo Vệ Sức Mua?**           | So sánh đặc tính, biến động, thanh khoản và rủi ro của ba loại tài sản.        |  🔴 P1  |
+| 41 📝  | **Vì Sao Người Việt Thích Mua Vàng Để Tích Trữ?**                       | Văn hóa tích lũy, lạm phát, tâm lý rủi ro và vai trò của vàng.                 |  🔴 P1  |
+| 42 📝  | **Ai Quyết Định Giá Vàng Trên Thế Giới?**                               | Thị trường vàng quốc tế, lãi suất thực, USD, cung cầu và ngân hàng trung ương. |  🔴 P1  |
+| 43 📝  | **Vì Sao Giá Vàng Trong Nước Có Thể Khác Giá Vàng Thế Giới?**           | Cung cầu nội địa, tỷ giá, chi phí và cơ chế quản lý thị trường.                |  🔴 P1  |
+| 44 📝  | **Nếu USD Mất Giá Mạnh, Điều Gì Sẽ Xảy Ra Với Kinh Tế Việt Nam?**       | Tỷ giá, thương mại, dự trữ ngoại hối và dòng vốn.                              |  🟡 P2  |
+| 45 📝  | **Vì Sao Đồng USD Tăng Giá Khi Thế Giới Bất Ổn?**                       | Tài sản trú ẩn, nhu cầu thanh khoản và vai trò của USD.                        |  🔴 P1  |
+| 46 📝  | **Vàng Có Thực Sự Là Nơi Trú Ẩn An Toàn Trong Mọi Cuộc Khủng Hoảng?**   | Lịch sử giá vàng, biến động, chi phí nắm giữ và rủi ro thanh khoản.            |  🟡 P2  |
+| 47 📝  | **Vì Sao Một Quốc Gia Không Thể Tùy Ý In Tiền Để Giàu Lên?**            | Siêu lạm phát, sức mua, niềm tin và các ví dụ lịch sử.                         |  🔴 P1  |
+| 48 📝  | **Dự Trữ Ngoại Hối Là Gì? Vì Sao Quốc Gia Nào Cũng Cần Nó?**            | Vai trò của dự trữ ngoại hối trong thanh toán và ổn định kinh tế.              |  🟡 P2  |
+| 49 📝  | **Tiền Tệ Mạnh Và Yếu: Đồng Tiền Nào Thực Sự Có Lợi Cho Một Quốc Gia?** | Xuất khẩu, nhập khẩu, lạm phát, nợ và sức mua.                                 |  🟡 P2  |
+| 50 📝  | **Vàng, USD Hay Bitcoin: Tài Sản Nào Có Thể Bảo Vệ Sức Mua?**           | So sánh đặc tính, biến động, thanh khoản và rủi ro của ba loại tài sản.        |  🔴 P1  |
 
 ## Series 06 – CHỨNG KHOÁN VÀ ĐẦU TƯ
 
