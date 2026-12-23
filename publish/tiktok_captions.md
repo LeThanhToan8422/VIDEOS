@@ -234,12 +234,12 @@
 - `ep29-s07` 2026-12-24T18:00:00+07:00: Năng suất: làm ít giờ hơn, làm giỏi hơn? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep29-s08` 2026-12-24T20:00:00+07:00: Những sức ép đang đè lên mô hình Đức #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep29-s09` 2026-12-24T21:30:00+07:00: Đức cho chúng ta biết điều gì? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep30-s01` 2026-12-13T16:00:00+07:00: Một buổi sáng của anh Nam #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep30-s02` 2026-12-13T16:00:00+07:00: Chính phủ: quyền lực trong biên giới #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep30-s03` 2026-12-13T16:00:00+07:00: Ngân hàng trung ương: người giữ nhịp #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep30-s04` 2026-12-13T16:00:00+07:00: Tổ chức quốc tế: luật chơi và cái ghế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep30-s05` 2026-12-13T16:00:00+07:00: Tập đoàn: người đặt vốn và chuỗi cung ứng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep30-s06` 2026-12-13T16:00:00+07:00: Dòng vốn và thị trường #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep30-s07` 2026-12-13T16:00:00+07:00: Nhìn lại những mảnh ghép của series #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep30-s08` 2026-12-13T16:00:00+07:00: Vậy ai thực sự kiểm soát? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep30-s09` 2026-12-13T16:00:00+07:00: Điều này chạm đến ví của bạn #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s01` 2026-12-25T08:00:00+07:00: Một buổi sáng của anh Nam #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s02` 2026-12-25T09:30:00+07:00: Chính phủ: quyền lực trong biên giới #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s03` 2026-12-25T11:00:00+07:00: Ngân hàng trung ương: người giữ nhịp #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s04` 2026-12-25T12:30:00+07:00: Tổ chức quốc tế: luật chơi và cái ghế #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s05` 2026-12-25T14:00:00+07:00: Tập đoàn: người đặt vốn và chuỗi cung ứng #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s06` 2026-12-25T16:00:00+07:00: Dòng vốn và thị trường #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s07` 2026-12-25T18:00:00+07:00: Nhìn lại những mảnh ghép của series #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s08` 2026-12-25T20:00:00+07:00: Vậy ai thực sự kiểm soát? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep30-s09` 2026-12-25T21:30:00+07:00: Điều này chạm đến ví của bạn #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
