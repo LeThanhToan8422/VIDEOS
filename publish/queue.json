@@ -9596,8 +9596,16 @@
     "khi nào giữ vàng là đúng"
    ],
    "file": "output/ep31/sau_dong_tien_ep31_dien.mp4",
-   "publish_at": "2026-12-28T19:00:00+07:00",
-   "platforms": {}
+   "publish_at": "2026-12-27T19:00:00+07:00",
+   "platforms": {
+    "youtube": {
+     "state": "uploaded",
+     "id": "FwVqApl2tgI",
+     "url": "https://youtu.be/FwVqApl2tgI",
+     "thumb": true,
+     "at": "2026-12-26T15:02:00"
+    }
+   }
   },
   {
    "id": "ep31-s01",
@@ -9623,8 +9631,16 @@
     "chiếc hộp nhỏ trong tủ của bà lan"
    ],
    "caption": "Chiếc hộp nhỏ trong tủ của bà Lan #SauĐồngTiền #GiaVang #USD #TaiChinh",
-   "publish_at": "2026-12-28T08:00:00+07:00",
-   "platforms": {}
+   "publish_at": "2026-12-27T08:00:00+07:00",
+   "platforms": {
+    "youtube": {
+     "state": "uploaded",
+     "id": "C1EFovtEO2k",
+     "url": "https://youtu.be/C1EFovtEO2k",
+     "thumb": true,
+     "at": "2026-12-26T15:02:06"
+    }
+   }
   },
   {
    "id": "ep31-s02",
@@ -9650,8 +9666,16 @@
     "ký ức tiền mất giá, và vì sao là vàng"
    ],
    "caption": "Ký ức tiền mất giá, và vì sao là vàng #SauĐồngTiền #GiaVang #USD #TaiChinh",
-   "publish_at": "2026-12-28T09:30:00+07:00",
-   "platforms": {}
+   "publish_at": "2026-12-27T09:30:00+07:00",
+   "platforms": {
+    "youtube": {
+     "state": "uploaded",
+     "id": "BmETaXY3wLs",
+     "url": "https://youtu.be/BmETaXY3wLs",
+     "thumb": true,
+     "at": "2026-12-26T15:02:13"
+    }
+   }
   },
   {
    "id": "ep31-s03",
@@ -9677,8 +9701,16 @@
     "người việt đang giữ bao nhiêu vàng"
    ],
    "caption": "Người Việt đang giữ bao nhiêu vàng? #SauĐồngTiền #GiaVang #USD #TaiChinh",
-   "publish_at": "2026-12-28T11:00:00+07:00",
-   "platforms": {}
+   "publish_at": "2026-12-27T11:00:00+07:00",
+   "platforms": {
+    "youtube": {
+     "state": "uploaded",
+     "id": "Q5CqFc_pbvo",
+     "url": "https://youtu.be/Q5CqFc_pbvo",
+     "thumb": true,
+     "at": "2026-12-26T15:02:20"
+    }
+   }
   },
   {
    "id": "ep31-s04",
@@ -9704,8 +9736,16 @@
     "mặt trái của vàng"
    ],
    "caption": "Mặt trái của vàng #SauĐồngTiền #GiaVang #USD #TaiChinh",
-   "publish_at": "2026-12-28T12:30:00+07:00",
-   "platforms": {}
+   "publish_at": "2026-12-27T12:30:00+07:00",
+   "platforms": {
+    "youtube": {
+     "state": "uploaded",
+     "id": "1QVbLSGTDzQ",
+     "url": "https://youtu.be/1QVbLSGTDzQ",
+     "thumb": true,
+     "at": "2026-12-26T15:02:28"
+    }
+   }
   },
   {
    "id": "ep31-s05",
@@ -9731,8 +9771,16 @@
     "khi nào giữ vàng là đúng"
    ],
    "caption": "Khi nào giữ vàng là đúng? #SauĐồngTiền #GiaVang #USD #TaiChinh",
-   "publish_at": "2026-12-28T14:00:00+07:00",
-   "platforms": {}
+   "publish_at": "2026-12-27T14:00:00+07:00",
+   "platforms": {
+    "youtube": {
+     "state": "uploaded",
+     "id": "pnB2JPgDldc",
+     "url": "https://youtu.be/pnB2JPgDldc",
+     "thumb": true,
+     "at": "2026-12-26T15:02:35"
+    }
+   }
   },
   {
    "id": "ep32-long",

@@ -243,11 +243,11 @@
 - `ep30-s07` 2026-12-25T18:00:00+07:00: Nhìn lại những mảnh ghép của series #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep30-s08` 2026-12-25T20:00:00+07:00: Vậy ai thực sự kiểm soát? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep30-s09` 2026-12-25T21:30:00+07:00: Điều này chạm đến ví của bạn #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
-- `ep31-s01` 2026-12-28T08:00:00+07:00: Chiếc hộp nhỏ trong tủ của bà Lan #SauĐồngTiền #GiaVang #USD #TaiChinh
-- `ep31-s02` 2026-12-28T09:30:00+07:00: Ký ức tiền mất giá, và vì sao là vàng #SauĐồngTiền #GiaVang #USD #TaiChinh
-- `ep31-s03` 2026-12-28T11:00:00+07:00: Người Việt đang giữ bao nhiêu vàng? #SauĐồngTiền #GiaVang #USD #TaiChinh
-- `ep31-s04` 2026-12-28T12:30:00+07:00: Mặt trái của vàng #SauĐồngTiền #GiaVang #USD #TaiChinh
-- `ep31-s05` 2026-12-28T14:00:00+07:00: Khi nào giữ vàng là đúng? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep31-s01` 2026-12-27T08:00:00+07:00: Chiếc hộp nhỏ trong tủ của bà Lan #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep31-s02` 2026-12-27T09:30:00+07:00: Ký ức tiền mất giá, và vì sao là vàng #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep31-s03` 2026-12-27T11:00:00+07:00: Người Việt đang giữ bao nhiêu vàng? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep31-s04` 2026-12-27T12:30:00+07:00: Mặt trái của vàng #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep31-s05` 2026-12-27T14:00:00+07:00: Khi nào giữ vàng là đúng? #SauĐồngTiền #GiaVang #USD #TaiChinh
 - `ep32-s01` 2026-12-29T08:00:00+07:00: Ai đặt ra giá vàng chuẩn? #SauĐồngTiền #GiaVang #USD #TaiChinh
 - `ep32-s02` 2026-12-29T09:30:00+07:00: Giá chuẩn từng bị nghi ngờ, và vàng khó tăng cung #SauĐồngTiền #GiaVang #USD #TaiChinh
 - `ep32-s03` 2026-12-29T11:00:00+07:00: Ai đang mua vàng của thế giới? #SauĐồngTiền #GiaVang #USD #TaiChinh
