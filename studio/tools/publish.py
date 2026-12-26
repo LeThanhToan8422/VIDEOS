@@ -25,8 +25,9 @@ INTRO_SEC = 5.0  # intro kênh ở đầu video đã ghép (brand.py attach), ch
 
 # thư mục tập -> số video trong Series.md
 VIDEO_NO = {'ep01': 11, 'ep02': 12, 'ep03': 13, 'ep04': 16, 'ep05': 15, 'ep06': 17, 'ep07': 14, 'ep08': 18, 'ep09': 19, 'ep10': 20}
-VIDEO_NO.update({f'ep{n}': n + 10 for n in range(11, 31)})
+VIDEO_NO.update({f'ep{n}': n + 10 for n in range(11, 41)})
 SERIES_TAGS = {
+    'VÀNG, USD VÀ TỶ GIÁ': ['GiaVang', 'USD', 'TaiChinh'],
     'NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ': ['NganHang', 'TienTe', 'TaiChinh'],
     'KINH TẾ VIỆT NAM': ['KinhTeVietNam', 'KinhTe', 'TaiChinh'],
     'KINH TẾ THẾ GIỚI': ['KinhTeTheGioi', 'KinhTe', 'TaiChinh'],
@@ -40,6 +41,7 @@ OLD_SHORTS = {  # shorts ep02/ep03 làm trước khi có shorts.json
              'Ngân hàng sụp đổ, tiền gửi được bảo vệ đến đâu?', 'Một cuộc bank run không chỉ là chuyện của một ngân hàng', 'Kết luận: thứ ngân hàng cần nhất không chỉ là tiền'],
 }
 SERIES_TAGS_VI = {
+    'VÀNG, USD VÀ TỶ GIÁ': ['giá vàng', 'đô la Mỹ', 'tỷ giá'],
     'NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ': ['ngân hàng', 'hệ thống ngân hàng', 'hệ thống tiền tệ'],
     'KINH TẾ VIỆT NAM': ['kinh tế Việt Nam', 'kinh tế vĩ mô', 'nền kinh tế Việt Nam'],
     'KINH TẾ THẾ GIỚI': ['kinh tế thế giới', 'kinh tế toàn cầu', 'kinh tế vĩ mô'],
@@ -55,6 +57,12 @@ DEFAULT_CONFIG = {
     'facebook_horizon_days': 29,
     'skip': ['ep01', 'ep02', 'ep03'],  # đã đăng trên kênh trước khi có công cụ này
 }
+
+
+def long_file(ep):
+    """bản "diễn theo lời" (_dien) nếu có, không thì tên cũ"""
+    new = f'output/{ep}/sau_dong_tien_{ep}_dien.mp4'
+    return new if os.path.exists(new) else f'output/{ep}/sau_dong_tien_{ep}.mp4'
 
 
 def jload(p, default=None):
@@ -80,7 +88,7 @@ def series_md():
     for ln in open('Series.md', encoding='utf-8'):
         m = re.match(r'## Series \d+\s*[–-]\s*(.+)', ln.strip())
         if m: cur = m.group(1).strip(); continue
-        m = re.match(r'\|\s*(\d+)\s*\|\s*\*\*(.+?)\*\*', ln)
+        m = re.match(r'\|\s*(\d+)[^|]*\|\s*\*\*(.+?)\*\*', ln)
         if m: out[int(m.group(1))] = (m.group(2).strip(), cur)
     return out
 
@@ -125,6 +133,11 @@ def chapters(ep):
     titles = part_titles(ep)
     if not tl or not titles: return []
     ps = tl['parts']; out = []
+    meta = jload(f'episodes/{ep}/shorts.json', {})
+    if meta.get('groups'):  # short ghép nhiều phần: mỗi chương = một nhóm, tên theo short
+        for k, (g, t) in enumerate(zip(meta['groups'], meta['titles'])):
+            out.append((0 if k == 0 else ps[g[0] - 1]['start'] + INTRO_SEC, t))
+        return out
     sj = jload(f'episodes/{ep}/shorts.json', {}).get('titles', [])  # tiêu đề viết tay đúng chính tả/tên riêng
     for i, p in enumerate(ps):
         t = sj[i] if i < len(sj) else (titles[i] if i < len(titles) else p['title'])
@@ -181,7 +194,7 @@ def build_meta(ep):
              hashtags + ' #Shorts']
         meta['shorts'].append({'file': f'output/{ep}/shorts/{f}', 'title': cut_title(f'[Tập {num} – Phần {i + 1}/{n}] {t.upper()}'),
                                'description': '\n'.join(d), 'tags': tags_for(series, [t]), 'caption': f'{t} {hashtags}'})
-    meta['long']['file'] = f'output/{ep}/sau_dong_tien_{ep}.mp4'
+    meta['long']['file'] = long_file(ep)
     return meta
 
 
@@ -198,7 +211,7 @@ def hook_short(ep, i):
 
 
 def cmd_meta(a):
-    eps = a.eps or sorted(e for e in VIDEO_NO if os.path.exists(f'output/{e}/sau_dong_tien_{e}.mp4') and os.path.exists(f'episodes/{e}/script.md'))
+    eps = a.eps or sorted(e for e in VIDEO_NO if os.path.exists(long_file(e)) and os.path.exists(f'episodes/{e}/script.md'))
     for ep in eps:
         p = f'episodes/{ep}/publish.json'
         if os.path.exists(p) and not a.force:

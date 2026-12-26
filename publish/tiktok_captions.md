@@ -243,3 +243,36 @@
 - `ep30-s07` 2026-12-25T18:00:00+07:00: Nhìn lại những mảnh ghép của series #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep30-s08` 2026-12-25T20:00:00+07:00: Vậy ai thực sự kiểm soát? #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
 - `ep30-s09` 2026-12-25T21:30:00+07:00: Điều này chạm đến ví của bạn #SauĐồngTiền #KinhTeTheGioi #KinhTe #TaiChinh
+- `ep31-s01` 2026-12-28T08:00:00+07:00: Chiếc hộp nhỏ trong tủ của bà Lan #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep31-s02` 2026-12-28T09:30:00+07:00: Ký ức tiền mất giá, và vì sao là vàng #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep31-s03` 2026-12-28T11:00:00+07:00: Người Việt đang giữ bao nhiêu vàng? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep31-s04` 2026-12-28T12:30:00+07:00: Mặt trái của vàng #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep31-s05` 2026-12-28T14:00:00+07:00: Khi nào giữ vàng là đúng? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep32-s01` 2026-12-29T08:00:00+07:00: Ai đặt ra giá vàng chuẩn? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep32-s02` 2026-12-29T09:30:00+07:00: Giá chuẩn từng bị nghi ngờ, và vàng khó tăng cung #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep32-s03` 2026-12-29T11:00:00+07:00: Ai đang mua vàng của thế giới? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep32-s04` 2026-12-29T12:30:00+07:00: Lãi suất, đô la và những cú sập nhanh #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep32-s05` 2026-12-29T14:00:00+07:00: Trả lời câu hỏi của chị Hạnh #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep33-s01` 2026-12-30T08:00:00+07:00: Một lượng vàng cưới đắt hơn thế giới bao nhiêu? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep33-s02` 2026-12-30T09:30:00+07:00: Vì sao vàng trong nước đắt hơn? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep33-s03` 2026-12-30T11:00:00+07:00: Tỷ giá, và nhà nước đã làm gì #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep33-s04` 2026-12-30T12:30:00+07:00: Khoản chênh có thể biến mất #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep33-s05` 2026-12-30T14:00:00+07:00: Anh Quân nên làm gì? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep34-s01` 2026-12-31T08:00:00+07:00: Đô la mất giá so với cái gì? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep34-s02` 2026-12-31T09:30:00+07:00: Đồng Việt Nam được neo thế nào? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep34-s03` 2026-12-31T11:00:00+07:00: Nhập khẩu, giá cả và nợ đô la #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep34-s04` 2026-12-31T12:30:00+07:00: Dự trữ, dòng vốn: ai được ai mất? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep34-s05` 2026-12-31T14:00:00+07:00: Chị Mai nên nhìn vào đâu? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep35-s01` 2027-01-01T08:00:00+07:00: Thế giới bất ổn, đô la lại tăng? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep35-s02` 2027-01-01T09:30:00+07:00: Vì sao hoảng loạn thì cần đô la? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep35-s03` 2027-01-01T11:00:00+07:00: Trái phiếu Mỹ, và khi đô la không còn trú ẩn #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep35-s04` 2027-01-01T12:30:00+07:00: Đô la mạnh tác động đến ai? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep36-s01` 2027-01-02T08:00:00+07:00: Mua vàng ở đỉnh thì sao? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep36-s02` 2027-01-02T09:30:00+07:00: Khi nào vàng thắng, khi nào vàng thua? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep36-s03` 2027-01-02T11:00:00+07:00: Năm 2026 và chi phí âm thầm của vàng #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep36-s04` 2027-01-02T12:30:00+07:00: Nên nghĩ về vàng thế nào? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep37-s01` 2027-01-03T08:00:00+07:00: In thêm tiền, làng có giàu lên? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep37-s02` 2027-01-03T09:30:00+07:00: Thuế không ai thấy: lạm phát #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep37-s03` 2027-01-03T11:00:00+07:00: Ba lần tiền sụp đổ #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep37-s04` 2027-01-03T12:30:00+07:00: Vì sao Mỹ, Nhật in được mà nước khác thì không? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep37-s05` 2027-01-03T14:00:00+07:00: Ba giới hạn của việc in tiền #SauĐồngTiền #GiaVang #USD #TaiChinh
