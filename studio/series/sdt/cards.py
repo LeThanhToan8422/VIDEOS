@@ -19,7 +19,13 @@ def _fit(d, t, sz, maxw):
 def draw(img, spec, alpha=1.0):
     if alpha <= 0: return img
     ov = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov); k = spec['type']; mw = X1-X0-80
-    for yy in range(0, 880, 4): d.rectangle((0, yy, img.size[0], yy+4), fill=(10, 6, 8, 245 if yy < 700 else int(245*max(0, 1-(yy-700)/180))))
+    A = 245
+    if spec.get('soft'):
+        from PIL import ImageFilter
+        top = img.crop((0, 0, img.size[0], 880)); m = Image.new('L', top.size, 0); md = ImageDraw.Draw(m)
+        for yy in range(0, 880, 4): md.rectangle((0, yy, top.size[0], yy+4), fill=int(255*alpha*min(1, (880-yy)/180)))
+        img.paste(top.filter(ImageFilter.GaussianBlur(20)), (0, 0), m); A = 125
+    for yy in range(0, 880, 4): d.rectangle((0, yy, img.size[0], yy+4), fill=(10, 6, 8, A if yy < 700 else int(A*max(0, 1-(yy-700)/180))))
     if k == 'stat':
         h = 470; _panel(d, h)
         _ctext(d, Y0+40, spec['kicker'], _fit(d, spec['kicker'], 46, mw), GOLD)

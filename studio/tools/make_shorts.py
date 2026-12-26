@@ -33,7 +33,18 @@ def span(i):
     return B[a]['start'], (B[e]['end'] if e != 195 else total)
 CFG = json.load(open(f'episodes/{EP}/shorts.json', encoding='utf-8')) if os.path.exists(f'episodes/{EP}/shorts.json') else None
 SERIES = CFG['series'] if CFG else 'NGÂN HÀNG VÀ HỆ THỐNG TIỀN TỆ'
-if EP == 'ep03' or CFG:
+if CFG and 'groups' in CFG:
+    # "act out the content" episodes: a short = consecutive parts, cut from the storyboard raw video (starts 0.3 s before beat 1)
+    SRC = f'output/{EP}/sau_dong_tien_{EP}_dien_raw.mp4'
+    SHORTS = [(t, g, None, None) for t, g in zip(CFG['titles'], CFG['groups'])]
+    T0 = B[tl['beats'][0]['id']]['start'] - .3
+    def span(i):
+        g = SHORTS[i][1]
+        s = B[first[g[0]]]['start'] - T0 - (.15 if i else .3)
+        e = max(b['id'] for b in tl['beats'] if b['part'] == g[-1])
+        return max(0, s), B[e]['end'] - T0
+    TAG, NEXT = CFG['tag'], CFG['next']
+elif EP == 'ep03' or CFG:
     # one short per part (cut from the raw video, timeline-aligned; no channel intro inside); the last also keeps the CTA part
     SRC = f'output/{EP}/sau_dong_tien_{EP}_raw.mp4'
     TITLES = CFG['titles'] if CFG else ['Điều gì xảy ra nếu hàng triệu người cùng rút tiền?', 'Ngân hàng không giữ toàn bộ tiền gửi trong kho',
@@ -60,4 +71,5 @@ for i, (title, *_r) in enumerate(SHORTS):
     lst = f'{TMP}/s{k}.lst'; open(lst, 'w').write(''.join(f"file '{os.path.abspath(p).replace(chr(92),'/')}'\n" for p in (intro, seg, outro)))
     out = f'{OUT}/{EP}_short{k:02d}.mp4'
     subprocess.run([FF, '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', '-movflags', '+faststart', out], check=True, capture_output=True)
-    print(k, f'{e-s+6:.0f}s', out, flush=True)
+    dur = e-s+9
+    print(k, f'{dur:.0f}s' + ('  QUÁ 3 PHÚT' if dur > 180 else ''), out, flush=True)

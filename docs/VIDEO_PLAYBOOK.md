@@ -127,5 +127,29 @@ Video dài + shorts của ep02–ep30 đã render và nằm trong `output/` đ�
 - Rubric duyệt hình: `docs/REVIEW_RUBRIC.md` (cổng 9/10, tham khảo VIDEOS_2D_3D); nhật ký chấm từng tập ở `episodes/<ep>/REVIEW_LOG.md`. Bà Lan có tay riêng (`lan_arms`), 5 cảnh (home, home_night, goldshop, street, street_dusk), biểu cảm theo nội dung câu (`direction.mood`). Render hết RAM khi chạy song song với render khác: dùng `WORKERS` (mặc định 3), render theo đoạn 300 khung chạy lại được.
 - Lỗi gặp: thẻ nền trong suốt làm chữ bảng giá lộ xuyên ⇒ nền thẻ đặc (alpha 252).
 
+### 25/12/2026 — dựng ep32–ep40, render theo hàng chờ
+- **Giọng và hình đều chạy được ở máy.** TTS: `python -X utf8 studio/tools/tts_local.py <ep>...` (VieNeu "Hải Đăng" trên CPU, nhanh hơn thời gian thực, bỏ qua wav đã có, tự chạy timeline). Kaggle là tùy chọn.
+- **Hàng chờ render:** ghi mỗi tập một dòng vào `build/render_queue.txt`, chạy `bash studio/tools/render_queue.sh`; chỉ render khi timeline là `real`, lần lượt từng tập.
+- Dựng tập mới: `chars_epNN.py` + `backgrounds/scenes_epNN.py` + `direction.py` dùng `series/sdt/ep_common.py`. Trong khi có render đang chạy, chỉ thêm file mới, không sửa phá file dùng chung.
+- Nhiều nhân vật trong một khung: một hàm nhân vật vẽ cả nhóm, `direction.mood` chọn ai xuất hiện/ai nói (xem ep39, ep40).
+- Lỗi cần soát: glyph Arial thiếu (囍, ↗, ①, ⇄, ₿) ra ô vuông; tay hai nhân vật chạm nhau khi dang rộng; hình minh họa không được khẳng định điều nguồn không nói (ep40 từng vẽ Bitcoin "tăng" năm 2025).
+- Điểm tự chấm ~8 (dưới cổng 9); người dùng cho vào hàng chờ ở mức này.
+
+### 26/12/2026 — ep31 xong
+- `output/ep31/sau_dong_tien_ep31.mp4`: 1080x1920, 30 fps, 11:14. Render 9.797 khung mất khoảng 3,5 giờ (WORKERS=2, một phần thời gian chạy cùng TTS).
+
 ### Đăng bài (publish)
 Sau khi xong video + shorts: `python -X utf8 studio/tools/publish.py meta <ep>` rồi `plan`/`run` (xem docs/PUBLISHING.md). Mô tả/chương/hashtag sinh tự động từ script + shorts.json; lịch mặc định 1 video dài/4 ngày + 3 shorts/ngày. Chỉ `run --go` khi người dùng bảo. Quy tắc đăng YouTube (giờ công khai = hiện tại+~15', không ngắt lệnh, bật khai báo AI, ảnh bìa từng short): xem mục "Quy tắc đăng YouTube" trong docs/PUBLISHING.md.
+
+### 26/12/2026 — làm lại từ ep31 theo "diễn theo lời"
+- ep31: `output/ep31/sau_dong_tien_ep31_dien.mp4` (11:14) + 5 short 118–169 s.
+- Bài học: đã quên short khi làm lại; người dùng nhắc. Quy tắc nằm ở `docs/STORY_STYLE_RULES.md`: mỗi tập = 1 video full + short ≤ 3 phút, không cắt vụn.
+
+
+### 26/12/2026 — ep31–ep40 xong bản "diễn theo lời" (full + short)
+- Full 9:18–11:14, mỗi tập 4–5 short, mọi short ≤ 3 phút. Render ở máy (WORKERS=3) khoảng 30–45 phút/tập kể cả gắn intro/outro và cắt short.
+- Đăng bài: ep31–37 đã vào hàng đợi và đẩy lên `master`. Ảnh bìa tạo bằng `studio/tools/make_thumbs.py` (chibi, thêm dòng cho tập mới trong `EPS`).
+- Bài học dựng cảnh: thông tin đặt trên y≈1000, người dẫn nhỏ ở đáy; duyệt khung tĩnh TOÀN BỘ tập trước khi render; tránh ký tự Arial không có (✓ ฿ ▮).
+- Bài học âm thanh: `sfx` chỉ có pop ding thump click scratch coins fall rise shutter. Tên lạ làm render lỗi ở bước cuối (khung hình vẫn giữ, chạy lại là xong); duyệt khung tĩnh không bắt được lỗi này.
+- Bài học đăng bài: `Series.md` có ký hiệu cạnh số video; short ghép nhiều phần thì chương YouTube lấy theo `groups`.
+- Tự chấm khoảng 8/10, chưa đạt 9: nhiều cảnh vẫn là thẻ chữ + người dẫn; biểu đồ minh họa chưa đối chiếu `sources.md`; chưa xem chuyển động, chưa nghe tiếng.

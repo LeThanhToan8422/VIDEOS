@@ -25,3 +25,7 @@ Còn dưới 9 (chặn render dài):
 Điểm ước lượng: tư thế/tay 8 | mặt+biểu cảm 8.5 | đa dạng cảnh 8 | chiều sâu 8.5 | thẻ 8.5-9 | cử chỉ 8.
 Còn dưới 9: bàn tay vẫn đơn giản (ngón ngắn, khó thấy khi nhỏ); cảnh street phẳng, nhân vật đè lên cửa sổ tiệm sáng (tương phản vừa phải); phụ đề che thân dưới; cử chỉ vẫn chọn theo luật, chưa theo từng ý.
 Phần 1–2 đã render (build/ep31/parts/p01, p02) là BẢN CŨ, phải render lại từ đầu.
+
+## 26/12: làm lại theo kiểu "diễn theo lời" (studio/series/sdt/story/ep31.py + ep31b.py)
+- 172 cảnh cho 163 câu. Đã xem tờ ảnh tĩnh mọi cảnh (1 khung mỗi cảnh), sửa các chỗ che khuất.
+- Tự chấm trên ảnh tĩnh: bám nội dung 8,5 · nhân vật 8,5 · bố cục/che khuất 8 · tay 7,5 · chuyển động chưa chấm (chưa xem phát). CHƯA đạt cổng 9/10; render theo yêu cầu người dùng để duyệt.

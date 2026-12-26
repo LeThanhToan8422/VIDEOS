@@ -62,6 +62,7 @@ def frame(n):
     e = anim.expr_at(TRACK, BLINK, t, dict(eyes=eyes, brow=brow, mouth='smile'))
     talking = any(a_ <= t < b_ for _, a_, b_ in SEG); bob = math.sin(t*9)*5 if talking else math.sin(t*2)*2
     ub = (t-tl[i]['start'])/max(.01, tl[i]['end']-tl[i]['start']); txt = beats[i]['text']; pose = ('wide' if txt.rstrip().endswith('?') else ('hold' if re.search(r'giữ|hộp|bà Lan', txt) else ('up' if i % 5 == 0 and brow[0] < .4 else 'down'))) if .2 < ub < .85 else 'down'
+    if hasattr(D, 'pose'): pose = D.pose(i, txt, brow) if .2 < ub < .85 else 'down'
     acc = shot(scene, [(CH, cx, Rr, e, dict(body=pose, _dy=bob))], zoom=zoom, focus=(fx, fy))
     im = Image.fromarray((acc*255).astype(np.uint8)).convert('RGBA')
     sp, al = card_at(i, t)

@@ -1,0 +1,1382 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 0,
+  "para_end": false,
+  "text": "Hãy tưởng tượng hai người bạn thân người Việt, Hạ và Tuấn.",
+  "tts": "Hãy tưởng tượng hai người bạn thân người Việt, Hạ và Tuấn.",
+  "words": 12
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 0,
+  "para_end": true,
+  "text": "Cả hai là nhân vật giả định, để chúng ta dễ hình dung.",
+  "tts": "Cả hai là nhân vật giả định, để chúng ta dễ hình dung.",
+  "words": 13
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 1,
+  "para_end": false,
+  "text": "Hạ đang làm việc ở Tokyo.",
+  "tts": "Hạ đang làm việc ở Tokyo.",
+  "words": 6
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 1,
+  "para_end": false,
+  "text": "Tuấn đang làm việc ở Zurich.",
+  "tts": "Tuấn đang làm việc ở Zurich.",
+  "words": 6
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 1,
+  "para_end": false,
+  "text": "Một buổi tối họ gọi video cho nhau và kể về cuộc sống.",
+  "tts": "Một buổi tối họ gọi video cho nhau và kể về cuộc sống.",
+  "words": 13
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 1,
+  "para_end": false,
+  "text": "Hạ nói: \"Ở đây mình đổi lương ra đô la thấy giảm hẳn, đồng yên yếu quá.",
+  "tts": "Hạ nói: Ở đây mình đổi lương ra đô la thấy giảm hẳn, đồng yên yếu quá.",
+  "words": 17
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 1,
+  "para_end": true,
+  "text": "Nhưng quán xá, du lịch thì đông kín, toàn khách nước ngoài kéo đến vì thấy rẻ.\"",
+  "tts": "Nhưng quán xá, du lịch thì đông kín, toàn khách nước ngoài kéo đến vì thấy rẻ.",
+  "words": 17
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 2,
+  "para_end": false,
+  "text": "Tuấn than: \"Bên mình thì ngược lại.",
+  "tts": "Tuấn than: Bên mình thì ngược lại.",
+  "words": 7
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 2,
+  "para_end": false,
+  "text": "Đồng franc mạnh kinh khủng, mọi thứ đắt đến mức đi ăn ngoài là cả một quyết định.",
+  "tts": "Đồng franc mạnh kinh khủng, mọi thứ đắt đến mức đi ăn ngoài là cả một quyết định.",
+  "words": 18
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng lương mình cao, tiền tiết kiệm đổi sang đồng khác thì giá trị tăng.\"",
+  "tts": "Nhưng lương mình cao, tiền tiết kiệm đổi sang đồng khác thì giá trị tăng.",
+  "words": 15
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 3,
+  "para_end": false,
+  "text": "Hai người nhìn nhau qua màn hình và cùng nghĩ một câu hỏi: đồng tiền của nước nào \"tốt\" hơn?",
+  "tts": "Hai người nhìn nhau qua màn hình và cùng nghĩ một câu hỏi: đồng tiền của nước nào tốt hơn?",
+  "words": 20
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 3,
+  "para_end": false,
+  "text": "Mạnh như franc Thụy Sĩ, hay yếu như yên Nhật?",
+  "tts": "Mạnh như franc Thụy Sĩ, hay yếu như yên Nhật?",
+  "words": 10
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 3,
+  "para_end": false,
+  "text": "Một đồng tiền mạnh là dấu hiệu của một nền kinh tế khỏe, hay là gánh nặng đè lên người xuất khẩu?",
+  "tts": "Một đồng tiền mạnh là dấu hiệu của một nền kinh tế khỏe, hay là gánh nặng đè lên người xuất khẩu?",
+  "words": 22
+ },
+ {
+  "id": 14,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 3,
+  "para_end": true,
+  "text": "Và một đồng tiền yếu là thất bại, hay là một chiến lược khôn ngoan?",
+  "tts": "Và một đồng tiền yếu là thất bại, hay là một chiến lược khôn ngoan?",
+  "words": 15
+ },
+ {
+  "id": 15,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhiều người trả lời nhanh rằng mạnh thì tốt, yếu thì xấu.",
+  "tts": "Nhiều người trả lời nhanh rằng mạnh thì tốt, yếu thì xấu.",
+  "words": 12
+ },
+ {
+  "id": 16,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng chính các chính phủ, vốn có thể chọn, lại hiếm khi nào thật sự muốn đồng tiền của mình ở một thái cực.",
+  "tts": "Nhưng chính các chính phủ, vốn có thể chọn, lại hiếm khi nào thật sự muốn đồng tiền của mình ở một thái cực.",
+  "words": 24
+ },
+ {
+  "id": 17,
+  "part": 1,
+  "part_title": "HAI NGƯỜI BẠN, HAI ĐỒNG TIỀN",
+  "para": 4,
+  "para_end": true,
+  "text": "Trong tập này, chúng ta sẽ xem tại sao.",
+  "tts": "Trong tập này, chúng ta sẽ xem tại sao.",
+  "words": 9
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Trước hết cần hiểu chính xác chữ \"mạnh\" ở đây nghĩa là gì.",
+  "tts": "Trước hết cần hiểu chính xác chữ mạnh ở đây nghĩa là gì.",
+  "words": 13
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Khi nói một đồng tiền mạnh lên, ta muốn nói nó đổi được nhiều ngoại tệ hơn trước.",
+  "tts": "Khi nói một đồng tiền mạnh lên, ta muốn nói nó đổi được nhiều ngoại tệ hơn trước.",
+  "words": 18
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Còn yếu đi nghĩa là đổi được ít hơn.",
+  "tts": "Còn yếu đi nghĩa là đổi được ít hơn.",
+  "words": 9
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 1,
+  "para_end": true,
+  "text": "Nó không nói gì về chuyện đồng tiền đó đáng tin hay không, hay nền kinh tế đó giàu hay nghèo.",
+  "tts": "Nó không nói gì về chuyện đồng tiền đó đáng tin hay không, hay nền kinh tế đó giàu hay nghèo.",
+  "words": 21
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Điều này quan trọng, vì \"mạnh\" không đồng nghĩa với \"tốt\", và \"yếu\" không đồng nghĩa với \"xấu\".",
+  "tts": "Điều này quan trọng, vì mạnh không đồng nghĩa với tốt, và yếu không đồng nghĩa với xấu.",
+  "words": 18
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Đồng tiền có thể mạnh lên vì nền kinh tế tăng năng suất.",
+  "tts": "Đồng tiền có thể mạnh lên vì nền kinh tế tăng năng suất.",
+  "words": 13
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Cũng có thể mạnh lên đơn thuần vì lãi suất cao hoặc nhà đầu tư lo sợ nên đổ tiền vào nó.",
+  "tts": "Cũng có thể mạnh lên đơn thuần vì lãi suất cao hoặc nhà đầu tư lo sợ nên đổ tiền vào nó.",
+  "words": 22
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Tương tự, nó có thể yếu đi vì nền kinh tế kém,",
+  "tts": "Tương tự, nó có thể yếu đi vì nền kinh tế kém,",
+  "words": 12
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 2,
+  "para_end": true,
+  "text": "nhưng cũng có thể vì ngân hàng trung ương chủ động hạ lãi suất để kích thích tăng trưởng.",
+  "tts": "nhưng cũng có thể vì ngân hàng trung ương chủ động hạ lãi suất để kích thích tăng trưởng.",
+  "words": 19
+ },
+ {
+  "id": 27,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Vì vậy, câu hỏi hữu ích hơn là: đồng tiền đó mạnh hay yếu vì lý do gì, và ai là người được hay mất?",
+  "tts": "Vì vậy, câu hỏi hữu ích hơn là: đồng tiền đó mạnh hay yếu vì lý do gì, và ai là người được hay mất?",
+  "words": 25
+ },
+ {
+  "id": 28,
+  "part": 2,
+  "part_title": "MẠNH VÀ YẾU LÀ GÌ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Hãy nhìn cả hai phía cho rõ.",
+  "tts": "Hãy nhìn cả hai phía cho rõ.",
+  "words": 7
+ },
+ {
+  "id": 29,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 0,
+  "para_end": true,
+  "text": "Khi đồng tiền của một nước mạnh lên, những thứ sau thường xảy ra.",
+  "tts": "Khi đồng tiền của một nước mạnh lên, những thứ sau thường xảy ra.",
+  "words": 14
+ },
+ {
+  "id": 30,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 1,
+  "para_end": false,
+  "text": "Hàng nhập khẩu rẻ hơn.",
+  "tts": "Hàng nhập khẩu rẻ hơn.",
+  "words": 5
+ },
+ {
+  "id": 31,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhà nhập khẩu, người tiêu dùng thích mua hàng ngoại, hay người đi du lịch nước ngoài đều thấy ví tiền của mình dài ra.",
+  "tts": "Nhà nhập khẩu, người tiêu dùng thích mua hàng ngoại, hay người đi du lịch nước ngoài đều thấy ví tiền của mình dài ra.",
+  "words": 25
+ },
+ {
+  "id": 32,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 1,
+  "para_end": true,
+  "text": "Nếu nước đó nhập nhiều năng lượng và nguyên liệu, giá cả trong nước cũng dễ ổn định hơn, góp phần kéo lạm phát xuống.",
+  "tts": "Nếu nước đó nhập nhiều năng lượng và nguyên liệu, giá cả trong nước cũng dễ ổn định hơn, góp phần kéo lạm phát xuống.",
+  "words": 25
+ },
+ {
+  "id": 33,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 2,
+  "para_end": false,
+  "text": "Nợ bằng ngoại tệ nhẹ đi.",
+  "tts": "Nợ bằng ngoại tệ nhẹ đi.",
+  "words": 6
+ },
+ {
+  "id": 34,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 2,
+  "para_end": true,
+  "text": "Một công ty vay đô la mà đồng nội tệ mạnh lên sẽ cần ít đồng nội tệ hơn để trả.",
+  "tts": "Một công ty vay đô la mà đồng nội tệ mạnh lên sẽ cần ít đồng nội tệ hơn để trả.",
+  "words": 21
+ },
+ {
+  "id": 35,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhưng có mặt trái.",
+  "tts": "Nhưng có mặt trái.",
+  "words": 4
+ },
+ {
+  "id": 36,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 3,
+  "para_end": false,
+  "text": "Hàng xuất khẩu trở nên đắt hơn đối với người nước ngoài.",
+  "tts": "Hàng xuất khẩu trở nên đắt hơn đối với người nước ngoài.",
+  "words": 12
+ },
+ {
+  "id": 37,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 3,
+  "para_end": false,
+  "text": "Doanh nghiệp xuất khẩu hoặc phải tăng giá và mất khách, hoặc giữ giá và chịu lợi nhuận mỏng đi.",
+  "tts": "Doanh nghiệp xuất khẩu hoặc phải tăng giá và mất khách, hoặc giữ giá và chịu lợi nhuận mỏng đi.",
+  "words": 20
+ },
+ {
+  "id": 38,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 3,
+  "para_end": false,
+  "text": "Du khách quốc tế cũng thấy đất nước đó đắt đỏ, nên du lịch có thể giảm.",
+  "tts": "Du khách quốc tế cũng thấy đất nước đó đắt đỏ, nên du lịch có thể giảm.",
+  "words": 17
+ },
+ {
+  "id": 39,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 3,
+  "para_end": true,
+  "text": "Và các công ty nội địa phải cạnh tranh với hàng nhập khẩu rẻ hơn ngay trên sân nhà.",
+  "tts": "Và các công ty nội địa phải cạnh tranh với hàng nhập khẩu rẻ hơn ngay trên sân nhà.",
+  "words": 19
+ },
+ {
+  "id": 40,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 4,
+  "para_end": false,
+  "text": "Thụy Sĩ là ví dụ điển hình.",
+  "tts": "Thụy Sĩ là ví dụ điển hình.",
+  "words": 7
+ },
+ {
+  "id": 41,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 4,
+  "para_end": false,
+  "text": "Franc Thụy Sĩ là đồng tiền mạnh qua nhiều thập kỷ, và đó một phần là phản chiếu một nền kinh tế giàu có,",
+  "tts": "Franc Thụy Sĩ là đồng tiền mạnh qua nhiều thập kỷ, và đó một phần là phản chiếu một nền kinh tế giàu có,",
+  "words": 24
+ },
+ {
+  "id": 42,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 4,
+  "para_end": false,
+  "text": "lạm phát thấp, tài chính ổn định, nên nhà đầu tư coi nó là nơi trú ẩn.",
+  "tts": "lạm phát thấp, tài chính ổn định, nên nhà đầu tư coi nó là nơi trú ẩn.",
+  "words": 17
+ },
+ {
+  "id": 43,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng cái giá cho ngành xuất khẩu là rất thật.",
+  "tts": "Nhưng cái giá cho ngành xuất khẩu là rất thật.",
+  "words": 10
+ },
+ {
+  "id": 44,
+  "part": 3,
+  "part_title": "KHI ĐỒNG TIỀN MẠNH LÊN",
+  "para": 4,
+  "para_end": true,
+  "text": "Hãy nhìn vào những gì đã xảy ra vào tháng 1 năm 2015.",
+  "tts": "Hãy nhìn vào những gì đã xảy ra vào tháng một năm hai nghìn không trăm mười lăm.",
+  "words": 13
+ },
+ {
+  "id": 45,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 0,
+  "para_end": false,
+  "text": "Từ năm 2011, ngân hàng trung ương Thụy Sĩ giữ một mức sàn: họ cam kết một euro không đổi được ít hơn 1,20 franc.",
+  "tts": "Từ năm hai nghìn không trăm mười một, ngân hàng trung ương Thụy Sĩ giữ một mức sàn: họ cam kết một euro không đổi được ít hơn một phẩy hai mươi franc.",
+  "words": 25
+ },
+ {
+  "id": 46,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 0,
+  "para_end": true,
+  "text": "Mục đích là ngăn franc lên giá quá nhanh, vì hơn 40% hàng xuất khẩu của Thụy Sĩ đi sang khu vực đồng euro.",
+  "tts": "Mục đích là ngăn franc lên giá quá nhanh, vì hơn bốn mươi phần trăm hàng xuất khẩu của Thụy Sĩ đi sang khu vực đồng euro.",
+  "words": 24
+ },
+ {
+  "id": 47,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 1,
+  "para_end": false,
+  "text": "Ngày 15 tháng 1 năm 2015, bất ngờ, họ bỏ mức sàn đó, đồng thời cắt lãi suất xuống mức âm 0,75%.",
+  "tts": "Ngày mười lăm tháng một năm hai nghìn không trăm mười lăm, bất ngờ, họ bỏ mức sàn đó, đồng thời cắt lãi suất xuống mức âm không phẩy bảy mươi lăm phần trăm.",
+  "words": 22
+ },
+ {
+  "id": 48,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 1,
+  "para_end": false,
+  "text": "Phản ứng của thị trường là tức thì.",
+  "tts": "Phản ứng của thị trường là tức thì.",
+  "words": 8
+ },
+ {
+  "id": 49,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 1,
+  "para_end": false,
+  "text": "Đồng franc vọt lên, theo nhiều báo cáo có lúc khoảng 30% so với euro, trước khi lùi lại một phần.",
+  "tts": "Đồng franc vọt lên, theo nhiều báo cáo có lúc khoảng ba mươi phần trăm so với euro, trước khi lùi lại một phần.",
+  "words": 21
+ },
+ {
+  "id": 50,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 1,
+  "para_end": true,
+  "text": "Chủ tịch ngân hàng trung ương Thụy Sĩ sau đó giải thích rằng nếu không rút lui, họ sẽ đối mặt với một cuộc tấn công đầu cơ khổng lồ.",
+  "tts": "Chủ tịch ngân hàng trung ương Thụy Sĩ sau đó giải thích rằng nếu không rút lui, họ sẽ đối mặt với một cuộc tấn công đầu cơ khổng lồ.",
+  "words": 30
+ },
+ {
+  "id": 51,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 2,
+  "para_end": false,
+  "text": "Cú sốc này làm cổ phiếu của những ngân hàng và nhà xuất khẩu lớn của Thụy Sĩ rơi mạnh.",
+  "tts": "Cú sốc này làm cổ phiếu của những ngân hàng và nhà xuất khẩu lớn của Thụy Sĩ rơi mạnh.",
+  "words": 20
+ },
+ {
+  "id": 52,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 2,
+  "para_end": false,
+  "text": "Hãng đồng hồ Swatch gọi đó là một cơn sóng thần cho đất nước.",
+  "tts": "Hãng đồng hồ Swatch gọi đó là một cơn sóng thần cho đất nước.",
+  "words": 14
+ },
+ {
+  "id": 53,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 2,
+  "para_end": true,
+  "text": "Một đồng tiền mạnh lên quá nhanh có thể gây đau đớn ngay cả cho nền kinh tế giàu nhất.",
+  "tts": "Một đồng tiền mạnh lên quá nhanh có thể gây đau đớn ngay cả cho nền kinh tế giàu nhất.",
+  "words": 20
+ },
+ {
+  "id": 54,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 3,
+  "para_end": false,
+  "text": "Bài học không phải là đồng tiền mạnh là xấu.",
+  "tts": "Bài học không phải là đồng tiền mạnh là xấu.",
+  "words": 10
+ },
+ {
+  "id": 55,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 3,
+  "para_end": true,
+  "text": "Mà là tốc độ và độ bất ngờ mới là điều nguy hiểm: doanh nghiệp cần thời gian để điều chỉnh giá, chi phí và thị trường.",
+  "tts": "Mà là tốc độ và độ bất ngờ mới là điều nguy hiểm: doanh nghiệp cần thời gian để điều chỉnh giá, chi phí và thị trường.",
+  "words": 27
+ },
+ {
+  "id": 56,
+  "part": 4,
+  "part_title": "CÚ SỐC FRANC THỤY SĨ NĂM 2015",
+  "para": 4,
+  "para_end": true,
+  "text": "Bây giờ hãy nhìn phía ngược lại.",
+  "tts": "Bây giờ hãy nhìn phía ngược lại.",
+  "words": 7
+ },
+ {
+  "id": 57,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 0,
+  "para_end": true,
+  "text": "Khi một đồng tiền yếu đi, mọi thứ lật ngược.",
+  "tts": "Khi một đồng tiền yếu đi, mọi thứ lật ngược.",
+  "words": 10
+ },
+ {
+  "id": 58,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 1,
+  "para_end": false,
+  "text": "Hàng xuất khẩu rẻ hơn đối với người nước ngoài, giúp xuất khẩu cạnh tranh hơn và,",
+  "tts": "Hàng xuất khẩu rẻ hơn đối với người nước ngoài, giúp xuất khẩu cạnh tranh hơn và,",
+  "words": 17
+ },
+ {
+  "id": 59,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 1,
+  "para_end": false,
+  "text": "nếu các yếu tố khác không đổi, giúp doanh nghiệp xuất khẩu có lãi nhiều hơn khi quy ra nội tệ.",
+  "tts": "nếu các yếu tố khác không đổi, giúp doanh nghiệp xuất khẩu có lãi nhiều hơn khi quy ra nội tệ.",
+  "words": 21
+ },
+ {
+  "id": 60,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 1,
+  "para_end": false,
+  "text": "Du lịch quốc tế có xu hướng tăng.",
+  "tts": "Du lịch quốc tế có xu hướng tăng.",
+  "words": 8
+ },
+ {
+  "id": 61,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 1,
+  "para_end": true,
+  "text": "Hàng nhập khẩu đắt hơn, nên người tiêu dùng chuyển sang hàng nội, có lợi cho sản xuất trong nước.",
+  "tts": "Hàng nhập khẩu đắt hơn, nên người tiêu dùng chuyển sang hàng nội, có lợi cho sản xuất trong nước.",
+  "words": 20
+ },
+ {
+  "id": 62,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng cũng có mặt trái.",
+  "tts": "Nhưng cũng có mặt trái.",
+  "words": 5
+ },
+ {
+  "id": 63,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 2,
+  "para_end": false,
+  "text": "Hàng nhập khẩu đắt lên nghĩa là năng lượng, thực phẩm nhập khẩu, nguyên liệu đều tăng giá, đẩy lạm phát lên.",
+  "tts": "Hàng nhập khẩu đắt lên nghĩa là năng lượng, thực phẩm nhập khẩu, nguyên liệu đều tăng giá, đẩy lạm phát lên.",
+  "words": 22
+ },
+ {
+  "id": 64,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 2,
+  "para_end": false,
+  "text": "Người dân thấy sức mua của mình giảm.",
+  "tts": "Người dân thấy sức mua của mình giảm.",
+  "words": 8
+ },
+ {
+  "id": 65,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 2,
+  "para_end": false,
+  "text": "Nợ bằng ngoại tệ nặng thêm.",
+  "tts": "Nợ bằng ngoại tệ nặng thêm.",
+  "words": 6
+ },
+ {
+  "id": 66,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 2,
+  "para_end": true,
+  "text": "Và nếu người ta mất niềm tin vào đồng tiền, vốn bỏ chạy, tạo ra vòng xoáy mà chúng ta đã thấy ở những nước siêu lạm phát.",
+  "tts": "Và nếu người ta mất niềm tin vào đồng tiền, vốn bỏ chạy, tạo ra vòng xoáy mà chúng ta đã thấy ở những nước siêu lạm phát.",
+  "words": 28
+ },
+ {
+  "id": 67,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhật Bản là một ví dụ sinh động.",
+  "tts": "Nhật Bản là một ví dụ sinh động.",
+  "words": 8
+ },
+ {
+  "id": 68,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 3,
+  "para_end": false,
+  "text": "Trong nhiều năm, ngân hàng trung ương Nhật giữ lãi suất rất thấp trong khi Mỹ tăng lãi suất mạnh, khiến đồng yên yếu đi nhiều so với đô la.",
+  "tts": "Trong nhiều năm, ngân hàng trung ương Nhật giữ lãi suất rất thấp trong khi Mỹ tăng lãi suất mạnh, khiến đồng yên yếu đi nhiều so với đô la.",
+  "words": 30
+ },
+ {
+  "id": 69,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 3,
+  "para_end": false,
+  "text": "Tháng 6 năm 2024, một đô la đổi được hơn 160 yên, mức yếu nhất của yên kể từ năm 1986.",
+  "tts": "Tháng sáu năm hai nghìn không trăm hai mươi bốn, một đô la đổi được hơn một trăm sáu mươi yên, mức yếu nhất của yên kể từ năm một nghìn chín trăm tám mươi sáu.",
+  "words": 21
+ },
+ {
+  "id": 70,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 3,
+  "para_end": false,
+  "text": "Sang năm 2026, yên còn yếu hơn, chạm mức khoảng 163 yên đổi một đô la,",
+  "tts": "Sang năm hai nghìn không trăm hai mươi sáu, yên còn yếu hơn, chạm mức khoảng một trăm sáu mươi ba yên đổi một đô la,",
+  "words": 16
+ },
+ {
+  "id": 71,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 3,
+  "para_end": false,
+  "text": "và chính phủ Nhật đã can thiệp mạnh vào tháng 4 và tháng 5 để chặn đà rơi,",
+  "tts": "và chính phủ Nhật đã can thiệp mạnh vào tháng bốn và tháng năm để chặn đà rơi,",
+  "words": 18
+ },
+ {
+  "id": 72,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 3,
+  "para_end": true,
+  "text": "nhưng tác động nhanh chóng bị xóa sạch khi đô la tiếp tục tăng.",
+  "tts": "nhưng tác động nhanh chóng bị xóa sạch khi đô la tiếp tục tăng.",
+  "words": 14
+ },
+ {
+  "id": 73,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 4,
+  "para_end": false,
+  "text": "Đồng yên yếu giúp các tập đoàn xuất khẩu của Nhật, như hãng ô tô và điện tử, hưởng lợi, và thu hút rất đông du khách nước ngoài.",
+  "tts": "Đồng yên yếu giúp các tập đoàn xuất khẩu của Nhật, như hãng ô tô và điện tử, hưởng lợi, và thu hút rất đông du khách nước ngoài.",
+  "words": 29
+ },
+ {
+  "id": 74,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng người dân Nhật phải trả nhiều hơn cho năng lượng và thực phẩm nhập khẩu, và tiền lương không tăng kịp giá.",
+  "tts": "Nhưng người dân Nhật phải trả nhiều hơn cho năng lượng và thực phẩm nhập khẩu, và tiền lương không tăng kịp giá.",
+  "words": 23
+ },
+ {
+  "id": 75,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 4,
+  "para_end": true,
+  "text": "Một đồng tiền yếu giúp ngành này có thể làm khổ ngành khác.",
+  "tts": "Một đồng tiền yếu giúp ngành này có thể làm khổ ngành khác.",
+  "words": 13
+ },
+ {
+  "id": 76,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 5,
+  "para_end": false,
+  "text": "Hai bức tranh, mạnh và yếu, như vậy luôn có hai mặt.",
+  "tts": "Hai bức tranh, mạnh và yếu, như vậy luôn có hai mặt.",
+  "words": 12
+ },
+ {
+  "id": 77,
+  "part": 5,
+  "part_title": "KHI ĐỒNG TIỀN YẾU ĐI",
+  "para": 5,
+  "para_end": true,
+  "text": "Vậy các nước thực sự nên làm gì?",
+  "tts": "Vậy các nước thực sự nên làm gì?",
+  "words": 8
+ },
+ {
+  "id": 78,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 0,
+  "para_end": false,
+  "text": "Cám dỗ này đã có từ lâu.",
+  "tts": "Cám dỗ này đã có từ lâu.",
+  "words": 7
+ },
+ {
+  "id": 79,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 0,
+  "para_end": true,
+  "text": "Nếu đồng tiền yếu đi giúp xuất khẩu, tại sao không cố tình hạ giá nó?",
+  "tts": "Nếu đồng tiền yếu đi giúp xuất khẩu, tại sao không cố tình hạ giá nó?",
+  "words": 16
+ },
+ {
+  "id": 80,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 1,
+  "para_end": false,
+  "text": "Trong thập niên 1930, nhiều nước đã thử cách này.",
+  "tts": "Trong thập niên một nghìn chín trăm ba mươi, nhiều nước đã thử cách này.",
+  "words": 10
+ },
+ {
+  "id": 81,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 1,
+  "para_end": false,
+  "text": "Họ lần lượt phá giá đồng tiền để giành lợi thế xuất khẩu.",
+  "tts": "Họ lần lượt phá giá đồng tiền để giành lợi thế xuất khẩu.",
+  "words": 13
+ },
+ {
+  "id": 82,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhưng khi tất cả cùng làm, không ai thắng.",
+  "tts": "Nhưng khi tất cả cùng làm, không ai thắng.",
+  "words": 9
+ },
+ {
+  "id": 83,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 1,
+  "para_end": false,
+  "text": "Thương mại thế giới co lại, và mỗi nước đều thiệt.",
+  "tts": "Thương mại thế giới co lại, và mỗi nước đều thiệt.",
+  "words": 11
+ },
+ {
+  "id": 84,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 1,
+  "para_end": false,
+  "text": "Các nhà kinh tế gọi đây là chính sách \"bần cùng hóa láng giềng\",",
+  "tts": "Các nhà kinh tế gọi đây là chính sách bần cùng hóa láng giềng,",
+  "words": 14
+ },
+ {
+  "id": 85,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 1,
+  "para_end": false,
+  "text": "và đó là một lý do vì sao ngày nay các nước cam kết không cạnh tranh phá giá,",
+  "tts": "và đó là một lý do vì sao ngày nay các nước cam kết không cạnh tranh phá giá,",
+  "words": 19
+ },
+ {
+  "id": 86,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 1,
+  "para_end": true,
+  "text": "và Mỹ thường xuyên theo dõi các nước có thặng dư thương mại lớn.",
+  "tts": "và Mỹ thường xuyên theo dõi các nước có thặng dư thương mại lớn.",
+  "words": 14
+ },
+ {
+  "id": 87,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 2,
+  "para_end": false,
+  "text": "Ngoài ra, phá giá không phải bữa trưa miễn phí.",
+  "tts": "Ngoài ra, phá giá không phải bữa trưa miễn phí.",
+  "words": 10
+ },
+ {
+  "id": 88,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 2,
+  "para_end": false,
+  "text": "Lợi ích về xuất khẩu thường đến chậm, vì hợp đồng và chuỗi cung ứng cần thời gian điều chỉnh.",
+  "tts": "Lợi ích về xuất khẩu thường đến chậm, vì hợp đồng và chuỗi cung ứng cần thời gian điều chỉnh.",
+  "words": 20
+ },
+ {
+  "id": 89,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 2,
+  "para_end": false,
+  "text": "Còn tác hại về lạm phát lại đến nhanh.",
+  "tts": "Còn tác hại về lạm phát lại đến nhanh.",
+  "words": 9
+ },
+ {
+  "id": 90,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 2,
+  "para_end": false,
+  "text": "Với những nước nhập khẩu nhiều nguyên liệu để sản xuất hàng xuất khẩu,",
+  "tts": "Với những nước nhập khẩu nhiều nguyên liệu để sản xuất hàng xuất khẩu,",
+  "words": 14
+ },
+ {
+  "id": 91,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 2,
+  "para_end": true,
+  "text": "như Việt Nam, đồng tiền yếu đi cũng làm chi phí đầu vào tăng, bào mòn lợi thế.",
+  "tts": "như Việt Nam, đồng tiền yếu đi cũng làm chi phí đầu vào tăng, bào mòn lợi thế.",
+  "words": 18
+ },
+ {
+  "id": 92,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 3,
+  "para_end": false,
+  "text": "Nói cách khác, không có một đồng tiền yếu nào có thể thay thế cho năng suất cao.",
+  "tts": "Nói cách khác, không có một đồng tiền yếu nào có thể thay thế cho năng suất cao.",
+  "words": 18
+ },
+ {
+  "id": 93,
+  "part": 6,
+  "part_title": "CÓ NÊN CỐ TÌNH LÀM ĐỒNG TIỀN YẾU ĐI?",
+  "para": 3,
+  "para_end": true,
+  "text": "Lợi thế bền vững của một nền kinh tế đến từ việc làm ra những thứ tốt hơn và rẻ hơn, không phải từ chuyện đồng tiền rẻ.",
+  "tts": "Lợi thế bền vững của một nền kinh tế đến từ việc làm ra những thứ tốt hơn và rẻ hơn, không phải từ chuyện đồng tiền rẻ.",
+  "words": 28
+ },
+ {
+  "id": 94,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 0,
+  "para_end": true,
+  "text": "Còn Việt Nam thì sao?",
+  "tts": "Còn Việt Nam thì sao?",
+  "words": 5
+ },
+ {
+  "id": 95,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 1,
+  "para_end": false,
+  "text": "Việt Nam là một nền kinh tế xuất khẩu lớn, với xuất khẩu sang Mỹ đạt mức kỷ lục năm 2025.",
+  "tts": "Việt Nam là một nền kinh tế xuất khẩu lớn, với xuất khẩu sang Mỹ đạt mức kỷ lục năm hai nghìn không trăm hai mươi lăm.",
+  "words": 21
+ },
+ {
+  "id": 96,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 1,
+  "para_end": false,
+  "text": "Đồng thời, nó nhập khẩu rất nhiều nguyên liệu và máy móc để làm ra hàng xuất khẩu đó.",
+  "tts": "Đồng thời, nó nhập khẩu rất nhiều nguyên liệu và máy móc để làm ra hàng xuất khẩu đó.",
+  "words": 19
+ },
+ {
+  "id": 97,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 1,
+  "para_end": false,
+  "text": "Vì vậy, cả hai phía đều có trọng lượng.",
+  "tts": "Vì vậy, cả hai phía đều có trọng lượng.",
+  "words": 9
+ },
+ {
+  "id": 98,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 1,
+  "para_end": true,
+  "text": "Đồng tiền quá mạnh làm khó cho xuất khẩu, còn quá yếu thì đẩy lạm phát và nợ ngoại tệ lên.",
+  "tts": "Đồng tiền quá mạnh làm khó cho xuất khẩu, còn quá yếu thì đẩy lạm phát và nợ ngoại tệ lên.",
+  "words": 21
+ },
+ {
+  "id": 99,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 2,
+  "para_end": false,
+  "text": "Đó là lý do Ngân hàng Nhà nước chọn đường giữa: điều hành tỷ giá linh hoạt,",
+  "tts": "Đó là lý do Ngân hàng Nhà nước chọn đường giữa: điều hành tỷ giá linh hoạt,",
+  "words": 17
+ },
+ {
+  "id": 100,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 2,
+  "para_end": false,
+  "text": "trong biên độ cộng trừ 5% quanh tỷ giá trung tâm, để đồng Việt Nam dao động nhẹ.",
+  "tts": "trong biên độ cộng trừ năm phần trăm quanh tỷ giá trung tâm, để đồng Việt Nam dao động nhẹ.",
+  "words": 18
+ },
+ {
+  "id": 101,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 2,
+  "para_end": false,
+  "text": "Năm 2026, tỷ giá đô la so với đồng chỉ tăng khoảng 2%, trong khi chỉ số đô la tăng khoảng 8%.",
+  "tts": "Năm hai nghìn không trăm hai mươi sáu, tỷ giá đô la so với đồng chỉ tăng khoảng hai phần trăm, trong khi chỉ số đô la tăng khoảng tám phần trăm.",
+  "words": 22
+ },
+ {
+  "id": 102,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 2,
+  "para_end": false,
+  "text": "Theo phép ước lượng đơn giản ở các tập trước, điều này nghĩa là so với nhiều đồng tiền khác,",
+  "tts": "Theo phép ước lượng đơn giản ở các tập trước, điều này nghĩa là so với nhiều đồng tiền khác,",
+  "words": 20
+ },
+ {
+  "id": 103,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 2,
+  "para_end": true,
+  "text": "đồng Việt Nam đã mạnh lên tương đối, một điểm cần theo dõi đối với các nhà xuất khẩu hàng sang thị trường ngoài Mỹ.",
+  "tts": "đồng Việt Nam đã mạnh lên tương đối, một điểm cần theo dõi đối với các nhà xuất khẩu hàng sang thị trường ngoài Mỹ.",
+  "words": 25
+ },
+ {
+  "id": 104,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 3,
+  "para_end": true,
+  "text": "Cái giá của sự ổn định là áp lực lên dự trữ ngoại hối, như đã nói ở tập trước.",
+  "tts": "Cái giá của sự ổn định là áp lực lên dự trữ ngoại hối, như đã nói ở tập trước.",
+  "words": 20
+ },
+ {
+  "id": 105,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 4,
+  "para_end": false,
+  "text": "Điều đáng chú ý là Việt Nam không theo đuổi việc làm yếu đồng tiền để xuất khẩu.",
+  "tts": "Điều đáng chú ý là Việt Nam không theo đuổi việc làm yếu đồng tiền để xuất khẩu.",
+  "words": 18
+ },
+ {
+  "id": 106,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 4,
+  "para_end": false,
+  "text": "Mục tiêu được nêu rõ là ổn định tỷ giá và kiềm chế lạm phát.",
+  "tts": "Mục tiêu được nêu rõ là ổn định tỷ giá và kiềm chế lạm phát.",
+  "words": 15
+ },
+ {
+  "id": 107,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 4,
+  "para_end": false,
+  "text": "Nhưng những nước có thặng dư thương mại lớn với Mỹ, như Việt Nam,",
+  "tts": "Nhưng những nước có thặng dư thương mại lớn với Mỹ, như Việt Nam,",
+  "words": 14
+ },
+ {
+  "id": 108,
+  "part": 7,
+  "part_title": "VIỆT NAM Ở GIỮA",
+  "para": 4,
+  "para_end": true,
+  "text": "có thể chịu sức ép về chính sách tiền tệ, nên sự thận trọng này cũng có thể có lý do chính trị.",
+  "tts": "có thể chịu sức ép về chính sách tiền tệ, nên sự thận trọng này cũng có thể có lý do chính trị.",
+  "words": 23
+ },
+ {
+  "id": 109,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT, TÙY VÀO VỊ TRÍ CỦA BẠN",
+  "para": 0,
+  "para_end": true,
+  "text": "Thay vì hỏi đồng tiền mạnh hay yếu là tốt, hãy hỏi: bạn là ai?",
+  "tts": "Thay vì hỏi đồng tiền mạnh hay yếu là tốt, hãy hỏi: bạn là ai?",
+  "words": 15
+ },
+ {
+  "id": 110,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT, TÙY VÀO VỊ TRÍ CỦA BẠN",
+  "para": 1,
+  "para_end": true,
+  "text": "Nếu bạn là nhà xuất khẩu, đồng tiền yếu thường có lợi, đồng tiền mạnh làm khó.",
+  "tts": "Nếu bạn là nhà xuất khẩu, đồng tiền yếu thường có lợi, đồng tiền mạnh làm khó.",
+  "words": 17
+ },
+ {
+  "id": 111,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT, TÙY VÀO VỊ TRÍ CỦA BẠN",
+  "para": 2,
+  "para_end": true,
+  "text": "Nếu bạn là nhà nhập khẩu, hay doanh nghiệp phụ thuộc nguyên liệu ngoại, ngược lại.",
+  "tts": "Nếu bạn là nhà nhập khẩu, hay doanh nghiệp phụ thuộc nguyên liệu ngoại, ngược lại.",
+  "words": 16
+ },
+ {
+  "id": 112,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT, TÙY VÀO VỊ TRÍ CỦA BẠN",
+  "para": 3,
+  "para_end": true,
+  "text": "Nếu bạn là người đi du học hoặc thường xuyên mua hàng nước ngoài, đồng tiền mạnh làm bạn nhẹ gánh.",
+  "tts": "Nếu bạn là người đi du học hoặc thường xuyên mua hàng nước ngoài, đồng tiền mạnh làm bạn nhẹ gánh.",
+  "words": 21
+ },
+ {
+  "id": 113,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT, TÙY VÀO VỊ TRÍ CỦA BẠN",
+  "para": 4,
+  "para_end": false,
+  "text": "Nếu bạn là người dân nước có tiền yếu đi, ví dụ gửi tiết kiệm bằng đồng nội tệ,",
+  "tts": "Nếu bạn là người dân nước có tiền yếu đi, ví dụ gửi tiết kiệm bằng đồng nội tệ,",
+  "words": 19
+ },
+ {
+  "id": 114,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT, TÙY VÀO VỊ TRÍ CỦA BẠN",
+  "para": 4,
+  "para_end": true,
+  "text": "sức mua của bạn bị bào mòn đối với hàng nhập khẩu.",
+  "tts": "sức mua của bạn bị bào mòn đối với hàng nhập khẩu.",
+  "words": 12
+ },
+ {
+  "id": 115,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT, TÙY VÀO VỊ TRÍ CỦA BẠN",
+  "para": 5,
+  "para_end": true,
+  "text": "Nếu bạn là người có nợ ngoại tệ, đồng nội tệ yếu đi làm nợ nặng thêm.",
+  "tts": "Nếu bạn là người có nợ ngoại tệ, đồng nội tệ yếu đi làm nợ nặng thêm.",
+  "words": 17
+ },
+ {
+  "id": 116,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT, TÙY VÀO VỊ TRÍ CỦA BẠN",
+  "para": 6,
+  "para_end": true,
+  "text": "Nếu bạn làm trong ngành du lịch, đồng nội tệ yếu thu hút khách, còn mạnh thì đẩy khách đi.",
+  "tts": "Nếu bạn làm trong ngành du lịch, đồng nội tệ yếu thu hút khách, còn mạnh thì đẩy khách đi.",
+  "words": 20
+ },
+ {
+  "id": 117,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT, TÙY VÀO VỊ TRÍ CỦA BẠN",
+  "para": 7,
+  "para_end": false,
+  "text": "Không có một đồng tiền chung nào thắng hết mọi người.",
+  "tts": "Không có một đồng tiền chung nào thắng hết mọi người.",
+  "words": 11
+ },
+ {
+  "id": 118,
+  "part": 8,
+  "part_title": "AI ĐƯỢC, AI MẤT, TÙY VÀO VỊ TRÍ CỦA BẠN",
+  "para": 7,
+  "para_end": true,
+  "text": "Mỗi mức tỷ giá là một cuộc phân chia giữa người được và người thiệt, và các chính sách luôn là một sự đánh đổi.",
+  "tts": "Mỗi mức tỷ giá là một cuộc phân chia giữa người được và người thiệt, và các chính sách luôn là một sự đánh đổi.",
+  "words": 25
+ },
+ {
+  "id": 119,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy quay lại với Hạ và Tuấn.",
+  "tts": "Hãy quay lại với Hạ và Tuấn.",
+  "words": 7
+ },
+ {
+  "id": 120,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 1,
+  "para_end": false,
+  "text": "Hạ ở một nước tiền yếu, hưởng lợi vì du lịch nhộn nhịp và công ty xuất khẩu của bạn bè cô ăn nên làm ra,",
+  "tts": "Hạ ở một nước tiền yếu, hưởng lợi vì du lịch nhộn nhịp và công ty xuất khẩu của bạn bè cô ăn nên làm ra,",
+  "words": 26
+ },
+ {
+  "id": 121,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 1,
+  "para_end": false,
+  "text": "nhưng cô thấy thu nhập tính ra ngoại tệ của mình giảm.",
+  "tts": "nhưng cô thấy thu nhập tính ra ngoại tệ của mình giảm.",
+  "words": 12
+ },
+ {
+  "id": 122,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 1,
+  "para_end": true,
+  "text": "Tuấn ở một nước tiền mạnh, hưởng lợi từ sức mua lớn, nhưng chứng kiến các hãng xuất khẩu phải gồng lên đối phó với giá cao.",
+  "tts": "Tuấn ở một nước tiền mạnh, hưởng lợi từ sức mua lớn, nhưng chứng kiến các hãng xuất khẩu phải gồng lên đối phó với giá cao.",
+  "words": 27
+ },
+ {
+  "id": 123,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 2,
+  "para_end": true,
+  "text": "Không ai trong hai người sai, và cũng không đồng tiền nào \"tốt hơn\" tuyệt đối.",
+  "tts": "Không ai trong hai người sai, và cũng không đồng tiền nào tốt hơn tuyệt đối.",
+  "words": 16
+ },
+ {
+  "id": 124,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 3,
+  "para_end": true,
+  "text": "Có ba điều bạn có thể mang theo.",
+  "tts": "Có ba điều bạn có thể mang theo.",
+  "words": 8
+ },
+ {
+  "id": 125,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 4,
+  "para_end": false,
+  "text": "Một, mạnh hay yếu chỉ là hướng của giá, không phải chất lượng của nền kinh tế.",
+  "tts": "Một, mạnh hay yếu chỉ là hướng của giá, không phải chất lượng của nền kinh tế.",
+  "words": 17
+ },
+ {
+  "id": 126,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 4,
+  "para_end": true,
+  "text": "Hãy luôn hỏi vì sao nó mạnh hay yếu.",
+  "tts": "Hãy luôn hỏi vì sao nó mạnh hay yếu.",
+  "words": 9
+ },
+ {
+  "id": 127,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 5,
+  "para_end": false,
+  "text": "Hai, tốc độ thay đổi quan trọng không kém mức độ.",
+  "tts": "Hai, tốc độ thay đổi quan trọng không kém mức độ.",
+  "words": 11
+ },
+ {
+  "id": 128,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 5,
+  "para_end": true,
+  "text": "Những cú đổi chiều nhanh, như franc năm 2015 hay yên năm 2024, gây đau hơn những thay đổi chậm.",
+  "tts": "Những cú đổi chiều nhanh, như franc năm hai nghìn không trăm mười lăm hay yên năm hai nghìn không trăm hai mươi bốn, gây đau hơn những thay đổi chậm.",
+  "words": 20
+ },
+ {
+  "id": 129,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 6,
+  "para_end": true,
+  "text": "Ba, lợi thế bền vững không đến từ tỷ giá mà từ năng suất, niềm tin và thể chế vững.",
+  "tts": "Ba, lợi thế bền vững không đến từ tỷ giá mà từ năng suất, niềm tin và thể chế vững.",
+  "words": 20
+ },
+ {
+  "id": 130,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 7,
+  "para_end": true,
+  "text": "Đây không phải lời khuyên đầu tư.",
+  "tts": "Đây không phải lời khuyên đầu tư.",
+  "words": 7
+ },
+ {
+  "id": 131,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 8,
+  "para_end": false,
+  "text": "Và tới đây, chúng ta đã đi gần hết series.",
+  "tts": "Và tới đây, chúng ta đã đi gần hết series.",
+  "words": 10
+ },
+ {
+  "id": 132,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 8,
+  "para_end": false,
+  "text": "Chúng ta đã nói về vàng, về đô la, về tỷ giá, về dự trữ, về những giới hạn của việc in tiền.",
+  "tts": "Chúng ta đã nói về vàng, về đô la, về tỷ giá, về dự trữ, về những giới hạn của việc in tiền.",
+  "words": 23
+ },
+ {
+  "id": 133,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 8,
+  "para_end": false,
+  "text": "Còn một câu hỏi thực tế nhất của một người có ít tiền nhàn rỗi trong tay: nếu muốn bảo vệ sức mua, nên chọn vàng, đô la, hay Bitcoin?",
+  "tts": "Còn một câu hỏi thực tế nhất của một người có ít tiền nhàn rỗi trong tay: nếu muốn bảo vệ sức mua, nên chọn vàng, đô la, hay Bitcoin?",
+  "words": 30
+ },
+ {
+  "id": 134,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA HẠ VÀ TUẤN",
+  "para": 8,
+  "para_end": true,
+  "text": "Chúng ta sẽ cùng so sánh trong video cuối của series: Vàng, USD hay Bitcoin, tài sản nào có thể bảo vệ sức mua?",
+  "tts": "Chúng ta sẽ cùng so sánh trong video cuối của series: Vàng, đô la Mỹ hay Bitcoin, tài sản nào có thể bảo vệ sức mua?",
+  "words": 24
+ },
+ {
+  "id": 135,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 136,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 137,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 138,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

@@ -15,14 +15,15 @@ import json;p='$PUSHDIR/kernel-metadata.json';m=json.load(open(p));m['id']='$REF
 DIR=$PUSHDIR
 OUTDIR=${OUTDIR:-build/$EP/wavs}
 for try in $(seq 1 80); do
-  echo "== try $try"; kaggle kernels push -p $DIR 2>&1 | tail -1
+  echo "== try $try"; out=$(kaggle kernels push -p $DIR 2>&1); echo "$out" | grep -vi "^warning" | tail -2
+  case "$out" in *429*|*"Too Many Requests"*) echo "  rate limited -> wait 300s"; sleep 300; continue;; esac
   state=queued
   for w in 1 2 3 4; do
-    sleep 2; s=$(kaggle kernels status $REF 2>&1 | tail -1); echo "  check $w: $s"
+    sleep 2; s=$(kaggle kernels status $REF 2>&1 | grep 'has status' | tail -1); echo "  check $w: $s"
     case "$s" in *RUNNING*|*COMPLETE*) state=ok; break;; *ERROR*) state=err; break;; esac
   done
   if [ $state = ok ]; then echo "RUNNING"
-    for i in $(seq 1 120); do s=$(kaggle kernels status $REF 2>&1 | tail -1); echo "wait: $s"
+    for i in $(seq 1 120); do s=$(kaggle kernels status $REF 2>&1 | grep 'has status' | tail -1); echo "wait: $s"
       case "$s" in *COMPLETE*) echo DONE; mkdir -p $OUTDIR; PYTHONIOENCODING=utf-8 kaggle kernels output $REF -p $OUTDIR; exit 0;; *ERROR*|*CANCEL*) echo FAILED; exit 1;; esac; sleep 15; done; exit 1; fi
   echo "  not running -> delete + re-push"; kaggle kernels delete $REF -y 2>&1 | tail -1; sleep 1
 done

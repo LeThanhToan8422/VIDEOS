@@ -29,3 +29,7 @@ Ready-made script: `studio/tools/kaggle_run.sh` (usage: `bash studio/tools/kaggl
 - **Render** (`studio/series/sdt/render_ep.py`, đọc `episodes/<ep>/direction.py`): máy chỉ có ~15 GB RAM, KHÔNG chạy song song với render khác (từng sập `ArrayMemoryError`). Mặc định `WORKERS=3`, render theo đoạn 300 khung chạy lại được. Chỉ tắt tiến trình do chính mình khởi động. Trước khi treo máy, thử 1 khung ở MỌI phần. Đổi hình/giọng thì phải render lại cả phần đã xong.
 - Không có Node trong dự án này (không cần `.nvmrc`).
 
+
+## Diễn theo lời (MANDATORY, thêm 26/12/2026)
+
+- **Đọc `docs/STORY_STYLE_RULES.md` trước khi dựng hình.** Nhân vật diễn đúng nội dung từng câu (hành động, bối cảnh, vật thật), KHÔNG đứng đọc thoại như người dẫn chương trình. Nhân vật dùng `studio/series/sdt/rig2.py`. Áp dụng cho mọi video mới và làm lại Sau Đồng Tiền từ ep31.

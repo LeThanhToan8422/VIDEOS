@@ -1,0 +1,1352 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 0,
+  "para_end": false,
+  "text": "Hãy tưởng tượng ông Thành, bốn mươi lăm tuổi, chủ một cửa hàng vật liệu xây dựng ở Đà Nẵng.",
+  "tts": "Hãy tưởng tượng ông Thành, bốn mươi lăm tuổi, chủ một cửa hàng vật liệu xây dựng ở Đà Nẵng.",
+  "words": 20
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 0,
+  "para_end": true,
+  "text": "Đây là một nhân vật giả định, và các con số trong câu chuyện này là giả định minh họa, để chúng ta dễ hình dung.",
+  "tts": "Đây là một nhân vật giả định, và các con số trong câu chuyện này là giả định minh họa, để chúng ta dễ hình dung.",
+  "words": 26
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 1,
+  "para_end": false,
+  "text": "Cuối tháng 1 năm 2026, tin tức tràn ngập những dòng chữ: giá vàng lập kỷ lục, chiến sự căng thẳng, thế giới bất ổn.",
+  "tts": "Cuối tháng một năm hai nghìn không trăm hai mươi sáu, tin tức tràn ngập những dòng chữ: giá vàng lập kỷ lục, chiến sự căng thẳng, thế giới bất ổn.",
+  "words": 25
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 1,
+  "para_end": false,
+  "text": "Bạn bè ông bảo: \"Vàng là nơi trú ẩn an toàn.",
+  "tts": "Bạn bè ông bảo: Vàng là nơi trú ẩn an toàn.",
+  "words": 11
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 1,
+  "para_end": false,
+  "text": "Cứ mua đi, khủng hoảng đến thì vàng không bao giờ phụ mình.\" Ông Thành tin.",
+  "tts": "Cứ mua đi, khủng hoảng đến thì vàng không bao giờ phụ mình. Ông Thành tin.",
+  "words": 16
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông dồn gần một tỷ đồng tiết kiệm, mua năm lượng vàng miếng với giá khoảng 190 triệu đồng một lượng, tức khoảng 950 triệu đồng.",
+  "tts": "Ông dồn gần một tỷ đồng tiết kiệm, mua năm lượng vàng miếng với giá khoảng một trăm chín mươi triệu đồng một lượng, tức khoảng chín trăm năm mươi triệu đồng.",
+  "words": 26
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 2,
+  "para_end": false,
+  "text": "Đến cuối tháng 12, một lượng vàng miếng SJC được niêm yết mua vào khoảng 130,5 triệu đồng.",
+  "tts": "Đến cuối tháng mười hai, một lượng vàng miếng ét gi xi được niêm yết mua vào khoảng một trăm ba mươi phẩy năm triệu đồng.",
+  "words": 18
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 2,
+  "para_end": false,
+  "text": "Nếu ông bán hôm nay, mỗi lượng ông nhận khoảng 60 triệu đồng ít hơn so với lúc mua.",
+  "tts": "Nếu ông bán hôm nay, mỗi lượng ông nhận khoảng sáu mươi triệu đồng ít hơn so với lúc mua.",
+  "words": 19
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 2,
+  "para_end": true,
+  "text": "Năm lượng là khoảng 300 triệu đồng, tương đương mất khoảng 31%.",
+  "tts": "Năm lượng là khoảng ba trăm triệu đồng, tương đương mất khoảng ba mươi mốt phần trăm.",
+  "words": 12
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 3,
+  "para_end": false,
+  "text": "Điều đau nhất không phải con số.",
+  "tts": "Điều đau nhất không phải con số.",
+  "words": 7
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 3,
+  "para_end": false,
+  "text": "Điều đau nhất là ông đã làm đúng những gì người ta bảo: mua tài sản trú ẩn trước khi khủng hoảng.",
+  "tts": "Điều đau nhất là ông đã làm đúng những gì người ta bảo: mua tài sản trú ẩn trước khi khủng hoảng.",
+  "words": 22
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 3,
+  "para_end": false,
+  "text": "Và khủng hoảng, hay ít nhất là bất ổn, thực sự đã xảy ra: xung đột ở Trung Đông, giá dầu tăng, lạm phát lo ngại.",
+  "tts": "Và khủng hoảng, hay ít nhất là bất ổn, thực sự đã xảy ra: xung đột ở Trung Đông, giá dầu tăng, lạm phát lo ngại.",
+  "words": 26
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 3,
+  "para_end": true,
+  "text": "Vậy mà vàng không che chở cho ông.",
+  "tts": "Vậy mà vàng không che chở cho ông.",
+  "words": 8
+ },
+ {
+  "id": 14,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 4,
+  "para_end": false,
+  "text": "Câu chuyện của ông Thành đặt ra câu hỏi của tập hôm nay: vàng có thực sự là nơi trú ẩn an toàn trong mọi cuộc khủng hoảng?",
+  "tts": "Câu chuyện của ông Thành đặt ra câu hỏi của tập hôm nay: vàng có thực sự là nơi trú ẩn an toàn trong mọi cuộc khủng hoảng?",
+  "words": 28
+ },
+ {
+  "id": 15,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 4,
+  "para_end": false,
+  "text": "Chúng ta sẽ không trả lời bằng niềm tin hay bằng khẩu hiệu.",
+  "tts": "Chúng ta sẽ không trả lời bằng niềm tin hay bằng khẩu hiệu.",
+  "words": 13
+ },
+ {
+  "id": 16,
+  "part": 1,
+  "part_title": "NGƯỜI MUA VÀNG Ở ĐỈNH",
+  "para": 4,
+  "para_end": true,
+  "text": "Chúng ta sẽ nhìn vào lịch sử.",
+  "tts": "Chúng ta sẽ nhìn vào lịch sử.",
+  "words": 7
+ },
+ {
+  "id": 17,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 0,
+  "para_end": false,
+  "text": "Trước hết cần định nghĩa.",
+  "tts": "Trước hết cần định nghĩa.",
+  "words": 5
+ },
+ {
+  "id": 18,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 0,
+  "para_end": true,
+  "text": "Các nhà nghiên cứu tài chính phân biệt hai khái niệm gần giống nhau.",
+  "tts": "Các nhà nghiên cứu tài chính phân biệt hai khái niệm gần giống nhau.",
+  "words": 14
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Một tài sản được gọi là công cụ phòng ngừa rủi ro khi, về trung bình, nó di chuyển ngược chiều với một tài sản khác, ví dụ chứng khoán.",
+  "tts": "Một tài sản được gọi là công cụ phòng ngừa rủi ro khi, về trung bình, nó di chuyển ngược chiều với một tài sản khác, ví dụ chứng khoán.",
+  "words": 30
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 1,
+  "para_end": false,
+  "text": "Còn nó được gọi là nơi trú ẩn an toàn khi nó giữ giá, hoặc tăng giá,",
+  "tts": "Còn nó được gọi là nơi trú ẩn an toàn khi nó giữ giá, hoặc tăng giá,",
+  "words": 17
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 1,
+  "para_end": true,
+  "text": "đúng vào những lúc thị trường rơi vào hoảng loạn, tức là thời điểm bạn cần nó nhất.",
+  "tts": "đúng vào những lúc thị trường rơi vào hoảng loạn, tức là thời điểm bạn cần nó nhất.",
+  "words": 18
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Sự khác biệt rất quan trọng.",
+  "tts": "Sự khác biệt rất quan trọng.",
+  "words": 6
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 2,
+  "para_end": false,
+  "text": "Một tài sản có thể là công cụ phòng ngừa tốt trung bình trong nhiều năm, nhưng lại gục ngã đúng ngày thị trường sụp đổ.",
+  "tts": "Một tài sản có thể là công cụ phòng ngừa tốt trung bình trong nhiều năm, nhưng lại gục ngã đúng ngày thị trường sụp đổ.",
+  "words": 26
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 2,
+  "para_end": true,
+  "text": "Khi đó nó không phải nơi trú ẩn.",
+  "tts": "Khi đó nó không phải nơi trú ẩn.",
+  "words": 8
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Và còn một câu hỏi nữa mà người ta thường quên hỏi: trú ẩn khỏi cái gì?",
+  "tts": "Và còn một câu hỏi nữa mà người ta thường quên hỏi: trú ẩn khỏi cái gì?",
+  "words": 17
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Khủng hoảng không chỉ có một loại.",
+  "tts": "Khủng hoảng không chỉ có một loại.",
+  "words": 7
+ },
+ {
+  "id": 27,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 3,
+  "para_end": false,
+  "text": "Có khủng hoảng do lạm phát, có khủng hoảng do chiến tranh, có khủng hoảng do thiếu thanh khoản, có khủng hoảng do mất niềm tin vào một đồng tiền.",
+  "tts": "Có khủng hoảng do lạm phát, có khủng hoảng do chiến tranh, có khủng hoảng do thiếu thanh khoản, có khủng hoảng do mất niềm tin vào một đồng tiền.",
+  "words": 30
+ },
+ {
+  "id": 28,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 3,
+  "para_end": true,
+  "text": "Mỗi loại có thể cần một lá chắn khác nhau.",
+  "tts": "Mỗi loại có thể cần một lá chắn khác nhau.",
+  "words": 10
+ },
+ {
+  "id": 29,
+  "part": 2,
+  "part_title": "\"TRÚ ẨN\" NGHĨA LÀ GÌ?",
+  "para": 4,
+  "para_end": true,
+  "text": "Bây giờ hãy hỏi vàng, từng loại khủng hoảng một, dựa trên những gì đã xảy ra thật.",
+  "tts": "Bây giờ hãy hỏi vàng, từng loại khủng hoảng một, dựa trên những gì đã xảy ra thật.",
+  "words": 18
+ },
+ {
+  "id": 30,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy bắt đầu với những lúc vàng thật sự tỏa sáng.",
+  "tts": "Hãy bắt đầu với những lúc vàng thật sự tỏa sáng.",
+  "words": 11
+ },
+ {
+  "id": 31,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 1,
+  "para_end": false,
+  "text": "Thập niên 1970 là ví dụ kinh điển.",
+  "tts": "Thập niên một nghìn chín trăm bảy mươi là ví dụ kinh điển.",
+  "words": 8
+ },
+ {
+  "id": 32,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 1,
+  "para_end": false,
+  "text": "Hệ thống tiền tệ gắn đô la với vàng sụp đổ đầu thập niên, lạm phát ở nhiều nước tăng cao, và niềm tin vào tiền giấy bị lung lay.",
+  "tts": "Hệ thống tiền tệ gắn đô la với vàng sụp đổ đầu thập niên, lạm phát ở nhiều nước tăng cao, và niềm tin vào tiền giấy bị lung lay.",
+  "words": 30
+ },
+ {
+  "id": 33,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 1,
+  "para_end": false,
+  "text": "Giá vàng thế giới tăng từ mức vài chục đô la một ounce lên đỉnh 850 đô la vào tháng 1 năm 1980.",
+  "tts": "Giá vàng thế giới tăng từ mức vài chục đô la một ao xơ lên đỉnh tám trăm năm mươi đô la vào tháng một năm một nghìn chín trăm tám mươi.",
+  "words": 23
+ },
+ {
+  "id": 34,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 1,
+  "para_end": true,
+  "text": "Với những người giữ vàng thời đó, vàng đúng là chiếc phao.",
+  "tts": "Với những người giữ vàng thời đó, vàng đúng là chiếc phao.",
+  "words": 12
+ },
+ {
+  "id": 35,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 2,
+  "para_end": false,
+  "text": "Cũng trong thập niên 1980, ở Việt Nam, như chúng ta đã nói ở tập đầu của series, lạm phát lên tới hàng trăm phần trăm một năm.",
+  "tts": "Cũng trong thập niên một nghìn chín trăm tám mươi, ở Việt Nam, như chúng ta đã nói ở tập đầu của series, lạm phát lên tới hàng trăm phần trăm một năm.",
+  "words": 28
+ },
+ {
+  "id": 36,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhiều người giữ được vàng hay ngoại tệ đã giữ được phần nào sức mua, còn người giữ tiền mặt thì chịu thiệt nặng nhất.",
+  "tts": "Nhiều người giữ được vàng hay ngoại tệ đã giữ được phần nào sức mua, còn người giữ tiền mặt thì chịu thiệt nặng nhất.",
+  "words": 25
+ },
+ {
+  "id": 37,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 3,
+  "para_end": false,
+  "text": "Năm 2025 là một ví dụ gần hơn.",
+  "tts": "Năm hai nghìn không trăm hai mươi lăm là một ví dụ gần hơn.",
+  "words": 8
+ },
+ {
+  "id": 38,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 3,
+  "para_end": false,
+  "text": "Giá vàng tăng khoảng 60% đến 70%, năm tốt nhất từ năm 1979,",
+  "tts": "Giá vàng tăng khoảng sáu mươi phần trăm đến bảy mươi phần trăm, năm tốt nhất từ năm một nghìn chín trăm bảy mươi chín,",
+  "words": 13
+ },
+ {
+  "id": 39,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 3,
+  "para_end": false,
+  "text": "trong lúc đồng đô la yếu đi khoảng 9% và các ngân hàng trung ương mua vào hàng trăm tấn.",
+  "tts": "trong lúc đồng đô la yếu đi khoảng chín phần trăm và các ngân hàng trung ương mua vào hàng trăm tấn.",
+  "words": 20
+ },
+ {
+  "id": 40,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 3,
+  "para_end": true,
+  "text": "Khi lo ngại về giá trị của đồng tiền và chính sách tăng, vàng thường được ưa chuộng.",
+  "tts": "Khi lo ngại về giá trị của đồng tiền và chính sách tăng, vàng thường được ưa chuộng.",
+  "words": 18
+ },
+ {
+  "id": 41,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 4,
+  "para_end": false,
+  "text": "Điểm chung của những giai đoạn này: nỗi sợ là nỗi sợ về tiền, tức lạm phát và sự mất giá của các đồng tiền.",
+  "tts": "Điểm chung của những giai đoạn này: nỗi sợ là nỗi sợ về tiền, tức lạm phát và sự mất giá của các đồng tiền.",
+  "words": 25
+ },
+ {
+  "id": 42,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 4,
+  "para_end": true,
+  "text": "Trong loại khủng hoảng đó, vàng có lịch sử khá tốt.",
+  "tts": "Trong loại khủng hoảng đó, vàng có lịch sử khá tốt.",
+  "words": 11
+ },
+ {
+  "id": 43,
+  "part": 3,
+  "part_title": "KHI VÀNG THẮNG: LẠM PHÁT VÀ MẤT NIỀM TIN VÀO TIỀN",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng đó chỉ là một nửa bức tranh.",
+  "tts": "Nhưng đó chỉ là một nửa bức tranh.",
+  "words": 8
+ },
+ {
+  "id": 44,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 0,
+  "para_end": true,
+  "text": "Nửa còn lại ít được nhắc đến hơn.",
+  "tts": "Nửa còn lại ít được nhắc đến hơn.",
+  "words": 8
+ },
+ {
+  "id": 45,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 1,
+  "para_end": false,
+  "text": "Hãy nhìn khủng hoảng tài chính năm 2008, cuộc khủng hoảng đáng sợ nhất của các thế hệ gần đây.",
+  "tts": "Hãy nhìn khủng hoảng tài chính năm hai nghìn không trăm linh tám, cuộc khủng hoảng đáng sợ nhất của các thế hệ gần đây.",
+  "words": 20
+ },
+ {
+  "id": 46,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhiều người nghĩ vàng đã tăng vọt.",
+  "tts": "Nhiều người nghĩ vàng đã tăng vọt.",
+  "words": 7
+ },
+ {
+  "id": 47,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 1,
+  "para_end": false,
+  "text": "Thực tế khác. Giá vàng vượt 1.000 đô la một ounce vào đầu năm 2008, rồi giảm xuống khoảng 856 đô la vào giữa tháng 5,",
+  "tts": "Thực tế khác. Giá vàng vượt một nghìn đô la một ao xơ vào đầu năm hai nghìn không trăm linh tám, rồi giảm xuống khoảng tám trăm năm mươi sáu đô la vào giữa tháng năm,",
+  "words": 26
+ },
+ {
+  "id": 48,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 1,
+  "para_end": false,
+  "text": "còn khoảng 777 đô la đúng ngày ngân hàng Lehman Brothers phá sản vào tháng 9,",
+  "tts": "còn khoảng bảy trăm bảy mươi bảy đô la đúng ngày ngân hàng Lehman Brothers phá sản vào tháng chín,",
+  "words": 16
+ },
+ {
+  "id": 49,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 1,
+  "para_end": false,
+  "text": "và chạm đáy khoảng 700 đô la vào tháng 11, thấp hơn đỉnh khoảng 30%, tùy cách tính.",
+  "tts": "và chạm đáy khoảng bảy trăm đô la vào tháng mười một, thấp hơn đỉnh khoảng ba mươi phần trăm, tùy cách tính.",
+  "words": 18
+ },
+ {
+  "id": 50,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 1,
+  "para_end": true,
+  "text": "Nói cách khác, trong lúc thế giới tài chính sụp đổ, vàng cũng sụt giá, vì người ta bán mọi thứ để lấy tiền mặt.",
+  "tts": "Nói cách khác, trong lúc thế giới tài chính sụp đổ, vàng cũng sụt giá, vì người ta bán mọi thứ để lấy tiền mặt.",
+  "words": 25
+ },
+ {
+  "id": 51,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 2,
+  "para_end": false,
+  "text": "Sau đó vàng hồi phục mạnh, và tăng khoảng 170% cho tới tháng 8 năm 2011.",
+  "tts": "Sau đó vàng hồi phục mạnh, và tăng khoảng một trăm bảy mươi phần trăm cho tới tháng tám năm hai nghìn không trăm mười một.",
+  "words": 16
+ },
+ {
+  "id": 52,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng ai cần tiền đúng vào cuối năm 2008 đã phải bán ở đáy.",
+  "tts": "Nhưng ai cần tiền đúng vào cuối năm hai nghìn không trăm linh tám đã phải bán ở đáy.",
+  "words": 14
+ },
+ {
+  "id": 53,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 3,
+  "para_end": false,
+  "text": "Tháng 3 năm 2020 lặp lại câu chuyện.",
+  "tts": "Tháng ba năm hai nghìn không trăm hai mươi lặp lại câu chuyện.",
+  "words": 8
+ },
+ {
+  "id": 54,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 3,
+  "para_end": false,
+  "text": "Khi đại dịch làm thị trường chao đảo, vàng giảm cùng cổ phiếu trong vài ngày, và có tuần là tuần tệ nhất của vàng kể từ năm 1983.",
+  "tts": "Khi đại dịch làm thị trường chao đảo, vàng giảm cùng cổ phiếu trong vài ngày, và có tuần là tuần tệ nhất của vàng kể từ năm một nghìn chín trăm tám mươi ba.",
+  "words": 29
+ },
+ {
+  "id": 55,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 3,
+  "para_end": true,
+  "text": "Các tính toán khác nhau cho thấy vàng sụt khoảng 14% từ đỉnh xuống đáy trong giai đoạn đó, trước khi phục hồi và lập đỉnh mới trong năm.",
+  "tts": "Các tính toán khác nhau cho thấy vàng sụt khoảng mười bốn phần trăm từ đỉnh xuống đáy trong giai đoạn đó, trước khi phục hồi và lập đỉnh mới trong năm.",
+  "words": 29
+ },
+ {
+  "id": 56,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 4,
+  "para_end": false,
+  "text": "Rồi có những giai đoạn dài hơn.",
+  "tts": "Rồi có những giai đoạn dài hơn.",
+  "words": 7
+ },
+ {
+  "id": 57,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 4,
+  "para_end": false,
+  "text": "Sau đỉnh 850 đô la năm 1980, giá vàng rơi liên tục trong hai thập kỷ, xuống khoảng 250 đô la vào cuối thập niên 1990.",
+  "tts": "Sau đỉnh tám trăm năm mươi đô la năm một nghìn chín trăm tám mươi, giá vàng rơi liên tục trong hai thập kỷ, xuống khoảng hai trăm năm mươi đô la vào cuối thập niên một nghìn chín trăm chín mươi.",
+  "words": 26
+ },
+ {
+  "id": 58,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 4,
+  "para_end": false,
+  "text": "Phải mất gần ba mươi năm, đến năm 2008, vàng mới vượt lại mức đỉnh danh nghĩa năm 1980.",
+  "tts": "Phải mất gần ba mươi năm, đến năm hai nghìn không trăm linh tám, vàng mới vượt lại mức đỉnh danh nghĩa năm một nghìn chín trăm tám mươi.",
+  "words": 19
+ },
+ {
+  "id": 59,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 4,
+  "para_end": true,
+  "text": "Và sau đỉnh khoảng 1.900 đô la năm 2011, giá giảm gần một nửa, xuống khoảng 1.050 đô la vào cuối năm 2015.",
+  "tts": "Và sau đỉnh khoảng một nghìn chín trăm đô la năm hai nghìn không trăm mười một, giá giảm gần một nửa, xuống khoảng một nghìn không trăm năm mươi đô la vào cuối năm hai nghìn không trăm mười lăm.",
+  "words": 23
+ },
+ {
+  "id": 60,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 5,
+  "para_end": false,
+  "text": "Cả hai giai đoạn kéo dài này đều trùng, ít nhất trong một phần thời gian, với lúc lãi suất thực tăng lên và đồng đô la mạnh lên.",
+  "tts": "Cả hai giai đoạn kéo dài này đều trùng, ít nhất trong một phần thời gian, với lúc lãi suất thực tăng lên và đồng đô la mạnh lên.",
+  "words": 29
+ },
+ {
+  "id": 61,
+  "part": 4,
+  "part_title": "KHI VÀNG THUA: THIẾU THANH KHOẢN VÀ LÃI SUẤT CAO",
+  "para": 5,
+  "para_end": true,
+  "text": "Đó cũng là bối cảnh của năm 2026.",
+  "tts": "Đó cũng là bối cảnh của năm hai nghìn không trăm hai mươi sáu.",
+  "words": 8
+ },
+ {
+  "id": 62,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy quay lại năm 2026 và câu chuyện của ông Thành.",
+  "tts": "Hãy quay lại năm hai nghìn không trăm hai mươi sáu và câu chuyện của ông Thành.",
+  "words": 11
+ },
+ {
+  "id": 63,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 1,
+  "para_end": false,
+  "text": "Giá vàng lập kỷ lục vào cuối tháng 1, khoảng 5.600 đô la một ounce.",
+  "tts": "Giá vàng lập kỷ lục vào cuối tháng một, khoảng năm nghìn sáu trăm đô la một ao xơ.",
+  "words": 15
+ },
+ {
+  "id": 64,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 1,
+  "para_end": false,
+  "text": "Sau đó giảm gần như liên tục, xuống khoảng 3.600 đô la vào cuối tháng 12, thấp hơn đỉnh khoảng một phần ba.",
+  "tts": "Sau đó giảm gần như liên tục, xuống khoảng ba nghìn sáu trăm đô la vào cuối tháng mười hai, thấp hơn đỉnh khoảng một phần ba.",
+  "words": 23
+ },
+ {
+  "id": 65,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo CNBC, vàng đang trên đà năm tệ nhất kể từ năm 2013, mất hơn 15% từ đầu năm.",
+  "tts": "Theo CNBC, vàng đang trên đà năm tệ nhất kể từ năm hai nghìn không trăm mười ba, mất hơn mười lăm phần trăm từ đầu năm.",
+  "words": 19
+ },
+ {
+  "id": 66,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 2,
+  "para_end": false,
+  "text": "Nguyên nhân phổ biến nhất được nhắc tới là lãi suất và đồng đô la.",
+  "tts": "Nguyên nhân phổ biến nhất được nhắc tới là lãi suất và đồng đô la.",
+  "words": 15
+ },
+ {
+  "id": 67,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 2,
+  "para_end": false,
+  "text": "Khi lạm phát tăng, Cục Dự trữ Liên bang Mỹ chuyển sang tăng lãi suất.",
+  "tts": "Khi lạm phát tăng, Cục Dự trữ Liên bang Mỹ chuyển sang tăng lãi suất.",
+  "words": 15
+ },
+ {
+  "id": 68,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 2,
+  "para_end": false,
+  "text": "Lợi suất trái phiếu đi lên, đồng đô la mạnh lên.",
+  "tts": "Lợi suất trái phiếu đi lên, đồng đô la mạnh lên.",
+  "words": 11
+ },
+ {
+  "id": 69,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 2,
+  "para_end": false,
+  "text": "Vàng không trả lãi, nên khi có thể kiếm lãi cao từ tài sản an toàn bằng đô la, việc giữ vàng trở nên đắt hơn.",
+  "tts": "Vàng không trả lãi, nên khi có thể kiếm lãi cao từ tài sản an toàn bằng đô la, việc giữ vàng trở nên đắt hơn.",
+  "words": 26
+ },
+ {
+  "id": 70,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 2,
+  "para_end": true,
+  "text": "Theo một số phân tích, nhiều nhà đầu tư đã mua vàng trong đợt tăng giá, và khi giá quay đầu, họ bán ra, làm cú rơi mạnh thêm.",
+  "tts": "Theo một số phân tích, nhiều nhà đầu tư đã mua vàng trong đợt tăng giá, và khi giá quay đầu, họ bán ra, làm cú rơi mạnh thêm.",
+  "words": 29
+ },
+ {
+  "id": 71,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 3,
+  "para_end": false,
+  "text": "Điều đáng chú ý: xung đột ở Trung Đông và bất ổn địa chính trị là có thật, nhưng chúng không đủ để giữ giá vàng.",
+  "tts": "Điều đáng chú ý: xung đột ở Trung Đông và bất ổn địa chính trị là có thật, nhưng chúng không đủ để giữ giá vàng.",
+  "words": 26
+ },
+ {
+  "id": 72,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 3,
+  "para_end": true,
+  "text": "Điều đó gợi ý rằng nỗi sợ chiến tranh có thể đẩy vàng lên trong ngắn hạn, nhưng lãi suất và đô la có thể mạnh hơn.",
+  "tts": "Điều đó gợi ý rằng nỗi sợ chiến tranh có thể đẩy vàng lên trong ngắn hạn, nhưng lãi suất và đô la có thể mạnh hơn.",
+  "words": 27
+ },
+ {
+  "id": 73,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 4,
+  "para_end": false,
+  "text": "Như vậy câu chuyện của ông Thành không phải là một bất thường.",
+  "tts": "Như vậy câu chuyện của ông Thành không phải là một bất thường.",
+  "words": 13
+ },
+ {
+  "id": 74,
+  "part": 5,
+  "part_title": "NĂM 2026: LÝ DO MỚI CHO MỘT BÀI HỌC CŨ",
+  "para": 4,
+  "para_end": true,
+  "text": "Nó là một ví dụ của một quy luật: vàng phòng tốt một số loại rủi ro, và phòng kém những loại khác.",
+  "tts": "Nó là một ví dụ của một quy luật: vàng phòng tốt một số loại rủi ro, và phòng kém những loại khác.",
+  "words": 23
+ },
+ {
+  "id": 75,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 0,
+  "para_end": true,
+  "text": "Ngoài biến động giá, có những chi phí mà người giữ vàng ít khi tính đến.",
+  "tts": "Ngoài biến động giá, có những chi phí mà người giữ vàng ít khi tính đến.",
+  "words": 16
+ },
+ {
+  "id": 76,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Thứ nhất là chi phí cơ hội.",
+  "tts": "Thứ nhất là chi phí cơ hội.",
+  "words": 7
+ },
+ {
+  "id": 77,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Vàng không sinh ra lãi hay cổ tức.",
+  "tts": "Vàng không sinh ra lãi hay cổ tức.",
+  "words": 8
+ },
+ {
+  "id": 78,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Mỗi năm bạn giữ vàng là một năm bạn không nhận khoản lãi mà tiền gửi hay trái phiếu có thể trả.",
+  "tts": "Mỗi năm bạn giữ vàng là một năm bạn không nhận khoản lãi mà tiền gửi hay trái phiếu có thể trả.",
+  "words": 22
+ },
+ {
+  "id": 79,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 1,
+  "para_end": true,
+  "text": "Khi lãi suất cao như năm 2026, chi phí cơ hội này lớn hơn.",
+  "tts": "Khi lãi suất cao như năm hai nghìn không trăm hai mươi sáu, chi phí cơ hội này lớn hơn.",
+  "words": 14
+ },
+ {
+  "id": 80,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Thứ hai là chênh lệch mua bán.",
+  "tts": "Thứ hai là chênh lệch mua bán.",
+  "words": 7
+ },
+ {
+  "id": 81,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Ở Việt Nam, vàng miếng SJC hiện có chênh lệch khoảng bốn triệu đồng một lượng giữa giá mua vào và giá bán ra,",
+  "tts": "Ở Việt Nam, vàng miếng ét gi xi hiện có chênh lệch khoảng bốn triệu đồng một lượng giữa giá mua vào và giá bán ra,",
+  "words": 24
+ },
+ {
+  "id": 82,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 2,
+  "para_end": true,
+  "text": "tương đương khoảng 3% giá trị, như chúng ta đã nói ở tập về giá vàng trong nước và thế giới.",
+  "tts": "tương đương khoảng ba phần trăm giá trị, như chúng ta đã nói ở tập về giá vàng trong nước và thế giới.",
+  "words": 21
+ },
+ {
+  "id": 83,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Thứ ba là phần chênh lệch với thế giới.",
+  "tts": "Thứ ba là phần chênh lệch với thế giới.",
+  "words": 9
+ },
+ {
+  "id": 84,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Mua vàng miếng trong nước khi giá cao hơn quy đổi quốc tế mười mấy đến hơn hai mươi triệu đồng một lượng nghĩa là bạn đang chịu thêm rủi ro:",
+  "tts": "Mua vàng miếng trong nước khi giá cao hơn quy đổi quốc tế mười mấy đến hơn hai mươi triệu đồng một lượng nghĩa là bạn đang chịu thêm rủi ro:",
+  "words": 31
+ },
+ {
+  "id": 85,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 3,
+  "para_end": true,
+  "text": "phần chênh ấy có thể co lại.",
+  "tts": "phần chênh ấy có thể co lại.",
+  "words": 7
+ },
+ {
+  "id": 86,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 4,
+  "para_end": false,
+  "text": "Thứ tư là chi phí cất giữ và an ninh.",
+  "tts": "Thứ tư là chi phí cất giữ và an ninh.",
+  "words": 10
+ },
+ {
+  "id": 87,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 4,
+  "para_end": false,
+  "text": "Nếu giữ trong nhà, bạn chịu rủi ro mất cắp.",
+  "tts": "Nếu giữ trong nhà, bạn chịu rủi ro mất cắp.",
+  "words": 10
+ },
+ {
+  "id": 88,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 4,
+  "para_end": true,
+  "text": "Nếu gửi ngân hàng, bạn trả phí.",
+  "tts": "Nếu gửi ngân hàng, bạn trả phí.",
+  "words": 7
+ },
+ {
+  "id": 89,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 5,
+  "para_end": true,
+  "text": "Và nếu bạn mua vàng trang sức thay vì vàng miếng, còn có tiền công chế tác, khoản mà bạn thường không lấy lại được khi bán.",
+  "tts": "Và nếu bạn mua vàng trang sức thay vì vàng miếng, còn có tiền công chế tác, khoản mà bạn thường không lấy lại được khi bán.",
+  "words": 27
+ },
+ {
+  "id": 90,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 6,
+  "para_end": false,
+  "text": "Cộng tất cả lại, vàng ngắn hạn là một tài sản đắt đỏ để giữ.",
+  "tts": "Cộng tất cả lại, vàng ngắn hạn là một tài sản đắt đỏ để giữ.",
+  "words": 15
+ },
+ {
+  "id": 91,
+  "part": 6,
+  "part_title": "CHI PHÍ ÂM THẦM CỦA VIỆC GIỮ VÀNG",
+  "para": 6,
+  "para_end": true,
+  "text": "Nó phù hợp hơn với các mục tiêu dài hạn, và hợp với những người đã tính trước họ giữ để làm gì.",
+  "tts": "Nó phù hợp hơn với các mục tiêu dài hạn, và hợp với những người đã tính trước họ giữ để làm gì.",
+  "words": 23
+ },
+ {
+  "id": 92,
+  "part": 7,
+  "part_title": "VÀNG TRONG TÚI NGƯỜI VIỆT: MỘT TRƯỜNG HỢP RIÊNG",
+  "para": 0,
+  "para_end": true,
+  "text": "Việt Nam có một đặc điểm riêng cần nhắc đến.",
+  "tts": "Việt Nam có một đặc điểm riêng cần nhắc đến.",
+  "words": 10
+ },
+ {
+  "id": 93,
+  "part": 7,
+  "part_title": "VÀNG TRONG TÚI NGƯỜI VIỆT: MỘT TRƯỜNG HỢP RIÊNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Vì vàng trong nước được tính bằng đồng, người Việt giữ vàng chịu ảnh hưởng của ba thứ cùng lúc:",
+  "tts": "Vì vàng trong nước được tính bằng đồng, người Việt giữ vàng chịu ảnh hưởng của ba thứ cùng lúc:",
+  "words": 20
+ },
+ {
+  "id": 94,
+  "part": 7,
+  "part_title": "VÀNG TRONG TÚI NGƯỜI VIỆT: MỘT TRƯỜNG HỢP RIÊNG",
+  "para": 1,
+  "para_end": false,
+  "text": "giá vàng thế giới bằng đô la, tỷ giá đô la với đồng Việt Nam, và phần chênh lệch trong nước.",
+  "tts": "giá vàng thế giới bằng đô la, tỷ giá đô la với đồng Việt Nam, và phần chênh lệch trong nước.",
+  "words": 21
+ },
+ {
+  "id": 95,
+  "part": 7,
+  "part_title": "VÀNG TRONG TÚI NGƯỜI VIỆT: MỘT TRƯỜNG HỢP RIÊNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Khi đồng Việt Nam yếu dần, như năm 2026 yếu khoảng 2% so với đô la,",
+  "tts": "Khi đồng Việt Nam yếu dần, như năm hai nghìn không trăm hai mươi sáu yếu khoảng hai phần trăm so với đô la,",
+  "words": 16
+ },
+ {
+  "id": 96,
+  "part": 7,
+  "part_title": "VÀNG TRONG TÚI NGƯỜI VIỆT: MỘT TRƯỜNG HỢP RIÊNG",
+  "para": 1,
+  "para_end": true,
+  "text": "nó làm cho vàng tính bằng đồng giảm ít hơn vàng tính bằng đô la.",
+  "tts": "nó làm cho vàng tính bằng đồng giảm ít hơn vàng tính bằng đô la.",
+  "words": 15
+ },
+ {
+  "id": 97,
+  "part": 7,
+  "part_title": "VÀNG TRONG TÚI NGƯỜI VIỆT: MỘT TRƯỜNG HỢP RIÊNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Chính vì vậy, trong những giai đoạn lạm phát cao hoặc đồng nội tệ yếu đi mạnh,",
+  "tts": "Chính vì vậy, trong những giai đoạn lạm phát cao hoặc đồng nội tệ yếu đi mạnh,",
+  "words": 17
+ },
+ {
+  "id": 98,
+  "part": 7,
+  "part_title": "VÀNG TRONG TÚI NGƯỜI VIỆT: MỘT TRƯỜNG HỢP RIÊNG",
+  "para": 2,
+  "para_end": true,
+  "text": "vàng thường được kỳ vọng bảo vệ sức mua của người dân, và đó là lý do thói quen này tồn tại.",
+  "tts": "vàng thường được kỳ vọng bảo vệ sức mua của người dân, và đó là lý do thói quen này tồn tại.",
+  "words": 22
+ },
+ {
+  "id": 99,
+  "part": 7,
+  "part_title": "VÀNG TRONG TÚI NGƯỜI VIỆT: MỘT TRƯỜNG HỢP RIÊNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhưng trong giai đoạn lãi suất tăng và đô la mạnh, như năm 2026, vàng có thể giảm mạnh dù lạm phát trong nước chưa biến mất.",
+  "tts": "Nhưng trong giai đoạn lãi suất tăng và đô la mạnh, như năm hai nghìn không trăm hai mươi sáu, vàng có thể giảm mạnh dù lạm phát trong nước chưa biến mất.",
+  "words": 27
+ },
+ {
+  "id": 100,
+  "part": 7,
+  "part_title": "VÀNG TRONG TÚI NGƯỜI VIỆT: MỘT TRƯỜNG HỢP RIÊNG",
+  "para": 3,
+  "para_end": true,
+  "text": "Hai rủi ro đó không phải lúc nào cũng đi cùng nhau.",
+  "tts": "Hai rủi ro đó không phải lúc nào cũng đi cùng nhau.",
+  "words": 12
+ },
+ {
+  "id": 101,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 0,
+  "para_end": true,
+  "text": "Vậy chúng ta nên nghĩ gì?",
+  "tts": "Vậy chúng ta nên nghĩ gì?",
+  "words": 6
+ },
+ {
+  "id": 102,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 1,
+  "para_end": true,
+  "text": "Hãy xem vàng như một người vệ sĩ có tài năng cụ thể, không phải một người bất tử.",
+  "tts": "Hãy xem vàng như một người vệ sĩ có tài năng cụ thể, không phải một người bất tử.",
+  "words": 19
+ },
+ {
+  "id": 103,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 2,
+  "para_end": false,
+  "text": "Vàng bảo vệ tốt trước những rủi ro như lạm phát cao kéo dài, sự mất giá nghiêm trọng của đồng tiền,",
+  "tts": "Vàng bảo vệ tốt trước những rủi ro như lạm phát cao kéo dài, sự mất giá nghiêm trọng của đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 104,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 2,
+  "para_end": false,
+  "text": "những cú sốc địa chính trị lớn kéo dài, và lãi suất thực thấp hoặc âm.",
+  "tts": "những cú sốc địa chính trị lớn kéo dài, và lãi suất thực thấp hoặc âm.",
+  "words": 16
+ },
+ {
+  "id": 105,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 2,
+  "para_end": true,
+  "text": "Vàng bảo vệ kém trước những cơn hoảng loạn thanh khoản ngắn hạn, và những giai đoạn lãi suất thực cao cùng đô la mạnh.",
+  "tts": "Vàng bảo vệ kém trước những cơn hoảng loạn thanh khoản ngắn hạn, và những giai đoạn lãi suất thực cao cùng đô la mạnh.",
+  "words": 25
+ },
+ {
+  "id": 106,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 3,
+  "para_end": true,
+  "text": "Từ đó có thể rút ra vài câu hỏi hữu ích trước khi mua.",
+  "tts": "Từ đó có thể rút ra vài câu hỏi hữu ích trước khi mua.",
+  "words": 14
+ },
+ {
+  "id": 107,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 4,
+  "para_end": false,
+  "text": "Bạn đang sợ điều gì?",
+  "tts": "Bạn đang sợ điều gì?",
+  "words": 5
+ },
+ {
+  "id": 108,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 4,
+  "para_end": false,
+  "text": "Nếu nỗi sợ là lạm phát dài hạn, vàng có thể có vai trò.",
+  "tts": "Nếu nỗi sợ là lạm phát dài hạn, vàng có thể có vai trò.",
+  "words": 14
+ },
+ {
+  "id": 109,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 4,
+  "para_end": true,
+  "text": "Nếu là nhu cầu tiền mặt gấp trong năm tới, vàng rất rủi ro.",
+  "tts": "Nếu là nhu cầu tiền mặt gấp trong năm tới, vàng rất rủi ro.",
+  "words": 14
+ },
+ {
+  "id": 110,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 5,
+  "para_end": false,
+  "text": "Bạn giữ trong bao lâu?",
+  "tts": "Bạn giữ trong bao lâu?",
+  "words": 5
+ },
+ {
+  "id": 111,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 5,
+  "para_end": true,
+  "text": "Khoảng thời gian càng ngắn, chi phí mua bán và biến động giá càng đáng sợ.",
+  "tts": "Khoảng thời gian càng ngắn, chi phí mua bán và biến động giá càng đáng sợ.",
+  "words": 16
+ },
+ {
+  "id": 112,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 6,
+  "para_end": false,
+  "text": "Vàng chiếm bao nhiêu tài sản của bạn?",
+  "tts": "Vàng chiếm bao nhiêu tài sản của bạn?",
+  "words": 8
+ },
+ {
+  "id": 113,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 6,
+  "para_end": false,
+  "text": "Một phần nhỏ trong danh mục có thể là chiếc phao.",
+  "tts": "Một phần nhỏ trong danh mục có thể là chiếc phao.",
+  "words": 11
+ },
+ {
+  "id": 114,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 6,
+  "para_end": true,
+  "text": "Toàn bộ tiết kiệm trong vàng là một canh bạc.",
+  "tts": "Toàn bộ tiết kiệm trong vàng là một canh bạc.",
+  "words": 10
+ },
+ {
+  "id": 115,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 7,
+  "para_end": true,
+  "text": "Và bạn có chịu được nếu giá giảm một phần ba, như đã xảy ra trong năm nay, mà không phải bán không?",
+  "tts": "Và bạn có chịu được nếu giá giảm một phần ba, như đã xảy ra trong năm nay, mà không phải bán không?",
+  "words": 23
+ },
+ {
+  "id": 116,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 8,
+  "para_end": false,
+  "text": "Đây không phải lời khuyên mua hay bán.",
+  "tts": "Đây không phải lời khuyên mua hay bán.",
+  "words": 8
+ },
+ {
+  "id": 117,
+  "part": 8,
+  "part_title": "NÊN NGHĨ VỀ VÀNG NHƯ THẾ NÀO?",
+  "para": 8,
+  "para_end": true,
+  "text": "Nó là cách đặt câu hỏi.",
+  "tts": "Nó là cách đặt câu hỏi.",
+  "words": 6
+ },
+ {
+  "id": 118,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy quay lại ông Thành.",
+  "tts": "Hãy quay lại ông Thành.",
+  "words": 5
+ },
+ {
+  "id": 119,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 1,
+  "para_end": false,
+  "text": "Ông không sai khi tin vàng có vai trò trong việc giữ giá trị.",
+  "tts": "Ông không sai khi tin vàng có vai trò trong việc giữ giá trị.",
+  "words": 14
+ },
+ {
+  "id": 120,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 1,
+  "para_end": true,
+  "text": "Ông sai ở chỗ hiểu vàng là thứ không thể giảm, và đặt gần một tỷ đồng vào một lần mua ở đúng thời điểm giá nóng nhất.",
+  "tts": "Ông sai ở chỗ hiểu vàng là thứ không thể giảm, và đặt gần một tỷ đồng vào một lần mua ở đúng thời điểm giá nóng nhất.",
+  "words": 28
+ },
+ {
+  "id": 121,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 2,
+  "para_end": false,
+  "text": "Nếu ông giữ vàng cho một mục tiêu dài hạn và không phải bán, thì biến động của một năm không nhất thiết đồng nghĩa với thất bại;",
+  "tts": "Nếu ông giữ vàng cho một mục tiêu dài hạn và không phải bán, thì biến động của một năm không nhất thiết đồng nghĩa với thất bại;",
+  "words": 28
+ },
+ {
+  "id": 122,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 2,
+  "para_end": false,
+  "text": "lịch sử cho thấy vàng từng hồi phục sau những lần sụt giảm lớn, dù có khi mất rất nhiều năm.",
+  "tts": "lịch sử cho thấy vàng từng hồi phục sau những lần sụt giảm lớn, dù có khi mất rất nhiều năm.",
+  "words": 21
+ },
+ {
+  "id": 123,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng nếu ông cần số tiền đó trong sáu tháng tới, ông đã chọn sai công cụ.",
+  "tts": "Nhưng nếu ông cần số tiền đó trong sáu tháng tới, ông đã chọn sai công cụ.",
+  "words": 17
+ },
+ {
+  "id": 124,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 3,
+  "para_end": false,
+  "text": "Vậy bài học là gì?",
+  "tts": "Vậy bài học là gì?",
+  "words": 5
+ },
+ {
+  "id": 125,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 3,
+  "para_end": false,
+  "text": "Không có tài sản nào an toàn trong mọi cuộc khủng hoảng.",
+  "tts": "Không có tài sản nào an toàn trong mọi cuộc khủng hoảng.",
+  "words": 12
+ },
+ {
+  "id": 126,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 3,
+  "para_end": false,
+  "text": "Có những tài sản an toàn trước loại rủi ro này và nguy hiểm trước loại rủi ro khác.",
+  "tts": "Có những tài sản an toàn trước loại rủi ro này và nguy hiểm trước loại rủi ro khác.",
+  "words": 19
+ },
+ {
+  "id": 127,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 3,
+  "para_end": true,
+  "text": "Hiểu được điều đó, bạn sẽ không bị bất ngờ.",
+  "tts": "Hiểu được điều đó, bạn sẽ không bị bất ngờ.",
+  "words": 10
+ },
+ {
+  "id": 128,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 4,
+  "para_end": false,
+  "text": "Và nó dẫn đến câu hỏi nằm ở gốc rễ của lịch sử vàng.",
+  "tts": "Và nó dẫn đến câu hỏi nằm ở gốc rễ của lịch sử vàng.",
+  "words": 14
+ },
+ {
+  "id": 129,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 4,
+  "para_end": false,
+  "text": "Vì sao con người từng gắn tiền với vàng, rồi lại rời bỏ nó?",
+  "tts": "Vì sao con người từng gắn tiền với vàng, rồi lại rời bỏ nó?",
+  "words": 14
+ },
+ {
+  "id": 130,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 4,
+  "para_end": false,
+  "text": "Vì sao một quốc gia không thể đơn giản in thêm thật nhiều tiền để trở nên giàu có?",
+  "tts": "Vì sao một quốc gia không thể đơn giản in thêm thật nhiều tiền để trở nên giàu có?",
+  "words": 19
+ },
+ {
+  "id": 131,
+  "part": 9,
+  "part_title": "TRỞ LẠI VỚI ÔNG THÀNH",
+  "para": 4,
+  "para_end": true,
+  "text": "Hãy cùng tìm hiểu trong video tiếp theo của series: Vì sao một quốc gia không thể tùy ý in tiền để giàu lên.",
+  "tts": "Hãy cùng tìm hiểu trong video tiếp theo của series: Vì sao một quốc gia không thể tùy ý in tiền để giàu lên.",
+  "words": 24
+ },
+ {
+  "id": 132,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 133,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 134,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 135,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]

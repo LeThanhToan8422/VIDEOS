@@ -1,0 +1,1532 @@
+[
+ {
+  "id": 1,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 0,
+  "para_end": false,
+  "text": "Hãy tưởng tượng chị Hạnh, chủ một tiệm vàng nhỏ ở Hà Nội.",
+  "tts": "Hãy tưởng tượng chị Hạnh, chủ một tiệm vàng nhỏ ở Hà Nội.",
+  "words": 13
+ },
+ {
+  "id": 2,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 0,
+  "para_end": true,
+  "text": "Đây là một nhân vật giả định, để chúng ta dễ hình dung.",
+  "tts": "Đây là một nhân vật giả định, để chúng ta dễ hình dung.",
+  "words": 13
+ },
+ {
+  "id": 3,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 1,
+  "para_end": false,
+  "text": "Mỗi sáng, việc đầu tiên chị làm là bật chiếc bảng điện tử treo trên tường.",
+  "tts": "Mỗi sáng, việc đầu tiên chị làm là bật chiếc bảng điện tử treo trên tường.",
+  "words": 16
+ },
+ {
+  "id": 4,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 1,
+  "para_end": false,
+  "text": "Những con số màu đỏ nhấp nháy: giá mua vào, giá bán ra, vàng miếng, vàng nhẫn.",
+  "tts": "Những con số màu đỏ nhấp nháy: giá mua vào, giá bán ra, vàng miếng, vàng nhẫn.",
+  "words": 17
+ },
+ {
+  "id": 5,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 1,
+  "para_end": true,
+  "text": "Khách bước vào, ngước nhìn con số, rồi hỏi cùng một câu: \"Hôm nay vàng lên hay xuống hả chị?\"",
+  "tts": "Khách bước vào, ngước nhìn con số, rồi hỏi cùng một câu: Hôm nay vàng lên hay xuống hả chị?",
+  "words": 20
+ },
+ {
+  "id": 6,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 2,
+  "para_end": false,
+  "text": "Có hôm chị trả lời được ngay.",
+  "tts": "Có hôm chị trả lời được ngay.",
+  "words": 7
+ },
+ {
+  "id": 7,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 2,
+  "para_end": true,
+  "text": "Có hôm giá nhảy ba lần chỉ trong một buổi sáng, và chính chị cũng chỉ biết nhún vai: \"Thế giới nó thế.\"",
+  "tts": "Có hôm giá nhảy ba lần chỉ trong một buổi sáng, và chính chị cũng chỉ biết nhún vai: Thế giới nó thế.",
+  "words": 23
+ },
+ {
+  "id": 8,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhưng thế giới là ai?",
+  "tts": "Nhưng thế giới là ai?",
+  "words": 5
+ },
+ {
+  "id": 9,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 3,
+  "para_end": false,
+  "text": "Có một ông chủ nào đó ngồi trong một căn phòng ở London hay New York,",
+  "tts": "Có một ông chủ nào đó ngồi trong một căn phòng ở London hay New York,",
+  "words": 16
+ },
+ {
+  "id": 10,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 3,
+  "para_end": false,
+  "text": "nhìn vào màn hình rồi bấm nút đặt giá vàng cho cả hành tinh không?",
+  "tts": "nhìn vào màn hình rồi bấm nút đặt giá vàng cho cả hành tinh không?",
+  "words": 15
+ },
+ {
+  "id": 11,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 3,
+  "para_end": false,
+  "text": "Có phải các ngân hàng lớn thỏa thuận với nhau?",
+  "tts": "Có phải các ngân hàng lớn thỏa thuận với nhau?",
+  "words": 10
+ },
+ {
+  "id": 12,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 3,
+  "para_end": true,
+  "text": "Hay đó là việc của một nhóm quyền lực nào đó mà người dân bình thường không bao giờ thấy mặt?",
+  "tts": "Hay đó là việc của một nhóm quyền lực nào đó mà người dân bình thường không bao giờ thấy mặt?",
+  "words": 21
+ },
+ {
+  "id": 13,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 4,
+  "para_end": false,
+  "text": "Năm nay, câu hỏi này càng đáng hỏi.",
+  "tts": "Năm nay, câu hỏi này càng đáng hỏi.",
+  "words": 8
+ },
+ {
+  "id": 14,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 4,
+  "para_end": false,
+  "text": "Cuối tháng 1, giá vàng thế giới lập kỷ lục khoảng 5.600 đô la một ounce.",
+  "tts": "Cuối tháng một, giá vàng thế giới lập kỷ lục khoảng năm nghìn sáu trăm đô la một ao xơ.",
+  "words": 16
+ },
+ {
+  "id": 15,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 4,
+  "para_end": false,
+  "text": "Đến cuối tháng 12, chỉ còn khoảng 3.600 đô la.",
+  "tts": "Đến cuối tháng mười hai, chỉ còn khoảng ba nghìn sáu trăm đô la.",
+  "words": 10
+ },
+ {
+  "id": 16,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 4,
+  "para_end": true,
+  "text": "Một con số có thể rơi gần một phần ba chỉ trong chưa đầy một năm, thì chắc hẳn phải có ai đó, hay cái gì đó, đứng sau.",
+  "tts": "Một con số có thể rơi gần một phần ba chỉ trong chưa đầy một năm, thì chắc hẳn phải có ai đó, hay cái gì đó, đứng sau.",
+  "words": 29
+ },
+ {
+  "id": 17,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 5,
+  "para_end": false,
+  "text": "Trong tập này, chúng ta sẽ đi tìm câu trả lời.",
+  "tts": "Trong tập này, chúng ta sẽ đi tìm câu trả lời.",
+  "words": 11
+ },
+ {
+  "id": 18,
+  "part": 1,
+  "part_title": "BẢNG GIÁ TRÊN TƯỜNG TIỆM CHỊ HẠNH",
+  "para": 5,
+  "para_end": true,
+  "text": "Và câu trả lời trung thực sẽ không phải là một cái tên.",
+  "tts": "Và câu trả lời trung thực sẽ không phải là một cái tên.",
+  "words": 13
+ },
+ {
+  "id": 19,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy bắt đầu bằng một điều có thể làm bạn ngạc nhiên: không có một \"giá vàng\" duy nhất.",
+  "tts": "Hãy bắt đầu bằng một điều có thể làm bạn ngạc nhiên: không có một giá vàng duy nhất.",
+  "words": 19
+ },
+ {
+  "id": 20,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 1,
+  "para_end": false,
+  "text": "Vàng được mua bán ở rất nhiều nơi cùng lúc: giữa các ngân hàng với nhau,",
+  "tts": "Vàng được mua bán ở rất nhiều nơi cùng lúc: giữa các ngân hàng với nhau,",
+  "words": 16
+ },
+ {
+  "id": 21,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 1,
+  "para_end": false,
+  "text": "trên các sàn hợp đồng tương lai, trong các quỹ đầu tư, ở các tiệm vàng.",
+  "tts": "trên các sàn hợp đồng tương lai, trong các quỹ đầu tư, ở các tiệm vàng.",
+  "words": 16
+ },
+ {
+  "id": 22,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 1,
+  "para_end": false,
+  "text": "Mỗi nơi có thể có một mức giá hơi khác nhau trong từng giây,",
+  "tts": "Mỗi nơi có thể có một mức giá hơi khác nhau trong từng giây,",
+  "words": 14
+ },
+ {
+  "id": 23,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 1,
+  "para_end": true,
+  "text": "và các mức giá ấy luôn kéo nhau về gần một con số chung nhờ những người chuyên kiếm lời từ chênh lệch.",
+  "tts": "và các mức giá ấy luôn kéo nhau về gần một con số chung nhờ những người chuyên kiếm lời từ chênh lệch.",
+  "words": 23
+ },
+ {
+  "id": 24,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 2,
+  "para_end": false,
+  "text": "Tuy vậy, thị trường vẫn cần một con số chuẩn để làm mốc, ví dụ để định giá các hợp đồng, quỹ đầu tư, hay tài sản của ngân hàng.",
+  "tts": "Tuy vậy, thị trường vẫn cần một con số chuẩn để làm mốc, ví dụ để định giá các hợp đồng, quỹ đầu tư, hay tài sản của ngân hàng.",
+  "words": 30
+ },
+ {
+  "id": 25,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 2,
+  "para_end": true,
+  "text": "Một trong những mốc quan trọng nhất là Giá vàng LBMA, do Hiệp hội Thị trường Vàng và Bạc London công bố.",
+  "tts": "Một trong những mốc quan trọng nhất là Giá vàng LBMA, do Hiệp hội Thị trường Vàng và Bạc London công bố.",
+  "words": 22
+ },
+ {
+  "id": 26,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 3,
+  "para_end": false,
+  "text": "Cách nó được xác định khá đặc biệt.",
+  "tts": "Cách nó được xác định khá đặc biệt.",
+  "words": 8
+ },
+ {
+  "id": 27,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 3,
+  "para_end": false,
+  "text": "Mỗi ngày có hai phiên đấu giá điện tử, vào 10 giờ 30 sáng và 3 giờ chiều theo giờ London,",
+  "tts": "Mỗi ngày có hai phiên đấu giá điện tử, vào mười giờ ba mươi sáng và ba giờ chiều theo giờ London,",
+  "words": 21
+ },
+ {
+  "id": 28,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 3,
+  "para_end": false,
+  "text": "do một đơn vị tên là ICE Benchmark Administration điều hành.",
+  "tts": "do một đơn vị tên là ICE Benchmark Administration điều hành.",
+  "words": 11
+ },
+ {
+  "id": 29,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 3,
+  "para_end": false,
+  "text": "Một nhóm ngân hàng được công nhận đưa ra lệnh mua và lệnh bán của chính họ và của khách hàng.",
+  "tts": "Một nhóm ngân hàng được công nhận đưa ra lệnh mua và lệnh bán của chính họ và của khách hàng.",
+  "words": 21
+ },
+ {
+  "id": 30,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 3,
+  "para_end": false,
+  "text": "Giá được điều chỉnh từng vòng ngắn, mỗi vòng khoảng 30 giây, cho đến khi lượng muốn mua và lượng muốn bán gần khớp nhau.",
+  "tts": "Giá được điều chỉnh từng vòng ngắn, mỗi vòng khoảng ba mươi giây, cho đến khi lượng muốn mua và lượng muốn bán gần khớp nhau.",
+  "words": 25
+ },
+ {
+  "id": 31,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 3,
+  "para_end": true,
+  "text": "Mức giá ở vòng cuối cùng chính là giá chuẩn, tính bằng đô la Mỹ.",
+  "tts": "Mức giá ở vòng cuối cùng chính là giá chuẩn, tính bằng đô la Mỹ.",
+  "words": 15
+ },
+ {
+  "id": 32,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 4,
+  "para_end": false,
+  "text": "Điều quan trọng cần hiểu: những ngân hàng này không \"chọn\" giá.",
+  "tts": "Điều quan trọng cần hiểu: những ngân hàng này không chọn giá.",
+  "words": 12
+ },
+ {
+  "id": 33,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 4,
+  "para_end": false,
+  "text": "Họ đưa lệnh thật, bằng tiền thật, và cuộc đấu giá tìm ra mức giá mà người mua và người bán cùng chấp nhận.",
+  "tts": "Họ đưa lệnh thật, bằng tiền thật, và cuộc đấu giá tìm ra mức giá mà người mua và người bán cùng chấp nhận.",
+  "words": 24
+ },
+ {
+  "id": 34,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 4,
+  "para_end": true,
+  "text": "Giá chuẩn là kết quả, không phải mệnh lệnh.",
+  "tts": "Giá chuẩn là kết quả, không phải mệnh lệnh.",
+  "words": 9
+ },
+ {
+  "id": 35,
+  "part": 2,
+  "part_title": "MỘT \"GIÁ CHUẨN\" CHỈ LÀ MỘT MỐC THAM CHIẾU",
+  "para": 5,
+  "para_end": true,
+  "text": "Nhưng chuyện này không phải lúc nào cũng minh bạch như vậy.",
+  "tts": "Nhưng chuyện này không phải lúc nào cũng minh bạch như vậy.",
+  "words": 12
+ },
+ {
+  "id": 36,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 0,
+  "para_end": false,
+  "text": "Trước khi có cơ chế đấu giá điện tử hiện nay, giá vàng chuẩn ở London được ấn định theo một cách rất khác.",
+  "tts": "Trước khi có cơ chế đấu giá điện tử hiện nay, giá vàng chuẩn ở London được ấn định theo một cách rất khác.",
+  "words": 24
+ },
+ {
+  "id": 37,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 0,
+  "para_end": false,
+  "text": "Một nhóm nhỏ ngân hàng cùng tham gia một cuộc gọi điện thoại hai lần mỗi ngày để định giá, gọi là \"fix\".",
+  "tts": "Một nhóm nhỏ ngân hàng cùng tham gia một cuộc gọi điện thoại hai lần mỗi ngày để định giá, gọi là fix.",
+  "words": 23
+ },
+ {
+  "id": 38,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 0,
+  "para_end": true,
+  "text": "Cách làm này kéo dài gần một thế kỷ.",
+  "tts": "Cách làm này kéo dài gần một thế kỷ.",
+  "words": 9
+ },
+ {
+  "id": 39,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 1,
+  "para_end": false,
+  "text": "Năm 2014, Cơ quan Quản lý Tài chính của Anh phạt ngân hàng Barclays hơn 26 triệu bảng.",
+  "tts": "Năm hai nghìn không trăm mười bốn, Cơ quan Quản lý Tài chính của Anh phạt ngân hàng Barclays hơn hai mươi sáu triệu bảng.",
+  "words": 18
+ },
+ {
+  "id": 40,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 1,
+  "para_end": false,
+  "text": "Lý do: ngân hàng này không quản lý tốt xung đột lợi ích và hệ thống kiểm soát nội bộ liên quan đến việc ấn định giá vàng.",
+  "tts": "Lý do: ngân hàng này không quản lý tốt xung đột lợi ích và hệ thống kiểm soát nội bộ liên quan đến việc ấn định giá vàng.",
+  "words": 28
+ },
+ {
+  "id": 41,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 1,
+  "para_end": false,
+  "text": "Một nhà giao dịch của họ đã đặt lệnh theo cách làm tăng khả năng giá vàng chốt dưới một mức nhất định trong phiên chốt giá ngày 28 tháng 6 năm 2012,",
+  "tts": "Một nhà giao dịch của họ đã đặt lệnh theo cách làm tăng khả năng giá vàng chốt dưới một mức nhất định trong phiên chốt giá ngày hai mươi tám tháng sáu năm hai nghìn không trăm mười hai,",
+  "words": 33
+ },
+ {
+  "id": 42,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 1,
+  "para_end": false,
+  "text": "nhờ vậy ngân hàng tránh được một khoản chi trả cho khách hàng.",
+  "tts": "nhờ vậy ngân hàng tránh được một khoản chi trả cho khách hàng.",
+  "words": 13
+ },
+ {
+  "id": 43,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 1,
+  "para_end": false,
+  "text": "Người này bị phạt riêng và bị cấm hoạt động trong lĩnh vực được quản lý.",
+  "tts": "Người này bị phạt riêng và bị cấm hoạt động trong lĩnh vực được quản lý.",
+  "words": 16
+ },
+ {
+  "id": 44,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 1,
+  "para_end": true,
+  "text": "Theo giới truyền thông khi đó, đây là ngân hàng đầu tiên bị phạt vì cố gắng thao túng phiên chốt giá vàng lâu đời này.",
+  "tts": "Theo giới truyền thông khi đó, đây là ngân hàng đầu tiên bị phạt vì cố gắng thao túng phiên chốt giá vàng lâu đời này.",
+  "words": 26
+ },
+ {
+  "id": 45,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 2,
+  "para_end": false,
+  "text": "Đây là một bài học đáng nhớ, nhưng cần đặt đúng tỷ lệ.",
+  "tts": "Đây là một bài học đáng nhớ, nhưng cần đặt đúng tỷ lệ.",
+  "words": 13
+ },
+ {
+  "id": 46,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 2,
+  "para_end": false,
+  "text": "Vụ việc cho thấy một cơ chế giá khép kín, ít người tham gia, rất dễ bị lạm dụng.",
+  "tts": "Vụ việc cho thấy một cơ chế giá khép kín, ít người tham gia, rất dễ bị lạm dụng.",
+  "words": 19
+ },
+ {
+  "id": 47,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 2,
+  "para_end": false,
+  "text": "Nó không chứng minh rằng ai đó điều khiển giá vàng thế giới.",
+  "tts": "Nó không chứng minh rằng ai đó điều khiển giá vàng thế giới.",
+  "words": 13
+ },
+ {
+  "id": 48,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 2,
+  "para_end": true,
+  "text": "Giá vàng của cả thế giới quá lớn để một ngân hàng đơn lẻ có thể đẩy đi xa trong thời gian dài.",
+  "tts": "Giá vàng của cả thế giới quá lớn để một ngân hàng đơn lẻ có thể đẩy đi xa trong thời gian dài.",
+  "words": 23
+ },
+ {
+  "id": 49,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 3,
+  "para_end": false,
+  "text": "Và chính vì thế cơ chế hiện nay chuyển sang đấu giá điện tử, nhiều bên tham gia hơn, có quy tắc công khai.",
+  "tts": "Và chính vì thế cơ chế hiện nay chuyển sang đấu giá điện tử, nhiều bên tham gia hơn, có quy tắc công khai.",
+  "words": 24
+ },
+ {
+  "id": 50,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 3,
+  "para_end": false,
+  "text": "Câu hỏi còn lại là: nếu không phải một nhóm người ấn định, thì cái gì khiến giá đi lên hay đi xuống?",
+  "tts": "Câu hỏi còn lại là: nếu không phải một nhóm người ấn định, thì cái gì khiến giá đi lên hay đi xuống?",
+  "words": 23
+ },
+ {
+  "id": 51,
+  "part": 3,
+  "part_title": "KHI GIÁ CHUẨN TỪNG BỊ NGHI NGỜ",
+  "para": 3,
+  "para_end": true,
+  "text": "Hãy bắt đầu từ nguồn cung.",
+  "tts": "Hãy bắt đầu từ nguồn cung.",
+  "words": 6
+ },
+ {
+  "id": 52,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 0,
+  "para_end": true,
+  "text": "Điều đặc biệt của vàng là nguồn cung của nó thay đổi rất chậm.",
+  "tts": "Điều đặc biệt của vàng là nguồn cung của nó thay đổi rất chậm.",
+  "words": 14
+ },
+ {
+  "id": 53,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 1,
+  "para_end": false,
+  "text": "Theo Hội đồng Vàng Thế giới, năm 2025 thế giới khai thác khoảng 3.672 tấn vàng từ các mỏ,",
+  "tts": "Theo Hội đồng Vàng Thế giới, năm hai nghìn không trăm hai mươi lăm thế giới khai thác khoảng ba nghìn sáu trăm bảy mươi hai tấn vàng từ các mỏ,",
+  "words": 19
+ },
+ {
+  "id": 54,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 1,
+  "para_end": false,
+  "text": "mức cao kỷ lục nhưng chỉ nhỉnh hơn năm trước khoảng 1%.",
+  "tts": "mức cao kỷ lục nhưng chỉ nhỉnh hơn năm trước khoảng một phần trăm.",
+  "words": 12
+ },
+ {
+  "id": 55,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngoài ra còn khoảng 1.404 tấn vàng tái chế, chủ yếu từ trang sức cũ được bán lại, mức cao nhất kể từ năm 2012.",
+  "tts": "Ngoài ra còn khoảng một nghìn bốn trăm linh bốn tấn vàng tái chế, chủ yếu từ trang sức cũ được bán lại, mức cao nhất kể từ năm hai nghìn không trăm mười hai.",
+  "words": 25
+ },
+ {
+  "id": 56,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 2,
+  "para_end": false,
+  "text": "Theo ước tính của Hội đồng, tính đến cuối năm 2025, toàn bộ vàng con người từng khai thác và còn tồn tại vào khoảng 219.900 tấn.",
+  "tts": "Theo ước tính của Hội đồng, tính đến cuối năm hai nghìn không trăm hai mươi lăm, toàn bộ vàng con người từng khai thác và còn tồn tại vào khoảng hai trăm mười chín nghìn chín trăm tấn.",
+  "words": 27
+ },
+ {
+  "id": 57,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 2,
+  "para_end": true,
+  "text": "Nghĩa là khai thác mới mỗi năm chỉ thêm chưa tới 2% so với lượng đã có.",
+  "tts": "Nghĩa là khai thác mới mỗi năm chỉ thêm chưa tới hai phần trăm so với lượng đã có.",
+  "words": 17
+ },
+ {
+  "id": 58,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 3,
+  "para_end": false,
+  "text": "Có hai hệ quả.",
+  "tts": "Có hai hệ quả.",
+  "words": 4
+ },
+ {
+  "id": 59,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 3,
+  "para_end": false,
+  "text": "Thứ nhất, khi giá tăng, các công ty khai thác không thể bơm thêm vàng ra thị trường ngay.",
+  "tts": "Thứ nhất, khi giá tăng, các công ty khai thác không thể bơm thêm vàng ra thị trường ngay.",
+  "words": 19
+ },
+ {
+  "id": 60,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 3,
+  "para_end": false,
+  "text": "Mở một mỏ mới mất nhiều năm.",
+  "tts": "Mở một mỏ mới mất nhiều năm.",
+  "words": 7
+ },
+ {
+  "id": 61,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 3,
+  "para_end": false,
+  "text": "Thứ hai, vì kho vàng hiện có rất lớn so với lượng mới,",
+  "tts": "Thứ hai, vì kho vàng hiện có rất lớn so với lượng mới,",
+  "words": 13
+ },
+ {
+  "id": 62,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 3,
+  "para_end": true,
+  "text": "giá vàng phụ thuộc nhiều vào việc những người đang cầm vàng sẽ giữ, bán hay mua thêm.",
+  "tts": "giá vàng phụ thuộc nhiều vào việc những người đang cầm vàng sẽ giữ, bán hay mua thêm.",
+  "words": 18
+ },
+ {
+  "id": 63,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 4,
+  "para_end": false,
+  "text": "Nói cách khác, thị trường vàng không giống thị trường rau hay thị trường dầu, nơi nguồn cung phản ứng nhanh.",
+  "tts": "Nói cách khác, thị trường vàng không giống thị trường rau hay thị trường dầu, nơi nguồn cung phản ứng nhanh.",
+  "words": 21
+ },
+ {
+  "id": 64,
+  "part": 4,
+  "part_title": "NGUỒN CUNG: VÀNG RẤT KHÓ TĂNG NHANH",
+  "para": 4,
+  "para_end": true,
+  "text": "Với vàng, phần lớn sức mạnh nằm ở phía cầu: ai muốn mua, vì lý do gì, và họ sẵn sàng trả bao nhiêu.",
+  "tts": "Với vàng, phần lớn sức mạnh nằm ở phía cầu: ai muốn mua, vì lý do gì, và họ sẵn sàng trả bao nhiêu.",
+  "words": 24
+ },
+ {
+  "id": 65,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 0,
+  "para_end": false,
+  "text": "Năm 2025, tổng nhu cầu vàng toàn cầu đạt khoảng 5.002 tấn, mức cao kỷ lục theo Hội đồng Vàng Thế giới.",
+  "tts": "Năm hai nghìn không trăm hai mươi lăm, tổng nhu cầu vàng toàn cầu đạt khoảng năm nghìn không trăm linh hai tấn, mức cao kỷ lục theo Hội đồng Vàng Thế giới.",
+  "words": 22
+ },
+ {
+  "id": 66,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 0,
+  "para_end": true,
+  "text": "Nhu cầu này đến từ bốn nhóm chính.",
+  "tts": "Nhu cầu này đến từ bốn nhóm chính.",
+  "words": 8
+ },
+ {
+  "id": 67,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhóm thứ nhất là người mua trang sức.",
+  "tts": "Nhóm thứ nhất là người mua trang sức.",
+  "words": 8
+ },
+ {
+  "id": 68,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 1,
+  "para_end": false,
+  "text": "Đây là nhóm truyền thống, chiếm phần lớn nhu cầu trong nhiều thập kỷ, đặc biệt ở Ấn Độ và Trung Quốc.",
+  "tts": "Đây là nhóm truyền thống, chiếm phần lớn nhu cầu trong nhiều thập kỷ, đặc biệt ở Ấn Độ và Trung Quốc.",
+  "words": 22
+ },
+ {
+  "id": 69,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 1,
+  "para_end": false,
+  "text": "Nhưng khi giá tăng quá cao, khối lượng họ mua giảm: năm 2025,",
+  "tts": "Nhưng khi giá tăng quá cao, khối lượng họ mua giảm: năm hai nghìn không trăm hai mươi lăm,",
+  "words": 13
+ },
+ {
+  "id": 70,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 1,
+  "para_end": false,
+  "text": "lượng trang sức tiêu thụ xuống mức thấp nhất trong năm năm, còn khoảng 1.542 tấn, giảm 18%.",
+  "tts": "lượng trang sức tiêu thụ xuống mức thấp nhất trong năm năm, còn khoảng một nghìn năm trăm bốn mươi hai tấn, giảm mười tám phần trăm.",
+  "words": 18
+ },
+ {
+  "id": 71,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 1,
+  "para_end": true,
+  "text": "Dù vậy, vì giá cao, tổng giá trị chi cho trang sức vẫn lập kỷ lục.",
+  "tts": "Dù vậy, vì giá cao, tổng giá trị chi cho trang sức vẫn lập kỷ lục.",
+  "words": 16
+ },
+ {
+  "id": 72,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhóm thứ hai là các nhà đầu tư.",
+  "tts": "Nhóm thứ hai là các nhà đầu tư.",
+  "words": 8
+ },
+ {
+  "id": 73,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 2,
+  "para_end": false,
+  "text": "Năm 2025, nhu cầu đầu tư đạt khoảng 2.175 tấn, cũng là kỷ lục.",
+  "tts": "Năm hai nghìn không trăm hai mươi lăm, nhu cầu đầu tư đạt khoảng hai nghìn một trăm bảy mươi lăm tấn, cũng là kỷ lục.",
+  "words": 14
+ },
+ {
+  "id": 74,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 2,
+  "para_end": false,
+  "text": "Trong đó, các quỹ hoán đổi danh mục vàng, gọi là ETF, tăng thêm khoảng 801 tấn,",
+  "tts": "Trong đó, các quỹ hoán đổi danh mục vàng, gọi là ETF, tăng thêm khoảng tám trăm linh một tấn,",
+  "words": 17
+ },
+ {
+  "id": 75,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 2,
+  "para_end": false,
+  "text": "còn người dân mua vàng thỏi và vàng xu ở mức cao nhất trong 12 năm.",
+  "tts": "còn người dân mua vàng thỏi và vàng xu ở mức cao nhất trong mười hai năm.",
+  "words": 16
+ },
+ {
+  "id": 76,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 2,
+  "para_end": true,
+  "text": "Quỹ ETF cho phép người mua sở hữu một phần vàng thật được cất trong kho mà không phải tự cầm vàng.",
+  "tts": "Quỹ ETF cho phép người mua sở hữu một phần vàng thật được cất trong kho mà không phải tự cầm vàng.",
+  "words": 22
+ },
+ {
+  "id": 77,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhóm thứ ba là các ngân hàng trung ương.",
+  "tts": "Nhóm thứ ba là các ngân hàng trung ương.",
+  "words": 9
+ },
+ {
+  "id": 78,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 3,
+  "para_end": false,
+  "text": "Họ mua ròng khoảng 863 tấn trong năm 2025.",
+  "tts": "Họ mua ròng khoảng tám trăm sáu mươi ba tấn trong năm hai nghìn không trăm hai mươi lăm.",
+  "words": 9
+ },
+ {
+  "id": 79,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 3,
+  "para_end": false,
+  "text": "Con số này thấp hơn mức hơn 1.000 tấn của ba năm trước đó, nhưng vẫn rất lớn so với trước năm 2022.",
+  "tts": "Con số này thấp hơn mức hơn một nghìn tấn của ba năm trước đó, nhưng vẫn rất lớn so với trước năm hai nghìn không trăm hai mươi hai.",
+  "words": 23
+ },
+ {
+  "id": 80,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 3,
+  "para_end": true,
+  "text": "Ngân hàng trung ương Ba Lan là bên mua nhiều nhất, thêm khoảng 102 tấn.",
+  "tts": "Ngân hàng trung ương Ba Lan là bên mua nhiều nhất, thêm khoảng một trăm linh hai tấn.",
+  "words": 15
+ },
+ {
+  "id": 81,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 4,
+  "para_end": true,
+  "text": "Nhóm thứ tư là ngành công nghệ, dùng vàng trong vi mạch và thiết bị điện tử, khoảng 323 tấn, ổn định qua các năm.",
+  "tts": "Nhóm thứ tư là ngành công nghệ, dùng vàng trong vi mạch và thiết bị điện tử, khoảng ba trăm hai mươi ba tấn, ổn định qua các năm.",
+  "words": 25
+ },
+ {
+  "id": 82,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 5,
+  "para_end": false,
+  "text": "Nếu nhìn kỹ, bạn sẽ thấy giá vàng thực chất là kết quả của một cuộc giằng co giữa bốn nhóm người này.",
+  "tts": "Nếu nhìn kỹ, bạn sẽ thấy giá vàng thực chất là kết quả của một cuộc giằng co giữa bốn nhóm người này.",
+  "words": 23
+ },
+ {
+  "id": 83,
+  "part": 5,
+  "part_title": "NGUỒN CẦU: BỐN NHÓM NGƯỜI MUA",
+  "para": 5,
+  "para_end": true,
+  "text": "Và nhóm có thể làm giá đổi hướng nhanh nhất thường là các nhà đầu tư, vì họ có thể mua hoặc bán khối lượng lớn chỉ trong vài ngày.",
+  "tts": "Và nhóm có thể làm giá đổi hướng nhanh nhất thường là các nhà đầu tư, vì họ có thể mua hoặc bán khối lượng lớn chỉ trong vài ngày.",
+  "words": 30
+ },
+ {
+  "id": 84,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 0,
+  "para_end": true,
+  "text": "Các ngân hàng trung ương đáng được nói riêng, vì họ khác hẳn những người mua còn lại.",
+  "tts": "Các ngân hàng trung ương đáng được nói riêng, vì họ khác hẳn những người mua còn lại.",
+  "words": 18
+ },
+ {
+  "id": 85,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 1,
+  "para_end": false,
+  "text": "Họ không mua vàng để bán lại kiếm lời.",
+  "tts": "Họ không mua vàng để bán lại kiếm lời.",
+  "words": 9
+ },
+ {
+  "id": 86,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 1,
+  "para_end": false,
+  "text": "Họ giữ vàng như một phần dự trữ quốc gia, một tài sản không phụ thuộc vào lời hứa của bất kỳ chính phủ nào.",
+  "tts": "Họ giữ vàng như một phần dự trữ quốc gia, một tài sản không phụ thuộc vào lời hứa của bất kỳ chính phủ nào.",
+  "words": 25
+ },
+ {
+  "id": 87,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 1,
+  "para_end": true,
+  "text": "Tính đến nay, các ngân hàng trung ương nắm khoảng 18% toàn bộ lượng vàng trên mặt đất.",
+  "tts": "Tính đến nay, các ngân hàng trung ương nắm khoảng mười tám phần trăm toàn bộ lượng vàng trên mặt đất.",
+  "words": 18
+ },
+ {
+  "id": 88,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 2,
+  "para_end": false,
+  "text": "Vì sao họ mua nhiều hơn từ khoảng năm 2022?",
+  "tts": "Vì sao họ mua nhiều hơn từ khoảng năm hai nghìn không trăm hai mươi hai?",
+  "words": 10
+ },
+ {
+  "id": 89,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 2,
+  "para_end": false,
+  "text": "Một lý do thường được các tổ chức nghiên cứu nhắc tới là việc các tài sản bằng ngoại tệ của Nga bị phong tỏa sau cuộc xung đột ở Ukraine.",
+  "tts": "Một lý do thường được các tổ chức nghiên cứu nhắc tới là việc các tài sản bằng ngoại tệ của Nga bị phong tỏa sau cuộc xung đột ở Ukraine.",
+  "words": 31
+ },
+ {
+  "id": 90,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 2,
+  "para_end": false,
+  "text": "Sự kiện đó khiến nhiều nước nhận ra rằng dự trữ bằng ngoại tệ của họ có thể bị đóng băng trong những hoàn cảnh nhất định,",
+  "tts": "Sự kiện đó khiến nhiều nước nhận ra rằng dự trữ bằng ngoại tệ của họ có thể bị đóng băng trong những hoàn cảnh nhất định,",
+  "words": 27
+ },
+ {
+  "id": 91,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 2,
+  "para_end": false,
+  "text": "còn vàng cất trong nước thì không.",
+  "tts": "còn vàng cất trong nước thì không.",
+  "words": 7
+ },
+ {
+  "id": 92,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 2,
+  "para_end": true,
+  "text": "Ngoài ra, nhiều nước muốn đa dạng hóa khỏi đô la.",
+  "tts": "Ngoài ra, nhiều nước muốn đa dạng hóa khỏi đô la.",
+  "words": 11
+ },
+ {
+  "id": 93,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 3,
+  "para_end": false,
+  "text": "Điều thú vị là các ngân hàng trung ương thường là những người mua kiên nhẫn.",
+  "tts": "Điều thú vị là các ngân hàng trung ương thường là những người mua kiên nhẫn.",
+  "words": 16
+ },
+ {
+  "id": 94,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 3,
+  "para_end": false,
+  "text": "Họ không hoảng hốt chạy theo giá.",
+  "tts": "Họ không hoảng hốt chạy theo giá.",
+  "words": 7
+ },
+ {
+  "id": 95,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 3,
+  "para_end": false,
+  "text": "Nhờ vậy, họ tạo ra một lực đỡ nhất định cho giá vàng.",
+  "tts": "Nhờ vậy, họ tạo ra một lực đỡ nhất định cho giá vàng.",
+  "words": 13
+ },
+ {
+  "id": 96,
+  "part": 6,
+  "part_title": "NGÂN HÀNG TRUNG ƯƠNG: NGƯỜI MUA KHÔNG VÌ LỢI NHUẬN",
+  "para": 3,
+  "para_end": true,
+  "text": "Nhưng lực đỡ đó không phải vô hạn, và như năm nay cho thấy, nó không đủ để chặn một đợt giảm lớn khi những nhóm khác bán ra.",
+  "tts": "Nhưng lực đỡ đó không phải vô hạn, và như năm nay cho thấy, nó không đủ để chặn một đợt giảm lớn khi những nhóm khác bán ra.",
+  "words": 29
+ },
+ {
+  "id": 97,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 0,
+  "para_end": false,
+  "text": "Vậy điều gì khiến các nhà đầu tư mua hoặc bán vàng?",
+  "tts": "Vậy điều gì khiến các nhà đầu tư mua hoặc bán vàng?",
+  "words": 12
+ },
+ {
+  "id": 98,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 0,
+  "para_end": true,
+  "text": "Có hai yếu tố được nhắc đến nhiều nhất: lãi suất thực và đồng đô la.",
+  "tts": "Có hai yếu tố được nhắc đến nhiều nhất: lãi suất thực và đồng đô la.",
+  "words": 16
+ },
+ {
+  "id": 99,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Hãy bắt đầu với lãi suất thực.",
+  "tts": "Hãy bắt đầu với lãi suất thực.",
+  "words": 7
+ },
+ {
+  "id": 100,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Đó là lãi suất sau khi trừ đi lạm phát.",
+  "tts": "Đó là lãi suất sau khi trừ đi lạm phát.",
+  "words": 10
+ },
+ {
+  "id": 101,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Vàng không trả lãi hay cổ tức.",
+  "tts": "Vàng không trả lãi hay cổ tức.",
+  "words": 7
+ },
+ {
+  "id": 102,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 1,
+  "para_end": false,
+  "text": "Vì vậy, khi người ta có thể kiếm được lãi suất thực cao và an toàn từ trái phiếu chính phủ Mỹ,",
+  "tts": "Vì vậy, khi người ta có thể kiếm được lãi suất thực cao và an toàn từ trái phiếu chính phủ Mỹ,",
+  "words": 22
+ },
+ {
+  "id": 103,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 1,
+  "para_end": false,
+  "text": "việc giữ vàng trở nên đắt hơn, vì bỏ lỡ khoản lãi đó.",
+  "tts": "việc giữ vàng trở nên đắt hơn, vì bỏ lỡ khoản lãi đó.",
+  "words": 13
+ },
+ {
+  "id": 104,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 1,
+  "para_end": true,
+  "text": "Ngược lại, khi lãi suất thực thấp hoặc âm, giữ vàng gần như không tốn gì thêm, nên vàng hấp dẫn hơn.",
+  "tts": "Ngược lại, khi lãi suất thực thấp hoặc âm, giữ vàng gần như không tốn gì thêm, nên vàng hấp dẫn hơn.",
+  "words": 22
+ },
+ {
+  "id": 105,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Trong nhiều thập kỷ, từ cuối thập niên 1990 đến khoảng năm 2021, vàng và lãi suất thực di chuyển ngược chiều khá đều đặn.",
+  "tts": "Trong nhiều thập kỷ, từ cuối thập niên một nghìn chín trăm chín mươi đến khoảng năm hai nghìn không trăm hai mươi mốt, vàng và lãi suất thực di chuyển ngược chiều khá đều đặn.",
+  "words": 25
+ },
+ {
+  "id": 106,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 2,
+  "para_end": false,
+  "text": "Nhưng từ năm 2022, mối quan hệ này lỏng ra.",
+  "tts": "Nhưng từ năm hai nghìn không trăm hai mươi hai, mối quan hệ này lỏng ra.",
+  "words": 10
+ },
+ {
+  "id": 107,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 2,
+  "para_end": true,
+  "text": "Vàng vẫn tăng giá dù lãi suất thực tăng, một phần vì các ngân hàng trung ương mua mạnh và vì lo ngại địa chính trị.",
+  "tts": "Vàng vẫn tăng giá dù lãi suất thực tăng, một phần vì các ngân hàng trung ương mua mạnh và vì lo ngại địa chính trị.",
+  "words": 26
+ },
+ {
+  "id": 108,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Yếu tố thứ hai là đồng đô la.",
+  "tts": "Yếu tố thứ hai là đồng đô la.",
+  "words": 8
+ },
+ {
+  "id": 109,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 3,
+  "para_end": false,
+  "text": "Vàng được định giá bằng đô la, nên khi đô la mạnh lên, người mua dùng đồng tiền khác phải trả nhiều hơn, và nhu cầu có xu hướng giảm.",
+  "tts": "Vàng được định giá bằng đô la, nên khi đô la mạnh lên, người mua dùng đồng tiền khác phải trả nhiều hơn, và nhu cầu có xu hướng giảm.",
+  "words": 30
+ },
+ {
+  "id": 110,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 3,
+  "para_end": true,
+  "text": "Khi đô la yếu đi, điều ngược lại xảy ra.",
+  "tts": "Khi đô la yếu đi, điều ngược lại xảy ra.",
+  "words": 10
+ },
+ {
+  "id": 111,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 4,
+  "para_end": false,
+  "text": "Năm 2025, chỉ số đô la giảm khoảng 9% và vàng tăng khoảng 60% đến 70%, năm tốt nhất của vàng kể từ năm 1979.",
+  "tts": "Năm hai nghìn không trăm hai mươi lăm, chỉ số đô la giảm khoảng chín phần trăm và vàng tăng khoảng sáu mươi phần trăm đến bảy mươi phần trăm, năm tốt nhất của vàng kể từ năm một nghìn chín trăm bảy mươi chín.",
+  "words": 25
+ },
+ {
+  "id": 112,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 4,
+  "para_end": false,
+  "text": "Năm 2026 thì ngược lại: theo CNBC và nhiều hãng tin, Cục Dự trữ Liên bang Mỹ chuyển sang tăng lãi suất để chống lạm phát,",
+  "tts": "Năm hai nghìn không trăm hai mươi sáu thì ngược lại: theo CNBC và nhiều hãng tin, Cục Dự trữ Liên bang Mỹ chuyển sang tăng lãi suất để chống lạm phát,",
+  "words": 26
+ },
+ {
+  "id": 113,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 4,
+  "para_end": false,
+  "text": "lợi suất trái phiếu và đồng đô la đi lên, và vàng giảm mạnh.",
+  "tts": "lợi suất trái phiếu và đồng đô la đi lên, và vàng giảm mạnh.",
+  "words": 14
+ },
+ {
+  "id": 114,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 4,
+  "para_end": true,
+  "text": "Tính đến ngày 21 tháng 12, vàng đã mất hơn 15% từ đầu năm, trên đà năm tệ nhất kể từ 2013.",
+  "tts": "Tính đến ngày hai mươi mốt tháng mười hai, vàng đã mất hơn mười lăm phần trăm từ đầu năm, trên đà năm tệ nhất kể từ hai nghìn không trăm mười ba.",
+  "words": 22
+ },
+ {
+  "id": 115,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 5,
+  "para_end": false,
+  "text": "Đây là nguyên nhân phổ biến được các nhà phân tích đưa ra, không phải một quy luật chắc chắn.",
+  "tts": "Đây là nguyên nhân phổ biến được các nhà phân tích đưa ra, không phải một quy luật chắc chắn.",
+  "words": 20
+ },
+ {
+  "id": 116,
+  "part": 7,
+  "part_title": "LÃI SUẤT THỰC VÀ ĐÔ LA: HAI \"CÁI VAN\" QUAN TRỌNG",
+  "para": 5,
+  "para_end": true,
+  "text": "Và còn một nhân tố nữa, kém lý tính hơn nhưng không kém quan trọng.",
+  "tts": "Và còn một nhân tố nữa, kém lý tính hơn nhưng không kém quan trọng.",
+  "words": 15
+ },
+ {
+  "id": 117,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 0,
+  "para_end": false,
+  "text": "Khi giá vàng tăng nhanh, nhiều người mua vì sợ bỏ lỡ chứ không phải vì lý do kinh tế sâu sắc.",
+  "tts": "Khi giá vàng tăng nhanh, nhiều người mua vì sợ bỏ lỡ chứ không phải vì lý do kinh tế sâu sắc.",
+  "words": 22
+ },
+ {
+  "id": 118,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 0,
+  "para_end": true,
+  "text": "Một phần tiền đổ vào vàng là tiền đi vay, hoặc tiền giao dịch với đòn bẩy, tức là chỉ cần bỏ ra một phần nhỏ giá trị.",
+  "tts": "Một phần tiền đổ vào vàng là tiền đi vay, hoặc tiền giao dịch với đòn bẩy, tức là chỉ cần bỏ ra một phần nhỏ giá trị.",
+  "words": 28
+ },
+ {
+  "id": 119,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 1,
+  "para_end": false,
+  "text": "Khi giá quay đầu, những người giao dịch bằng đòn bẩy bị buộc phải bán, vì tài khoản của họ không đủ bảo chứng.",
+  "tts": "Khi giá quay đầu, những người giao dịch bằng đòn bẩy bị buộc phải bán, vì tài khoản của họ không đủ bảo chứng.",
+  "words": 24
+ },
+ {
+  "id": 120,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 1,
+  "para_end": false,
+  "text": "Việc bán đó đẩy giá xuống thêm, buộc người khác bán tiếp.",
+  "tts": "Việc bán đó đẩy giá xuống thêm, buộc người khác bán tiếp.",
+  "words": 12
+ },
+ {
+  "id": 121,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 1,
+  "para_end": true,
+  "text": "Một số phân tích về đợt giảm cuối tháng 1 năm nay cho rằng cơ chế này đã làm cú rơi nhanh hơn nhiều so với điều các yếu tố cơ bản đơn thuần giải thích.",
+  "tts": "Một số phân tích về đợt giảm cuối tháng một năm nay cho rằng cơ chế này đã làm cú rơi nhanh hơn nhiều so với điều các yếu tố cơ bản đơn thuần giải thích.",
+  "words": 36
+ },
+ {
+  "id": 122,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 2,
+  "para_end": false,
+  "text": "Cũng có một nghịch lý.",
+  "tts": "Cũng có một nghịch lý.",
+  "words": 5
+ },
+ {
+  "id": 123,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 2,
+  "para_end": false,
+  "text": "Vàng được coi là nơi trú ẩn, nhưng trong những cơn hoảng loạn thật sự,",
+  "tts": "Vàng được coi là nơi trú ẩn, nhưng trong những cơn hoảng loạn thật sự,",
+  "words": 15
+ },
+ {
+  "id": 124,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 2,
+  "para_end": false,
+  "text": "người ta cần tiền mặt gấp, và họ bán những gì dễ bán nhất, trong đó có vàng.",
+  "tts": "người ta cần tiền mặt gấp, và họ bán những gì dễ bán nhất, trong đó có vàng.",
+  "words": 18
+ },
+ {
+  "id": 125,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 2,
+  "para_end": false,
+  "text": "Tháng 3 năm 2020, khi đại dịch làm thị trường chao đảo, vàng cũng giảm cùng chứng khoán trong một thời gian ngắn,",
+  "tts": "Tháng ba năm hai nghìn không trăm hai mươi, khi đại dịch làm thị trường chao đảo, vàng cũng giảm cùng chứng khoán trong một thời gian ngắn,",
+  "words": 23
+ },
+ {
+  "id": 126,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 2,
+  "para_end": true,
+  "text": "tuần đó là tuần tệ nhất của vàng từ năm 1983, trước khi hồi phục.",
+  "tts": "tuần đó là tuần tệ nhất của vàng từ năm một nghìn chín trăm tám mươi ba, trước khi hồi phục.",
+  "words": 15
+ },
+ {
+  "id": 127,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 3,
+  "para_end": false,
+  "text": "Vì vậy, giá vàng không chỉ là kết quả của cung và cầu thực.",
+  "tts": "Vì vậy, giá vàng không chỉ là kết quả của cung và cầu thực.",
+  "words": 14
+ },
+ {
+  "id": 128,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 3,
+  "para_end": false,
+  "text": "Nó còn là kết quả của kỳ vọng, nỗi sợ, và dòng tiền ngắn hạn.",
+  "tts": "Nó còn là kết quả của kỳ vọng, nỗi sợ, và dòng tiền ngắn hạn.",
+  "words": 15
+ },
+ {
+  "id": 129,
+  "part": 8,
+  "part_title": "TÂM LÝ, ĐÒN BẨY VÀ NHỮNG CÚ SẬP NHANH",
+  "para": 3,
+  "para_end": true,
+  "text": "Và đó là lý do vì sao không ai dự đoán chính xác được nó.",
+  "tts": "Và đó là lý do vì sao không ai dự đoán chính xác được nó.",
+  "words": 15
+ },
+ {
+  "id": 130,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 0,
+  "para_end": true,
+  "text": "Hãy quay lại tiệm vàng nhỏ ở Hà Nội.",
+  "tts": "Hãy quay lại tiệm vàng nhỏ ở Hà Nội.",
+  "words": 9
+ },
+ {
+  "id": 131,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 1,
+  "para_end": false,
+  "text": "Khi một khách hàng hỏi \"Hôm nay vàng lên hay xuống, chị?\", câu trả lời trung thực của chị Hạnh có thể là:",
+  "tts": "Khi một khách hàng hỏi Hôm nay vàng lên hay xuống, chị?, câu trả lời trung thực của chị Hạnh có thể là:",
+  "words": 23
+ },
+ {
+  "id": 132,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 1,
+  "para_end": false,
+  "text": "\"Giá tôi treo ở đây là kết quả của hàng nghìn quyết định mua bán trên khắp thế giới,",
+  "tts": "Giá tôi treo ở đây là kết quả của hàng nghìn quyết định mua bán trên khắp thế giới,",
+  "words": 19
+ },
+ {
+  "id": 133,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 1,
+  "para_end": true,
+  "text": "trong đó có cả ngân hàng trung ương, quỹ đầu tư, người mua trang sức và những nhà giao dịch ngắn hạn.\"",
+  "tts": "trong đó có cả ngân hàng trung ương, quỹ đầu tư, người mua trang sức và những nhà giao dịch ngắn hạn.",
+  "words": 22
+ },
+ {
+  "id": 134,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 2,
+  "para_end": false,
+  "text": "Không có một người, một nhóm hay một ngân hàng nào quyết định giá vàng.",
+  "tts": "Không có một người, một nhóm hay một ngân hàng nào quyết định giá vàng.",
+  "words": 15
+ },
+ {
+  "id": 135,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 2,
+  "para_end": false,
+  "text": "Có những ngân hàng điều hành các phiên đấu giá chuẩn,",
+  "tts": "Có những ngân hàng điều hành các phiên đấu giá chuẩn,",
+  "words": 11
+ },
+ {
+  "id": 136,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 2,
+  "para_end": false,
+  "text": "có những ngân hàng trung ương mua đều đặn, có những quỹ lớn có thể làm giá chao đảo vài ngày.",
+  "tts": "có những ngân hàng trung ương mua đều đặn, có những quỹ lớn có thể làm giá chao đảo vài ngày.",
+  "words": 21
+ },
+ {
+  "id": 137,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 2,
+  "para_end": true,
+  "text": "Nhưng không bên nào đủ lớn để làm thay thị trường trong thời gian dài.",
+  "tts": "Nhưng không bên nào đủ lớn để làm thay thị trường trong thời gian dài.",
+  "words": 15
+ },
+ {
+  "id": 138,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 3,
+  "para_end": true,
+  "text": "Có bốn điều bạn có thể mang theo sau tập này.",
+  "tts": "Có bốn điều bạn có thể mang theo sau tập này.",
+  "words": 11
+ },
+ {
+  "id": 139,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 4,
+  "para_end": true,
+  "text": "Một, giá chuẩn là kết quả của một phiên đấu giá, không phải mệnh lệnh của ai.",
+  "tts": "Một, giá chuẩn là kết quả của một phiên đấu giá, không phải mệnh lệnh của ai.",
+  "words": 17
+ },
+ {
+  "id": 140,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 5,
+  "para_end": true,
+  "text": "Hai, vàng khó tăng nguồn cung nhanh, nên giá phụ thuộc nhiều vào phía cầu.",
+  "tts": "Hai, vàng khó tăng nguồn cung nhanh, nên giá phụ thuộc nhiều vào phía cầu.",
+  "words": 15
+ },
+ {
+  "id": 141,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 6,
+  "para_end": false,
+  "text": "Ba, những yếu tố hay được nhắc nhất là lãi suất thực, đồng đô la, mua bán của ngân hàng trung ương và tâm lý nhà đầu tư.",
+  "tts": "Ba, những yếu tố hay được nhắc nhất là lãi suất thực, đồng đô la, mua bán của ngân hàng trung ương và tâm lý nhà đầu tư.",
+  "words": 28
+ },
+ {
+  "id": 142,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 6,
+  "para_end": true,
+  "text": "Nhưng mối quan hệ giữa chúng không cố định, và có những năm chúng không giải thích được gì cả.",
+  "tts": "Nhưng mối quan hệ giữa chúng không cố định, và có những năm chúng không giải thích được gì cả.",
+  "words": 20
+ },
+ {
+  "id": 143,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 7,
+  "para_end": false,
+  "text": "Bốn, vì vậy không ai nên mua vàng với niềm tin rằng mình biết chắc giá sẽ đi đâu.",
+  "tts": "Bốn, vì vậy không ai nên mua vàng với niềm tin rằng mình biết chắc giá sẽ đi đâu.",
+  "words": 19
+ },
+ {
+  "id": 144,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 7,
+  "para_end": true,
+  "text": "Đây không phải lời khuyên đầu tư.",
+  "tts": "Đây không phải lời khuyên đầu tư.",
+  "words": 7
+ },
+ {
+  "id": 145,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 8,
+  "para_end": false,
+  "text": "Nhưng còn một câu hỏi mà chị Hạnh chắc chắn thường gặp.",
+  "tts": "Nhưng còn một câu hỏi mà chị Hạnh chắc chắn thường gặp.",
+  "words": 12
+ },
+ {
+  "id": 146,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 8,
+  "para_end": false,
+  "text": "Tại sao giá vàng treo trên tường tiệm chị, tính bằng đồng, lại thường cao hơn giá vàng thế giới quy đổi,",
+  "tts": "Tại sao giá vàng treo trên tường tiệm chị, tính bằng đồng, lại thường cao hơn giá vàng thế giới quy đổi,",
+  "words": 22
+ },
+ {
+  "id": 147,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 8,
+  "para_end": false,
+  "text": "thường cao hơn mười mấy, có lúc hơn hai mươi triệu đồng mỗi lượng?",
+  "tts": "thường cao hơn mười mấy, có lúc hơn hai mươi triệu đồng mỗi lượng?",
+  "words": 14
+ },
+ {
+  "id": 148,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 8,
+  "para_end": false,
+  "text": "Ai đã cộng thêm khoản chênh lệch ấy?",
+  "tts": "Ai đã cộng thêm khoản chênh lệch ấy?",
+  "words": 8
+ },
+ {
+  "id": 149,
+  "part": 9,
+  "part_title": "TRẢ LỜI CÂU HỎI CỦA CHỊ HẠNH",
+  "para": 8,
+  "para_end": true,
+  "text": "Chúng ta sẽ tìm hiểu trong video tiếp theo của series: Vì sao giá vàng trong nước có thể khác giá vàng thế giới.",
+  "tts": "Chúng ta sẽ tìm hiểu trong video tiếp theo của series: Vì sao giá vàng trong nước có thể khác giá vàng thế giới.",
+  "words": 24
+ },
+ {
+  "id": 150,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": false,
+  "text": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "tts": "Nếu bạn muốn hiểu sâu hơn về cách hệ thống tiền tệ vận hành và những câu chuyện phía sau đồng tiền,",
+  "words": 22
+ },
+ {
+  "id": 151,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 0,
+  "para_end": true,
+  "text": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "tts": "hãy đăng ký kênh SAU ĐỒNG TIỀN và bật thông báo để không bỏ lỡ những video tiếp theo.",
+  "words": 19
+ },
+ {
+  "id": 152,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": false,
+  "text": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "tts": "SAU ĐỒNG TIỀN – Hiểu về tiền.",
+  "words": 7
+ },
+ {
+  "id": 153,
+  "part": 10,
+  "part_title": "CTA",
+  "para": 1,
+  "para_end": true,
+  "text": "Hiểu về cuộc sống.",
+  "tts": "Hiểu về cuộc sống.",
+  "words": 4
+ }
+]
