@@ -276,3 +276,17 @@
 - `ep37-s03` 2027-01-03T11:00:00+07:00: Ba lần tiền sụp đổ #SauĐồngTiền #GiaVang #USD #TaiChinh
 - `ep37-s04` 2027-01-03T12:30:00+07:00: Vì sao Mỹ, Nhật in được mà nước khác thì không? #SauĐồngTiền #GiaVang #USD #TaiChinh
 - `ep37-s05` 2027-01-03T14:00:00+07:00: Ba giới hạn của việc in tiền #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep38-s01` 2027-01-04T08:00:00+07:00: Trong chiếc hộp dự trữ có gì? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep38-s02` 2027-01-04T09:30:00+07:00: Khi chiếc hộp cạn: bài học 1997 #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep38-s03` 2027-01-04T11:00:00+07:00: Ai giữ dự trữ nhiều nhất? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep38-s04` 2027-01-04T12:30:00+07:00: Việt Nam đang ở đâu? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep38-s05` 2027-01-04T14:00:00+07:00: Những hiểu lầm về dự trữ ngoại hối #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep39-s01` 2027-01-05T08:00:00+07:00: Đồng tiền mạnh có luôn tốt? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep39-s02` 2027-01-05T09:30:00+07:00: Cú sốc franc Thụy Sĩ và đồng tiền yếu #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep39-s03` 2027-01-05T11:00:00+07:00: Có nên cố làm đồng tiền yếu đi? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep39-s04` 2027-01-05T12:30:00+07:00: Ai được, ai mất? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep40-s01` 2027-01-06T08:00:00+07:00: Vàng, đô la hay Bitcoin? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep40-s02` 2027-01-06T09:30:00+07:00: Vàng và đô la bảo vệ được gì? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep40-s03` 2027-01-06T11:00:00+07:00: Bitcoin: khan hiếm mà biến động #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep40-s04` 2027-01-06T12:30:00+07:00: Thí nghiệm năm 2026 #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep40-s05` 2027-01-06T14:00:00+07:00: Trả lời câu hỏi của chị Hà #SauĐồngTiền #GiaVang #USD #TaiChinh
