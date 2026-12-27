@@ -248,11 +248,11 @@
 - `ep31-s03` 2026-12-27T11:00:00+07:00: Người Việt đang giữ bao nhiêu vàng? #SauĐồngTiền #GiaVang #USD #TaiChinh
 - `ep31-s04` 2026-12-27T12:30:00+07:00: Mặt trái của vàng #SauĐồngTiền #GiaVang #USD #TaiChinh
 - `ep31-s05` 2026-12-27T14:00:00+07:00: Khi nào giữ vàng là đúng? #SauĐồngTiền #GiaVang #USD #TaiChinh
-- `ep32-s01` 2026-12-29T08:00:00+07:00: Ai đặt ra giá vàng chuẩn? #SauĐồngTiền #GiaVang #USD #TaiChinh
-- `ep32-s02` 2026-12-29T09:30:00+07:00: Giá chuẩn từng bị nghi ngờ, và vàng khó tăng cung #SauĐồngTiền #GiaVang #USD #TaiChinh
-- `ep32-s03` 2026-12-29T11:00:00+07:00: Ai đang mua vàng của thế giới? #SauĐồngTiền #GiaVang #USD #TaiChinh
-- `ep32-s04` 2026-12-29T12:30:00+07:00: Lãi suất, đô la và những cú sập nhanh #SauĐồngTiền #GiaVang #USD #TaiChinh
-- `ep32-s05` 2026-12-29T14:00:00+07:00: Trả lời câu hỏi của chị Hạnh #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep32-s01` 2026-12-28T08:00:00+07:00: Ai đặt ra giá vàng chuẩn? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep32-s02` 2026-12-28T09:30:00+07:00: Giá chuẩn từng bị nghi ngờ, và vàng khó tăng cung #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep32-s03` 2026-12-28T11:00:00+07:00: Ai đang mua vàng của thế giới? #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep32-s04` 2026-12-28T12:30:00+07:00: Lãi suất, đô la và những cú sập nhanh #SauĐồngTiền #GiaVang #USD #TaiChinh
+- `ep32-s05` 2026-12-28T14:00:00+07:00: Trả lời câu hỏi của chị Hạnh #SauĐồngTiền #GiaVang #USD #TaiChinh
 - `ep33-s01` 2026-12-30T08:00:00+07:00: Một lượng vàng cưới đắt hơn thế giới bao nhiêu? #SauĐồngTiền #GiaVang #USD #TaiChinh
 - `ep33-s02` 2026-12-30T09:30:00+07:00: Vì sao vàng trong nước đắt hơn? #SauĐồngTiền #GiaVang #USD #TaiChinh
 - `ep33-s03` 2026-12-30T11:00:00+07:00: Tỷ giá, và nhà nước đã làm gì #SauĐồngTiền #GiaVang #USD #TaiChinh
